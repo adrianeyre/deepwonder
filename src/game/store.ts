@@ -5,6 +5,7 @@ import { newItems } from './avatar';
 import { BADGES, credit, rankOf, upgradesOf, type Deed, type UpgradeId } from './progress';
 import type { ViewName } from '../world/views';
 import { Profile, SAVE_VERSION, migrate, newProfile } from './save';
+import { onlyEarned, withEverything } from './unlock';
 
 export type Way = 'scuba' | 'submarine' | 'snorkel' | 'expedition';
 export type Time = 'day' | 'night';
@@ -156,6 +157,8 @@ interface Game {
     marks: { kind: 'scan' | 'photo'; creature: string | null; pos: [number, number, number]; at: number }[];
   } | null;
   storageOk: boolean;
+  /** Everything is open, until the same keys are pressed again or the page is closed. It is never saved. */
+  unlocked: boolean;
 }
 
 const KEY = 'deepwonder';
@@ -179,7 +182,7 @@ function load(): Pick<Game, 'profiles' | 'current' | 'settings'> {
     const profiles = (d.profiles ?? []).flatMap((p) => {
       const m = migrate({ v: d.v, profile: p }) as { profile: unknown };
       const r = Profile.safeParse(m.profile);
-      return r.success ? [withItems(r.data)] : [];
+      return r.success ? [onlyEarned(withItems(r.data))] : [];
     });
     const settings = {
       ...DEFAULT_SETTINGS,
@@ -204,6 +207,7 @@ export const useGame = create<Game>(() => ({
   notices: [],
   lastDive: null,
   storageOk: true,
+  unlocked: false,
 }));
 const { setState: set, getState: get } = useGame;
 
@@ -226,12 +230,25 @@ if (typeof window !== 'undefined') window.addEventListener('pagehide', save);
 
 setLevel(start.settings.level);
 export const profile = () => get().profiles.find((p) => p.id === get().current) ?? null;
-export const useProfile = () => useGame((s) => s.profiles.find((p) => p.id === s.current) ?? null);
+const shown = (s: Game) => {
+  const p = s.profiles.find((x) => x.id === s.current) ?? null;
+  return p && s.unlocked ? withEverything(p) : p;
+};
+/** What the Player can use now. It is the real Profile, unless everything is unlocked. Only "profile" is ever saved. */
+export const shownProfile = () => shown(get());
+export const useProfile = () => useGame(shown);
 
 let noticeId = 1;
 export const notify = (kind: Notice['kind'], value: string) =>
   set((s) => ({ notices: [...s.notices.slice(-4), { id: noticeId++, kind, value }] }));
 export const dismiss = (id: number) => set((s) => ({ notices: s.notices.filter((n) => n.id !== id) }));
+
+/** Opens everything, or goes back to what each Player has really earned. */
+export function toggleUnlocked() {
+  const unlocked = !get().unlocked;
+  set((s) => ({ unlocked, profiles: unlocked ? s.profiles : s.profiles.map(onlyEarned) }));
+  notify('info', unlocked ? 'unlockedAll' : 'lockedAgain');
+}
 
 export const goTo = (screen: Screen) => set({ screen, panel: null, panelArg: null });
 export const openPanel = (panel: string | null, arg: string | null = null) => {
@@ -301,7 +318,7 @@ export const addProfile = (name: string) => {
 };
 export const chooseProfile = (id: string) => set({ current: id });
 export const putProfile = (p: Profile) => {
-  const fresh = withItems({ ...p, id: crypto.randomUUID() });
+  const fresh = onlyEarned(withItems({ ...p, id: crypto.randomUUID() }));
   set((s) => ({ profiles: [...s.profiles, fresh], current: fresh.id }));
   return fresh;
 };

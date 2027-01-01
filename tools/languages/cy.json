@@ -886,6 +886,8 @@
     "Switch key: {key}": "Bysell y switsh: {key}",
     "Space, Enter, a tap and any gamepad button always work too.": "Mae Bylchwr, Enter, tap ac unrhyw fotwm ar reolydd gêm bob amser yn gweithio hefyd.",
     "{up} always goes up, {down} always goes down, and {menu} always opens the settings.": "Mae {up} bob amser yn mynd i fyny, {down} bob amser yn mynd i lawr, a {menu} bob amser yn agor y gosodiadau.",
+    "Everything is unlocked.": "Mae popeth wedi’i ddatgloi.",
+    "Only what you have earned is open again.": "Dim ond yr hyn rwyt ti wedi’i ennill sydd ar agor eto.",
     "The gamepad was unplugged, so the Dive is waiting for you.": "Cafodd y rheolydd gêm ei ddatgysylltu, felly mae’r Plymiad yn aros amdanat ti.",
     "↑ ↓ move, {choose} chooses, {back} goes back, {menu} opens the settings.": "↑ ↓ symud, {choose} dewis, {back} mynd yn ôl, {menu} agor y gosodiadau.",
     "↑ ↓ move between buttons, {choose} presses one, {menu} opens the settings.": "↑ ↓ symud rhwng botymau, {choose} pwyso un, {menu} agor y gosodiadau.",

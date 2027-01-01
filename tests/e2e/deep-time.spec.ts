@@ -67,3 +67,18 @@ test('F27: the Logbook says that these animals are known from fossils, and not f
   await expect(sheet(page).getByText(ui.fossilIdea).first()).toBeVisible();
   await expect(sheet(page).getByText(ui.interpretation)).toHaveCount(0);
 });
+
+test('Shift and ` open everything, and lock it again when pressed again', async ({ page }) => {
+  await board(page);
+  await open(page, 'plan', 'vents');
+  const go = sheet(page).getByRole('button', { name: 'Dive', exact: true });
+  await expect(go).toHaveCount(0);
+  await page.keyboard.press('Shift+Backquote');
+  await expect(go).toBeVisible();
+  await expect(page.getByText(ui.unlockedAll)).toBeVisible();
+  await page.keyboard.press('Shift+Backquote');
+  await expect(go).toHaveCount(0);
+  await page.keyboard.press('Shift+Backquote');
+  await go.click();
+  await page.waitForFunction(() => window.__deepwonder.session.dive?.opts.rating === 4000);
+});

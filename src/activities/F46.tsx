@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { CREATURES, creature } from '../content';
 import { litterTotal } from '../game/progress';
 import type { Profile } from '../game/save';
-import { useProfile } from '../game/store';
+import { useGame, useProfile } from '../game/store';
 import { Choice, Dropdown, Icon, Printable, Say, Toggle, thumb, type ActivityProps, type Text } from './kit';
 import { fill, words, type Ui } from './D-shared';
 import { lineArt } from './D-lineart';
@@ -46,7 +46,8 @@ export default function F46({ data, arg, finish }: ActivityProps) {
 function Certificate({ d, finish }: { d: Data; finish: () => void }) {
   const w = words(d.ui);
   const p = useProfile();
-  const open = d.awards.filter((a) => p && EARNED[a.needs](p));
+  const all = useGame((s) => s.unlocked);
+  const open = d.awards.filter((a) => p && (all || EARNED[a.needs](p)));
   const [id, setId] = useState(open[0]?.id ?? 'curious');
   const [named, setNamed] = useState(false);
   const a = open.find((x) => x.id === id) ?? d.awards[d.awards.length - 1];

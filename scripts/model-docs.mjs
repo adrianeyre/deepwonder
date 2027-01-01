@@ -1100,6 +1100,8 @@ ${table(
 )}
 The arrow keys look around. Plus and minus zoom, and so do the mouse wheel, a pinch and pressing the left stick.
 
+Shift and the backtick key (beside 1, or beside Z on some keyboards) unlock everything: every Dive Site, Mission, Upgrade, Badge, Logbook page and Locker item. The same keys lock it all again. Real progress is not changed, and a Dive that has already started keeps its Depth Rating and sonar.
+
 ## Ways to play
 
 ${table(

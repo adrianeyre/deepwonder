@@ -886,6 +886,8 @@
     "Switch key: {key}": "Tecla del pulsador: {key}",
     "Space, Enter, a tap and any gamepad button always work too.": "Espacio, Intro, un toque y cualquier botón de un mando también funcionan siempre.",
     "{up} always goes up, {down} always goes down, and {menu} always opens the settings.": "{up} siempre sube, {down} siempre baja y {menu} siempre abre los ajustes.",
+    "Everything is unlocked.": "Todo está desbloqueado.",
+    "Only what you have earned is open again.": "Solo lo que has ganado vuelve a estar abierto.",
     "The gamepad was unplugged, so the Dive is waiting for you.": "El mando se ha desconectado, así que la Inmersión te espera.",
     "↑ ↓ move, {choose} chooses, {back} goes back, {menu} opens the settings.": "↑ ↓ mover, {choose} elegir, {back} volver, {menu} abrir los ajustes.",
     "↑ ↓ move between buttons, {choose} presses one, {menu} opens the settings.": "↑ ↓ pasar de un botón a otro, {choose} pulsar, {menu} abrir los ajustes.",

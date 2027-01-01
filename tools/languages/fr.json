@@ -886,6 +886,8 @@
     "Switch key: {key}": "Touche du contacteur : {key}",
     "Space, Enter, a tap and any gamepad button always work too.": "Espace, Entrée, un appui sur l’écran et tous les boutons d’une manette marchent toujours aussi.",
     "{up} always goes up, {down} always goes down, and {menu} always opens the settings.": "{up} fait toujours monter, {down} fait toujours descendre, et {menu} ouvre toujours les réglages.",
+    "Everything is unlocked.": "Tout est déverrouillé.",
+    "Only what you have earned is open again.": "Seul ce que tu as gagné est de nouveau ouvert.",
     "The gamepad was unplugged, so the Dive is waiting for you.": "La manette a été débranchée : la Plongée t’attend.",
     "↑ ↓ move, {choose} chooses, {back} goes back, {menu} opens the settings.": "↑ ↓ déplacer, {choose} choisir, {back} revenir, {menu} ouvrir les réglages.",
     "↑ ↓ move between buttons, {choose} presses one, {menu} opens the settings.": "↑ ↓ passer d’un bouton à l’autre, {choose} appuyer, {menu} ouvrir les réglages.",

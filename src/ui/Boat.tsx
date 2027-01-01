@@ -583,7 +583,9 @@ function MissionList({ list }: { list: typeof MISSIONS }) {
                   onClick={() => {
                     updateProfile((q) => ({
                       mission: m.id,
-                      goals: done ? { ...q.goals, [m.id]: m.goals.map(() => 0) } : q.goals,
+                      goals: q.missionsDone.includes(m.id)
+                        ? { ...q.goals, [m.id]: m.goals.map(() => 0) }
+                        : q.goals,
                     }));
                     void loadPack(m.site);
                     captain(m.brief, true);

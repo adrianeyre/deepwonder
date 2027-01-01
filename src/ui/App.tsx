@@ -5,6 +5,7 @@ import { Perf } from './Perf';
 import { keepVoice, startOffline } from '../game/offline';
 import { session } from '../game/session';
 import { prefersLessMotion, useGame, useProfile } from '../game/store';
+import { listenUnlock } from './unlock-key';
 import { ActivityPage, Activities } from './Activities';
 import { Boat, Missions, PlanDive, WorldMap } from './Boat';
 import { DiveScreen } from './DiveHud';
@@ -85,6 +86,7 @@ export function App() {
     addEventListener('hashchange', readLink);
     return () => removeEventListener('hashchange', readLink);
   }, []);
+  useEffect(listenUnlock, []);
   useEffect(() => {
     const el = document.documentElement;
     el.style.fontSize = `${s.textSize * 100}%`;
