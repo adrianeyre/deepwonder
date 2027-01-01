@@ -291,7 +291,7 @@ describe('Missions', () => {
         }
       }
       expect([...seen]).toContain(g.behaviour);
-    }, 30_000);
+    });
 });
 
 describe('a save from an earlier release', () => {

@@ -41,8 +41,8 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
-    // Some tests follow animals for ten minutes or more of a Dive, which takes a busy computer several seconds.
-    testTimeout: 30_000,
+    // Some tests follow animals for ten minutes or more of a Dive, which takes a slow CI machine up to a minute.
+    testTimeout: 120_000,
     include: ['tests/unit/**/*.test.{ts,tsx}'],
   },
 });

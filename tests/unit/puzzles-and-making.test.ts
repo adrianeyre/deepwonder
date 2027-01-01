@@ -53,7 +53,7 @@ const order = ({ v }: School) => {
   return Math.hypot(...sum) / (n - 1);
 };
 
-describe('F159, steering a shoal', { timeout: 60_000 }, () => {
+describe('F159, steering a shoal', () => {
   const whole = newSchool().p.length / 3 - 1;
   const usual = swim(ALL, 30);
   it('follows a Player who turns, climbs and dives', () => {

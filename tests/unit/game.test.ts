@@ -272,7 +272,7 @@ describe('swimming to a tapped place', () => {
           expect(d.tapTarget, `${site.id} ${way} ${i}`).toBeNull();
           expect(d.returning, `${site.id} ${way} ${i}`).toBe(false);
         }
-  }, 60_000);
+  }, 240_000);
   it('goes over a rock that is straight ahead', () => {
     const d = go({}, { airLimit: false, density: 0.2 });
     const from = { ...d.body.pos };

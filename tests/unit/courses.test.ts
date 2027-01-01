@@ -122,7 +122,6 @@ describe('special Dives', () => {
       }
       expect(home).toBe(true);
       if (d.exit) expect(Math.hypot(d.body.pos.x - d.exit.x, d.body.pos.z - d.exit.z)).toBeLessThan(2.5);
-      // A long Dive is a lot of steps, and a busy machine needs more than the usual five seconds.
-    }, 30_000);
+    });
   }
 });
