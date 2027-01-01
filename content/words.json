@@ -1,0 +1,695 @@
+[
+  {
+    "id": "algae",
+    "word": "algae",
+    "say": "AL-gee",
+    "meaning": {
+      "easy": "Simple living things that make food from sunlight. Seaweed is one kind.",
+      "full": "Simple living things that make food from sunlight, as plants do. They range from single cells to giant kelp."
+    }
+  },
+  {
+    "id": "anemone",
+    "word": "anemone",
+    "say": "uh-NEM-uh-nee",
+    "meaning": {
+      "easy": "A soft animal with stinging arms. It sticks to rock.",
+      "full": "A soft-bodied animal, related to jellyfish, that holds on to a surface and catches food with stinging tentacles."
+    }
+  },
+  {
+    "id": "antifreeze",
+    "word": "antifreeze",
+    "say": "AN-tee-freez",
+    "meaning": {
+      "easy": "Something that stops ice from forming.",
+      "full": "A substance that stops ice from forming. Some polar fish have a natural kind in their blood."
+    }
+  },
+  {
+    "id": "bacteria",
+    "word": "bacteria",
+    "say": "bak-TEER-ee-uh",
+    "meaning": {
+      "easy": "Living things so tiny that you cannot see them.",
+      "full": "Living things made of just one very small cell. They live almost everywhere, even inside animals."
+    }
+  },
+  {
+    "id": "baleen",
+    "word": "baleen",
+    "say": "buh-LEEN",
+    "meaning": {
+      "easy": "Rows of bristles in a whale's mouth. They trap tiny food.",
+      "full": "Plates with bristly edges that hang from the upper jaw of some whales, and sieve food from the water."
+    }
+  },
+  {
+    "id": "barnacle",
+    "word": "barnacle",
+    "say": "BAR-nuh-kul",
+    "meaning": {
+      "easy": "A small animal in a hard shell. It sticks to rocks, boats and whales.",
+      "full": "A small crustacean that fixes itself to a surface, such as a rock, and stays there inside a hard shell."
+    }
+  },
+  {
+    "id": "blowhole",
+    "word": "blowhole",
+    "say": "BLOH-hohl",
+    "meaning": {
+      "easy": "The nose of a whale or dolphin. It is on top of the head.",
+      "full": "The nostril on top of the head of a whale or dolphin. It shuts tight when the animal dives."
+    }
+  },
+  {
+    "id": "blubber",
+    "word": "blubber",
+    "say": "BLUB-er",
+    "meaning": {
+      "easy": "Thick fat under the skin. It keeps an animal warm.",
+      "full": "A thick layer of fat under the skin of many sea mammals. It keeps in heat and stores energy."
+    }
+  },
+  {
+    "id": "burrow",
+    "word": "burrow",
+    "say": "BUR-oh",
+    "meaning": {
+      "easy": "A hole that an animal digs to live in.",
+      "full": "A hole or tunnel that an animal digs for shelter."
+    }
+  },
+  {
+    "id": "camouflage",
+    "word": "camouflage",
+    "say": "KAM-uh-flahzh",
+    "meaning": {
+      "easy": "Colours or shapes that help an animal to hide.",
+      "full": "Colours, patterns or shapes that make something hard to see against its surroundings."
+    }
+  },
+  {
+    "id": "cenote",
+    "word": "cenote",
+    "say": "seh-NOH-tay",
+    "meaning": {
+      "easy": "A deep pool where the roof of a cave has fallen in.",
+      "full": "A natural pool in Mexico, made where limestone rock has collapsed and shows the water beneath."
+    }
+  },
+  {
+    "id": "cephalopod",
+    "word": "cephalopod",
+    "say": "SEF-uh-luh-pod",
+    "meaning": {
+      "easy": "An animal such as an octopus or a squid.",
+      "full": "A mollusc with arms around its mouth. Octopuses, squid and cuttlefish are cephalopods."
+    }
+  },
+  {
+    "id": "cocoon",
+    "word": "cocoon",
+    "say": "kuh-KOON",
+    "meaning": {
+      "easy": "A cover that an animal makes around itself.",
+      "full": "A covering that an animal makes to protect itself. Some fish make one from mucus."
+    }
+  },
+  {
+    "id": "colony",
+    "word": "colony",
+    "say": "KOL-uh-nee",
+    "meaning": {
+      "easy": "Many animals of one kind living together.",
+      "full": "A group of animals of the same kind that live close together. In some, the animals are joined."
+    }
+  },
+  {
+    "id": "copepod",
+    "word": "copepod",
+    "say": "KOH-puh-pod",
+    "meaning": {
+      "easy": "A tiny animal with a hard skin. Many fish eat it.",
+      "full": "A tiny crustacean, often no bigger than a grain of rice. Copepods are food for many sea animals."
+    }
+  },
+  {
+    "id": "coral",
+    "word": "coral",
+    "say": "KOR-ul",
+    "meaning": {
+      "easy": "Tiny animals that live together. Many kinds build hard homes.",
+      "full": "Animals that live in groups. Many kinds build hard skeletons, which pile up to form reefs."
+    }
+  },
+  {
+    "id": "crevice",
+    "word": "crevice",
+    "say": "KREV-iss",
+    "meaning": {
+      "easy": "A thin crack in a rock.",
+      "full": "A narrow opening in rock. Many small animals shelter in one."
+    }
+  },
+  {
+    "id": "crustacean",
+    "word": "crustacean",
+    "say": "kruh-STAY-shun",
+    "meaning": {
+      "easy": "An animal with a hard outside and jointed legs, like a crab.",
+      "full": "An animal with a hard outer skin and jointed legs. Crabs, shrimps, krill and barnacles are crustaceans."
+    }
+  },
+  {
+    "id": "current",
+    "word": "current",
+    "say": "KUR-ent",
+    "meaning": {
+      "easy": "Water that flows through the sea, like a river.",
+      "full": "A flow of water through the sea. Currents carry heat, food and drifting animals."
+    }
+  },
+  {
+    "id": "den",
+    "word": "den",
+    "say": "DEN",
+    "meaning": {
+      "easy": "A hidden home for an animal.",
+      "full": "A sheltered place where an animal rests or raises its young."
+    }
+  },
+  {
+    "id": "echolocation",
+    "word": "echolocation",
+    "say": "ek-oh-loh-KAY-shun",
+    "meaning": {
+      "easy": "Finding things by listening for echoes.",
+      "full": "Finding things by making sounds and listening for the echoes that come back."
+    }
+  },
+  {
+    "id": "endangered",
+    "word": "endangered",
+    "say": "en-DAYN-jerd",
+    "meaning": {
+      "easy": "There are so few left that they might all disappear.",
+      "full": "At serious risk of disappearing for ever, because few are left or their numbers are falling fast."
+    }
+  },
+  {
+    "id": "extinct",
+    "word": "extinct",
+    "say": "ek-STINKT",
+    "meaning": {
+      "easy": "There are none left anywhere.",
+      "full": "No longer living anywhere on Earth."
+    }
+  },
+  {
+    "id": "filament",
+    "word": "filament",
+    "say": "FIL-uh-ment",
+    "meaning": {
+      "easy": "A long, thin thread.",
+      "full": "A very thin thread. A vampire squid collects food with two sticky ones."
+    }
+  },
+  {
+    "id": "flipper",
+    "word": "flipper",
+    "say": "FLIP-er",
+    "meaning": {
+      "easy": "A flat arm that is good for swimming.",
+      "full": "A flat limb used for swimming. Turtles, seals, whales and penguins all have them."
+    }
+  },
+  {
+    "id": "fluke",
+    "word": "fluke",
+    "say": "FLOOK",
+    "meaning": {
+      "easy": "Half of a whale's tail.",
+      "full": "One of the two wide halves of a whale's tail. The word is also used for the whole tail."
+    }
+  },
+  {
+    "id": "fossil",
+    "word": "fossil",
+    "say": "FOSS-ul",
+    "meaning": {
+      "easy": "What is left of something that lived very long ago.",
+      "full": "The remains or marks of something that lived long ago, preserved in rock."
+    }
+  },
+  {
+    "id": "gill",
+    "word": "gill",
+    "say": "GIL",
+    "meaning": {
+      "easy": "The part that a fish uses to breathe in water.",
+      "full": "The part of a fish, and of many other water animals, that takes oxygen from the water."
+    }
+  },
+  {
+    "id": "gland",
+    "word": "gland",
+    "say": "GLAND",
+    "meaning": {
+      "easy": "A part of the body that makes something useful.",
+      "full": "A part of the body that makes a substance, such as venom, or removes one, such as salt."
+    }
+  },
+  {
+    "id": "graze",
+    "word": "graze",
+    "say": "GRAYZ",
+    "meaning": {
+      "easy": "To eat plants, a little at a time.",
+      "full": "To feed on plants or algae by nibbling at them, little by little."
+    }
+  },
+  {
+    "id": "habitat",
+    "word": "habitat",
+    "say": "HAB-ih-tat",
+    "meaning": {
+      "easy": "The kind of place where an animal lives.",
+      "full": "The natural surroundings in which a living thing finds food, shelter and space."
+    }
+  },
+  {
+    "id": "haemoglobin",
+    "word": "haemoglobin",
+    "say": "hee-muh-GLOH-bin",
+    "meaning": {
+      "easy": "The part of blood that makes it red.",
+      "full": "The substance in red blood that carries oxygen around the body."
+    }
+  },
+  {
+    "id": "hatch",
+    "word": "hatch",
+    "say": "HACH",
+    "meaning": {
+      "easy": "To come out of an egg.",
+      "full": "To break out of an egg and begin life outside it."
+    }
+  },
+  {
+    "id": "huddle",
+    "word": "huddle",
+    "say": "HUD-ul",
+    "meaning": {
+      "easy": "To stand close together to keep warm.",
+      "full": "To press close together in a group, often to keep warm."
+    }
+  },
+  {
+    "id": "invertebrate",
+    "word": "invertebrate",
+    "say": "in-VUR-tih-brut",
+    "meaning": {
+      "easy": "An animal with no backbone.",
+      "full": "An animal without a backbone. Crabs, jellyfish, worms and octopuses are all invertebrates."
+    }
+  },
+  {
+    "id": "kelp",
+    "word": "kelp",
+    "say": "KELP",
+    "meaning": {
+      "easy": "Very big seaweed.",
+      "full": "A large brown seaweed. In cool, shallow seas it can grow into tall underwater forests."
+    }
+  },
+  {
+    "id": "krill",
+    "word": "krill",
+    "say": "KRIL",
+    "meaning": {
+      "easy": "Small animals like shrimps. Whales and penguins eat them.",
+      "full": "Small, shrimp-like crustaceans that live in huge swarms. Whales, seals and penguins feed on them."
+    }
+  },
+  {
+    "id": "larva",
+    "word": "larva",
+    "say": "LAR-vuh",
+    "meaning": {
+      "easy": "A very young animal that looks different from its parents.",
+      "full": "A young stage of an animal, which looks very different from the adult."
+    }
+  },
+  {
+    "id": "lure",
+    "word": "lure",
+    "say": "LYOOR",
+    "meaning": {
+      "easy": "Something that tempts an animal to come closer.",
+      "full": "A body part that attracts prey. An anglerfish has a glowing one on its head."
+    }
+  },
+  {
+    "id": "mammal",
+    "word": "mammal",
+    "say": "MAM-ul",
+    "meaning": {
+      "easy": "An animal that breathes air and feeds its babies on milk.",
+      "full": "A warm-blooded animal that breathes air and feeds its young on milk. Whales, seals and people are mammals."
+    }
+  },
+  {
+    "id": "mangrove",
+    "word": "mangrove",
+    "say": "MANG-grohv",
+    "meaning": {
+      "easy": "A tree that can live in salty water.",
+      "full": "A tree that grows along warm coasts, with roots that stand in salty water."
+    }
+  },
+  {
+    "id": "mantle",
+    "word": "mantle",
+    "say": "MAN-tul",
+    "meaning": {
+      "easy": "The soft skin that covers the body of a clam or an octopus.",
+      "full": "The soft layer around the body of a mollusc. In animals with shells, it makes the shell."
+    }
+  },
+  {
+    "id": "marine-snow",
+    "word": "marine snow",
+    "say": "muh-REEN SNOH",
+    "meaning": {
+      "easy": "Tiny bits of food that sink slowly down into the deep sea.",
+      "full": "Tiny scraps of dead plankton, mucus and waste that sink from the upper sea. Many deep-sea animals eat it."
+    }
+  },
+  {
+    "id": "midden",
+    "word": "midden",
+    "say": "MID-un",
+    "meaning": {
+      "easy": "A heap of empty shells outside an octopus's home.",
+      "full": "A heap of leftovers. An octopus leaves one of empty shells outside its den."
+    }
+  },
+  {
+    "id": "mollusc",
+    "word": "mollusc",
+    "say": "MOL-usk",
+    "meaning": {
+      "easy": "A soft animal, often with a shell, like a snail.",
+      "full": "A soft-bodied animal, often with a shell. Snails, clams, squid and octopuses are molluscs."
+    }
+  },
+  {
+    "id": "mucus",
+    "word": "mucus",
+    "say": "MYOO-kus",
+    "meaning": {
+      "easy": "Slippery slime made by an animal's body.",
+      "full": "A slippery slime made by an animal's body. It can protect the skin or trap food."
+    }
+  },
+  {
+    "id": "nursery",
+    "word": "nursery",
+    "say": "NUR-suh-ree",
+    "meaning": {
+      "easy": "A safe place where young animals grow.",
+      "full": "A sheltered place where young animals live until they are bigger."
+    }
+  },
+  {
+    "id": "oxygen",
+    "word": "oxygen",
+    "say": "OK-sih-jun",
+    "meaning": {
+      "easy": "A gas that animals need to breathe.",
+      "full": "A gas that most living things need. There is some in the air and some dissolved in water."
+    }
+  },
+  {
+    "id": "parasite",
+    "word": "parasite",
+    "say": "PA-ruh-syt",
+    "meaning": {
+      "easy": "A living thing that lives on an animal and takes food from it.",
+      "full": "A living thing that lives on or inside another one, and takes food from it."
+    }
+  },
+  {
+    "id": "phytoplankton",
+    "word": "phytoplankton",
+    "say": "FY-toh-plank-tun",
+    "meaning": {
+      "easy": "Tiny drifting things that make food from sunlight.",
+      "full": "Tiny drifting life that makes its own food from sunlight. It is the start of most ocean food chains."
+    }
+  },
+  {
+    "id": "plankton",
+    "word": "plankton",
+    "say": "PLANK-tun",
+    "meaning": {
+      "easy": "Tiny living things that drift in the sea.",
+      "full": "Plants, animals and other life that drift with the water. Most of them are tiny."
+    }
+  },
+  {
+    "id": "pod",
+    "word": "pod",
+    "say": "POD",
+    "meaning": {
+      "easy": "A group of whales or dolphins.",
+      "full": "A group of whales or dolphins that travel together. In orcas it is often a family."
+    }
+  },
+  {
+    "id": "predator",
+    "word": "predator",
+    "say": "PRED-uh-ter",
+    "meaning": {
+      "easy": "An animal that hunts other animals.",
+      "full": "An animal that hunts other animals for food."
+    }
+  },
+  {
+    "id": "prey",
+    "word": "prey",
+    "say": "PRAY",
+    "meaning": {
+      "easy": "An animal that is hunted for food.",
+      "full": "An animal that is hunted and eaten by another."
+    }
+  },
+  {
+    "id": "pup",
+    "word": "pup",
+    "say": "PUP",
+    "meaning": {
+      "easy": "A baby seal or a baby shark.",
+      "full": "The young of some animals, such as seals, otters, sharks and rays."
+    }
+  },
+  {
+    "id": "reef",
+    "word": "reef",
+    "say": "REEF",
+    "meaning": {
+      "easy": "A ridge of rock or coral under the sea. Many animals live there.",
+      "full": "A ridge of rock or coral just under the surface of the sea, and home to many living things."
+    }
+  },
+  {
+    "id": "reptile",
+    "word": "reptile",
+    "say": "REP-tyl",
+    "meaning": {
+      "easy": "An animal with scaly skin that breathes air, like a turtle.",
+      "full": "An animal with scaly skin that breathes air. Turtles, lizards and snakes are reptiles."
+    }
+  },
+  {
+    "id": "scavenger",
+    "word": "scavenger",
+    "say": "SKAV-in-jer",
+    "meaning": {
+      "easy": "An animal that eats what is left over.",
+      "full": "An animal that feeds on dead animals and leftovers, instead of hunting."
+    }
+  },
+  {
+    "id": "school",
+    "word": "school",
+    "say": "SKOOL",
+    "meaning": {
+      "easy": "A group of fish that swim together.",
+      "full": "A group of fish that swim together, often all moving in the same direction."
+    }
+  },
+  {
+    "id": "scute",
+    "word": "scute",
+    "say": "SKYOOT",
+    "meaning": {
+      "easy": "A hard plate on an animal's skin or shell.",
+      "full": "A hard, bony or horny plate, such as those on a turtle's shell or along a sturgeon's body."
+    }
+  },
+  {
+    "id": "seagrass",
+    "word": "seagrass",
+    "say": "SEE-grahss",
+    "meaning": {
+      "easy": "A plant with long green leaves that grows under the sea.",
+      "full": "A true flowering plant that grows in shallow seas and forms underwater meadows."
+    }
+  },
+  {
+    "id": "seamount",
+    "word": "seamount",
+    "say": "SEE-mownt",
+    "meaning": {
+      "easy": "A mountain under the sea.",
+      "full": "An underwater mountain that rises from the sea floor without reaching the surface."
+    }
+  },
+  {
+    "id": "shoal",
+    "word": "shoal",
+    "say": "SHOHL",
+    "meaning": {
+      "easy": "A big group of fish.",
+      "full": "A group of fish that stay together."
+    }
+  },
+  {
+    "id": "siphon",
+    "word": "siphon",
+    "say": "SY-fun",
+    "meaning": {
+      "easy": "A tube on an octopus's body. It pushes out water.",
+      "full": "A tube that takes in or pushes out water. An octopus uses one to jet away."
+    }
+  },
+  {
+    "id": "species",
+    "word": "species",
+    "say": "SPEE-sheez",
+    "meaning": {
+      "easy": "One kind of living thing.",
+      "full": "One particular kind of living thing. Members of a species can have young together."
+    }
+  },
+  {
+    "id": "spiracle",
+    "word": "spiracle",
+    "say": "SPY-ruh-kul",
+    "meaning": {
+      "easy": "A small hole behind the eye of a ray. It takes in water.",
+      "full": "An opening behind the eye of a ray and some sharks, used for taking in water to breathe."
+    }
+  },
+  {
+    "id": "swim-bladder",
+    "word": "swim bladder",
+    "say": "SWIM BLAD-er",
+    "meaning": {
+      "easy": "A bag of gas inside a fish. It helps the fish to float.",
+      "full": "A bag of gas inside many fish. It lets them float at one depth without swimming."
+    }
+  },
+  {
+    "id": "tentacle",
+    "word": "tentacle",
+    "say": "TEN-tuh-kul",
+    "meaning": {
+      "easy": "A long, bendy part used to feel, sting or grab.",
+      "full": "A long, bendy part of an animal's body, used for feeling, stinging or catching food."
+    }
+  },
+  {
+    "id": "territory",
+    "word": "territory",
+    "say": "TEH-ruh-tor-ee",
+    "meaning": {
+      "easy": "The area that an animal guards as its own.",
+      "full": "An area that an animal defends against others."
+    }
+  },
+  {
+    "id": "tide",
+    "word": "tide",
+    "say": "TYD",
+    "meaning": {
+      "easy": "The sea moving up and down the beach each day.",
+      "full": "The regular rise and fall of the sea, caused mainly by the pull of the Moon."
+    }
+  },
+  {
+    "id": "trench",
+    "word": "trench",
+    "say": "TRENCH",
+    "meaning": {
+      "easy": "A very deep, narrow valley under the sea.",
+      "full": "A long, narrow and very deep valley in the sea floor."
+    }
+  },
+  {
+    "id": "tube-feet",
+    "word": "tube feet",
+    "say": "TYOOB FEET",
+    "meaning": {
+      "easy": "Tiny bendy feet under a starfish.",
+      "full": "Small, water-filled feet that starfish and urchins use for moving, gripping and feeding."
+    }
+  },
+  {
+    "id": "tusk",
+    "word": "tusk",
+    "say": "TUSK",
+    "meaning": {
+      "easy": "A very long tooth that sticks out of the mouth.",
+      "full": "A long tooth that grows outside the mouth. Walruses and narwhals have them."
+    }
+  },
+  {
+    "id": "urchin",
+    "word": "urchin",
+    "say": "UR-chin",
+    "meaning": {
+      "easy": "A round sea animal covered in spikes.",
+      "full": "A round, spiny relative of the starfish. It crawls on tube feet and grazes on algae."
+    }
+  },
+  {
+    "id": "venom",
+    "word": "venom",
+    "say": "VEN-um",
+    "meaning": {
+      "easy": "Poison that an animal puts in with a bite or sting.",
+      "full": "A harmful substance that an animal injects by biting or stinging."
+    }
+  },
+  {
+    "id": "whisker",
+    "word": "whisker",
+    "say": "WIS-ker",
+    "meaning": {
+      "easy": "A stiff hair on the face that can feel things.",
+      "full": "A stiff, sensitive hair. Seals use theirs to feel movement in dark water."
+    }
+  },
+  {
+    "id": "zooplankton",
+    "word": "zooplankton",
+    "say": "ZOH-uh-plank-tun",
+    "meaning": {
+      "easy": "Tiny animals that drift in the sea.",
+      "full": "Animals that drift with the water. Many are tiny, such as copepods and the young of crabs and fish."
+    }
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "id": "hadal-sea-cucumber",
+  "name": "Hadal sea cucumber",
+  "species": "Elpidiidae (species not yet named)",
+  "site": "mariana",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.1,
+    "measure": "long",
+    "text": {
+      "easy": "No one has measured this one. Its cousins, the sea pigs, grow up to 17 cm.",
+      "full": "We could not find a measurement of this animal, so its size here is a guess. Its relatives, the sea pigs, grow to about 17 centimetres."
+    },
+    "source": "mbari-sea-pig"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 8,
+    "depth": [10000, 10900],
+    "speed": 0.1,
+    "shy": 0.4,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is soft and pale. It sits on the mud.",
+    "full": "A soft, pale animal that rests on the muddy seabed. We have drawn it to look like its close relatives."
+  },
+  "hint": {
+    "easy": "Go all the way down. Look for something soft on the mud.",
+    "full": "Search the mud at the very bottom for a soft animal that hardly moves."
+  },
+  "facts": [
+    {
+      "id": "deepest",
+      "text": {
+        "easy": "Scientists saw it at the bottom of the deepest trench.",
+        "full": "It was filmed about 10,900 metres down, deeper than any other sea cucumber seen before."
+      },
+      "source": "echinoblog-challenger-deep"
+    },
+    {
+      "id": "current",
+      "text": {
+        "easy": "These animals were seen facing into the moving water.",
+        "full": "The animals were seen facing into the current, as other deep-sea sea cucumbers do."
+      },
+      "source": "echinoblog-challenger-deep"
+    },
+    {
+      "id": "cousins",
+      "text": {
+        "easy": "It is an animal, not a vegetable. Starfish are its cousins.",
+        "full": "Despite the name, a sea cucumber is an animal. It belongs to the same group as starfish and sea urchins."
+      },
+      "source": "wikipedia-sea-cucumber"
+    },
+    {
+      "id": "mystery",
+      "text": {
+        "easy": "It does not have its own name yet.",
+        "full": "Scientists have only seen it on film, so they are not certain which species it is."
+      },
+      "source": "echinoblog-challenger-deep"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Sea cucumbers eat tiny scraps on the seabed.",
+      "full": "Sea cucumbers generally feed on scraps and decaying material that settle on the seabed."
+    },
+    "source": "wikipedia-sea-cucumber"
+  },
+  "range": {
+    "text": {
+      "easy": "It was seen in the Challenger Deep, in the Pacific Ocean.",
+      "full": "It was seen in the Challenger Deep, in the Mariana Trench."
+    },
+    "source": "echinoblog-challenger-deep"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "It has no name yet, so no one has checked how many there are.",
+      "full": "Not Evaluated. Its species has not even been identified for certain."
+    },
+    "source": "echinoblog-challenger-deep"
+  },
+  "quiz": [
+    {
+      "id": "kind",
+      "ask": {
+        "easy": "What is a sea cucumber?",
+        "full": "To which group does a sea cucumber belong?"
+      },
+      "options": [
+        {
+          "easy": "An animal",
+          "full": "The same group as starfish"
+        },
+        {
+          "easy": "A vegetable",
+          "full": "Vegetables"
+        },
+        {
+          "easy": "A rock",
+          "full": "Rocks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It eats and it moves.",
+        "full": "Think of its cousins with five arms."
+      },
+      "why": {
+        "easy": "It is a cousin of the starfish.",
+        "full": "It is related to starfish and sea urchins."
+      },
+      "source": "wikipedia-sea-cucumber"
+    },
+    {
+      "id": "deep",
+      "ask": {
+        "easy": "Where was this one seen?",
+        "full": "How far down was it filmed?"
+      },
+      "options": [
+        {
+          "easy": "On a beach",
+          "full": "About 9 metres"
+        },
+        {
+          "easy": "In the deepest trench",
+          "full": "About 10,900 metres"
+        },
+        {
+          "easy": "In a river",
+          "full": "About 100 metres"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a very long way down.",
+        "full": "It is a very long way down."
+      },
+      "why": {
+        "easy": "It was at the bottom of the deepest trench.",
+        "full": "It was seen in the Challenger Deep, about 10,900 metres down."
+      },
+      "source": "echinoblog-challenger-deep"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why does it have no name of its own?",
+        "full": "Why are scientists not sure which species it is?"
+      },
+      "options": [
+        {
+          "easy": "It is invisible",
+          "full": "It is invisible"
+        },
+        {
+          "easy": "It keeps changing",
+          "full": "It keeps changing"
+        },
+        {
+          "easy": "They have only seen it on film",
+          "full": "They have only seen it on film"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "No one has picked one up yet.",
+        "full": "They used a camera."
+      },
+      "why": {
+        "easy": "They need a closer look.",
+        "full": "It was only seen on video, so its identity is uncertain."
+      },
+      "source": "echinoblog-challenger-deep"
+    }
+  ],
+  "eats": ["seabed scraps"],
+  "traits": ["has a soft body", "lives in the deep sea", "lives on the seabed", "lives in the dark"]
+}

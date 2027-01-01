@@ -1,0 +1,201 @@
+{
+  "id": "enchoteuthis",
+  "name": "Enchoteuthis",
+  "species": "Enchoteuthis melanae",
+  "say": "en-koh-TYOO-thiss",
+  "site": "cretaceous",
+  "group": "mollusc",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It was about 3 m long. That is longer than a grown-up is tall.",
+      "full": "The largest were about 3 metres long, with a body of about 2 metres. Others were less than 1 metre."
+    },
+    "source": "m-wikipedia-enchoteuthis"
+  },
+  "lived": {
+    "ago": [89.8, 72.2],
+    "source": "m-pbdb-enchoteuthis-range"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [10, 150],
+    "speed": 1.3,
+    "shy": 2.5,
+    "special": ["jet"]
+  },
+  "look": {
+    "easy": "It looked like a giant squid, with eight short arms and two fins.",
+    "full": "A very large animal shaped like a squid, with a long body, two fins at the back, and eight short arms."
+  },
+  "hint": {
+    "easy": "Look in the open water for a long, red shape with arms.",
+    "full": "Search the open water for a long body with two fins at one end and eight short arms at the other."
+  },
+  "facts": [
+    {
+      "id": "octopus",
+      "text": {
+        "easy": "It looked like a squid, but it was closer to an octopus.",
+        "full": "It was once thought to be a squid. Scientists now think that it was more closely related to the octopuses."
+      },
+      "source": "m-wikipedia-enchoteuthis"
+    },
+    {
+      "id": "jet",
+      "behaviour": "jet",
+      "text": {
+        "easy": "It could probably squirt out water to zoom away.",
+        "full": "Animals of its kind push water out through a tube to shoot along. Enchoteuthis probably did this too."
+      },
+      "source": "m-wikipedia-cephalopod",
+      "interpretation": true
+    },
+    {
+      "id": "arms",
+      "text": {
+        "easy": "It probably had eight short arms with skin between them.",
+        "full": "A close relative was found with its soft parts: eight short arms, with a web of skin between them. Enchoteuthis probably had them too."
+      },
+      "source": "m-incertaesedis-enchoteuthis",
+      "interpretation": true
+    },
+    {
+      "id": "inside",
+      "text": {
+        "easy": "We know it from a hard part inside its body.",
+        "full": "Most of its body was soft and rotted away. We know it mainly from the gladius, a stiff support inside its body."
+      },
+      "source": "m-incertaesedis-enchoteuthis"
+    },
+    {
+      "id": "bite",
+      "text": {
+        "easy": "One fossil has a bite mark on it!",
+        "full": "One fossil from Canada, about 81 million years old, has what looks like a bite mark. Nobody knows which animal made it."
+      },
+      "source": "m-scinews-enchoteuthis"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Nobody knows yet what it ate.",
+      "full": "Nobody knows yet. Scientists have little evidence about what it ate."
+    },
+    "source": "m-incertaesedis-enchoteuthis"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in a sea where North America is now.",
+      "full": "It lived in the sea that once covered the middle of North America, from Kansas to Manitoba in Canada."
+    },
+    "source": "m-wikipedia-enchoteuthis"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It lived about 80 million years ago. They all died out long ago.",
+      "full": "Extinct. Fossils of this kind are between about 90 and 72 million years old."
+    },
+    "source": "m-pbdb-enchoteuthis-range"
+  },
+  "quiz": [
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which animal was it closest to?",
+        "full": "Which animals of today are its closest relatives?"
+      },
+      "options": [
+        {
+          "easy": "An octopus",
+          "full": "Octopuses"
+        },
+        {
+          "easy": "A whale",
+          "full": "Whales"
+        },
+        {
+          "easy": "A crab",
+          "full": "Crabs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has eight arms.",
+        "full": "They have eight arms and no bones."
+      },
+      "why": {
+        "easy": "It was closer to an octopus than to a squid.",
+        "full": "Scientists once called it a squid, but have changed their minds."
+      },
+      "source": "m-wikipedia-enchoteuthis"
+    },
+    {
+      "id": "inside",
+      "ask": {
+        "easy": "What part of it do we find?",
+        "full": "Which part of it do we find as a fossil most often?"
+      },
+      "options": [
+        {
+          "easy": "Its hat",
+          "full": "Its skin"
+        },
+        {
+          "easy": "Its eyes",
+          "full": "Its eyes"
+        },
+        {
+          "easy": "A hard part inside it",
+          "full": "A stiff support inside its body"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Soft parts rot away.",
+        "full": "Soft parts rot away, but this part was stiff."
+      },
+      "why": {
+        "easy": "The hard part inside it lasted.",
+        "full": "The gladius lasted, while the soft parts rotted away."
+      },
+      "source": "m-incertaesedis-enchoteuthis"
+    },
+    {
+      "id": "bite",
+      "ask": {
+        "easy": "What is on one of its fossils?",
+        "full": "What did scientists find on a fossil from Canada?"
+      },
+      "options": [
+        {
+          "easy": "A stamp",
+          "full": "A painted number from long ago"
+        },
+        {
+          "easy": "A bite mark",
+          "full": "What looks like a bite mark"
+        },
+        {
+          "easy": "A flower",
+          "full": "A flower pressed into it"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Something had teeth.",
+        "full": "An animal with teeth left it."
+      },
+      "why": {
+        "easy": "Something bit it, long ago.",
+        "full": "Nobody knows which animal made the mark."
+      },
+      "source": "m-scinews-enchoteuthis"
+    }
+  ],
+  "eats": ["small animals"],
+  "traits": ["is extinct", "has eight arms", "has no bones", "has a soft body", "longer than a grown-up"]
+}

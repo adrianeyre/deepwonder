@@ -1,0 +1,201 @@
+{
+  "id": "archelon",
+  "name": "Archelon",
+  "species": "Archelon ischyros",
+  "say": "AR-kel-on",
+  "site": "cretaceous",
+  "group": "reptile",
+  "size": {
+    "metres": 4,
+    "measure": "long",
+    "text": {
+      "easy": "It was as long as a car.",
+      "full": "The largest one found is 4.6 metres long from head to tail, and another is about 3.5 metres."
+    },
+    "source": "wikipedia-archelon"
+  },
+  "lived": { "ago": [80.2, 74.2], "source": "wikipedia-archelon" },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 70],
+    "speed": 1.1,
+    "shy": 2,
+    "breath": 110,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It was a giant turtle with big front flippers and a hooked beak.",
+    "full": "An enormous turtle with large front flippers, a hooked beak and a leathery back."
+  },
+  "hint": {
+    "easy": "Look for a turtle as big as a car.",
+    "full": "Look for wide, slow strokes from two huge front flippers."
+  },
+  "facts": [
+    {
+      "id": "big",
+      "text": {
+        "easy": "It is the biggest turtle ever found.",
+        "full": "Archelon is the largest turtle that has ever been found."
+      },
+      "source": "wikipedia-archelon"
+    },
+    {
+      "id": "back",
+      "text": {
+        "easy": "Its back was like leather, not a hard shell.",
+        "full": "It had a leathery covering on its back, not the hard shell of most sea turtles."
+      },
+      "source": "wikipedia-archelon"
+    },
+    {
+      "id": "swim",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It pushed itself along with big front flippers.",
+        "full": "Its large front flippers probably gave powerful strokes for long journeys."
+      },
+      "source": "wikipedia-archelon",
+      "interpretation": true
+    },
+    {
+      "id": "beak",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It had a strong, hooked beak for crunching food.",
+        "full": "It had a hooked beak and strong jaws, so it probably crushed animals with hard shells."
+      },
+      "source": "wikipedia-archelon",
+      "interpretation": true
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "It probably came to a beach to lay eggs.",
+        "full": "Like turtles today, it probably came ashore to lay its eggs in the sand."
+      },
+      "source": "wikipedia-archelon",
+      "interpretation": true
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It probably ate animals with shells, and maybe jellyfish.",
+      "full": "It probably ate shellfish and crustaceans, and perhaps jellyfish and squid."
+    },
+    "source": "wikipedia-archelon"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in the sea that covered part of North America.",
+      "full": "It lived in the northern part of the Western Interior Seaway. Its fossils were found in South Dakota."
+    },
+    "source": "wikipedia-archelon"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It died out long ago. Other sea turtles still live today.",
+      "full": "Extinct. It is known only from fossils, although other sea turtles are alive today."
+    },
+    "source": "wikipedia-archelon"
+  },
+  "quiz": [
+    {
+      "id": "big",
+      "ask": {
+        "easy": "What is special about Archelon?",
+        "full": "Which record does Archelon hold?"
+      },
+      "options": [
+        {
+          "easy": "The fastest fish",
+          "full": "The fastest fish"
+        },
+        {
+          "easy": "The biggest turtle",
+          "full": "The largest turtle ever found"
+        },
+        {
+          "easy": "The smallest bird",
+          "full": "The smallest bird"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think about its size.",
+        "full": "It has to do with size."
+      },
+      "why": {
+        "easy": "It is the biggest turtle ever found.",
+        "full": "No larger turtle has ever been found."
+      },
+      "source": "wikipedia-archelon"
+    },
+    {
+      "id": "back",
+      "ask": {
+        "easy": "What was its back like?",
+        "full": "What covered the back of Archelon?"
+      },
+      "options": [
+        {
+          "easy": "Leather",
+          "full": "A leathery covering"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        },
+        {
+          "easy": "Wool",
+          "full": "Thick fur"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is tough and bendy.",
+        "full": "Some shoes are made of something similar."
+      },
+      "why": {
+        "easy": "It had a leathery back.",
+        "full": "It had a leathery back instead of a hard shell."
+      },
+      "source": "wikipedia-archelon"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where did it probably lay eggs?",
+        "full": "Where did Archelon probably lay its eggs?"
+      },
+      "options": [
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        },
+        {
+          "easy": "On the ice",
+          "full": "On sea ice"
+        },
+        {
+          "easy": "On a beach",
+          "full": "In the sand on a beach"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Sea turtles do the same today.",
+        "full": "Living sea turtles do the same."
+      },
+      "why": {
+        "easy": "It probably dug a nest in the sand.",
+        "full": "It probably came ashore to nest, like turtles today."
+      },
+      "source": "wikipedia-archelon"
+    }
+  ],
+  "eats": ["ammonite", "crab", "jellyfish"],
+  "traits": ["is extinct", "breathes air", "has flippers", "has a beak", "was not a dinosaur"]
+}

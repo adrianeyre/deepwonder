@@ -1,0 +1,201 @@
+{
+  "id": "brown-crab",
+  "name": "Brown crab",
+  "species": "Cancer pagurus",
+  "site": "scotland",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.15,
+    "measure": "wide",
+    "text": {
+      "easy": "Its shell is about 15 cm wide. That is as wide as a small plate.",
+      "full": "The shell is typically 15 centimetres wide, and very large ones reach 25 centimetres."
+    },
+    "source": "wikipedia-cancer-pagurus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 7,
+    "depth": [4, 40],
+    "speed": 0.3,
+    "shy": 0.6,
+    "hugsBottom": true,
+    "special": ["hide", "feed"],
+    "when": "night"
+  },
+  "night": {
+    "text": {
+      "easy": "In the day it hides under the sand. It comes out at night.",
+      "full": "By day it hides, buried in the seabed. At night it comes out to look for food, up to 50 metres from its hiding place."
+    },
+    "source": "wikipedia-cancer-pagurus"
+  },
+  "look": {
+    "easy": "It is red-brown. Its shell looks like a pie, and its claws have black tips.",
+    "full": "A reddish-brown crab with black-tipped claws and an oval shell crimped round the edge like a pie."
+  },
+  "hint": {
+    "easy": "Look between rocks for something like a pie with legs.",
+    "full": "Search under rocks and in the sand for a wide shell with a crinkled edge."
+  },
+  "facts": [
+    {
+      "id": "pie",
+      "text": {
+        "easy": "The edge of its shell looks like a pie crust.",
+        "full": "Its oval shell has a crimped edge that looks like the crust of a pie."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    },
+    {
+      "id": "night",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It hides in the day. It comes out at night to eat.",
+        "full": "It hides buried in the seabed by day, and looks for food at night."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "It can live for 25 to 30 years.",
+        "full": "It typically lives for 25 to 30 years."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    },
+    {
+      "id": "care",
+      "text": {
+        "easy": "The dad keeps the mum safe when her new shell is soft.",
+        "full": "When a female sheds her old shell, the male makes a cage around her with his legs to protect her."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mussels, snails and small crabs.",
+      "full": "It eats shellfish such as mussels, and smaller crabs."
+    },
+    "source": "wikipedia-cancer-pagurus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives around Scotland and other parts of Europe.",
+      "full": "It lives in the north-east Atlantic, from Norway to North Africa."
+    },
+    "source": "wikipedia-cancer-pagurus"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has counted them all. People follow rules so that small ones are not caught.",
+      "full": "Not Evaluated. Rules on the smallest size that may be landed help young crabs to grow up."
+    },
+    "source": "wikipedia-cancer-pagurus"
+  },
+  "quiz": [
+    {
+      "id": "pie",
+      "ask": {
+        "easy": "What does its shell look like?",
+        "full": "What does the edge of its shell look like?"
+      },
+      "options": [
+        {
+          "easy": "A pie",
+          "full": "A pie crust"
+        },
+        {
+          "easy": "A star",
+          "full": "A star's points"
+        },
+        {
+          "easy": "A boat",
+          "full": "A boat's sail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is something to eat.",
+        "full": "It is something to eat."
+      },
+      "why": {
+        "easy": "It has a crinkly edge.",
+        "full": "Its edge is crimped like a pie crust."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    },
+    {
+      "id": "time",
+      "ask": {
+        "easy": "When does it look for food?",
+        "full": "When does it look for food?"
+      },
+      "options": [
+        {
+          "easy": "In the morning",
+          "full": "At midday"
+        },
+        {
+          "easy": "At night",
+          "full": "At night"
+        },
+        {
+          "easy": "Only on Mondays",
+          "full": "Only in winter"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is dark.",
+        "full": "It is dark."
+      },
+      "why": {
+        "easy": "It hides in the day.",
+        "full": "It hides by day and feeds at night."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    },
+    {
+      "id": "claws",
+      "ask": {
+        "easy": "What colour are the tips of its claws?",
+        "full": "What colour are the tips of its claws?"
+      },
+      "options": [
+        {
+          "easy": "Pink",
+          "full": "Pink"
+        },
+        {
+          "easy": "Yellow",
+          "full": "Yellow"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a very dark colour.",
+        "full": "It is a very dark colour."
+      },
+      "why": {
+        "easy": "They look as if they were dipped in ink.",
+        "full": "The tips of its claws are black."
+      },
+      "source": "wikipedia-cancer-pagurus"
+    }
+  ],
+  "eats": ["mussels", "snails", "small crabs"],
+  "traits": [
+    "has a hard shell",
+    "has claws",
+    "has lots of legs",
+    "walks on the seabed",
+    "lives in cool water"
+  ]
+}

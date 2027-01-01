@@ -1,0 +1,65 @@
+{
+  "id": "galapagos",
+  "name": "Galápagos",
+  "place": "Galápagos Islands, Ecuador",
+  "release": "1.0",
+  "position": [-91.4, -0.4],
+  "ways": ["scuba", "submarine", "snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "reef",
+    "seed": 113,
+    "half": 105,
+    "shallow": 3,
+    "deep": 58
+  },
+  "depthScale": [
+    [30, 30],
+    [58, 200]
+  ],
+  "water": {
+    "colour": "#125f7d",
+    "visibility": 30,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "rock",
+      "count": 260,
+      "depth": [2, 58]
+    },
+    {
+      "kind": "algae",
+      "count": 240,
+      "depth": [1, 9]
+    },
+    {
+      "kind": "brain",
+      "count": 30,
+      "depth": [4, 20]
+    },
+    {
+      "kind": "fan",
+      "count": 50,
+      "depth": [10, 40]
+    }
+  ],
+  "props": ["lava", "floes"],
+  "sound": "reef",
+  "about": {
+    "easy": "Lizards swim in the sea here. They live nowhere else.",
+    "full": "Volcanic islands where cold and warm currents meet, with animals found nowhere else on Earth."
+  },
+  "facts": [
+    {
+      "id": "currents",
+      "when": "arrive",
+      "text": {
+        "easy": "Cold water comes from the south and from the deep. Warm water comes from the north. They mix here.",
+        "full": "Three currents meet here. The Humboldt brings cool water from the south, the Panama brings warm water from the north, and the Cromwell rises from the deep, full of the food that tiny sea life needs."
+      },
+      "source": "wikipedia-galapagos-islands"
+    }
+  ],
+  "source": "wikipedia-galapagos-islands"
+}

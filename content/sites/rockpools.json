@@ -1,0 +1,60 @@
+{
+  "id": "rockpools",
+  "name": "Rock pools",
+  "place": "South-west England",
+  "release": "1.0",
+  "position": [-4.2, 50.3],
+  "ways": ["snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "shore",
+    "seed": 53,
+    "half": 45,
+    "shallow": 1,
+    "deep": 5
+  },
+  "depthScale": [[10, 10]],
+  "water": {
+    "colour": "#2f7268",
+    "visibility": 14,
+    "sky": "grey"
+  },
+  "flora": [
+    {
+      "kind": "wrack",
+      "count": 260,
+      "depth": [0, 4]
+    },
+    {
+      "kind": "rock",
+      "count": 220,
+      "depth": [0, 5]
+    },
+    {
+      "kind": "anemonesmall",
+      "count": 50,
+      "depth": [0, 3]
+    },
+    {
+      "kind": "starfishbed",
+      "count": 12,
+      "depth": [0, 4]
+    },
+    {
+      "kind": "barnacle",
+      "count": 160,
+      "depth": [0, 2]
+    }
+  ],
+  "props": ["tide"],
+  "sound": "shore",
+  "about": {
+    "easy": "When the tide goes out, small pools are left in the rocks. Look, but do not pick up.",
+    "full": "Pools left behind by the falling tide. The animals here survive waves, sunshine and changing temperatures, so we look without picking them up."
+  },
+  "source": "wikipedia-tide-pool",
+  "whyNotScuba": {
+    "easy": "The water is too shallow for Scuba. A Snorkel is just right.",
+    "full": "The pools are far too shallow for Scuba. A Snorkel is all you need."
+  }
+}

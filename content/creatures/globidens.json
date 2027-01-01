@@ -1,0 +1,204 @@
+{
+  "id": "globidens",
+  "name": "Globidens",
+  "species": "Globidens dakotensis",
+  "say": "GLOH-bih-denz",
+  "site": "cretaceous",
+  "group": "reptile",
+  "size": {
+    "metres": 5.5,
+    "measure": "long",
+    "text": {
+      "easy": "It was about 5 and a half m long. That is longer than a car.",
+      "full": "It was about 5 to 6 metres long. The one here is shown at 5.5 metres."
+    },
+    "source": "m-wikipedia-globidens"
+  },
+  "lived": {
+    "ago": [83.6, 72.2],
+    "source": "m-pbdb-globidens-range"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [10, 170],
+    "speed": 1.4,
+    "shy": 2.5,
+    "breath": 80,
+    "grazes": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It had a thick body, four flippers and round teeth like little balls.",
+    "full": "A thickset swimming reptile with a strong, short head, four flippers, a tail fin and rounded teeth."
+  },
+  "hint": {
+    "easy": "Look near the sea floor. It goes down there to find shells.",
+    "full": "Watch the seabed for a stout swimmer with four flippers. It goes down to look for shellfish."
+  },
+  "facts": [
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its back teeth were round, like balls.",
+        "full": "Its back teeth were shaped like balls, and some were about 3 centimetres across. Its front teeth were shaped like pegs."
+      },
+      "source": "m-oceansofkansas-globidens"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name means round teeth.",
+        "full": "It gets its name from its round, globe-like teeth. Most other mosasaurs had sharp ones."
+      },
+      "source": "m-wikipedia-globidens"
+    },
+    {
+      "id": "crush",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It could crush hard shells to eat what was inside.",
+        "full": "Its round teeth and strong jaws were suited to crushing the shells of clams and other animals."
+      },
+      "source": "m-wikipedia-globidens",
+      "interpretation": true
+    },
+    {
+      "id": "meal",
+      "text": {
+        "easy": "One fossil still had crushed shells in its tummy!",
+        "full": "We know what it ate, because one fossil from South Dakota was found with crushed clam shells where its stomach had been."
+      },
+      "source": "m-wikipedia-globidens"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It had to come up to breathe air.",
+        "full": "It was a kind of mosasaur. Mosasaurs breathed air, so they had to return to the surface."
+      },
+      "source": "wikipedia-mosasaur",
+      "interpretation": true
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It ate animals with hard shells.",
+      "full": "It ate clams, and probably ammonites, turtles and other animals with hard shells."
+    },
+    "source": "m-wikipedia-globidens"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in a warm sea where North America is now.",
+      "full": "It lived in warm, shallow seas, such as the one that once covered the middle of North America."
+    },
+    "source": "m-wikipedia-globidens"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It lived about 80 million years ago. They all died out long ago.",
+      "full": "Extinct. Fossils of this kind are between about 84 and 72 million years old."
+    },
+    "source": "m-pbdb-globidens-range"
+  },
+  "quiz": [
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What were its back teeth like?",
+        "full": "What shape were its back teeth?"
+      },
+      "options": [
+        {
+          "easy": "Like combs",
+          "full": "Thin, like the teeth of a comb"
+        },
+        {
+          "easy": "Like little balls",
+          "full": "Round, like balls"
+        },
+        {
+          "easy": "It had no teeth",
+          "full": "It had none"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You can roll this shape.",
+        "full": "This shape can roll across a table."
+      },
+      "why": {
+        "easy": "Its back teeth were round.",
+        "full": "Its name comes from its round, globe-like teeth."
+      },
+      "source": "m-oceansofkansas-globidens"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What did it eat?",
+        "full": "What were its strong jaws and teeth good for?"
+      },
+      "options": [
+        {
+          "easy": "Animals with shells",
+          "full": "Crushing hard shells"
+        },
+        {
+          "easy": "Grass",
+          "full": "Chewing grass"
+        },
+        {
+          "easy": "Ice",
+          "full": "Carving ice"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are hard on the outside.",
+        "full": "Think of what a clam lives in."
+      },
+      "why": {
+        "easy": "It crushed the shells.",
+        "full": "One fossil was found with crushed clam shells inside it."
+      },
+      "source": "m-wikipedia-globidens"
+    },
+    {
+      "id": "know",
+      "ask": {
+        "easy": "How do we know what it ate?",
+        "full": "How do scientists know what it ate?"
+      },
+      "options": [
+        {
+          "easy": "It told us",
+          "full": "Somebody watched it eat"
+        },
+        {
+          "easy": "It is in a film",
+          "full": "It was in an old film"
+        },
+        {
+          "easy": "Shells were in its tummy",
+          "full": "Crushed shells were found inside a fossil"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of its last meal.",
+        "full": "Its last meal was still there."
+      },
+      "why": {
+        "easy": "A fossil had shells in its tummy.",
+        "full": "A fossil from South Dakota had crushed clam shells inside it."
+      },
+      "source": "m-wikipedia-globidens"
+    }
+  ],
+  "eats": ["clam", "ammonite", "shellfish"],
+  "traits": ["is extinct", "breathes air", "has flippers", "was not a dinosaur", "longer than a car"]
+}

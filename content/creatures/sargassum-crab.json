@@ -1,0 +1,186 @@
+{
+  "id": "sargassum-crab",
+  "name": "Sargassum swimming crab",
+  "species": "Portunus sayi",
+  "site": "sargasso",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.06,
+    "measure": "wide",
+    "text": {
+      "easy": "It is about 6 cm wide. It would fit in your hand.",
+      "full": "It grows to between 5 and 7.5 centimetres."
+    },
+    "source": "wikipedia-portunus-sayi"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 8,
+    "depth": [0.2, 2],
+    "speed": 0.4,
+    "shy": 0.6,
+    "special": ["camouflage", "feed"]
+  },
+  "look": {
+    "easy": "It is brown with pale patches. Its back legs are like paddles.",
+    "full": "Pale brown with large white blotches. Its last pair of legs is flat, like paddles."
+  },
+  "hint": {
+    "easy": "Look in the seaweed for a tiny crab with paddles.",
+    "full": "Search the floating weed for a small crab the same colour as the fronds."
+  },
+  "facts": [
+    {
+      "id": "paddles",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It swims with its flat back legs.",
+        "full": "Its last pair of legs is flat like paddles, so it is better at swimming than walking."
+      },
+      "source": "wikipedia-portunus-sayi"
+    },
+    {
+      "id": "sideways",
+      "text": {
+        "easy": "It swims sideways. It can go quickly.",
+        "full": "It swims sideways rather than forwards, and can be surprisingly quick."
+      },
+      "source": "wikipedia-portunus-sayi"
+    },
+    {
+      "id": "hide",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "Its colour helps it to hide in the seaweed.",
+        "full": "Its brown and white patches hide it among the weed, where it waits for small animals."
+      },
+      "source": "wikipedia-portunus-sayi"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small animals in the seaweed.",
+      "full": "It catches small animals among the floating weed."
+    },
+    "source": "wikipedia-portunus-sayi"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in seaweed that floats in the Atlantic.",
+      "full": "It lives in floating Sargassum weed in the western Atlantic and the Caribbean."
+    },
+    "source": "wikipedia-portunus-sayi"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. It drifts across the open sea on things that float."
+    },
+    "source": "sealifebase-portunus-sayi"
+  },
+  "quiz": [
+    {
+      "id": "legs",
+      "ask": {
+        "easy": "What are its back legs like?",
+        "full": "What do its last legs look like?"
+      },
+      "options": [
+        {
+          "easy": "Paddles",
+          "full": "Paddles"
+        },
+        {
+          "easy": "Forks",
+          "full": "Forks"
+        },
+        {
+          "easy": "Springs",
+          "full": "Springs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You use these to move a boat.",
+        "full": "You use these to move a boat."
+      },
+      "why": {
+        "easy": "They help it to swim.",
+        "full": "They are flat, which helps it to swim."
+      },
+      "source": "wikipedia-portunus-sayi"
+    },
+    {
+      "id": "way",
+      "ask": {
+        "easy": "Which way does it swim?",
+        "full": "In which direction does it swim?"
+      },
+      "options": [
+        {
+          "easy": "Backwards",
+          "full": "Only upwards"
+        },
+        {
+          "easy": "Sideways",
+          "full": "Sideways"
+        },
+        {
+          "easy": "In circles",
+          "full": "Only downwards"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think how other crabs walk.",
+        "full": "Think how other crabs walk."
+      },
+      "why": {
+        "easy": "It swims sideways.",
+        "full": "It swims sideways and can be quick."
+      },
+      "source": "wikipedia-portunus-sayi"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "What does this crab live in?"
+      },
+      "options": [
+        {
+          "easy": "A sandy hole",
+          "full": "A hole in the sand"
+        },
+        {
+          "easy": "An old shoe",
+          "full": "A coral cave"
+        },
+        {
+          "easy": "Floating seaweed",
+          "full": "Floating seaweed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is golden and floats.",
+        "full": "It is golden and floats."
+      },
+      "why": {
+        "easy": "It hides in the seaweed.",
+        "full": "It lives among floating Sargassum."
+      },
+      "source": "wikipedia-portunus-sayi"
+    }
+  ],
+  "eats": ["small animals"],
+  "traits": [
+    "has a hard shell",
+    "has claws",
+    "hides very well",
+    "lives in seaweed",
+    "smaller than your hand"
+  ],
+  "hides": true
+}

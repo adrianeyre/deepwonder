@@ -1,0 +1,191 @@
+{
+  "id": "sea-angel",
+  "name": "Sea angel",
+  "species": "Clione limacina",
+  "site": "arctic",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.05,
+    "measure": "tall",
+    "text": {
+      "easy": "It is about as long as your finger.",
+      "full": "The northern kind can be 7 to 8.5 centimetres long."
+    },
+    "source": "arctic-w-clione"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 8,
+    "depth": [2, 60],
+    "speed": 0.12,
+    "shy": 1
+  },
+  "look": {
+    "easy": "It is clear like glass, with two little wings and orange inside.",
+    "full": "A see-through body with two small wings and orange parts that show inside."
+  },
+  "hint": {
+    "easy": "Look very closely for tiny, clear angels that flap their wings.",
+    "full": "Look closely at the water near you for small, see-through shapes that flap."
+  },
+  "facts": [
+    {
+      "id": "slug",
+      "text": {
+        "easy": "It is a slug that swims! It has no shell.",
+        "full": "It is a sea slug that lives in open water, and it has no shell."
+      },
+      "source": "arctic-w-clione"
+    },
+    {
+      "id": "wings",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It flaps its two small wings to go up.",
+        "full": "It beats its two wings to rise, or to stay at the same depth."
+      },
+      "source": "arctic-w-clione"
+    },
+    {
+      "id": "picky",
+      "text": {
+        "easy": "It eats almost only one thing: sea butterflies.",
+        "full": "It eats almost nothing except small swimming snails called sea butterflies."
+      },
+      "source": "arctic-w-clione"
+    },
+    {
+      "id": "hooks",
+      "text": {
+        "easy": "It has hooks in its head. It uses them to pull the snail from its shell.",
+        "full": "It pulls the prey out of its shell with tiny hooks."
+      },
+      "source": "arctic-w-clione"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats sea butterflies. They are tiny swimming snails.",
+      "full": "It eats sea butterflies, which are tiny swimming snails."
+    },
+    "source": "arctic-w-clione"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Arctic and the cold North Atlantic.",
+      "full": "It lives in the Arctic Ocean and cold parts of the North Atlantic."
+    },
+    "source": "arctic-w-clione"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-clione-limacina"
+  },
+  "quiz": [
+    {
+      "id": "what",
+      "ask": {
+        "easy": "What is a sea angel?",
+        "full": "What is a sea angel?"
+      },
+      "options": [
+        {
+          "easy": "A slug",
+          "full": "A slug"
+        },
+        {
+          "easy": "A bird",
+          "full": "A bird"
+        },
+        {
+          "easy": "A fish",
+          "full": "A fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has cousins in the garden.",
+        "full": "It has cousins in the garden."
+      },
+      "why": {
+        "easy": "It is a slug that swims in the sea.",
+        "full": "It is a slug that swims in the sea."
+      },
+      "source": "arctic-w-clione"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Sea butterflies",
+          "full": "Sea butterflies"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        },
+        {
+          "easy": "Bread",
+          "full": "Bread"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are tiny snails with wings.",
+        "full": "They are tiny snails with wings."
+      },
+      "why": {
+        "easy": "It eats small swimming snails called sea butterflies.",
+        "full": "It eats small swimming snails called sea butterflies."
+      },
+      "source": "arctic-w-clione"
+    },
+    {
+      "id": "shell",
+      "ask": {
+        "easy": "What does it not have?",
+        "full": "What does it not have?"
+      },
+      "options": [
+        {
+          "easy": "A shell",
+          "full": "A shell"
+        },
+        {
+          "easy": "Wings",
+          "full": "Wings"
+        },
+        {
+          "easy": "A head",
+          "full": "A head"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its food has one.",
+        "full": "Its food has one."
+      },
+      "why": {
+        "easy": "It has no shell.",
+        "full": "It has no shell."
+      },
+      "source": "arctic-w-clione"
+    }
+  ],
+  "eats": ["sea butterfly"],
+  "traits": [
+    "has a soft body",
+    "has no shell",
+    "can be see-through",
+    "drifts with the sea",
+    "lives in cold water"
+  ]
+}

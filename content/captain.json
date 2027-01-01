@@ -1,0 +1,607 @@
+{
+  "greetings": [
+    {
+      "easy": "Hello! It is good to see you. Where shall we go?",
+      "full": "Welcome aboard. It is good to see you. Where shall we explore?"
+    },
+    {
+      "easy": "The sea is waiting. Take your time.",
+      "full": "The sea is waiting, and there is no hurry at all."
+    },
+    {
+      "easy": "Come aboard! What would you like to see today?",
+      "full": "Come aboard! Which part of the ocean would you like to see today?"
+    },
+    {
+      "easy": "The Boat is ready. Are you?",
+      "full": "The Boat is ready, and your kit is checked. Shall we begin?"
+    },
+    {
+      "easy": "I love a day at sea. I like it even more with you here.",
+      "full": "Every day at sea is a good one, and better still with you on board."
+    },
+    {
+      "easy": "Look slowly. That is how you find the best things.",
+      "full": "Look slowly and you will see more. The best explorers are never in a rush."
+    }
+  ],
+  "air": {
+    "half": {
+      "easy": "Half of your air is left. That is plenty. Let us stay near the Boat.",
+      "full": "You have half of your air left. That is fine. Start to think about the way back."
+    },
+    "low": {
+      "easy": "Your air is getting low. Let us go up slowly together.",
+      "full": "Your air is getting low. Stay with your Buddy, and we will start back slowly."
+    },
+    "return": {
+      "easy": "Time to come back to the Boat. Everything you found is safe.",
+      "full": "Time for a gentle return to the Boat. Everything you have found is saved."
+    }
+  },
+  "depth": {
+    "near": {
+      "easy": "We are nearly as deep as we can go today.",
+      "full": "We are close to our depth limit. Let us level off here."
+    },
+    "past": {
+      "easy": "This is too deep for us today. Let us float up a little.",
+      "full": "That is a little deeper than we can go today. We will rise gently together."
+    }
+  },
+  "lines": {
+    "firstDive": {
+      "easy": "Your first dive! Breathe slowly. Stay near your Buddy.",
+      "full": "Your first dive! Breathe slowly and never hold your breath. Your Buddy will stay beside you."
+    },
+    "chooseScuba": {
+      "easy": "Scuba is best for looking closely. We can go down to 30 metres.",
+      "full": "Scuba lets you get closer and look into small spaces, down to 30 metres. Watch your air as you go."
+    },
+    "chooseSubmarine": {
+      "easy": "The Submarine can go deep. It is too big for small gaps.",
+      "full": "The Submarine goes far deeper than a Scuba diver can, but it cannot get as close or fit into small gaps."
+    },
+    "chooseSnorkel": {
+      "easy": "With a snorkel, you float at the top and look down.",
+      "full": "Snorkelling keeps you at the surface, with all the air in the sky to breathe. Float quietly and look down."
+    },
+    "coldWater": {
+      "easy": "The water is very cold. Your dry suit will keep you warm.",
+      "full": "This water is close to freezing. Your dry suit keeps the water out, and the layers underneath keep you warm."
+    },
+    "scanDone": {
+      "easy": "Well spotted! It is in your Logbook now.",
+      "full": "Well spotted! I have added a new page to your Logbook."
+    },
+    "newRank": {
+      "easy": "You have a new Rank! You have learned so much.",
+      "full": "You have earned a new Rank. It is yours to keep, and well deserved."
+    },
+    "newBadge": {
+      "easy": "A new Badge! Well done.",
+      "full": "You have earned a new Badge. I will pin it up on the Boat."
+    },
+    "upgrade": {
+      "easy": "The Submarine is better now. Shall we try it?",
+      "full": "The Submarine has a new Upgrade, and you earned it. Shall we see what it can do?"
+    },
+    "cleanedUp": {
+      "easy": "Thank you for tidying the sea. The animals are safer now.",
+      "full": "Thank you. Every piece of litter you collect makes the sea a little safer."
+    },
+    "quizDone": {
+      "easy": "Good thinking! You know a lot about the sea.",
+      "full": "Good thinking. Every question helps you to remember what you saw."
+    },
+    "quizSkip": {
+      "easy": "That is fine. We can do it another day.",
+      "full": "That is quite all right. The Quiz will be here whenever you fancy it."
+    },
+    "offlineNeeded": {
+      "easy": "This place is not on your device yet. Ask a grown-up to help you to go online.",
+      "full": "This Dive Site has not been saved to your device yet. Ask a grown-up to connect to the internet, and I will get it ready."
+    },
+    "welcomeBack": {
+      "easy": "Welcome back! I kept your Logbook safe.",
+      "full": "Welcome back! Your Logbook is just as you left it."
+    },
+    "bedtime": {
+      "easy": "It is getting late. The sea will be here tomorrow. Sleep well.",
+      "full": "It is getting late, and even explorers need sleep. Everything is saved, and the sea will be here tomorrow."
+    },
+    "crowded": {
+      "easy": "Too close! It has swum off. Give it space and it will come back.",
+      "full": "That was a little close, so it has moved away. Give it more room and it will soon be back."
+    },
+    "coralIsAlive": {
+      "easy": "Stop! Coral is alive. One touch can hurt it. Breathe in to go up.",
+      "full": "I have stopped you there. Coral is a living animal, and one touch can damage years of growth. Breathe in to rise."
+    },
+    "needsBreath": {
+      "easy": "Time for a breath. Up we go!",
+      "full": "Time to breathe. Your animal knows the way, so it is heading up now."
+    },
+    "safetyStop": {
+      "easy": "Wait here at 5 metres. Real divers wait for 3 minutes. We will wait for less.",
+      "full": "We stop here at 5 metres. Real divers wait for 3 minutes, which lets gas leave their bodies slowly. Ours is much shorter. Have a look around."
+    },
+    "visitor": {
+      "easy": "You waited so well. Look, a visitor!",
+      "full": "Your patience has paid off. Look, somebody has come to see us."
+    },
+    "wayOut": {
+      "easy": "Not sure where to go? Follow the green light.",
+      "full": "If you are not sure where you are, follow the green light. It leads to the way out."
+    },
+    "pickup": {
+      "easy": "I followed your bubbles. The Boat is right above you.",
+      "full": "I have been following your bubbles all the way. The Boat is right above you now."
+    },
+    "trieste": {
+      "easy": "Jacques Piccard and Don Walsh came down here in 1960. Their vessel was called Trieste.",
+      "full": "Jacques Piccard and Don Walsh were the first people to come this deep. They made the trip in 1960, in a vessel called Trieste."
+    }
+  },
+  "signals": [
+    {
+      "id": "ok",
+      "name": {
+        "easy": "OK",
+        "full": "OK"
+      },
+      "meaning": {
+        "easy": "Are you OK? Or: I am OK.",
+        "full": "Are you OK? It is also the answer: I am OK."
+      },
+      "hands": {
+        "easy": "Make a ring with your thumb and first finger. Keep the other fingers up.",
+        "full": "Touch your thumb to your forefinger to make a circle, and hold out your other fingers."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "up",
+      "name": {
+        "easy": "Up",
+        "full": "Go up"
+      },
+      "meaning": {
+        "easy": "Let us go up.",
+        "full": "I am going up, or let us go up."
+      },
+      "hands": {
+        "easy": "Make a fist. Point your thumb up, and move your hand up.",
+        "full": "Make a fist with your thumb pointing up, and move your hand upwards."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "down",
+      "name": {
+        "easy": "Down",
+        "full": "Go down"
+      },
+      "meaning": {
+        "easy": "Let us go down.",
+        "full": "I am going down, or let us go down."
+      },
+      "hands": {
+        "easy": "Make a fist. Point your thumb down, and move your hand down.",
+        "full": "Make a fist with your thumb pointing down, and move your hand downwards."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "stop",
+      "name": {
+        "easy": "Stop",
+        "full": "Stop"
+      },
+      "meaning": {
+        "easy": "Stop and stay there.",
+        "full": "Stop. It can also mean hold still, or stay there."
+      },
+      "hands": {
+        "easy": "Hold up a flat hand. Keep your fingers together.",
+        "full": "Hold up one hand with the fingers together and the palm facing the other diver."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "look",
+      "name": {
+        "easy": "Look",
+        "full": "Look"
+      },
+      "meaning": {
+        "easy": "Look at that!",
+        "full": "Look. Then point to what you have seen."
+      },
+      "hands": {
+        "easy": "Point two fingers at your eyes.",
+        "full": "Point two fingers towards your own eyes."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "problem",
+      "name": {
+        "easy": "Problem",
+        "full": "Something is wrong"
+      },
+      "meaning": {
+        "easy": "Something is not right.",
+        "full": "Something is wrong. Point to the problem next."
+      },
+      "hands": {
+        "easy": "Hold out a flat hand. Rock it from side to side.",
+        "full": "Hold out a flat hand, palm down with the fingers apart, and rock it from side to side."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "low-air",
+      "name": {
+        "easy": "Low on air",
+        "full": "Low on air"
+      },
+      "meaning": {
+        "easy": "I do not have much air left.",
+        "full": "I am low on air, so we need to head back."
+      },
+      "hands": {
+        "easy": "Make a fist. Hold it still by your chest.",
+        "full": "Hold a closed fist still, level with your chest or head."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "buddy-up",
+      "name": {
+        "easy": "Buddy up",
+        "full": "Stay with your buddy"
+      },
+      "meaning": {
+        "easy": "Stay close to your Buddy.",
+        "full": "Get together with your buddy and stay close."
+      },
+      "hands": {
+        "easy": "Point both first fingers. Put them side by side.",
+        "full": "Make two fists with the forefingers out, and bring the two fingers together side by side."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "turn-around",
+      "name": {
+        "easy": "Turn around",
+        "full": "Turn around"
+      },
+      "meaning": {
+        "easy": "Let us turn around.",
+        "full": "Turn around."
+      },
+      "hands": {
+        "easy": "Point one finger up. Move it in a circle.",
+        "full": "Hold one forefinger straight up and turn it in a circle."
+      },
+      "source": "w-diving-signals"
+    },
+    {
+      "id": "slow-down",
+      "name": {
+        "easy": "Slow down",
+        "full": "Slow down"
+      },
+      "meaning": {
+        "easy": "Slow down. Take it easy.",
+        "full": "Relax and slow down."
+      },
+      "hands": {
+        "easy": "Hold your hand flat. Move it slowly up and down.",
+        "full": "Hold one hand flat, palm down, and move it slowly up and down a few times."
+      },
+      "source": "w-diving-signals"
+    }
+  ],
+  "litter": [
+    {
+      "id": "bottle",
+      "name": {
+        "easy": "Plastic bottle",
+        "full": "Plastic bottle"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Plastic breaks into smaller and smaller bits in the sea. They are hard to clean up.",
+        "full": "Plastic in the sea breaks into smaller and smaller pieces, called microplastics."
+      },
+      "source": "noaa-microplastics",
+      "size": 0.32
+    },
+    {
+      "id": "bag",
+      "name": {
+        "easy": "Plastic bag",
+        "full": "Plastic bag"
+      },
+      "fact": true,
+      "text": {
+        "easy": "To a sea turtle, a floating bag can look like a jellyfish to eat.",
+        "full": "Sea turtles sometimes eat plastic bags, which can look like the jellyfish that they feed on."
+      },
+      "source": "noaa-ingestion",
+      "size": 0.55
+    },
+    {
+      "id": "can",
+      "name": {
+        "easy": "Drinks can",
+        "full": "Drinks can"
+      },
+      "fact": true,
+      "text": {
+        "easy": "An old can may be made into a new can. That saves lots of energy.",
+        "full": "An old aluminium can may be recycled into a new one. Recycling aluminium takes about 5 per cent of the energy needed to make it from raw ore."
+      },
+      "source": "w-aluminium-recycling",
+      "size": 0.2
+    },
+    {
+      "id": "net",
+      "name": {
+        "easy": "Old fishing net",
+        "full": "Lost fishing net"
+      },
+      "fact": true,
+      "text": {
+        "easy": "A lost net can trap animals. Trained divers take big nets away.",
+        "full": "A lost net drifting in the sea is called a ghost net. It can trap fish, turtles, dolphins and seabirds."
+      },
+      "source": "w-ghost-net",
+      "size": 1.5
+    },
+    {
+      "id": "rope",
+      "name": {
+        "easy": "Old rope",
+        "full": "Lost rope and line"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Lost fishing lines can trap sea animals, so it is good to take them away.",
+        "full": "Lost fishing gear, including lines and nets, can go on trapping animals and can damage coral reefs."
+      },
+      "source": "noaa-derelict-gear",
+      "size": 0.9
+    },
+    {
+      "id": "straw-wrapper",
+      "name": {
+        "easy": "Straw wrapper",
+        "full": "Plastic straw wrapper"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Plastic does not rot away like a leaf. It can stay in the sea for a very long time.",
+        "full": "Plastic does not break down as natural materials do, and it may never fully go away. Even a small wrapper is worth collecting."
+      },
+      "source": "noaa-plastic",
+      "size": 0.24
+    },
+    {
+      "id": "car-tyre",
+      "name": {
+        "easy": "Car tyre",
+        "full": "Car tyre"
+      },
+      "fact": true,
+      "text": {
+        "easy": "People once sank old tyres to make a reef. The tyres came loose and hit the living coral.",
+        "full": "In the 1970s people sank about two million old tyres off Florida to make a reef. Many broke loose, and they still knock against the natural coral near by."
+      },
+      "source": "l-osborne-reef",
+      "size": 0.62,
+      "never": ["antarctic", "arctic", "galapagos"]
+    },
+    {
+      "id": "shopping-trolley",
+      "name": {
+        "easy": "Shopping trolley",
+        "full": "Shopping trolley"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Rubbish from a town can reach the sea along a river.",
+        "full": "Rubbish does not have to be dropped at the beach. Rivers, drains, wind and tides can all carry it to the sea."
+      },
+      "source": "l-noaa-where",
+      "size": 1.02,
+      "never": ["antarctic", "arctic", "galapagos"]
+    },
+    {
+      "id": "plastic-bucket",
+      "name": {
+        "easy": "Plastic bucket",
+        "full": "Plastic bucket"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Sun and waves break old plastic into tiny bits. A whole bucket is much easier to pick up.",
+        "full": "Sunlight, salt water and waves break plastic into tiny pieces that are very hard to remove. It is far better to collect a bucket while it is still whole."
+      },
+      "source": "noaa-plastic",
+      "size": 0.33
+    },
+    {
+      "id": "flip-flop",
+      "name": {
+        "easy": "Flip-flop",
+        "full": "Flip-flop"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Tons of lost flip-flops wash up on the beaches of East Africa each year.",
+        "full": "Tons of old flip-flops wash up on the coast of East Africa every year. A group in Kenya collects them and turns them into sculptures."
+      },
+      "source": "l-cnn-flip-flops",
+      "size": 0.27
+    },
+    {
+      "id": "crisp-packet",
+      "name": {
+        "easy": "Crisp packet",
+        "full": "Crisp packet"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Food wrappers are some of the litter that people find most on beaches.",
+        "full": "Food wrappers were among the ten kinds of litter found most often in a clean-up of beaches all round the world."
+      },
+      "source": "noaa-plastic",
+      "size": 0.194
+    },
+    {
+      "id": "balloon-and-ribbon",
+      "name": {
+        "easy": "Balloon",
+        "full": "Balloon with a ribbon"
+      },
+      "fact": true,
+      "text": {
+        "easy": "A balloon that floats away comes down again. Its ribbon can get wrapped round an animal.",
+        "full": "Balloons that are let go come down as litter. Turtles, seabirds and sea mammals can swallow them by mistake, and the ribbon can wrap round an animal."
+      },
+      "source": "l-doi-debris",
+      "size": 0.6
+    },
+    {
+      "id": "six-pack-rings",
+      "name": {
+        "easy": "Can rings",
+        "full": "Plastic rings for six cans"
+      },
+      "fact": true,
+      "text": {
+        "easy": "An animal can get stuck in these rings. Cut every ring before you put them in the bin.",
+        "full": "These rings hold six cans together. An animal can get caught in one, so people are asked to cut every loop before they throw the rings away."
+      },
+      "source": "l-w-six-pack-rings",
+      "size": 0.195
+    },
+    {
+      "id": "lobster-pot",
+      "name": {
+        "easy": "Lobster pot",
+        "full": "Lost lobster pot"
+      },
+      "fact": true,
+      "text": {
+        "easy": "A lost pot can go on catching animals, with nobody there to let them out.",
+        "full": "A pot that is lost on the seabed can go on catching crabs, lobsters and fish for years. This is called ghost fishing."
+      },
+      "source": "w-ghost-net",
+      "size": 0.7,
+      "never": ["antarctic", "arctic", "galapagos", "baikal", "cenote"]
+    },
+    {
+      "id": "oil-drum",
+      "name": {
+        "easy": "Oil drum",
+        "full": "Steel oil drum"
+      },
+      "fact": true,
+      "text": {
+        "easy": "An old steel drum can be cleaned and used again.",
+        "full": "Steel drums hold oil and many other liquids. An empty one can be cleaned, made straight and used again, so none has to end up in the sea."
+      },
+      "source": "l-w-drum",
+      "size": 0.88
+    },
+    {
+      "id": "fishing-line-and-hook",
+      "name": {
+        "easy": "Fishing line",
+        "full": "Fishing line and hook"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Thin fishing line is hard to see. It can trap birds and seals. Never touch the hook!",
+        "full": "Even a small tangle of lost fishing line can be deadly to birds and sea mammals. A hook is sharp, so leave it to a trained diver."
+      },
+      "source": "w-ghost-net",
+      "size": 0.25
+    },
+    {
+      "id": "plastic-crate",
+      "name": {
+        "easy": "Plastic crate",
+        "full": "Plastic crate"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Some litter falls or blows off ships and boats.",
+        "full": "Not all litter comes from land. Some is dropped, swept or blown from boats and platforms out at sea."
+      },
+      "source": "l-noaa-ocean-debris",
+      "size": 0.6
+    },
+    {
+      "id": "food-tray",
+      "name": {
+        "easy": "Food tray",
+        "full": "Foam food tray"
+      },
+      "fact": true,
+      "text": {
+        "easy": "This foam floats. An animal may think that it is food.",
+        "full": "This light foam is a plastic called polystyrene. It floats and blows about in the wind, and an animal may mistake it for food."
+      },
+      "source": "l-w-polystyrene",
+      "size": 0.216
+    },
+    {
+      "id": "toothbrush",
+      "name": {
+        "easy": "Toothbrush",
+        "full": "Plastic toothbrush"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Most toothbrushes are plastic. Some have a bamboo handle instead.",
+        "full": "Most toothbrushes are made of cheap plastic, and they add a lot to plastic pollution. Some have a handle made from a plant, such as bamboo."
+      },
+      "source": "l-w-toothbrush",
+      "size": 0.19
+    },
+    {
+      "id": "glass-bottle",
+      "name": {
+        "easy": "Glass bottle",
+        "full": "Glass bottle"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Old glass can be melted and made into new glass, again and again.",
+        "full": "Glass bottles can be recycled again and again without end. It takes less energy to melt old glass than to make new glass."
+      },
+      "source": "l-w-glass-recycling",
+      "size": 0.3
+    },
+    {
+      "id": "takeaway-cup",
+      "name": {
+        "easy": "Takeaway cup",
+        "full": "Takeaway cup and lid"
+      },
+      "fact": true,
+      "text": {
+        "easy": "Cups and lids are used once and thrown away. A cup from home can be used again and again.",
+        "full": "Plastic cups and lids are among the ten kinds of litter found most often in beach clean-ups. A cup that you use again makes no litter at all."
+      },
+      "source": "noaa-plastic",
+      "size": 0.13
+    }
+  ]
+}

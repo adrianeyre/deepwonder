@@ -1,0 +1,314 @@
+[
+  {
+    "id": "F34",
+    "group": "ocean",
+    "title": {
+      "easy": "Lab experiments",
+      "full": "Lab experiments"
+    },
+    "about": {
+      "easy": "Send a balloon down, and see red fade away.",
+      "full": "Send a balloon and a foam cup down, and watch red fade with depth."
+    }
+  },
+  {
+    "id": "F60",
+    "group": "boat",
+    "title": {
+      "easy": "Repair puzzles",
+      "full": "Repair puzzles"
+    },
+    "about": {
+      "easy": "Fix the Submarine with wires and gears.",
+      "full": "Fix the Submarine on the Boat with simple circuits and gears."
+    }
+  },
+  {
+    "id": "F61",
+    "group": "boat",
+    "title": {
+      "easy": "Ballast puzzle",
+      "full": "Ballast puzzle"
+    },
+    "about": {
+      "easy": "Make a submarine float, sink and hover.",
+      "full": "Balance weight and air to float, sink or hover."
+    }
+  },
+  {
+    "id": "F75",
+    "group": "ocean",
+    "title": {
+      "easy": "Plankton microscope",
+      "full": "Plankton microscope"
+    },
+    "about": {
+      "easy": "Look at tiny living things in one drop of sea.",
+      "full": "Explore a single drop of sea water."
+    }
+  },
+  {
+    "id": "F90",
+    "group": "ocean",
+    "title": {
+      "easy": "Ocean scale model",
+      "full": "Ocean scale model"
+    },
+    "about": {
+      "easy": "Go all the way down to the bottom of the sea.",
+      "full": "Scroll through the full depth of the ocean, beside familiar landmarks."
+    }
+  },
+  {
+    "id": "F121",
+    "group": "body",
+    "title": {
+      "easy": "Blubber test",
+      "full": "Blubber test"
+    },
+    "about": {
+      "easy": "Find out how fat keeps animals warm.",
+      "full": "Compare heat loss with and without blubber."
+    }
+  },
+  {
+    "id": "F122",
+    "group": "body",
+    "title": {
+      "easy": "Gills and lungs",
+      "full": "Gills and lungs"
+    },
+    "about": {
+      "easy": "See how fish and whales breathe.",
+      "full": "Follow oxygen through a fish and through a whale."
+    }
+  },
+  {
+    "id": "F123",
+    "group": "body",
+    "title": {
+      "easy": "Swim bladder",
+      "full": "Swim bladder"
+    },
+    "about": {
+      "easy": "Hover like a fish.",
+      "full": "Adjust the gas to hover like a fish."
+    }
+  },
+  {
+    "id": "F124",
+    "group": "body",
+    "title": {
+      "easy": "Shark skin",
+      "full": "Shark skin"
+    },
+    "about": {
+      "easy": "Is rough skin faster than smooth?",
+      "full": "Test rough and smooth shapes in flowing water."
+    }
+  },
+  {
+    "id": "F125",
+    "group": "body",
+    "title": {
+      "easy": "Countershading",
+      "full": "Countershading"
+    },
+    "about": {
+      "easy": "See why many sea animals are dark on top.",
+      "full": "View the same animal from above, below and the side."
+    }
+  },
+  {
+    "id": "F126",
+    "group": "body",
+    "title": {
+      "easy": "Whale heartbeat",
+      "full": "Whale heartbeat"
+    },
+    "about": {
+      "easy": "See and hear a whale’s heart slow down.",
+      "full": "Hear and see a whale’s heart slow down during a dive."
+    }
+  },
+  {
+    "id": "F127",
+    "group": "body",
+    "title": {
+      "easy": "Teeth and beaks",
+      "full": "Teeth and beaks"
+    },
+    "about": {
+      "easy": "Match each mouth to its food.",
+      "full": "Match mouths to meals."
+    }
+  },
+  {
+    "id": "F128",
+    "group": "body",
+    "title": {
+      "easy": "Filter feeding",
+      "full": "Filter feeding"
+    },
+    "about": {
+      "easy": "Catch krill like a whale.",
+      "full": "Strain krill through baleen, as a whale does."
+    }
+  },
+  {
+    "id": "F129",
+    "group": "body",
+    "title": {
+      "easy": "Fish ear bones",
+      "full": "Fish ear bones"
+    },
+    "about": {
+      "easy": "Count the rings to find a fish’s age.",
+      "full": "Count growth rings to estimate a fish’s age."
+    }
+  },
+  {
+    "id": "F130",
+    "group": "body",
+    "title": {
+      "easy": "Eyes of the deep",
+      "full": "Eyes of the deep"
+    },
+    "about": {
+      "easy": "See how different eyes work in the dark.",
+      "full": "Compare how different eyes gather light."
+    }
+  },
+  {
+    "id": "F131",
+    "group": "ocean",
+    "title": {
+      "easy": "Wave tank",
+      "full": "Wave tank"
+    },
+    "about": {
+      "easy": "Make waves, and see them break.",
+      "full": "Change the wind and the depth to shape waves."
+    }
+  },
+  {
+    "id": "F132",
+    "group": "ocean",
+    "title": {
+      "easy": "Tides and the Moon",
+      "full": "Tides and the Moon"
+    },
+    "about": {
+      "easy": "Move the Moon and watch the sea go up and down.",
+      "full": "Move the Moon and watch the shore."
+    }
+  },
+  {
+    "id": "F133",
+    "group": "ocean",
+    "title": {
+      "easy": "Science float",
+      "full": "Science float"
+    },
+    "about": {
+      "easy": "Guess where the sea will carry a float.",
+      "full": "Predict where currents will carry a tracked science float."
+    }
+  },
+  {
+    "id": "F134",
+    "group": "ocean",
+    "title": {
+      "easy": "Salt and floating",
+      "full": "Salt and floating"
+    },
+    "about": {
+      "easy": "What floats in very salty water?",
+      "full": "Compare the Dead Sea with a lake."
+    }
+  },
+  {
+    "id": "F135",
+    "group": "ocean",
+    "title": {
+      "easy": "Moving plates",
+      "full": "Moving plates"
+    },
+    "about": {
+      "easy": "Watch new seabed being made.",
+      "full": "Watch new seabed form, and old seabed sink."
+    }
+  },
+  {
+    "id": "F136",
+    "group": "ocean",
+    "title": {
+      "easy": "Build an island",
+      "full": "Build an island"
+    },
+    "about": {
+      "easy": "Make an island with a volcano.",
+      "full": "Grow an island from an underwater volcano, with the years shown."
+    }
+  },
+  {
+    "id": "F137",
+    "group": "ocean",
+    "title": {
+      "easy": "Marine snow",
+      "full": "Marine snow"
+    },
+    "about": {
+      "easy": "Follow a tiny speck to the bottom of the sea.",
+      "full": "Follow a speck from the surface to the seabed."
+    }
+  },
+  {
+    "id": "F138",
+    "group": "ocean",
+    "title": {
+      "easy": "Acid test",
+      "full": "Acid test"
+    },
+    "about": {
+      "easy": "See what happens to a shell when the sea changes.",
+      "full": "See how changing sea water affects shells."
+    }
+  },
+  {
+    "id": "F139",
+    "group": "ocean",
+    "title": {
+      "easy": "Water cycle",
+      "full": "Water cycle"
+    },
+    "about": {
+      "easy": "Follow a drop from the sea to a cloud and back.",
+      "full": "Follow one drop from sea to cloud and back."
+    }
+  },
+  {
+    "id": "F140",
+    "group": "ocean",
+    "title": {
+      "easy": "Sound underwater",
+      "full": "Sound underwater"
+    },
+    "about": {
+      "easy": "Is sound faster in air or in water?",
+      "full": "Compare how sound travels in air and in the sea."
+    }
+  },
+  {
+    "id": "F145",
+    "group": "ocean",
+    "title": {
+      "easy": "Plankton net",
+      "full": "Plankton net"
+    },
+    "about": {
+      "easy": "Catch tiny animals by day and by night, then let them go.",
+      "full": "Compare day and night samples, then return them to the sea."
+    }
+  }
+]

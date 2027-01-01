@@ -1,0 +1,194 @@
+{
+  "id": "remipede",
+  "name": "Remipede",
+  "species": "Xibalbanus tulumensis",
+  "site": "cenote",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.028,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 cm long. That is as long as a paper clip.",
+      "full": "It is 25 to 30 millimetres long."
+    },
+    "source": "wikipedia-xibalbanus-tulumensis"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 7,
+    "depth": [14, 24],
+    "speed": 0.25,
+    "shy": 0.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is thin and white, with lots of legs. It has no eyes.",
+    "full": "A thin, colourless animal with no eyes and a long row of paddling legs."
+  },
+  "hint": {
+    "easy": "Go down to where the water shimmers. Look for lots of tiny legs.",
+    "full": "Look below the shimmering layer, in the salty water, for something thin with many legs."
+  },
+  "facts": [
+    {
+      "id": "legs",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It uses its many legs like oars.",
+        "full": "It swims with its many legs, which work like oars. Remipedes often swim on their backs."
+      },
+      "source": "wikipedia-remipedia"
+    },
+    {
+      "id": "blind",
+      "text": {
+        "easy": "It has no eyes. It lives in dark caves.",
+        "full": "It has no eyes and no colour. Many cave animals lose both over a very long time."
+      },
+      "source": "wikipedia-xibalbanus-tulumensis"
+    },
+    {
+      "id": "fangs",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It uses venom to catch tiny shrimps.",
+        "full": "It is one of very few crustaceans known to use venom. It injects the venom to feed on other small crustaceans."
+      },
+      "source": "wikipedia-xibalbanus-tulumensis"
+    },
+    {
+      "id": "salt",
+      "text": {
+        "easy": "It lives in the salty water under the fresh water.",
+        "full": "It lives in caves near the sea, where salty water lies beneath fresh water."
+      },
+      "source": "wikipedia-xibalbanus-tulumensis"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny shrimps and scraps.",
+      "full": "It eats other small crustaceans. Remipedes may also filter tiny scraps from the water."
+    },
+    "source": "wikipedia-remipedia"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in caves near the sea in Mexico.",
+      "full": "It lives in caves near the sea in the Yucatán Peninsula, in Mexico."
+    },
+    "source": "wikipedia-xibalbanus-tulumensis"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "We could not find a count of them. They live in caves in only one place.",
+      "full": "We found no official rating for this species. It lives only in flooded caves in one region."
+    },
+    "source": "wikipedia-xibalbanus-tulumensis"
+  },
+  "quiz": [
+    {
+      "id": "legs",
+      "ask": {
+        "easy": "How does a remipede swim?",
+        "full": "What does it use its many legs for?"
+      },
+      "options": [
+        {
+          "easy": "It paddles with lots of legs",
+          "full": "Swimming, like oars"
+        },
+        {
+          "easy": "It flaps its wings",
+          "full": "Climbing trees"
+        },
+        {
+          "easy": "It holds on to a fish",
+          "full": "Building nests"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a rowing boat.",
+        "full": "Think of a rowing boat."
+      },
+      "why": {
+        "easy": "Its legs work like oars.",
+        "full": "Its legs beat like oars."
+      },
+      "source": "wikipedia-xibalbanus-tulumensis"
+    },
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Which water does it live in?",
+        "full": "In which layer of the cenote does it live?"
+      },
+      "options": [
+        {
+          "easy": "The fresh water at the top",
+          "full": "The fresh water above"
+        },
+        {
+          "easy": "The salty water at the bottom",
+          "full": "The salty water below"
+        },
+        {
+          "easy": "The rain",
+          "full": "The rain puddles outside"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You had to go through the shimmer.",
+        "full": "You had to go through the shimmer."
+      },
+      "why": {
+        "easy": "Salty water lies under the fresh water.",
+        "full": "It lives where salty water lies beneath the fresh."
+      },
+      "source": "wikipedia-xibalbanus-tulumensis"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "Why does it not need eyes?",
+        "full": "Why can it manage without eyes?"
+      },
+      "options": [
+        {
+          "easy": "It wears glasses",
+          "full": "It wears glasses"
+        },
+        {
+          "easy": "It is asleep",
+          "full": "It is asleep"
+        },
+        {
+          "easy": "It lives in the dark",
+          "full": "It lives in the dark"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think about the cave.",
+        "full": "Think about the cave."
+      },
+      "why": {
+        "easy": "There is no light in its cave.",
+        "full": "There is no light deep in the caves."
+      },
+      "source": "wikipedia-xibalbanus-tulumensis"
+    }
+  ],
+  "eats": ["cave shrimps", "scraps"],
+  "traits": [
+    "has no eyes",
+    "has lots of legs",
+    "is pale",
+    "lives in caves",
+    "lives in the dark",
+    "smaller than your hand"
+  ]
+}

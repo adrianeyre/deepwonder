@@ -1,0 +1,39 @@
+{
+  "id": "baikal",
+  "name": "Lake Baikal",
+  "place": "Siberia, Russia",
+  "release": "1.0",
+  "position": [108.0, 53.5],
+  "ways": ["scuba", "submarine"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "shelf",
+    "seed": 139,
+    "half": 110,
+    "shallow": 4,
+    "deep": 64
+  },
+  "depthScale": [
+    [30, 30],
+    [64, 1600]
+  ],
+  "water": {
+    "colour": "#0f5c5c",
+    "visibility": 55,
+    "sky": "polar"
+  },
+  "flora": [
+    {
+      "kind": "rock",
+      "count": 240,
+      "depth": [3, 64]
+    }
+  ],
+  "props": ["floes", "holes"],
+  "sound": "lake",
+  "about": {
+    "easy": "This is the deepest lake in the world. Seals live here, far from the sea.",
+    "full": "The deepest and oldest lake on Earth, at 1,642 metres deep and about 25 million years old."
+  },
+  "source": "wikipedia-lake-baikal"
+}

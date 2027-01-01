@@ -1,0 +1,197 @@
+{
+  "id": "lemon-shark",
+  "name": "Lemon shark",
+  "species": "Negaprion brevirostris",
+  "site": "mangrove",
+  "group": "shark or ray",
+  "size": {
+    "metres": 0.9,
+    "measure": "long",
+    "text": {
+      "easy": "Baby lemon sharks are about 60 cm long. Grown-ups are more than 2 m long.",
+      "full": "Pups are 60 to 65 centimetres long at birth, and adults are commonly about 2.4 metres. The young ones here are shown at 90 centimetres."
+    },
+    "source": "fishbase-negaprion-brevirostris"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 6,
+    "depth": [0.5, 5],
+    "speed": 1,
+    "shy": 2,
+    "hugsBottom": true,
+    "special": ["hide", "feed"],
+    "shelters": true
+  },
+  "look": {
+    "easy": "It is a small yellow-brown shark. Its two back fins are nearly the same size.",
+    "full": "A yellowish-brown shark with a blunt nose. The two fins on its back are nearly the same size."
+  },
+  "hint": {
+    "easy": "Look between the mangrove roots for a small yellowish swimmer.",
+    "full": "Look along the edge of the mangrove roots, where the water is very shallow."
+  },
+  "facts": [
+    {
+      "id": "nursery",
+      "text": {
+        "easy": "Young lemon sharks grow up among the mangroves.",
+        "full": "Young lemon sharks stay in shallow nursery areas, often near mangroves, for several years."
+      },
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "safe",
+      "behaviour": "hide",
+      "text": {
+        "easy": "Big sharks may not be able to reach them in the shallow water.",
+        "full": "The shallow water may protect young sharks, because larger sharks cannot get in."
+      },
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "friends",
+      "text": {
+        "easy": "They like to be with other young sharks.",
+        "full": "Young lemon sharks are sociable. Groups of up to 20 have been seen."
+      },
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "colour",
+      "text": {
+        "easy": "Its yellow skin is hard to see over sand.",
+        "full": "Its yellowish skin helps it to blend in with the sandy seabed."
+      },
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "sense",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can sense tiny bits of electricity from fish.",
+        "full": "Special sensors in its head detect the weak electricity that other animals make."
+      },
+      "source": "wikipedia-lemon-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mostly fish.",
+      "full": "Lemon sharks eat mainly fish, and also some crustaceans and molluscs."
+    },
+    "source": "fishbase-negaprion-brevirostris"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm water near America and Africa.",
+      "full": "It lives in warm coastal waters of the Atlantic, including the Bahamas, and in the eastern Pacific."
+    },
+    "source": "fishbase-negaprion-brevirostris"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "People have caught too many, so they need care.",
+      "full": "Vulnerable. Overfishing is the main threat."
+    },
+    "source": "wikipedia-lemon-shark"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where do young lemon sharks grow up?",
+        "full": "Where do many young lemon sharks spend their first years?"
+      },
+      "options": [
+        {
+          "easy": "In deep, dark water",
+          "full": "In the deep ocean"
+        },
+        {
+          "easy": "Near mangroves",
+          "full": "In shallow water near mangroves"
+        },
+        {
+          "easy": "In a cave of ice",
+          "full": "Under the ice"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look for trees with roots in the sea.",
+        "full": "Think of trees that grow in salt water."
+      },
+      "why": {
+        "easy": "The shallow water may keep them safe.",
+        "full": "Shallow mangrove water is their nursery."
+      },
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "friend",
+      "ask": {
+        "easy": "Do young lemon sharks like friends?",
+        "full": "How do young lemon sharks often live?"
+      },
+      "options": [
+        {
+          "easy": "Yes, in groups",
+          "full": "In groups with other young sharks"
+        },
+        {
+          "easy": "No, never",
+          "full": "Always alone"
+        },
+        {
+          "easy": "Only with cats",
+          "full": "Only with whales"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are often seen together.",
+        "full": "Up to 20 have been seen in one place."
+      },
+      "why": {
+        "easy": "They like to be together.",
+        "full": "They choose to be near other young sharks."
+      },
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "yellow",
+      "ask": {
+        "easy": "How does yellow skin help?",
+        "full": "How does its yellowish skin help a lemon shark?"
+      },
+      "options": [
+        {
+          "easy": "It glows",
+          "full": "It glows at night"
+        },
+        {
+          "easy": "It tastes nice",
+          "full": "It attracts bees"
+        },
+        {
+          "easy": "It hides over sand",
+          "full": "It blends in with the sand"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of the colour of the seabed.",
+        "full": "What colour is sand?"
+      },
+      "why": {
+        "easy": "Yellow skin is hard to see over sand.",
+        "full": "Its colour matches the sandy seabed."
+      },
+      "source": "wikipedia-lemon-shark"
+    }
+  ],
+  "eats": ["fish", "crustacean", "mollusc"],
+  "traits": ["has fins", "lives in warm water", "has live young", "is yellowish", "lives near mangroves"]
+}

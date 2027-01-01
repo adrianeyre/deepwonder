@@ -1,0 +1,436 @@
+{
+  "myth": {
+    "easy": "Myth",
+    "full": "Myth"
+  },
+  "fact": {
+    "easy": "Fact",
+    "full": "Fact"
+  },
+  "part": {
+    "easy": "Partly true",
+    "full": "Partly true"
+  },
+  "legend": {
+    "easy": "The story",
+    "full": "The legend"
+  },
+  "behind": {
+    "easy": "The real thing",
+    "full": "What is real"
+  },
+  "intro": {
+    "easy": "Long ago, people told stories about what they saw at sea. They had no cameras. Many were watching carefully.",
+    "full": "Sailors and people on the coast tried to explain what they saw, with no cameras and no submarines. Many were careful observers, and some of their stories turned out to be true."
+  },
+  "respect": {
+    "easy": "Some sea beings are still important to people today, in their beliefs and stories. Those belong to them, so we do not call them myths here.",
+    "full": "Many peoples have sea beings that matter in their beliefs today. Those are not puzzles to be solved, so they are not in this activity. The stories here come from old books and sailors’ tales."
+  },
+  "all": {
+    "easy": "What we found",
+    "full": "What we found"
+  },
+  "list": [
+    {
+      "id": "kraken",
+      "ask": {
+        "easy": "Which real animal may be behind it?",
+        "full": "Which real animal may be behind it?"
+      },
+      "options": [
+        {
+          "easy": "Giant squid",
+          "full": "Giant squid"
+        },
+        {
+          "easy": "Sardine",
+          "full": "Sardine"
+        },
+        {
+          "easy": "Green turtle",
+          "full": "Green turtle"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It has lots of arms.",
+          "full": "Count the arms."
+        },
+        {
+          "easy": "It lives deep down, and it is very long.",
+          "full": "It lives so deep that people hardly ever see it, and it can be more than 10 metres long."
+        }
+      ],
+      "why": {
+        "easy": "Giant squid are real. They are very long, but they do not attack ships.",
+        "full": "The giant squid is real, and can grow to about 10.5 metres. Sightings of it may have started the story."
+      },
+      "source": "b-kraken",
+      "legend": {
+        "easy": "The kraken was a giant with many arms. Sailors from Norway said it lived in the sea.",
+        "full": "Sailors from Norway told of the kraken, a giant with many arms that lived off their coast."
+      },
+      "verdict": "myth",
+      "real": {
+        "easy": "Giant squid are real.",
+        "full": "Giant squid are real."
+      },
+      "place": {
+        "easy": "Norway",
+        "full": "Norway"
+      }
+    },
+    {
+      "id": "mermaid",
+      "ask": {
+        "easy": "What did he probably see?",
+        "full": "What did he probably see?"
+      },
+      "options": [
+        {
+          "easy": "Manatees",
+          "full": "Manatees"
+        },
+        {
+          "easy": "Penguins",
+          "full": "Penguins"
+        },
+        {
+          "easy": "Jellyfish",
+          "full": "Jellyfish"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It comes up to breathe.",
+          "full": "It lifts its head out of the water to breathe."
+        },
+        {
+          "easy": "It is big, grey and gentle, and eats sea plants.",
+          "full": "It is large and slow, and grazes on seagrass."
+        }
+      ],
+      "why": {
+        "easy": "He probably saw manatees. They come up for air and have a round face.",
+        "full": "He probably saw manatees. Many cultures have their own stories of sea people, and those are far older."
+      },
+      "source": "b-mermaid",
+      "legend": {
+        "easy": "In 1493, Christopher Columbus wrote that he saw three mermaids.",
+        "full": "In 1493, Christopher Columbus wrote that he had seen three mermaids near the island of Hispaniola. He said they were not as beautiful as in paintings."
+      },
+      "verdict": "myth",
+      "real": {
+        "easy": "Manatees are real.",
+        "full": "Manatees are real."
+      },
+      "place": {
+        "easy": "The Caribbean",
+        "full": "The Caribbean"
+      }
+    },
+    {
+      "id": "serpent",
+      "ask": {
+        "easy": "Which real animal may be behind some of them?",
+        "full": "Which real animal may be behind some of them?"
+      },
+      "options": [
+        {
+          "easy": "Giant oarfish",
+          "full": "Giant oarfish"
+        },
+        {
+          "easy": "Puffin",
+          "full": "Puffin"
+        },
+        {
+          "easy": "Giant clam",
+          "full": "Giant clam"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It is long and thin.",
+          "full": "It is shaped like a ribbon."
+        },
+        {
+          "easy": "It is the longest bony fish in the world.",
+          "full": "It is the longest bony fish alive, and rarely comes to the surface."
+        }
+      ],
+      "why": {
+        "easy": "The giant oarfish is shaped like a ribbon. It can be nearly as long as two cars.",
+        "full": "The giant oarfish can reach about 7 or 8 metres. It is shaped like a ribbon and swims with a rippling fin."
+      },
+      "source": "b-oarfish",
+      "legend": {
+        "easy": "Sailors said they saw giant snakes in the sea.",
+        "full": "For hundreds of years, sailors reported enormous sea serpents."
+      },
+      "verdict": "myth",
+      "real": {
+        "easy": "Giant oarfish are real.",
+        "full": "Giant oarfish are real."
+      },
+      "place": {
+        "easy": "Many seas",
+        "full": "Many seas"
+      }
+    },
+    {
+      "id": "unicorn",
+      "ask": {
+        "easy": "What were the horns really?",
+        "full": "What were the horns really?"
+      },
+      "options": [
+        {
+          "easy": "Narwhal tusks",
+          "full": "Narwhal tusks"
+        },
+        {
+          "easy": "Shark fins",
+          "full": "Shark fins"
+        },
+        {
+          "easy": "Sea shells",
+          "full": "Sea shells"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It is long, with a twist.",
+          "full": "The horn has a spiral twist."
+        },
+        {
+          "easy": "It is a tooth, from a whale in the Arctic.",
+          "full": "It is really a tooth, from a whale that lives among the ice."
+        }
+      ],
+      "why": {
+        "easy": "They were narwhal tusks. A doctor worked it out in 1638.",
+        "full": "They were narwhal tusks. A Danish doctor, Ole Worm, showed this in 1638."
+      },
+      "source": "b-unicorn",
+      "legend": {
+        "easy": "Long ago, people paid lots of money for unicorn horns.",
+        "full": "In the Middle Ages, people in Europe paid huge prices for “unicorn horns”."
+      },
+      "verdict": "myth",
+      "real": {
+        "easy": "Narwhal tusks are real.",
+        "full": "Narwhal tusks are real."
+      },
+      "place": {
+        "easy": "Europe",
+        "full": "Europe"
+      }
+    },
+    {
+      "id": "hafgufa",
+      "ask": {
+        "easy": "What may it have been?",
+        "full": "What may it have been?"
+      },
+      "options": [
+        {
+          "easy": "A whale feeding",
+          "full": "A whale feeding"
+        },
+        {
+          "easy": "A shipwreck",
+          "full": "A shipwreck"
+        },
+        {
+          "easy": "An iceberg",
+          "full": "An iceberg"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "Who has a mouth that big?",
+          "full": "Which animal has a mouth big enough?"
+        },
+        {
+          "easy": "Humpbacks do this today.",
+          "full": "Humpbacks have been filmed doing something very like it."
+        }
+      ],
+      "why": {
+        "easy": "Some whales really do this! They wait with an open mouth, and fish swim in. It is called trap feeding.",
+        "full": "Some whales really do this. They rest at the surface with open jaws, and fish shelter inside. Scientists call it trap feeding."
+      },
+      "source": "b-hafgufa",
+      "legend": {
+        "easy": "Old books from Norway tell of a sea beast that sat with its mouth open. Fish swam right in.",
+        "full": "Old Norse books describe the hafgufa, a sea beast that lay with its jaws wide open while fish swam in."
+      },
+      "verdict": "part",
+      "real": {
+        "easy": "Trap feeding is real.",
+        "full": "Whales really do trap feed."
+      },
+      "place": {
+        "easy": "Norway and Iceland",
+        "full": "Norway and Iceland"
+      }
+    },
+    {
+      "id": "goose",
+      "ask": {
+        "easy": "Why might they have thought so?",
+        "full": "Why might they have thought so?"
+      },
+      "options": [
+        {
+          "easy": "They never saw the nests",
+          "full": "They never saw the nests"
+        },
+        {
+          "easy": "The geese told them",
+          "full": "The geese told them"
+        },
+        {
+          "easy": "Barnacles can fly",
+          "full": "Barnacles can fly"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "The geese go away each summer.",
+          "full": "The geese disappear each spring."
+        },
+        {
+          "easy": "They lay their eggs far away in the Arctic.",
+          "full": "They nest far away in the Arctic, where nobody had looked."
+        }
+      ],
+      "why": {
+        "easy": "The geese nest far away in the north, so no one saw their eggs. They are still called barnacle geese.",
+        "full": "The geese nest in the Arctic, so nobody in Britain saw their eggs. The birds are still called barnacle geese."
+      },
+      "source": "b-barnacle-goose",
+      "legend": {
+        "easy": "Long ago, people thought that some geese grew from barnacles on driftwood.",
+        "full": "About 800 years ago, people in Britain believed that one kind of goose hatched from barnacles."
+      },
+      "verdict": "myth",
+      "real": {
+        "easy": "Barnacle geese hatch from eggs.",
+        "full": "Barnacle geese hatch from eggs, like all birds."
+      },
+      "place": {
+        "easy": "Britain and Ireland",
+        "full": "Britain and Ireland"
+      }
+    },
+    {
+      "id": "milky",
+      "ask": {
+        "easy": "What makes it glow?",
+        "full": "What makes it glow?"
+      },
+      "options": [
+        {
+          "easy": "Tiny glowing bacteria",
+          "full": "Tiny glowing bacteria"
+        },
+        {
+          "easy": "Melted snow",
+          "full": "Melted snow"
+        },
+        {
+          "easy": "Moonlight on fish",
+          "full": "Moonlight on fish"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It is made by living things.",
+          "full": "Something alive makes the light."
+        },
+        {
+          "easy": "They are far too small to see.",
+          "full": "They are much too small to see, but there are trillions of them."
+        }
+      ],
+      "why": {
+        "easy": "It is true! Tiny bacteria glow, and satellites have seen it from space.",
+        "full": "It is true. Glowing bacteria light up the sea. In 2005, scientists matched one ship’s story to a satellite picture."
+      },
+      "source": "b-milky-seas",
+      "legend": {
+        "easy": "Sailors said the whole sea sometimes glowed at night, like snow.",
+        "full": "Sailors told of nights when the whole sea glowed white, like a field of snow."
+      },
+      "verdict": "fact",
+      "real": {
+        "easy": "Milky seas are real.",
+        "full": "Milky seas are real, though rare."
+      },
+      "place": {
+        "easy": "Mostly the Indian Ocean",
+        "full": "Mostly the Indian Ocean"
+      }
+    },
+    {
+      "id": "bloop",
+      "ask": {
+        "easy": "What made the noise?",
+        "full": "What made the noise?"
+      },
+      "options": [
+        {
+          "easy": "Ice cracking",
+          "full": "Ice cracking"
+        },
+        {
+          "easy": "A giant whale",
+          "full": "A giant whale"
+        },
+        {
+          "easy": "A submarine",
+          "full": "A submarine"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It came from the far south.",
+          "full": "It came from near Antarctica."
+        },
+        {
+          "easy": "It is very cold there.",
+          "full": "Think of something enormous that cracks and breaks there."
+        }
+      ],
+      "why": {
+        "easy": "It was ice! A huge iceberg cracked, and the sound went a very long way.",
+        "full": "It was an icequake: a huge iceberg cracking. Sounds like it have been picked up more than 5,000 kilometres away."
+      },
+      "source": "b-pmel-icequakes",
+      "legend": {
+        "easy": "In 1997, microphones in the sea heard a giant noise. Some people said it was a monster.",
+        "full": "In 1997, hydrophones picked up a huge, strange sound that was named the Bloop. Some people hoped it was an unknown giant animal."
+      },
+      "verdict": "myth",
+      "real": {
+        "easy": "Icequakes are real.",
+        "full": "Icequakes are real."
+      },
+      "place": {
+        "easy": "The Southern Ocean",
+        "full": "The Southern Ocean"
+      }
+    }
+  ]
+}

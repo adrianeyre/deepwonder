@@ -1,0 +1,539 @@
+{
+  "level": {
+    "easy": "Choose a level",
+    "full": "Choose a level"
+  },
+  "levels": [
+    {
+      "easy": "First steps (Years 3 and 4)",
+      "full": "First steps (Years 3 and 4)"
+    },
+    {
+      "easy": "Going deeper (Years 5 and 6)",
+      "full": "Going deeper (Years 5 and 6)"
+    }
+  ],
+  "topics": {
+    "depth": {
+      "easy": "Depth",
+      "full": "Depth"
+    },
+    "distance": {
+      "easy": "Distance",
+      "full": "Distance"
+    },
+    "count": {
+      "easy": "Counting survey",
+      "full": "Counting survey"
+    }
+  },
+  "answer": {
+    "easy": "Your answer",
+    "full": "Your answer"
+  },
+  "check": {
+    "easy": "Check",
+    "full": "Check"
+  },
+  "working": {
+    "easy": "How it works",
+    "full": "The working"
+  },
+  "hint": {
+    "easy": "Hint",
+    "full": "Hint"
+  },
+  "next": {
+    "easy": "Next",
+    "full": "Next"
+  },
+  "close": {
+    "easy": "Not quite. Here is a clue. Try again as often as you like.",
+    "full": "Not that number yet. Here is a clue, and you can try as often as you like."
+  },
+  "number": {
+    "easy": "Type a number first.",
+    "full": "Type a number first."
+  },
+  "right": {
+    "easy": "Yes! That helps the crew.",
+    "full": "Correct. The crew can use that."
+  },
+  "skill": {
+    "easy": "You used",
+    "full": "Key Stage 2 skill"
+  },
+  "ks": {
+    "sub": {
+      "easy": "Taking away",
+      "full": "Subtracting numbers with up to four digits"
+    },
+    "neg": {
+      "easy": "Numbers below zero",
+      "full": "Negative numbers in context"
+    },
+    "mult": {
+      "easy": "Times tables",
+      "full": "Multiplication and division facts"
+    },
+    "scale": {
+      "easy": "Using a scale",
+      "full": "Using a scale on a map"
+    },
+    "chart": {
+      "easy": "Reading a chart",
+      "full": "Reading a bar chart with a scale"
+    },
+    "mean": {
+      "easy": "Finding the average",
+      "full": "Finding the mean"
+    },
+    "frac": {
+      "easy": "Finding part of a number",
+      "full": "Percentages of amounts"
+    },
+    "ratio": {
+      "easy": "Scaling up",
+      "full": "Ratio and scaling up from a sample"
+    },
+    "convert": {
+      "easy": "Changing units",
+      "full": "Converting between units"
+    },
+    "add": {
+      "easy": "Counting and adding up",
+      "full": "Adding numbers mentally"
+    },
+    "times": {
+      "easy": "Bigger times tables",
+      "full": "Multiplying larger numbers mentally"
+    }
+  },
+  "pics": {
+    "depth": {
+      "easy": "A line showing how deep each one is.",
+      "full": "A depth line marked in metres."
+    },
+    "route": {
+      "easy": "A map of the route with the distances on it.",
+      "full": "A map of the route, with the distances marked."
+    },
+    "quadrat": {
+      "easy": "A square frame on the seabed with starfish in it.",
+      "full": "A square frame laid on the seabed, with starfish inside to count."
+    },
+    "chart": {
+      "easy": "A bar chart of the animals that were counted.",
+      "full": "A bar chart of the Creatures counted on a survey."
+    }
+  },
+  "sets": [
+    [
+      {
+        "id": "a1",
+        "topic": "depth",
+        "ask": {
+          "easy": "You are at 8 metres. The turtle is at 23 metres. How many metres deeper is the turtle?",
+          "full": "You are at 8 metres and the turtle is at 23 metres. How many metres deeper is the turtle?"
+        },
+        "answer": 15,
+        "unit": "m",
+        "hint": {
+          "easy": "Take the small number from the big number.",
+          "full": "Find the difference: start at 23 and take away 8."
+        },
+        "steps": [
+          {
+            "easy": "23 − 8 = 15",
+            "full": "23 − 8 = 15"
+          }
+        ],
+        "pic": {
+          "kind": "depth",
+          "marks": [
+            [8, "human"],
+            [23, "green-turtle"]
+          ],
+          "max": 30
+        },
+        "ks": "sub"
+      },
+      {
+        "id": "a2",
+        "topic": "distance",
+        "ask": {
+          "easy": "The Boat goes 6 km each hour. How far does it go in 4 hours?",
+          "full": "The Boat travels 6 km every hour. How many kilometres does it travel in 4 hours?"
+        },
+        "answer": 24,
+        "unit": "km",
+        "hint": {
+          "easy": "Add 6 four times.",
+          "full": "Four lots of 6."
+        },
+        "steps": [
+          {
+            "easy": "6 + 6 + 6 + 6 = 24",
+            "full": "6 + 6 + 6 + 6 = 24"
+          },
+          {
+            "easy": "4 × 6 = 24",
+            "full": "4 × 6 = 24"
+          }
+        ],
+        "pic": {
+          "kind": "route",
+          "legs": [6, 6, 6, 6]
+        },
+        "ks": "mult"
+      },
+      {
+        "id": "a3",
+        "topic": "count",
+        "ask": {
+          "easy": "Count the starfish in the frame.",
+          "full": "How many starfish are inside the frame? Count in rows to be sure."
+        },
+        "answer": 12,
+        "unit": "",
+        "hint": {
+          "easy": "Point to each one as you count.",
+          "full": "Work along one row at a time."
+        },
+        "steps": [
+          {
+            "easy": "5 + 4 + 3 = 12",
+            "full": "5 + 4 + 3 = 12"
+          }
+        ],
+        "pic": {
+          "kind": "quadrat",
+          "rows": [5, 4, 3]
+        },
+        "ks": "add"
+      },
+      {
+        "id": "a4",
+        "topic": "depth",
+        "ask": {
+          "easy": "The Submarine is at 640 metres. It goes up 180 metres. How deep is it now?",
+          "full": "The Submarine is 640 metres deep. It rises 180 metres. How deep is it now?"
+        },
+        "answer": 460,
+        "unit": "m",
+        "hint": {
+          "easy": "Going up makes the depth smaller.",
+          "full": "Rising means the depth gets smaller, so take away. Try 200, and then put 20 back."
+        },
+        "steps": [
+          {
+            "easy": "640 − 200 = 440",
+            "full": "640 − 200 = 440"
+          },
+          {
+            "easy": "440 + 20 = 460",
+            "full": "440 + 20 = 460"
+          }
+        ],
+        "pic": {
+          "kind": "depth",
+          "marks": [[640, "sub"]],
+          "max": 1000
+        },
+        "ks": "sub"
+      },
+      {
+        "id": "a5",
+        "topic": "count",
+        "ask": {
+          "easy": "Look at the chart. How many more clownfish than turtles?",
+          "full": "Use the chart. How many more clownfish than turtles were counted?"
+        },
+        "answer": 14,
+        "unit": "",
+        "hint": {
+          "easy": "Read both bars. Each line is 2.",
+          "full": "Each line on the scale is worth 2. Read both bars, and then find the difference."
+        },
+        "steps": [
+          {
+            "easy": "Clownfish: 18. Turtles: 4.",
+            "full": "Clownfish: 18. Turtles: 4."
+          },
+          {
+            "easy": "18 − 4 = 14",
+            "full": "18 − 4 = 14"
+          }
+        ],
+        "pic": {
+          "kind": "chart",
+          "step": 2,
+          "max": 20,
+          "bars": [
+            ["clownfish", 18],
+            ["green-turtle", 4],
+            ["octopus", 2],
+            ["parrotfish", 10]
+          ]
+        },
+        "ks": "chart"
+      },
+      {
+        "id": "a6",
+        "topic": "distance",
+        "ask": {
+          "easy": "On the map, 1 cm is 5 km. The reef is 7 cm away. How many km is that?",
+          "full": "On the map, 1 cm stands for 5 km. The reef is 7 cm from the harbour. How many kilometres is that?"
+        },
+        "answer": 35,
+        "unit": "km",
+        "hint": {
+          "easy": "Count in fives, seven times.",
+          "full": "Each centimetre is worth 5 km, so find 7 lots of 5."
+        },
+        "steps": [
+          {
+            "easy": "7 × 5 = 35",
+            "full": "7 × 5 = 35"
+          }
+        ],
+        "pic": {
+          "kind": "route",
+          "legs": [5, 5, 5, 5, 5, 5, 5]
+        },
+        "ks": "scale"
+      }
+    ],
+    [
+      {
+        "id": "b1",
+        "topic": "depth",
+        "ask": {
+          "easy": "A gannet is 12 metres above the sea. It dives to 9 metres below. How many metres is that?",
+          "full": "A gannet starts 12 metres above the sea, at +12, and dives to −9. How many metres does it drop?"
+        },
+        "answer": 21,
+        "unit": "m",
+        "hint": {
+          "easy": "Go down to 0 first. Then keep going.",
+          "full": "Count down to sea level first, and then carry on below it."
+        },
+        "steps": [
+          {
+            "easy": "From +12 down to 0 is 12 metres.",
+            "full": "From +12 down to 0 is 12 metres."
+          },
+          {
+            "easy": "From 0 down to −9 is 9 metres.",
+            "full": "From 0 down to −9 is 9 metres."
+          },
+          {
+            "easy": "12 + 9 = 21",
+            "full": "12 + 9 = 21"
+          }
+        ],
+        "pic": {
+          "kind": "depth",
+          "marks": [
+            [-12, "cape-gannet"],
+            [9, "sardine"]
+          ],
+          "max": 15,
+          "min": -15
+        },
+        "ks": "neg"
+      },
+      {
+        "id": "b2",
+        "topic": "distance",
+        "ask": {
+          "easy": "A whale swims 5 km each hour. How far in one whole day?",
+          "full": "A whale swims steadily at 5 km an hour. How far does it travel in one whole day and night?"
+        },
+        "answer": 120,
+        "unit": "km",
+        "hint": {
+          "easy": "A day has 24 hours.",
+          "full": "There are 24 hours in a day and night."
+        },
+        "steps": [
+          {
+            "easy": "24 × 5 = 120",
+            "full": "24 × 5 = 120"
+          },
+          {
+            "easy": "Another way: 24 × 10 = 240, and half of 240 is 120.",
+            "full": "Another way: 24 × 10 = 240, and half of 240 is 120."
+          }
+        ],
+        "pic": {
+          "kind": "route",
+          "legs": [60, 60]
+        },
+        "ks": "times"
+      },
+      {
+        "id": "b3",
+        "topic": "count",
+        "ask": {
+          "easy": "One small frame has 7 starfish. The beach is 50 times bigger. How many might there be?",
+          "full": "A frame of 1 square metre holds 7 starfish. The survey area is 50 square metres. About how many starfish might there be?"
+        },
+        "answer": 350,
+        "unit": "",
+        "hint": {
+          "easy": "50 lots of 7.",
+          "full": "If every square metre were like this one, there would be 50 lots of 7."
+        },
+        "steps": [
+          {
+            "easy": "7 × 50 = 350",
+            "full": "7 × 50 = 350"
+          },
+          {
+            "easy": "It is only an estimate. Scientists use lots of frames, because starfish are not spread evenly.",
+            "full": "It is only an estimate. Scientists use lots of frames, because starfish are not spread evenly."
+          }
+        ],
+        "pic": {
+          "kind": "quadrat",
+          "rows": [2, 3, 2]
+        },
+        "ks": "ratio"
+      },
+      {
+        "id": "b4",
+        "topic": "count",
+        "ask": {
+          "easy": "Five dives. We saw 6, 9, 4, 11 and 5 rays. What is the average?",
+          "full": "On five dives, the crew counted 6, 9, 4, 11 and 5 rays. What was the mean number for each dive?"
+        },
+        "answer": 7,
+        "unit": "",
+        "hint": {
+          "easy": "Add them up. Then share by 5.",
+          "full": "Add all five counts together, and then divide by how many dives there were."
+        },
+        "steps": [
+          {
+            "easy": "6 + 9 + 4 + 11 + 5 = 35",
+            "full": "6 + 9 + 4 + 11 + 5 = 35"
+          },
+          {
+            "easy": "35 ÷ 5 = 7",
+            "full": "35 ÷ 5 = 7"
+          }
+        ],
+        "pic": {
+          "kind": "chart",
+          "step": 1,
+          "max": 12,
+          "bars": [
+            ["1", 6],
+            ["2", 9],
+            ["3", 4],
+            ["4", 11],
+            ["5", 5]
+          ]
+        },
+        "ks": "mean"
+      },
+      {
+        "id": "b5",
+        "topic": "depth",
+        "ask": {
+          "easy": "The Submarine can go to 4,000 metres. It is 35% of the way down. How deep is it?",
+          "full": "The Submarine is rated to 4,000 metres. It has gone 35% of the way down. How deep is it?"
+        },
+        "answer": 1400,
+        "unit": "m",
+        "hint": {
+          "easy": "Find 10% first.",
+          "full": "Find 10%, then 30%, then 5%."
+        },
+        "steps": [
+          {
+            "easy": "10% of 4,000 = 400",
+            "full": "10% of 4,000 = 400"
+          },
+          {
+            "easy": "30% = 1,200 and 5% = 200",
+            "full": "30% = 1,200 and 5% = 200"
+          },
+          {
+            "easy": "1,200 + 200 = 1,400",
+            "full": "1,200 + 200 = 1,400"
+          }
+        ],
+        "pic": {
+          "kind": "depth",
+          "marks": [[1400, "sub"]],
+          "max": 4000,
+          "hide": true
+        },
+        "ks": "frac"
+      },
+      {
+        "id": "b6",
+        "topic": "distance",
+        "ask": {
+          "easy": "The Boat has gone 3.6 km. It must go 5 km. How many metres are left?",
+          "full": "The Boat has travelled 3.6 km of a 5 km trip. How many metres are left?"
+        },
+        "answer": 1400,
+        "unit": "m",
+        "hint": {
+          "easy": "There are 1,000 metres in 1 km.",
+          "full": "Find what is left in kilometres, and then change it into metres."
+        },
+        "steps": [
+          {
+            "easy": "5 − 3.6 = 1.4 km",
+            "full": "5 − 3.6 = 1.4 km"
+          },
+          {
+            "easy": "1.4 × 1,000 = 1,400 metres",
+            "full": "1.4 × 1,000 = 1,400 metres"
+          }
+        ],
+        "pic": {
+          "kind": "route",
+          "legs": [3.6, 1.4],
+          "hide": 1
+        },
+        "ks": "convert"
+      }
+    ]
+  ],
+  "about": {
+    "text": {
+      "easy": "Real scientists count animals in a frame like this. It is called a quadrat.",
+      "full": "Scientists count what is inside a small frame, called a quadrat, to estimate how many live in a much larger area."
+    },
+    "source": "b-quadrat",
+    "fact": true
+  },
+  "curriculum": {
+    "text": {
+      "easy": "These sums match what you learn at school.",
+      "full": "The topics come from the Key Stage 2 mathematics curriculum for England."
+    },
+    "source": "b-ks2-maths"
+  },
+  "show": {
+    "easy": "Show me how",
+    "full": "Show me the working"
+  },
+  "shown": {
+    "easy": "Here is how to do it. The answer is {n}.",
+    "full": "Here is one way to work it out. The answer is {n}."
+  },
+  "you": {
+    "easy": "You",
+    "full": "You"
+  },
+  "sub": {
+    "easy": "Submarine",
+    "full": "Submarine"
+  }
+}

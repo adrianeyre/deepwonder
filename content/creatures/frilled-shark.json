@@ -1,0 +1,186 @@
+{
+  "id": "frilled-shark",
+  "name": "Frilled shark",
+  "species": "Chlamydoselachus anguineus",
+  "site": "deep",
+  "group": "shark or ray",
+  "size": {
+    "metres": 1.5,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 2 metres long. That is as long as a bed.",
+      "full": "It can grow to about 2 metres long."
+    },
+    "source": "wikipedia-frilled-shark"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [500, 1200],
+    "speed": 0.6,
+    "shy": 3,
+    "special": ["hunt"]
+  },
+  "look": {
+    "easy": "It is long and brown like an eel, with a frilly collar.",
+    "full": "A long, dark brown shark like an eel, with frilly gill slits round its throat."
+  },
+  "hint": {
+    "easy": "Look for a long, dark shape with a frill round its neck.",
+    "full": "In deep water, look for a long, dark body with a frilled collar."
+  },
+  "facts": [
+    {
+      "id": "frill",
+      "text": {
+        "easy": "The frill is made by its gills. Most sharks have five pairs of gills. This one has six.",
+        "full": "Its name comes from the fringed edges of its six pairs of gill slits."
+      },
+      "source": "wikipedia-frilled-shark"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "It has about 300 teeth, in rows. They point backwards, so squid cannot get out.",
+        "full": "It has about 300 teeth in rows. They point backwards, which makes it hard for prey to escape."
+      },
+      "source": "wikipedia-frilled-shark"
+    },
+    {
+      "id": "night",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It may swim up at night to find food.",
+        "full": "It may rise towards the surface at night to hunt."
+      },
+      "source": "wikipedia-frilled-shark"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "Scientists call it a living fossil, because it looks like sharks from long ago.",
+        "full": "It is called a living fossil, because it has kept features of very old kinds of sharks."
+      },
+      "source": "wikipedia-frilled-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats squid, fish and small sharks.",
+      "full": "It eats cephalopods such as squid, bony fish and smaller sharks."
+    },
+    "source": "wikipedia-frilled-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in parts of the Atlantic and Pacific oceans.",
+      "full": "It lives in scattered places in the Atlantic and Pacific oceans, mostly near the edges of continents."
+    },
+    "source": "wikipedia-frilled-shark"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-frilled-shark"
+  },
+  "quiz": [
+    {
+      "id": "frill",
+      "ask": {
+        "easy": "What makes its frill?",
+        "full": "What makes its frill?"
+      },
+      "options": [
+        {
+          "easy": "Its gills",
+          "full": "Its gills"
+        },
+        {
+          "easy": "Its hair",
+          "full": "Its hair"
+        },
+        {
+          "easy": "A scarf",
+          "full": "A scarf"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It breathes with them.",
+        "full": "It breathes with them."
+      },
+      "why": {
+        "easy": "Its frill is the edge of its gills.",
+        "full": "Its frill is the edge of its gills."
+      },
+      "source": "wikipedia-frilled-shark"
+    },
+    {
+      "id": "body",
+      "ask": {
+        "easy": "Which animal does it look like?",
+        "full": "Which animal does it look like?"
+      },
+      "options": [
+        {
+          "easy": "An eel",
+          "full": "An eel"
+        },
+        {
+          "easy": "A dog",
+          "full": "A dog"
+        },
+        {
+          "easy": "A crab",
+          "full": "A crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is long and thin.",
+        "full": "It is long and thin."
+      },
+      "why": {
+        "easy": "Its long body looks like an eel.",
+        "full": "Its long body looks like an eel."
+      },
+      "source": "wikipedia-frilled-shark"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "Which way do its teeth point?",
+        "full": "Which way do its teeth point?"
+      },
+      "options": [
+        {
+          "easy": "Backwards",
+          "full": "Backwards"
+        },
+        {
+          "easy": "Up at the sky",
+          "full": "Up at the sky"
+        },
+        {
+          "easy": "They do not point",
+          "full": "They do not point"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Food goes in and cannot come out.",
+        "full": "Food goes in and cannot come out."
+      },
+      "why": {
+        "easy": "They point backwards, to hold slippery squid.",
+        "full": "They point backwards, to hold slippery squid."
+      },
+      "source": "wikipedia-frilled-shark"
+    }
+  ],
+  "eats": ["squid", "fish", "small sharks"],
+  "traits": ["has fins", "is long and thin", "has live young", "lives in the deep"]
+}

@@ -1,0 +1,166 @@
+{
+  "ui": {
+    "canvas": {
+      "easy": "The reef in year {y}. {what}",
+      "full": "The reef in year {y}. {what}"
+    },
+    "year": {
+      "easy": "Let a year pass",
+      "full": "Let a year pass"
+    },
+    "five": {
+      "easy": "Let five years pass",
+      "full": "Let five years pass"
+    },
+    "again": {
+      "easy": "Start again",
+      "full": "Start again"
+    },
+    "yearN": {
+      "easy": "Year {y}",
+      "full": "Year {y}"
+    },
+    "add": {
+      "easy": "Add",
+      "full": "Add"
+    },
+    "more": {
+      "easy": "More {name}",
+      "full": "More {name}"
+    },
+    "less": {
+      "easy": "Fewer {name}",
+      "full": "Fewer {name}"
+    },
+    "lots": {
+      "easy": "lots",
+      "full": "lots"
+    },
+    "some": {
+      "easy": "some",
+      "full": "some"
+    },
+    "few": {
+      "easy": "few",
+      "full": "few"
+    },
+    "none": {
+      "easy": "none",
+      "full": "none"
+    },
+    "coral": {
+      "easy": "Coral",
+      "full": "Coral"
+    },
+    "algae": {
+      "easy": "Seaweed (algae)",
+      "full": "Seaweed (algae)"
+    },
+    "graze": {
+      "easy": "Parrotfish",
+      "full": "Parrotfish"
+    },
+    "hunt": {
+      "easy": "Reef sharks",
+      "full": "Reef sharks"
+    },
+    "star": {
+      "easy": "Coral-eating starfish",
+      "full": "Coral-eating starfish"
+    },
+    "triton": {
+      "easy": "Triton snails",
+      "full": "Triton snails"
+    },
+    "now": {
+      "easy": "What is happening",
+      "full": "What is happening"
+    },
+    "graph": {
+      "easy": "Coral and seaweed over the years",
+      "full": "Coral and seaweed over the years"
+    },
+    "graphA": {
+      "easy": "Chart of coral and seaweed over {y} years. Coral is now {c} and seaweed is now {a} out of 100.",
+      "full": "Chart of coral and seaweed over {y} years. Coral is now {c} and seaweed is now {a} out of 100."
+    },
+    "wAlgae": {
+      "easy": "Seaweed is covering the coral. More parrotfish would eat it.",
+      "full": "Seaweed is growing over the coral and taking its space and light. There are too few grazers to keep it short."
+    },
+    "wStar": {
+      "easy": "Too many starfish are eating the coral. Triton snails hunt them.",
+      "full": "There are too many coral-eating starfish, and coral is being eaten faster than it can grow. Triton snails hunt them."
+    },
+    "wHunt": {
+      "easy": "There are so many sharks that few parrotfish are left. Now the seaweed can grow.",
+      "full": "So many sharks have eaten most of the parrotfish. With few grazers left, seaweed can spread."
+    },
+    "wGraze": {
+      "easy": "There are more parrotfish than the seaweed can feed. Some are leaving.",
+      "full": "There are more parrotfish than the seaweed can feed, so their numbers are falling."
+    },
+    "wHungry": {
+      "easy": "The sharks do not have enough to eat. Some swim away.",
+      "full": "There is too little food for so many sharks, so some leave for another reef."
+    },
+    "good": {
+      "easy": "The reef is in balance. Coral has room to grow.",
+      "full": "The reef is in balance. Grazers keep the seaweed short, and coral has room to grow."
+    },
+    "slow": {
+      "easy": "The reef is changing slowly. Let another year pass.",
+      "full": "The reef is still settling. Let another year pass to see which way it goes."
+    },
+    "little": {
+      "easy": "There is not much coral. It grows back slowly.",
+      "full": "There is little coral left. It grows back slowly when seaweed is short and starfish are few."
+    },
+    "target": {
+      "easy": "Can you keep the reef in balance for ten years?",
+      "full": "Try to keep the reef in balance for ten years in a row. You can start again whenever you like, and nothing is lost."
+    },
+    "run": {
+      "easy": "In balance for {n} of 10 years",
+      "full": "In balance for {n} of 10 years"
+    },
+    "won": {
+      "easy": "Ten years in balance. You built a healthy reef!",
+      "full": "Ten years in balance. Every part of your reef keeps another part in check."
+    },
+    "simple": {
+      "easy": "A real reef has thousands of kinds of living things. This one has six, so it is much simpler.",
+      "full": "This model has six kinds of living thing and simple rules. A real reef has thousands of kinds, and also storms, warm years, disease and people. The numbers show the idea, not a forecast."
+    },
+    "saved": {
+      "easy": "Your reef is saved on this device.",
+      "full": "Your reef is saved on this device."
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Animals that eat seaweed help the coral.",
+        "full": "Plant-eating animals keep a healthy balance between coral and algae on a reef."
+      },
+      "fact": true,
+      "source": "d-noaa-coral"
+    },
+    {
+      "text": {
+        "easy": "Parrotfish scrape seaweed from the rock with their hard beaks.",
+        "full": "Parrotfish rasp algae from coral and rock with teeth that form a beak."
+      },
+      "fact": true,
+      "source": "d-w-parrot"
+    },
+    {
+      "text": {
+        "easy": "Triton snails eat the starfish that eat coral.",
+        "full": "The giant triton is one of the few animals that eats crown-of-thorns starfish."
+      },
+      "fact": true,
+      "source": "d-w-triton"
+    }
+  ]
+}

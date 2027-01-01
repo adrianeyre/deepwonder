@@ -1,0 +1,655 @@
+[
+  {
+    "kind": "animal",
+    "id": "platecarpus",
+    "name": "Platecarpus",
+    "species": "Platecarpus tympaniticus",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Bones from the Pierre Shale of South Dakota, Wyoming and Manitoba, laid down in this sea. The records are dated 83.6 to 72.2 million years ago, which includes 80. The fossils do not give a depth: it breathed air, so it is shown from the surface down.",
+      "source": "l-pbdb-platecarpus"
+    },
+    "size": {
+      "metres": 5.6,
+      "measure": "long",
+      "source": "l-wikipedia-platecarpus"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Platecarpus_tympaniticus.jpg",
+        "checked": "Outline from the side: head, chest, both pairs of flippers and the bent tail fluke with its longer lower lobe"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Platecarpus_Scalation_Guide.jpg",
+        "checked": "Places and shapes of the flippers and fluke, and the diamond pattern of the scales"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Platecarpus_ROM.jpg",
+        "checked": "Skeleton: the short, broad head and the size of the front and back flippers"
+      }
+    ],
+    "group": "reptile",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 120],
+      "speed": 1.8,
+      "shy": 3,
+      "breath": 75
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.55
+    },
+    "lived": {
+      "ago": [93.9, 66],
+      "source": "l-pbdb-platecarpus-range"
+    },
+    "guess": "The colours are a guess. The shape of the tail fluke and the scales come from one very complete fossil. The pale belly is copied from sea animals of today."
+  },
+  {
+    "kind": "animal",
+    "id": "clidastes",
+    "name": "Clidastes",
+    "species": "Clidastes propython",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Bones from the Pierre Shale of South Dakota and the Mooreville Chalk of Alabama. The records include 80 million years ago. The fossils do not give a depth: it breathed air, so it is shown from the surface down.",
+      "source": "l-pbdb-clidastes"
+    },
+    "size": {
+      "metres": 4,
+      "measure": "long",
+      "source": "l-wikipedia-clidastes"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Clidastes_paleoart.jpg",
+        "checked": "Outline from the side: slender body, long narrow head, flippers and tail fluke"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Clidastes_propython_RTMP.jpg",
+        "checked": "Skeleton: head compared with body, and the size and place of the flippers"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Clidastes_KUVP_1022.jpg",
+        "checked": "Fossil: the shape of the skull and the slim body"
+      }
+    ],
+    "group": "reptile",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 90],
+      "speed": 2.2,
+      "shy": 4,
+      "breath": 60
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.8
+    },
+    "lived": {
+      "ago": [89.8, 66],
+      "source": "l-pbdb-clidastes-range"
+    },
+    "guess": "The colours and the bars on its back are a guess. The tail fluke is based on its relatives, because the sources used show no Clidastes fossil with the skin of its tail."
+  },
+  {
+    "kind": "animal",
+    "id": "dolichorhynchops",
+    "name": "Dolichorhynchops",
+    "species": "Dolichorhynchops osborni",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Dolichorhynchops osborni from the Sharon Springs part of the Pierre Shale in South Dakota and Wyoming. The records are dated 83.6 to 72.2 million years ago, which includes 80. The fossils do not give a depth.",
+      "source": "l-pbdb-dolichorhynchops"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "long",
+      "source": "l-wikipedia-dolichorhynchops"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dolichorhynchops_osborni.jpg",
+        "checked": "Mounted skeleton from the side: long snout, neck, body and short tail"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Plesiosaurus_(10436495084).jpg",
+        "checked": "Skeleton in the Smithsonian: size and place of the four flippers, long skull and neck"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Dolichorhynchops_osborni.png",
+        "checked": "Outline of the living animal and the shape of its flippers"
+      }
+    ],
+    "group": "reptile",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 110],
+      "speed": 1.9,
+      "shy": 4,
+      "breath": 70
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.55
+    },
+    "lived": {
+      "ago": [93.9, 72.2],
+      "source": "l-pbdb-dolichorhynchops-range"
+    },
+    "guess": "The colours are a guess. So is how the four flippers took turns: scientists have more than one idea."
+  },
+  {
+    "kind": "animal",
+    "id": "xiphactinus",
+    "name": "Xiphactinus",
+    "species": "Xiphactinus audax",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Fossils from the Mooreville Chalk of Alabama, the Tar Heel Formation and other North American rocks, with dates that include 80 million years ago. The most complete ones come from the Niobrara Chalk of Kansas, just before. The depth is a choice: it was a hunter of open water.",
+      "source": "l-pbdb-xiphactinus"
+    },
+    "size": {
+      "metres": 4.5,
+      "measure": "long",
+      "source": "l-wikipedia-xiphactinus"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Xiphactinus_fossil_SI.jpg",
+        "checked": "Skeleton: place and size of every fin, the forked tail and the upturned jaw"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Xiphactinus_audax.png",
+        "checked": "Outline from the side, head shape and the sword-like front fins"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Xiphactinus_audax_fossil.jpg",
+        "checked": "Skeleton: length compared with depth, and the size of the head"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [8, 120],
+      "speed": 2.2,
+      "shy": 3
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.75
+    },
+    "lived": {
+      "ago": [100.5, 72.2],
+      "source": "l-pbdb-xiphactinus-range"
+    },
+    "guess": "The colours are a guess, based on silvery hunters of open water such as the tarpon."
+  },
+  {
+    "kind": "animal",
+    "id": "cretoxyrhina",
+    "name": "Ginsu shark",
+    "species": "Cretoxyrhina mantelli",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Teeth from the Mooreville Chalk of Alabama and the Bearpaw Formation of Alberta, with dates that include 80 million years ago. It was becoming rare in this sea by then, so there is only one, and not on every Dive. The depth is a choice: it hunted in open water.",
+      "source": "l-pbdb-cretoxyrhina"
+    },
+    "size": {
+      "metres": 5.5,
+      "measure": "long",
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cretoxyrhina_mantelli_21DB.jpg",
+        "checked": "Outline from the side: stout body, blunt head, fins and the crescent tail"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cretoxyrhina_mantelli.png",
+        "checked": "Fin sizes and places, large eye and gill slits"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [8, 150],
+      "speed": 2.2,
+      "shy": 2,
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    },
+    "lived": {
+      "ago": [107.6, 73.2],
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    "guess": "The colours are a guess, based on the mackerel sharks of today."
+  },
+  {
+    "kind": "animal",
+    "id": "squalicorax",
+    "name": "Crow shark",
+    "species": "Squalicorax kaupi",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Many teeth of Squalicorax kaupi from the Mesaverde Formation of Wyoming and the Judith River Formation of Montana, dated 83.6 to 72.2 million years ago. The depth is a choice, because it hunted and also ate dead animals along the coast.",
+      "source": "l-pbdb-squalicorax"
+    },
+    "size": {
+      "metres": 2.8,
+      "measure": "long",
+      "source": "l-wikipedia-squalicorax"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Squalicorax_NMNH.jpg",
+        "checked": "Skeleton with body outline: broad head and wide front fins"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Squalicorax_falcatus.jpg",
+        "checked": "Outline from the side: fin sizes and places, and the uneven tail"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Squalicorax_paleoart.jpg",
+        "checked": "Broad snout and the angle of the front fins"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [10, 150],
+      "speed": 1.7,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    },
+    "lived": {
+      "ago": [106.3, 66],
+      "source": "l-pbdb-squalicorax-range"
+    },
+    "guess": "The colours and the dark tips of its fins are a guess. This species is known mostly from teeth, so the body follows a skeleton of its close relative Squalicorax falcatus."
+  },
+  {
+    "kind": "animal",
+    "id": "ptychodus",
+    "name": "Ptychodus",
+    "species": "Ptychodus mortoni",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Teeth of Ptychodus mortoni from the Mooreville Chalk and the Eutaw Formation of Alabama. The records are dated 83.6 to 72.2 million years ago, but Ptychodus died out during this time, so one is only seen now and then. It crushed shells, so it swims near the seabed. The exact depth is a choice.",
+      "source": "l-pbdb-ptychodus"
+    },
+    "size": {
+      "metres": 7,
+      "measure": "long",
+      "source": "l-wikipedia-ptychodus"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ptychodus_MMSP_CPC_3064.png",
+        "checked": "Complete fossil of a relative: large head, front fins and body outline"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ptychodus_MMSP_CPC_3066.png",
+        "checked": "Fossil of a relative: size of the head and fins compared with the body"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ptychodus.jpg",
+        "checked": "Outline of the living animal: first fin far forward, small second fin and crescent tail"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [40, 170],
+      "speed": 1.1,
+      "shy": 1.5,
+      "rare": true,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.4
+    },
+    "lived": {
+      "ago": [100.5, 75],
+      "source": "l-wikipedia-ptychodus"
+    },
+    "guess": "The colours are a guess. Its length is worked out from the size of its teeth, and the largest may have reached about 10 metres. The body follows complete fossils of another Ptychodus from Mexico."
+  },
+  {
+    "kind": "animal",
+    "id": "enchodus",
+    "name": "Enchodus",
+    "species": "Enchodus petrosus",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Fossils from the Sharon Springs part of the Pierre Shale in Kansas and South Dakota, and Enchodus petrosus from the Mooreville Chalk of Alabama, with dates that include 80 million years ago. The depth is a choice: it swam in open water.",
+      "source": "l-pbdb-enchodus"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "l-wikipedia-enchodus"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Enchodus_petrosus_2.jpg",
+        "checked": "Skeletons in a school: long body, fangs and place of the fins"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Enchodus_petrosus.png",
+        "checked": "Outline from the side: head size, eye, forked tail and fins"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Enchodus_Swimming_Down.png",
+        "checked": "Skeleton: jaws, fangs in the upper and lower jaw, and depth of the body"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 14,
+      "depth": [10, 130],
+      "speed": 1.8,
+      "shy": 4
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.7
+    },
+    "lived": {
+      "ago": [100.5, 72.2],
+      "source": "l-pbdb-enchodus-range"
+    },
+    "guess": "The colours are a guess, based on silvery fish of open water. Whether it swam in schools is not known."
+  },
+  {
+    "kind": "animal",
+    "id": "protosphyraena",
+    "name": "Protosphyraena",
+    "species": "Protosphyraena sp.",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Fossils from the Pembina part of the Pierre Shale in Manitoba and the Mooreville Chalk of Alabama, with dates that include 80 million years ago. They are only named to genus, so no species is given here. The depth is a choice: it was a fast hunter of open water.",
+      "source": "l-pbdb-protosphyraena"
+    },
+    "size": {
+      "metres": 2.5,
+      "measure": "long",
+      "source": "l-wikipedia-protosphyraena"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Protosphyraena_perniciosa.png",
+        "checked": "Outline from the side: bill, sword-like front fins, tall back fin and crescent tail"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Protosphyraena2Kansas.jpg",
+        "checked": "Two species: length of the bill and head compared with the body"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Protosphyraena_UMMNH.jpg",
+        "checked": "Skull and front fin: shape of the bill, and the long narrow fin"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [6, 120],
+      "speed": 3,
+      "shy": 4
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    },
+    "lived": {
+      "ago": [121.4, 66],
+      "source": "l-pbdb-protosphyraena-range"
+    },
+    "guess": "The colours are a guess. The body follows Protosphyraena perniciosa, a slightly older species from Kansas. The species that lived 80 million years ago has not been named."
+  },
+  {
+    "kind": "animal",
+    "id": "protostega",
+    "name": "Protostega",
+    "species": "Protostega gigas",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Fossils from the Pembina part of the Pierre Shale in Manitoba, and Protostega gigas from the Mooreville Chalk of Alabama, with dates that include 80 million years ago. The fossils do not give a depth: it breathed air, so it is shown from the surface down.",
+      "source": "l-pbdb-protostega"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "long",
+      "source": "l-wikipedia-protostega"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Protostega.jpg",
+        "checked": "Skeleton from below: outline of the shell, length of the front and back flippers, and size of the head"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Protostega_gigas_at_CMNH_02.JPG",
+        "checked": "Skeleton from the side: height of the shell, large eye socket and the blunt beak"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Protostega_gigas.jpg",
+        "checked": "Outline of the living animal and the shape of the flippers"
+      }
+    ],
+    "group": "reptile",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 90],
+      "speed": 1.1,
+      "shy": 2,
+      "breath": 85
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35
+    },
+    "lived": {
+      "ago": [89.8, 80],
+      "source": "l-wikipedia-protostega"
+    },
+    "guess": "The colours are a guess, based on the sea turtles of today. The skin over the shell is a guess too."
+  },
+  {
+    "kind": "animal",
+    "id": "hesperornis",
+    "name": "Hesperornis",
+    "species": "Hesperornis regalis",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Hesperornis regalis from the Pembina part of the Pierre Shale in Manitoba and other rocks of this sea, dated 83.6 to 72.2 million years ago. The fossils do not give a depth: it dived for fish from the surface.",
+      "source": "l-pbdb-hesperornis"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "long",
+      "source": "l-wikipedia-hesperornis"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Hesperornis_at_AMNH.jpg",
+        "checked": "Skeleton in a diving pose: long bill and neck, and legs at the very back"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Hesperornis_regalis.jpg",
+        "checked": "Skeleton as it swims: feet pointing sideways, and size of the head compared with the body"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Hesperornis_TD.png",
+        "checked": "Outline of the living bird, lobed toes and spotted back"
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 45],
+      "speed": 1.7,
+      "shy": 4,
+      "breath": 40
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    },
+    "lived": {
+      "ago": [83.6, 72],
+      "source": "l-wikipedia-hesperornis"
+    },
+    "guess": "The colours are a guess, based on the divers and grebes of today. Its feet may have had flat lobes on each toe, as shown, or webs between the toes."
+  },
+  {
+    "kind": "animal",
+    "id": "ichthyornis",
+    "name": "Ichthyornis",
+    "species": "Ichthyornis dispar",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Ichthyornis dispar from the Mooreville Chalk of Alabama and the Gober Chalk of Texas, on the shores of this sea, dated 83.6 to 72.2 million years ago.",
+      "source": "l-pbdb-ichthyornis"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "wide",
+      "source": "l-wikipedia-ichthyornis"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ichthyornis_BW.jpg",
+        "checked": "Outline of the living bird: long bill, slim wings, short tail and small feet"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ichthyornis_skeletal.jpg",
+        "checked": "Skeleton: size of the head and bill, and the place of the teeth"
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "fly",
+      "count": 8,
+      "depth": [0, 60],
+      "speed": 6,
+      "shy": 3,
+      "air": [4, 14]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2.2
+    },
+    "lived": {
+      "ago": [89.8, 72.2],
+      "source": "l-pbdb-ichthyornis-range"
+    },
+    "guess": "The colours are a guess, based on the terns of today. The wings of the skeleton measure 43 centimetres across, and about 17 centimetres were added here for the feathers."
+  },
+  {
+    "kind": "animal",
+    "id": "pteranodon",
+    "name": "Pteranodon",
+    "species": "Pteranodon longiceps",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Pteranodon longiceps from the Sharon Springs part of the Pierre Shale in South Dakota and Wyoming. The records are dated 83.6 to 72.2 million years ago, and other work puts these layers at 80 to 78.25.",
+      "source": "l-pbdb-pteranodon"
+    },
+    "size": {
+      "metres": 5.6,
+      "measure": "wide",
+      "source": "l-wikipedia-pteranodon"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Pteranodon_longiceps_mmartyniuk_wiki.png",
+        "checked": "Outline in flight: narrow wings, crest and long beak"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Pteranodon_amnh_martyniuk.jpg",
+        "checked": "Skeleton of a grown male in flight: length of the arm, wing finger, legs, beak and crest"
+      }
+    ],
+    "group": "reptile",
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 70],
+      "speed": 7,
+      "shy": 3,
+      "air": [9, 24],
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35
+    },
+    "lived": {
+      "ago": [86, 78.25],
+      "source": "l-wikipedia-pteranodon"
+    },
+    "guess": "The colours are a guess, and so is the bright crest. This is a grown male: females were smaller, with a short crest."
+  },
+  {
+    "kind": "animal",
+    "id": "baculites",
+    "name": "Baculites",
+    "species": "Baculites obtusus",
+    "site": "cretaceous",
+    "lives": {
+      "note": "Hundreds of Baculites fossils of this age are known from the Pierre Shale and other rocks of this sea. Baculites obtusus is dated 83.6 to 72.2 million years ago in the database. The depth is a choice.",
+      "source": "l-pbdb-baculites"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "l-wikipedia-baculites"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Baculites_restoration.jpg",
+        "checked": "Outline of the living animal: straight shell, head and arms"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Baculites.jpg",
+        "checked": "Fossil: how slowly the shell gets wider"
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "drift",
+      "count": 10,
+      "depth": [20, 150],
+      "speed": 0.45,
+      "shy": 1.5
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.5
+    },
+    "lived": {
+      "ago": [83.6, 72.2],
+      "source": "l-pbdb-baculites-range"
+    },
+    "guess": "The colours are a guess. So are the arms, because none have been found, and how it held its shell: some scientists think it hung with its head down, and others think it lay level."
+  }
+]

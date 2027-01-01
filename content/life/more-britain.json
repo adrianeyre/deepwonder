@@ -1,0 +1,318 @@
+[
+  {
+    "kind": "animal",
+    "id": "northern-gannet",
+    "name": "Northern gannet",
+    "species": "Morus bassanus",
+    "site": "scotland",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has more than 5,000 records in a box round the Inner Hebrides.",
+      "source": "m-gbif-hebrides-gannet"
+    },
+    "size": {
+      "metres": 1.0,
+      "measure": "long",
+      "source": "m-adw-gannet"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/165554159",
+        "checked": "Whole bird in flight: how long and narrow the wings are, and how much of them is black"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/146956159",
+        "checked": "Head close up: bill lines, black skin, pale eye with a blue ring, yellow head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/420107236",
+        "checked": "Flight from the side: pointed tail and dark feet"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/30842404",
+        "checked": "Dropping into the sea"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [3, 12],
+      "speed": 6,
+      "shy": 2,
+      "air": [3, 8],
+      "special": ["plunge", "glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "white-tailed-eagle",
+    "name": "White-tailed eagle",
+    "species": "Haliaeetus albicilla",
+    "site": "scotland",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has more than 5,000 records round the Inner Hebrides. It nests on Mull, Skye, Rum and other islands there, and hunts over sheltered sea lochs.",
+      "source": "m-bto-eagle"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "long",
+      "source": "m-fls-eagle"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/217340776",
+        "checked": "Flight: straight, broad wings with six or seven long fingers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/148374260",
+        "checked": "From below: short white wedge of a tail, dark wings, yellow feet held under it"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/66873958",
+        "checked": "Head: deep yellow bill, pale streaks, yellow eye"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 2,
+      "depth": [0, 1],
+      "speed": 4,
+      "shy": 2,
+      "air": [4, 8],
+      "special": ["glide", "hunt"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "monkfish",
+    "name": "Monkfish",
+    "species": "Lophius piscatorius",
+    "site": "scotland",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 31 records at 40 metres or less round the Inner Hebrides, such as 33 metres in 2025, from trawl surveys by scientists.",
+      "source": "m-gbif-hebrides-monkfish"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "long",
+      "source": "m-habitas-monkfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/250689560",
+        "checked": "From above: round head, narrow tail, round fins at the sides, fringe"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/18831143",
+        "checked": "Face: wide mouth that points up, thin teeth, rod"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/348451340",
+        "checked": "The branched skin flaps along the jaw"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/10329851",
+        "checked": "From the side as it swims: how flat it is, and the fins near the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [14, 23],
+      "speed": 0.15,
+      "shy": 0.5,
+      "hugsBottom": true,
+      "buries": true,
+      "special": ["hide", "rest"]
+    },
+    "look": {
+      "motion": "tail",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "moon-jellyfish",
+    "name": "Moon jellyfish",
+    "species": "Aurelia aurita",
+    "site": "scotland",
+    "group": "cnidarian",
+    "lives": {
+      "note": "GBIF has 209 records round the Inner Hebrides. MarLIN says that it is very common in Scottish sea lochs.",
+      "source": "m-gbif-hebrides-moon-jelly"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "wide",
+      "source": "m-marlin-moon-jelly"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/274048952",
+        "checked": "From the side: shallow bell, short fringe, arms under it, and how clear it is"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/273950367",
+        "checked": "From above: four horseshoes, branching canals and eight shallow lobes"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/366252046",
+        "checked": "Colour of the rings and the edge of the bell"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 8,
+      "depth": [2, 16],
+      "speed": 0.15,
+      "shy": 0.2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "jelly",
+      "beat": 0.35,
+      "clear": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "fifteen-spined-stickleback",
+    "name": "Fifteen-spined stickleback",
+    "species": "Spinachia spinachia",
+    "site": "rockpools",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 82 records on the coast of Cornwall and South Devon. It lives among weed to 5 metres deep, and sometimes in tide pools.",
+      "source": "m-gbif-sw-stickleback"
+    },
+    "size": {
+      "metres": 0.15,
+      "measure": "long",
+      "source": "m-bmlss-stickleback"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/382404660",
+        "checked": "Whole fish from the side: long snout, spines, two fins opposite each other, thin tail stalk"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/135520194",
+        "checked": "Side view: dark line through the eye, pale dashes and blotches"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/387479222",
+        "checked": "Beside a ruler: how thin it is for its length"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 4,
+      "depth": [0.5, 4.5],
+      "speed": 0.2,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-rayed-limpet",
+    "name": "Blue-rayed limpet",
+    "species": "Patella pellucida",
+    "site": "rockpools",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF has more than 1,000 records in Cornwall and South Devon. It lives on kelp and wrack from the low shore to about 27 metres.",
+      "source": "m-gbif-sw-limpet"
+    },
+    "size": {
+      "metres": 0.02,
+      "measure": "long",
+      "source": "m-marlin-blue-rayed-limpet"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/18435310",
+        "checked": "Shell from above: oval shape, tip near the front, dashed blue lines"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/10046567",
+        "checked": "On kelp: colour of the shell against the golden weed"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/18392153",
+        "checked": "From the side: a low, smooth cap"
+      }
+    ],
+    "behaviour": {
+      "style": "fixed",
+      "count": 12,
+      "depth": [0.3, 3.5],
+      "speed": 0,
+      "shy": 0.2
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "oystercatcher",
+    "name": "Oystercatcher",
+    "species": "Haematopus ostralegus",
+    "site": "rockpools",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has more than 15,000 records in Cornwall and South Devon. It feeds on rocky and muddy shores all year.",
+      "source": "m-gbif-sw-oystercatcher"
+    },
+    "size": {
+      "metres": 0.42,
+      "measure": "long",
+      "source": "m-cwt-oystercatcher"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/331664850",
+        "checked": "From the front: pink legs, three toes, red eye, width of the breast"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/312057297",
+        "checked": "Walking, from the side: posture, length of the bill and legs, white line on the wing"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/348912685",
+        "checked": "Side view: where black meets white, and the white notch by the wing"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [-0.9, 0.12],
+      "speed": 0.3,
+      "shy": 2,
+      "tide": "low",
+      "wades": true,
+      "special": ["feed", "rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.4
+    }
+  }
+]

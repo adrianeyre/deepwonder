@@ -1,0 +1,59 @@
+{
+  "id": "kelp",
+  "name": "Kelp forest",
+  "place": "California, USA",
+  "release": "1.0",
+  "position": [-121.9, 36.6],
+  "ways": ["scuba", "submarine", "snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "reef",
+    "seed": 41,
+    "half": 105,
+    "shallow": 4,
+    "deep": 55
+  },
+  "depthScale": [
+    [30, 30],
+    [55, 200]
+  ],
+  "water": {
+    "colour": "#1d5f55",
+    "visibility": 26,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "kelp",
+      "count": 420,
+      "depth": [5, 28]
+    },
+    {
+      "kind": "rock",
+      "count": 160,
+      "depth": [4, 55]
+    },
+    {
+      "kind": "urchinbed",
+      "count": 60,
+      "depth": [4, 30]
+    },
+    {
+      "kind": "starfishbed",
+      "count": 50,
+      "depth": [4, 30]
+    },
+    {
+      "kind": "soft",
+      "count": 60,
+      "depth": [10, 40]
+    }
+  ],
+  "props": ["caves"],
+  "sound": "kelp",
+  "about": {
+    "easy": "A forest under the sea. The kelp grows taller than a house.",
+    "full": "Giant kelp can grow taller than a house, and it shelters many kinds of animal."
+  },
+  "source": "wikipedia-kelp-forest"
+}

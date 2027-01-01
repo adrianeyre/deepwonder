@@ -1,0 +1,920 @@
+[
+  {
+    "kind": "animal",
+    "id": "goblin-shark",
+    "name": "Goblin shark",
+    "species": "Mitsukurina owstoni",
+    "site": "deep",
+    "lives": {
+      "note": "Western Atlantic: Guyana, Suriname and French Guiana; usually 270 to 960 m",
+      "source": "life-fb-mitsukurina-owstoni"
+    },
+    "size": {
+      "metres": 2.9,
+      "measure": "long",
+      "source": "life-fb-mitsukurina-owstoni"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/181897375",
+        "checked": "Whole animal from the side: long flat snout, place and size of every fin, long tail with no lower lobe"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/119597817",
+        "checked": "Head: jaws pushed out below the tiny eye, needle teeth, pink skin"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Mitsukurina-owstoni.html",
+        "checked": "Colour, tail, snout and size"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [400, 960],
+      "speed": 0.6,
+      "shy": 3,
+      "special": ["lunge"],
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "frilled-shark",
+    "name": "Frilled shark",
+    "species": "Chlamydoselachus anguineus",
+    "site": "deep",
+    "lives": {
+      "note": "Caught at 396 m in the slope water south of New England; usually 120 to 1,280 m",
+      "source": "life-gbif-863250587"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "long",
+      "source": "life-fb-chlamydoselachus-anguineus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/596988165",
+        "checked": "Head: rows of white teeth with three points, blunt snout, oval eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/181061607",
+        "checked": "Whole animal from the side: fins far back, long tail, dark brown colour"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Chlamydoselachus-anguineus.html",
+        "checked": "Six gill slits, the first joined under the throat; fins and size"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [500, 1200],
+      "speed": 0.6,
+      "shy": 3,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cookiecutter-shark",
+    "name": "Cookiecutter shark",
+    "species": "Isistius brasiliensis",
+    "site": "deep",
+    "lives": {
+      "note": "Caught in the Bahamas at 1,363 m; down to 3,700 m",
+      "source": "life-gbif-624251635"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "life-fb-isistius-brasiliensis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/104243823",
+        "checked": "Whole animal: cigar shape, dark collar, green eye, fins far back, dark tips on the tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Isistius-brasiliensis.html",
+        "checked": "Collar, lips, teeth, no anal fin, size"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cookiecutter_shark",
+        "checked": "Lights under the belly but not in the collar; rises at night"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1000, 2000],
+      "speed": 0.7,
+      "shy": 2,
+      "special": ["glow", "feed"],
+      "night": {
+        "depth": [100, 500]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1,
+      "glow": 1.4,
+      "shines": "#5fe3a0"
+    },
+    "when": {
+      "note": "Rises towards the surface at dusk and goes down at dawn",
+      "source": "life-w-cookiecutter-shark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bluntnose-sixgill-shark",
+    "name": "Bluntnose sixgill shark",
+    "species": "Hexanchus griseus",
+    "site": "deep",
+    "lives": {
+      "note": "Found in Hudson Canyon; on the bottom by day, usually at 180 to 1,100 m and down to 2,500 m",
+      "source": "life-gbif-624254985"
+    },
+    "size": {
+      "metres": 4.4,
+      "measure": "long",
+      "source": "life-fb-hexanchus-griseus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/136094629",
+        "checked": "Head and body: six long gill slits, blunt head, pale lower lip, green eye, one fin far back"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/94498219",
+        "checked": "Whole animal from the side: fins, pale line along its side, tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Hexanchus-griseus.html",
+        "checked": "Colour, white edges of the fins, size"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [550, 1400],
+      "speed": 0.7,
+      "shy": 3,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "megamouth-shark",
+    "name": "Megamouth shark",
+    "species": "Megachasma pelagios",
+    "site": "deep",
+    "lives": {
+      "note": "A stranded animal in Puerto Rico was the first from the western North Atlantic. FishBase gives 5 to 600 m",
+      "source": "life-megamouth-puerto-rico"
+    },
+    "size": {
+      "metres": 5.4,
+      "measure": "long",
+      "source": "life-fb-megachasma-pelagios"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/838235",
+        "checked": "Whole animal from the side: huge blunt head, fins and long upper lobe of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/11999357",
+        "checked": "Body on a beach: gill slits, long front fins, tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Megachasma-pelagios.html",
+        "checked": "Mouth at the front with its corner behind the eye, fins and size"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [200, 600],
+      "speed": 0.8,
+      "shy": 3.5,
+      "rare": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cuviers-beaked-whale",
+    "name": "Cuvier's beaked whale",
+    "species": "Ziphius cavirostris",
+    "site": "deep",
+    "lives": {
+      "note": "There is a Western North Atlantic stock. It dives deep for squid",
+      "source": "life-noaa-cuviers-beaked-whale"
+    },
+    "size": {
+      "metres": 5.8,
+      "measure": "long",
+      "source": "life-noaa-cuviers-beaked-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.fisheries.noaa.gov/species/cuviers-beaked-whale",
+        "checked": "Head shape, smile, two teeth, small fin far back, scars and round bites, pale face, dark patch at the eye, size"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/396650254",
+        "checked": "Whole animal in the air: body shape, small flippers and fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/298360229",
+        "checked": "Head and scars of an old male"
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 950],
+      "speed": 2,
+      "shy": 4,
+      "breath": 90,
+      "special": ["fluke"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.45
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ribbon-sawtail-fish",
+    "name": "Ribbon sawtail fish",
+    "species": "Idiacanthus fasciola",
+    "site": "deep",
+    "lives": {
+      "note": "Caught at Bear Seamount at 766 m; down to 2,000 m",
+      "source": "life-gbif-1321660438"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "life-fb-idiacanthus-fasciola"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/176867270",
+        "checked": "Whole female: ribbon shape, fangs, barbel with a leaf at its tip, small tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/169811957",
+        "checked": "Head with open jaws, small hind fins, rows of lights"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Idiacanthus-fasciola.html",
+        "checked": "Black female, fins and size"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [600, 1600],
+      "speed": 0.5,
+      "shy": 2,
+      "special": ["glow"],
+      "night": {
+        "depth": [100, 600]
+      }
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.8,
+      "glow": 2.4,
+      "shines": "#9a86ff",
+      "lights": {
+        "at": [
+          [0, -0.05, -0.37],
+          [0, -0.01, -0.46]
+        ],
+        "size": 0.05
+      }
+    },
+    "when": {
+      "note": "Females rise at night and go down by day",
+      "source": "life-fb-idiacanthus-fasciola"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "stoplight-loosejaw",
+    "name": "Stoplight loosejaw",
+    "species": "Malacosteus niger",
+    "site": "deep",
+    "lives": {
+      "note": "Caught at Bear Seamount; lives below 500 m, down to 3,886 m",
+      "source": "life-gbif-1100003414"
+    },
+    "size": {
+      "metres": 0.24,
+      "measure": "long",
+      "source": "life-fb-malacosteus-niger"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/169688324",
+        "checked": "Whole fish from the side: long jaw with no floor, fangs, matching fins near the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/29946278",
+        "checked": "Red light organ below the eye"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stoplight_loosejaw",
+        "checked": "Red and green light organs, open jaw"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [700, 2600],
+      "speed": 0.4,
+      "shy": 2,
+      "special": ["glow"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6,
+      "glow": 2.6,
+      "shines": "#ff5a48",
+      "lights": {
+        "at": [
+          [0.045, 0.03, -0.418],
+          [-0.045, 0.03, -0.418]
+        ],
+        "size": 0.12
+      }
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "fangtooth",
+    "name": "Fangtooth",
+    "species": "Anoplogaster cornuta",
+    "site": "deep",
+    "lives": {
+      "note": "Known in the western Atlantic north to the Flemish Cap; adults mostly at 500 to 2,000 m",
+      "source": "life-fb-anoplogaster-cornuta"
+    },
+    "size": {
+      "metres": 0.16,
+      "measure": "long",
+      "source": "life-fb-anoplogaster-cornuta"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/34085544",
+        "checked": "Whole fish from the side: deep body, bony head, long fangs, ragged fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/33666280",
+        "checked": "Head: gape, size of the eye, hollows and ridges"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Anoplogaster-cornuta.html",
+        "checked": "Dark brown to black, fins and size"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [600, 2200],
+      "speed": 0.4,
+      "shy": 1.8,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "brownsnout-spookfish",
+    "name": "Brownsnout spookfish",
+    "species": "Dolichopteryx longipes",
+    "site": "deep",
+    "lives": {
+      "note": "Known from Bermuda, the Bahamas and the Greater Antilles; 500 to 2,400 m. Also caught at Bear Seamount",
+      "source": "life-w-brownsnout-spookfish"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "long",
+      "source": "life-fb-dolichopteryx-longipes"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/440019562",
+        "checked": "Drawing of the whole fish: long snout, fins, long rays of the hind fins, fan-shaped tail"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Brownsnout_spookfish",
+        "checked": "Tube eyes that look up, each with a second eye at its side; clear body, dark blotches, brown snout"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "drift",
+      "count": 3,
+      "depth": [600, 2000],
+      "speed": 0.3,
+      "shy": 1.8
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "half-naked-hatchetfish",
+    "name": "Half-naked hatchetfish",
+    "species": "Argyropelecus hemigymnus",
+    "site": "deep",
+    "lives": {
+      "note": "Western Atlantic from New Jersey to Argentina; usually 100 to 700 m",
+      "source": "life-fb-argyropelecus-hemigymnus"
+    },
+    "size": {
+      "metres": 0.04,
+      "measure": "long",
+      "source": "life-fb-argyropelecus-hemigymnus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/13199380",
+        "checked": "Whole fish from the side: silver trunk, narrow bare tail, two dark bands, mouth that opens upwards"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/222157599",
+        "checked": "Rows of lights along the keel, eye, fin on the back"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 12,
+      "depth": [260, 650],
+      "speed": 0.3,
+      "shy": 1.2,
+      "special": ["glow"],
+      "night": {
+        "depth": [110, 350]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.6,
+      "glow": 2.4,
+      "shines": "#6fc0ff",
+      "lights": {
+        "at": [
+          [0, -0.21, -0.23],
+          [0, -0.05, 0.06]
+        ],
+        "size": 0.3
+      }
+    },
+    "when": {
+      "note": "Adults rise at night and go down by day",
+      "source": "life-fb-argyropelecus-hemigymnus"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "slender-snipe-eel",
+    "name": "Slender snipe eel",
+    "species": "Nemichthys scolopaceus",
+    "site": "deep",
+    "lives": {
+      "note": "Western Atlantic from Nova Scotia to Brazil; usually below 400 m",
+      "source": "life-fb-nemichthys-scolopaceus"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "long",
+      "source": "life-fb-nemichthys-scolopaceus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/182984599",
+        "checked": "Head: beak that bends apart, gold ring round the eye, small front fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/66286463",
+        "checked": "Whole eel: thread of a tail and long fins"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Nemichthys-scolopaceus.html",
+        "checked": "Colour, darker below, tail and size"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [450, 2000],
+      "speed": 0.4,
+      "shy": 2
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "oarfish",
+    "name": "Oarfish",
+    "species": "Regalecus glesne",
+    "site": "deep",
+    "lives": {
+      "note": "Caught at Bear Seamount at 879 m; from 20 to 1,000 m",
+      "source": "life-gbif-1828920695"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "long",
+      "source": "life-fb-regalecus-glesne"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/606948704",
+        "checked": "Living animal: head, crest, long hind fin threads, streaks"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/297909395",
+        "checked": "Whole animal on a beach: ribbon shape, dark spots, red fin along the back"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Regalecus-glesne.html",
+        "checked": "Fins, colour and size"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [250, 900],
+      "speed": 0.4,
+      "shy": 3,
+      "rare": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "black-swallower",
+    "name": "Black swallower",
+    "species": "Chiasmodon niger",
+    "site": "deep",
+    "lives": {
+      "note": "Tropical and temperate North Atlantic; 700 to 2,745 m",
+      "source": "life-fb-chiasmodon-niger"
+    },
+    "size": {
+      "metres": 0.22,
+      "measure": "long",
+      "source": "life-fb-chiasmodon-niger"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/579053898",
+        "checked": "Drawing of the whole fish with a full stomach: fins, jaws, thin skin of the stomach"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_swallower",
+        "checked": "Colour, hooked teeth, prey longer than itself"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [800, 2600],
+      "speed": 0.4,
+      "shy": 2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "tripodfish",
+    "name": "Tripodfish",
+    "species": "Bathypterois grallator",
+    "site": "deep",
+    "lives": {
+      "note": "Eastern United States from about 40 N, the Gulf of Mexico and the Caribbean; 878 to 4,720 m",
+      "source": "life-fb-bathypterois-grallator"
+    },
+    "size": {
+      "metres": 0.43,
+      "measure": "long",
+      "source": "life-fb-bathypterois-grallator"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/453627823",
+        "checked": "Living fish standing on three rays, with its front fins raised"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/64572043",
+        "checked": "Drawing of the whole fish: fins, head, long rays"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/153466080",
+        "checked": "Scales, head and colour"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [1100, 3600],
+      "speed": 0.1,
+      "shy": 1.2,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6,
+      "pose": "p.y += 0.2;"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "longnose-chimaera",
+    "name": "Longnose chimaera",
+    "species": "Harriotta raleighana",
+    "site": "deep",
+    "lives": {
+      "note": "Seen near Munson Canyon at 884 m; usually 500 to 2,000 m",
+      "source": "life-gbif-4421787825"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "life-fb-harriotta-raleighana"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/212507292",
+        "checked": "Living animal at the seabed: long snout, wide front fins with pale edges, tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/51391418",
+        "checked": "Whole animal from the side: spine, fins, thread of the tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Harriotta-raleighana.html",
+        "checked": "Low first fin, rounded front fins, size"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [650, 2400],
+      "speed": 0.6,
+      "shy": 2.5,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.45
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-grenadier",
+    "name": "Atlantic grenadier",
+    "species": "Nezumia atlantica",
+    "site": "deep",
+    "lives": {
+      "note": "Western Central Atlantic, common in tropical waters; 366 to 1,097 m",
+      "source": "life-fb-nezumia-atlantica"
+    },
+    "size": {
+      "metres": 0.35,
+      "measure": "long",
+      "source": "life-fb-nezumia-atlantica"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Nezumia-atlantica.html",
+        "checked": "Blunt snout, naked underside, rough scales, brownish black, size"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/96407051",
+        "checked": "A close relative, Nezumia bairdii, from the side: head, eye, fins and tail"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 5,
+      "depth": [600, 1090],
+      "speed": 0.4,
+      "shy": 1.8,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "veiled-bristlemouth",
+    "name": "Veiled bristlemouth",
+    "species": "Cyclothone microdon",
+    "site": "deep",
+    "lives": {
+      "note": "Widely distributed in all the Atlantic; usually 500 to 2,700 m",
+      "source": "life-fb-cyclothone-microdon"
+    },
+    "size": {
+      "metres": 0.06,
+      "measure": "long",
+      "source": "life-fb-cyclothone-microdon"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/523676570",
+        "checked": "Whole fish from the side: dark front half, fins, tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/184563145",
+        "checked": "Drawing of the whole fish: jaw, tiny eye, matching fins"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Cyclothone-microdon.html",
+        "checked": "Brown colour with star-shaped spots, fin rays, size"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 12,
+      "depth": [600, 2600],
+      "speed": 0.2,
+      "shy": 1.2,
+      "special": ["glow"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1,
+      "glow": 2,
+      "shines": "#79c0ff",
+      "lights": {
+        "at": [
+          [0, -0.05, -0.15],
+          [0, -0.04, 0.15]
+        ],
+        "size": 0.2
+      }
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-footballfish",
+    "name": "Atlantic footballfish",
+    "species": "Himantolophus groenlandicus",
+    "site": "deep",
+    "lives": {
+      "note": "Caught in the Sargasso Sea at 915 m; down to 1,830 m",
+      "source": "life-gbif-4435467582"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "life-fb-himantolophus-groenlandicus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/30066942",
+        "checked": "Whole female from the side: round body, thick fishing rod, chin, tiny eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/30066957",
+        "checked": "Fins, studs and lure"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/84540907",
+        "checked": "Blue-grey blotches, tail with thick rays"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "drift",
+      "count": 1,
+      "depth": [600, 1700],
+      "speed": 0.2,
+      "shy": 1.6,
+      "special": ["glow"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.4,
+      "glow": 2.2,
+      "shines": "#7fdcff",
+      "lights": {
+        "at": [[0, 0.42, -0.33]],
+        "size": 0.22
+      }
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "whipnose-anglerfish",
+    "name": "Whipnose anglerfish",
+    "species": "Gigantactis vanhoeffeni",
+    "site": "deep",
+    "lives": {
+      "note": "Caught at Bear Seamount in a net sent to about 3,045 m; 300 to 5,300 m",
+      "source": "life-gbif-1981044689"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "life-fb-gigantactis-vanhoeffeni"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/157180739",
+        "checked": "Drawing of the whole female: rod from the tip of the snout, fins, long rays of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/157180738",
+        "checked": "Museum model: slim black body, hooked teeth, lure"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Gigantactis-vanhoeffeni.html",
+        "checked": "Lure with a dark tip and threads, fin rays, size"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "drift",
+      "count": 1,
+      "depth": [1000, 3000],
+      "speed": 0.3,
+      "shy": 1.8,
+      "special": ["glow"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.4,
+      "glow": 2.2,
+      "shines": "#8fe4ff",
+      "lights": {
+        "at": [[0, 0.08, -0.47]],
+        "size": 0.12
+      }
+    }
+  }
+]

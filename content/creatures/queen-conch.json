@@ -1,0 +1,196 @@
+{
+  "id": "queen-conch",
+  "name": "Queen conch",
+  "species": "Aliger gigas",
+  "say": "KONK",
+  "site": "mangrove",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "Its shell can be 30 cm long.",
+      "full": "A full-grown shell is usually 15 to 31 centimetres long."
+    },
+    "source": "wikipedia-aliger-gigas"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 7,
+    "depth": [1, 8],
+    "speed": 0.04,
+    "shy": 0.8,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is a big sea snail. Inside its shell it is pink.",
+    "full": "A large sea snail with a heavy, knobbly shell. The opening is pink or orange, with a wide lip in adults."
+  },
+  "hint": {
+    "easy": "Look in the seagrass for a big shell with two eyes.",
+    "full": "Look in the seagrass for a heavy, knobbly shell. Two eyes may be peeping out."
+  },
+  "facts": [
+    {
+      "id": "hop",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It does not slide like a garden snail. It hops!",
+        "full": "It digs its foot into the sand and throws its shell forwards, so it moves in little leaps."
+      },
+      "source": "wikipedia-aliger-gigas"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "It has two eyes on long stalks.",
+        "full": "Its two eyes are on long stalks, which can move separately."
+      },
+      "source": "noaa-queen-conch"
+    },
+    {
+      "id": "lip",
+      "text": {
+        "easy": "Grown-ups have a wide lip on their shell. It gets thicker with age.",
+        "full": "Only adults have the wide lip on the shell. It becomes thicker as they get older."
+      },
+      "source": "wikipedia-aliger-gigas"
+    },
+    {
+      "id": "age",
+      "text": {
+        "easy": "It can live for 30 years.",
+        "full": "A queen conch can live for up to 30 years."
+      },
+      "source": "noaa-queen-conch"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It can pull its soft parts into its shell.",
+        "full": "It can pull its tube-like mouth back into its shell if it is threatened."
+      },
+      "source": "noaa-queen-conch"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats algae.",
+      "full": "Adults feed mainly on algae."
+    },
+    "source": "noaa-queen-conch"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Caribbean Sea and near Florida.",
+      "full": "It lives around the Caribbean, the Bahamas, Bermuda and the Florida Keys."
+    },
+    "source": "wikipedia-aliger-gigas"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "People take too many for food, so it needs care.",
+      "full": "Near Threatened. Too much fishing is its main danger."
+    },
+    "source": "wikipedia-aliger-gigas"
+  },
+  "quiz": [
+    {
+      "id": "move",
+      "ask": {
+        "easy": "How does a queen conch move?",
+        "full": "How does a queen conch get around?"
+      },
+      "options": [
+        {
+          "easy": "It rolls",
+          "full": "It rolls like a ball"
+        },
+        {
+          "easy": "It flies",
+          "full": "It swims with fins"
+        },
+        {
+          "easy": "It hops",
+          "full": "It moves in little leaps"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "A rabbit does this too.",
+        "full": "A rabbit moves in a similar way."
+      },
+      "why": {
+        "easy": "It pushes with its foot and hops.",
+        "full": "It pushes with its foot and throws its shell forwards."
+      },
+      "source": "wikipedia-aliger-gigas"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "Where are its eyes?",
+        "full": "Where are a queen conch's eyes?"
+      },
+      "options": [
+        {
+          "easy": "On long stalks",
+          "full": "On long stalks"
+        },
+        {
+          "easy": "On its shell",
+          "full": "On its shell"
+        },
+        {
+          "easy": "Under its foot",
+          "full": "Under its foot"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They stick out.",
+        "full": "They stick out so that it can look around."
+      },
+      "why": {
+        "easy": "Its eyes are on long stalks.",
+        "full": "Each eye is on a stalk that can move by itself."
+      },
+      "source": "noaa-queen-conch"
+    },
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What do adult queen conches mainly eat?"
+      },
+      "options": [
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Algae",
+          "full": "Algae"
+        },
+        {
+          "easy": "Birds",
+          "full": "Birds"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is green and slimy.",
+        "full": "It grows on the seabed and on seagrass."
+      },
+      "why": {
+        "easy": "It eats algae.",
+        "full": "It grazes on algae."
+      },
+      "source": "noaa-queen-conch"
+    }
+  ],
+  "eats": ["algae"],
+  "traits": ["has a shell", "eats plants", "lives in warm water", "lives on the bottom", "has eyes on stalks"]
+}

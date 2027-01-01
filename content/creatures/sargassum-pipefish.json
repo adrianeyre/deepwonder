@@ -1,0 +1,179 @@
+{
+  "id": "sargassum-pipefish",
+  "name": "Sargassum pipefish",
+  "species": "Syngnathus pelagicus",
+  "site": "sargasso",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.15,
+    "measure": "long",
+    "text": {
+      "easy": "It can be as long as a pencil, but it is very thin.",
+      "full": "It can reach about 21 centimetres long, but it is as thin as a stem."
+    },
+    "source": "fishbase-syngnathus-pelagicus"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 9,
+    "depth": [0.2, 2],
+    "speed": 0.2,
+    "shy": 0.5,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is long and thin like a straw. It has a long nose.",
+    "full": "Very long and thin, with a tube-shaped snout."
+  },
+  "hint": {
+    "easy": "Look for a bit of seaweed that is very straight. It may be a fish.",
+    "full": "Look among the weed for a thin, straight stem with an eye."
+  },
+  "facts": [
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The dad carries the eggs in a pouch.",
+        "full": "The male carries the eggs in a pouch under his tail."
+      },
+      "source": "wikipedia-syngnathus-pelagicus"
+    },
+    {
+      "id": "weed",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It lives in floating seaweed.",
+        "full": "It lives in rafts of floating Sargassum weed."
+      },
+      "source": "wikipedia-syngnathus-pelagicus"
+    },
+    {
+      "id": "study",
+      "text": {
+        "easy": "Scientists still have a lot to learn about it.",
+        "full": "Scientists have not studied it much, so there is still a lot to discover."
+      },
+      "source": "wikipedia-syngnathus-pelagicus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Scientists think it eats tiny animals.",
+      "full": "It is believed to eat tiny drifting crustaceans."
+    },
+    "source": "wikipedia-syngnathus-pelagicus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Atlantic Ocean.",
+      "full": "It lives in the western Atlantic, from Canada to Argentina."
+    },
+    "source": "wikipedia-syngnathus-pelagicus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-syngnathus-pelagicus"
+  },
+  "quiz": [
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who carries the eggs?",
+        "full": "Which parent carries the eggs?"
+      },
+      "options": [
+        {
+          "easy": "The dad",
+          "full": "The father"
+        },
+        {
+          "easy": "The mum",
+          "full": "The mother"
+        },
+        {
+          "easy": "No one",
+          "full": "Neither"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Seahorse families do this too.",
+        "full": "Seahorse families do this too."
+      },
+      "why": {
+        "easy": "He keeps them in a pouch.",
+        "full": "He has a pouch under his tail."
+      },
+      "source": "wikipedia-syngnathus-pelagicus"
+    },
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What shape is it?",
+        "full": "Which of these best describes its shape?"
+      },
+      "options": [
+        {
+          "easy": "Round",
+          "full": "Round, like a ball"
+        },
+        {
+          "easy": "Long and thin",
+          "full": "Thin, like a stem"
+        },
+        {
+          "easy": "Square",
+          "full": "Flat, like a plate"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think of a straw.",
+        "full": "Think of a straw."
+      },
+      "why": {
+        "easy": "It looks like a thin stem.",
+        "full": "Its body is long and very thin."
+      },
+      "source": "fishbase-syngnathus-pelagicus"
+    },
+    {
+      "id": "pouch",
+      "ask": {
+        "easy": "Where is the pouch?",
+        "full": "Where does the male keep the eggs?"
+      },
+      "options": [
+        {
+          "easy": "On his nose",
+          "full": "On his nose"
+        },
+        {
+          "easy": "Behind his eyes",
+          "full": "Behind his eyes"
+        },
+        {
+          "easy": "Under his tail",
+          "full": "Under his tail"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is near the back.",
+        "full": "It is near the back."
+      },
+      "why": {
+        "easy": "The pouch is under his tail.",
+        "full": "The eggs are held in a pouch under the tail."
+      },
+      "source": "wikipedia-syngnathus-pelagicus"
+    }
+  ],
+  "eats": ["tiny crustaceans"],
+  "traits": ["has fins", "is long and thin", "has a long nose", "lives in seaweed", "hides very well"],
+  "hides": true
+}

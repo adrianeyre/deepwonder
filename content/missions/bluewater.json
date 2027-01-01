@@ -1,0 +1,105 @@
+[
+  {
+    "id": "bluewater-wait-in-the-blue",
+    "site": "bluewater",
+    "title": {
+      "easy": "Wait in the blue",
+      "full": "Wait in the blue"
+    },
+    "brief": {
+      "easy": "Stay close to the line and wait. Who will come?",
+      "full": "Stay by the marker line, wait quietly, and see who appears."
+    },
+    "goals": [
+      {
+        "kind": "scanAny",
+        "count": 3,
+        "text": {
+          "easy": "Scan 3 different Creatures.",
+          "full": "Scan 3 different Creatures."
+        }
+      }
+    ],
+    "done": {
+      "easy": "The blue was not empty at all!",
+      "full": "The open sea looked empty, but it was full of travellers."
+    },
+    "reward": 1
+  },
+  {
+    "id": "bluewater-sunbather",
+    "site": "bluewater",
+    "title": {
+      "easy": "The sunbather",
+      "full": "The sunbather"
+    },
+    "brief": {
+      "easy": "A round fish lies near the top. Is it asleep?",
+      "full": "A round, flat fish sometimes lies at the surface. Find it, and see why."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "ocean-sunfish",
+        "count": 1,
+        "text": {
+          "easy": "Scan an ocean sunfish.",
+          "full": "Scan an ocean sunfish."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "ocean-sunfish",
+        "count": 1,
+        "text": {
+          "easy": "See it lie still.",
+          "full": "See it resting on its side."
+        },
+        "behaviour": "rest"
+      }
+    ],
+    "done": {
+      "easy": "It was not asleep. Birds help to clean it!",
+      "full": "It lets birds and fish pick parasites off its skin."
+    },
+    "reward": 1
+  },
+  {
+    "id": "bluewater-biggest-of-all",
+    "site": "bluewater",
+    "title": {
+      "easy": "The biggest of all",
+      "full": "The biggest of all"
+    },
+    "brief": {
+      "easy": "The biggest animal ever may swim by. Wait and watch.",
+      "full": "The largest animal ever known passes this way. Be patient, and give it plenty of room."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "blue-whale",
+        "count": 1,
+        "text": {
+          "easy": "Scan a blue whale.",
+          "full": "Scan a blue whale."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "blue-whale",
+        "count": 1,
+        "text": {
+          "easy": "See it open its mouth to eat.",
+          "full": "See it lunge for food."
+        },
+        "behaviour": "lunge"
+      }
+    ],
+    "done": {
+      "easy": "You met the biggest animal ever!",
+      "full": "You have met the largest animal known to have lived."
+    },
+    "reward": 2
+  }
+]

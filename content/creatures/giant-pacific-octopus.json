@@ -1,0 +1,188 @@
+{
+  "id": "giant-pacific-octopus",
+  "name": "Giant Pacific octopus",
+  "species": "Enteroctopus dofleini",
+  "site": "kelp",
+  "group": "mollusc",
+  "size": {
+    "metres": 3,
+    "measure": "wide",
+    "text": {
+      "easy": "Its arms can spread as wide as a car is long.",
+      "full": "Adults usually weigh about 15 kilograms, and their arms can span 4.3 metres."
+    },
+    "source": "wikipedia-giant-pacific-octopus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 1,
+    "depth": [10, 35],
+    "speed": 0.3,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["hide", "feed", "camouflage"]
+  },
+  "look": {
+    "easy": "It is big and red, with wrinkly skin and rows of white suckers.",
+    "full": "A large, red-brown octopus with wrinkled skin and two rows of pale suckers on each arm."
+  },
+  "hint": {
+    "easy": "Look for a pile of crab shells by a hole. Somebody may be at home!",
+    "full": "Look for empty shells outside a den among the rocks, and for an arm with pale suckers."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest octopus in the world.",
+        "full": "It is the largest species of octopus."
+      },
+      "source": "wikipedia-giant-pacific-octopus"
+    },
+    {
+      "id": "suckers",
+      "text": {
+        "easy": "One big sucker can hold 16 kilograms. That is as heavy as a small child.",
+        "full": "Its largest suckers are about 6 centimetres wide, and each can hold 16 kilograms."
+      },
+      "source": "wikipedia-giant-pacific-octopus"
+    },
+    {
+      "id": "colour",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "It can change its colour and make its skin bumpy to hide.",
+        "full": "It changes the colour and texture of its skin when it is threatened, or to hide."
+      },
+      "source": "adw-enteroctopus-dofleini"
+    },
+    {
+      "id": "home",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It takes its food home and eats it in its den.",
+        "full": "It brings food back to its den, where it can eat in safety."
+      },
+      "source": "wikipedia-giant-pacific-octopus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, clams, snails and fish.",
+      "full": "It eats crabs, shrimps, scallops, clams, snails, fish, squid and other octopuses."
+    },
+    "source": "wikipedia-giant-pacific-octopus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold north of the Pacific Ocean.",
+      "full": "It lives round the cool North Pacific, from Japan to California."
+    },
+    "source": "wikipedia-giant-pacific-octopus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-giant-pacific-octopus"
+  },
+  "quiz": [
+    {
+      "id": "record",
+      "ask": {
+        "easy": "What is special about it?",
+        "full": "Which record does it hold?"
+      },
+      "options": [
+        {
+          "easy": "It is the biggest octopus",
+          "full": "It is the biggest octopus"
+        },
+        {
+          "easy": "It is the smallest octopus",
+          "full": "It is the smallest octopus"
+        },
+        {
+          "easy": "It has ten arms",
+          "full": "It has ten arms"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its name.",
+        "full": "Look at its name."
+      },
+      "why": {
+        "easy": "No other octopus is as big.",
+        "full": "No other octopus is as big."
+      },
+      "source": "wikipedia-giant-pacific-octopus"
+    },
+    {
+      "id": "den",
+      "ask": {
+        "easy": "Where does it like to eat?",
+        "full": "Where does it like to eat?"
+      },
+      "options": [
+        {
+          "easy": "In its den",
+          "full": "In its den"
+        },
+        {
+          "easy": "On the beach",
+          "full": "On the beach"
+        },
+        {
+          "easy": "On a boat",
+          "full": "On a boat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It carries its food home.",
+        "full": "It carries its food home."
+      },
+      "why": {
+        "easy": "It eats in its den, where it is safe.",
+        "full": "It eats in its den, where it is safe."
+      },
+      "source": "wikipedia-giant-pacific-octopus"
+    },
+    {
+      "id": "hide",
+      "ask": {
+        "easy": "How does it hide?",
+        "full": "How does it hide?"
+      },
+      "options": [
+        {
+          "easy": "It changes its colour",
+          "full": "It changes its colour"
+        },
+        {
+          "easy": "It puts on a shell",
+          "full": "It puts on a shell"
+        },
+        {
+          "easy": "It shuts its eyes",
+          "full": "It shuts its eyes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its skin does something clever.",
+        "full": "Its skin does something clever."
+      },
+      "why": {
+        "easy": "It changes its colour and makes its skin bumpy.",
+        "full": "It changes its colour and makes its skin bumpy."
+      },
+      "source": "adw-enteroctopus-dofleini"
+    }
+  ],
+  "eats": ["crab", "clam", "snail", "fish", "squid"],
+  "traits": ["has eight arms", "has no bones", "lives in a den", "lives in cool water"]
+}

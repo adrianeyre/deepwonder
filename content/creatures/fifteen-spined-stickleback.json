@@ -1,0 +1,196 @@
+{
+  "id": "fifteen-spined-stickleback",
+  "name": "Fifteen-spined stickleback",
+  "species": "Spinachia spinachia",
+  "site": "rockpools",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.15,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a pencil.",
+      "full": "It is usually 15 to 20 centimetres long, and very thin."
+    },
+    "source": "m-bmlss-stickleback"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 4,
+    "depth": [0.5, 4.5],
+    "speed": 0.2,
+    "shy": 0.8,
+    "hugsBottom": true,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is a long, thin, brown fish with tiny spines on its back.",
+    "full": "A very thin brown fish with a long snout, a row of tiny spines on its back, and a small round tail on a narrow stalk."
+  },
+  "hint": {
+    "easy": "Look for a thin bit of seaweed that swims.",
+    "full": "Look beside the seaweed for something as thin as a pencil, with two fins like little triangles."
+  },
+  "facts": [
+    {
+      "id": "spines",
+      "text": {
+        "easy": "It has a row of about 15 spines on its back.",
+        "full": "It has 14 to 17 short spines along its back, in front of its top fin."
+      },
+      "source": "m-marlin-stickleback"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It can hide by looking like seaweed.",
+        "full": "It can hide by hanging straight up and down in the water, like a piece of seaweed."
+      },
+      "source": "m-bmlss-stickleback"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "Dad builds a nest from seaweed.",
+        "full": "The male builds a nest from bits of seaweed. He sticks them together with a glue that his body makes."
+      },
+      "source": "m-marlin-stickleback"
+    },
+    {
+      "id": "guard",
+      "text": {
+        "easy": "Dad looks after the eggs.",
+        "full": "The female lays 150 to 200 eggs in the nest. Then the male cares for them and guards the nest."
+      },
+      "source": "m-marlin-stickleback"
+    },
+    {
+      "id": "mouth",
+      "text": {
+        "easy": "It has a very small mouth, so it eats small things.",
+        "full": "It has a long snout with a tiny mouth at the end."
+      },
+      "source": "m-marlin-stickleback"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals like shrimps.",
+      "full": "It eats small crustaceans, such as tiny shrimps."
+    },
+    "source": "m-bmlss-stickleback"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast all round Britain.",
+      "full": "It lives on weedy shores all round Britain and Ireland, in water less than 20 metres deep."
+    },
+    "source": "m-marlin-stickleback"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern. It is not in danger of dying out at the moment."
+    },
+    "source": "m-gbif-status-stickleback"
+  },
+  "quiz": [
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What does dad use to build a nest?",
+        "full": "What does the male build his nest from?"
+      },
+      "options": [
+        {
+          "easy": "Stones",
+          "full": "Small round stones"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Bits of seaweed"
+        },
+        {
+          "easy": "Shells",
+          "full": "Broken shells"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It grows in the sea.",
+        "full": "It is brown, red or green, and it grows on the rocks."
+      },
+      "why": {
+        "easy": "He builds it from seaweed.",
+        "full": "He sticks bits of seaweed together to make a nest."
+      },
+      "source": "m-marlin-stickleback"
+    },
+    {
+      "id": "guard",
+      "ask": {
+        "easy": "Who looks after the eggs?",
+        "full": "Who guards the eggs in the nest?"
+      },
+      "options": [
+        {
+          "easy": "Nobody",
+          "full": "Nobody guards them"
+        },
+        {
+          "easy": "A crab",
+          "full": "A friendly crab"
+        },
+        {
+          "easy": "Dad",
+          "full": "The male"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "He built the nest too.",
+        "full": "It is the one that built the nest."
+      },
+      "why": {
+        "easy": "Dad looks after them.",
+        "full": "The male cares for the eggs and guards the nest."
+      },
+      "source": "m-marlin-stickleback"
+    },
+    {
+      "id": "trick",
+      "ask": {
+        "easy": "What can it look like when it hides?",
+        "full": "What does it look like when it hides?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "A piece of seaweed"
+        },
+        {
+          "easy": "A rock",
+          "full": "A round rock"
+        },
+        {
+          "easy": "A star",
+          "full": "A starfish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is long and thin.",
+        "full": "It hangs straight up and down."
+      },
+      "why": {
+        "easy": "It looks like seaweed.",
+        "full": "It hangs straight up and down, like a piece of seaweed."
+      },
+      "source": "m-bmlss-stickleback"
+    }
+  ],
+  "eats": ["small crustaceans", "shrimp"],
+  "traits": ["has fins", "is long and thin", "has spines", "guards its eggs", "lives in seaweed"],
+  "hides": true
+}

@@ -1,0 +1,201 @@
+{
+  "id": "ischyrhiza",
+  "name": "Ischyrhiza",
+  "species": "Ischyrhiza mira",
+  "say": "iss-kee-RYE-zah",
+  "site": "cretaceous",
+  "group": "shark or ray",
+  "size": {
+    "metres": 1.9,
+    "measure": "long",
+    "text": {
+      "easy": "This one is nearly 2 m long. That is as long as a bed.",
+      "full": "One that scientists studied was about 1.9 metres long. They think that none grew longer than 3 metres."
+    },
+    "source": "m-sternes-ischyrhiza"
+  },
+  "lived": {
+    "ago": [93.9, 66],
+    "source": "m-wikipedia-ischyrhiza"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [30, 170],
+    "speed": 0.7,
+    "shy": 2,
+    "hugsBottom": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It was a flat fish with a long, pointed snout. The snout had teeth down both sides.",
+    "full": "A flat ray with wide front fins, a thin tail, and a long pointed snout with teeth down both sides."
+  },
+  "hint": {
+    "easy": "Look on the sand for a flat fish with a long, spiky nose.",
+    "full": "Search the seabed for a flat, brown shape with a long snout. It may be lying still."
+  },
+  "facts": [
+    {
+      "id": "snout",
+      "text": {
+        "easy": "It had about 16 big teeth on each side of its long snout.",
+        "full": "It had about 16 or 17 large teeth on each side of its snout, and spare ones to take their place."
+      },
+      "source": "m-sternes-ischyrhiza"
+    },
+    {
+      "id": "skate",
+      "text": {
+        "easy": "It looked like a sawfish. But it was closer to the skates.",
+        "full": "It looked like a sawfish of today, but its closest living relatives are the skates. So some scientists call its family the sawskates."
+      },
+      "source": "m-wikipedia-sawskate"
+    },
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It probably lay on the sea floor a lot.",
+        "full": "It had large thorns on its back, like slow rays that live on the seabed. So it probably spent its time there."
+      },
+      "source": "m-sternes-ischyrhiza",
+      "interpretation": true
+    },
+    {
+      "id": "age",
+      "text": {
+        "easy": "One of them lived for 12 years. Scientists counted the rings in its bones.",
+        "full": "Scientists studied growth in the backbone of one animal, and worked out that it had lived for about 12 years."
+      },
+      "source": "m-sternes-ischyrhiza"
+    },
+    {
+      "id": "found",
+      "text": {
+        "easy": "People have found its fossils in many lands.",
+        "full": "Fossils of its family group have been found in many countries, including Canada, the United States and Japan."
+      },
+      "source": "m-wikipedia-ischyrhiza"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It probably ate small sea animals, as sawfish do today.",
+      "full": "Scientists are not sure. Sawfish of today, which have a snout like it, eat fish, crustaceans and molluscs, so it may have done the same."
+    },
+    "source": "m-wikipedia-sawfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in a sea where North America is now.",
+      "full": "Its teeth are found in rocks from the edges of the sea that once covered the middle of North America."
+    },
+    "source": "m-pbdb-ischyrhiza"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It lived about 80 million years ago. They all died out long ago.",
+      "full": "Extinct. It lived in the Late Cretaceous, the last part of the time of the dinosaurs."
+    },
+    "source": "m-wikipedia-ischyrhiza"
+  },
+  "quiz": [
+    {
+      "id": "snout",
+      "ask": {
+        "easy": "What was on the sides of its snout?",
+        "full": "What ran down both sides of its long snout?"
+      },
+      "options": [
+        {
+          "easy": "Hair",
+          "full": "Soft hair"
+        },
+        {
+          "easy": "Teeth",
+          "full": "Large teeth"
+        },
+        {
+          "easy": "Leaves",
+          "full": "Small leaves"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You have some in your mouth.",
+        "full": "A saw has them too."
+      },
+      "why": {
+        "easy": "It had big teeth down both sides.",
+        "full": "It had about 16 or 17 on each side."
+      },
+      "source": "m-sternes-ischyrhiza"
+    },
+    {
+      "id": "family",
+      "ask": {
+        "easy": "Which fish is it closest to?",
+        "full": "Which living fish are its closest relatives?"
+      },
+      "options": [
+        {
+          "easy": "Goldfish",
+          "full": "Goldfish"
+        },
+        {
+          "easy": "Eels",
+          "full": "Eels"
+        },
+        {
+          "easy": "Skates",
+          "full": "Skates"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are flat fish too.",
+        "full": "It looks like a sawfish, but that is not the answer."
+      },
+      "why": {
+        "easy": "It was closer to the skates.",
+        "full": "It looked like a sawfish, but the skates are closer to it."
+      },
+      "source": "m-wikipedia-sawskate"
+    },
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Where did it spend its time?",
+        "full": "Where did it probably spend most of its time?"
+      },
+      "options": [
+        {
+          "easy": "On the sea floor",
+          "full": "On the seabed"
+        },
+        {
+          "easy": "In the trees",
+          "full": "In the trees"
+        },
+        {
+          "easy": "In the air",
+          "full": "Above the waves"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It had a flat body.",
+        "full": "Slow rays with thorns on their backs live there today."
+      },
+      "why": {
+        "easy": "It probably lay on the sea floor.",
+        "full": "Its large thorns are like those of slow rays that live on the seabed."
+      },
+      "source": "m-sternes-ischyrhiza"
+    }
+  ],
+  "eats": ["fish", "crustaceans"],
+  "traits": ["is extinct", "has fins", "lives on the seabed", "has a long tail", "longer than a grown-up"]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "vent-crab",
+  "name": "Atlantic vent crab",
+  "species": "Segonzacia mesatlantica",
+  "site": "vents",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.05,
+    "measure": "wide",
+    "text": {
+      "easy": "One that scientists measured was about 5 cm wide.",
+      "full": "One of the crabs that scientists measured had a shell about 5 centimetres wide."
+    },
+    "source": "frontiers-segonzacia-mesatlantica"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 12,
+    "depth": [3500, 3700],
+    "vent": [1, 7],
+    "speed": 0.25,
+    "shy": 1,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a pale crab with a smooth, wide shell.",
+    "full": "A pale, off-white crab with a wide, smooth shell."
+  },
+  "hint": {
+    "easy": "Look for something pale walking near the chimneys.",
+    "full": "Look around the foot of the chimneys for a pale shape that walks sideways."
+  },
+  "facts": [
+    {
+      "id": "only",
+      "text": {
+        "easy": "It lives only at deep-sea vents.",
+        "full": "This crab lives only at vents on the Mid-Atlantic Ridge. Its whole family is found around deep-sea vents."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    },
+    {
+      "id": "hunter",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It hunts other small animals at the vents.",
+        "full": "It is one of the main predators at these vents."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mum carries her eggs under her body.",
+        "full": "The female carries a large number of small eggs beneath her body until they hatch."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It can live more than 4,000 m down.",
+        "full": "It has been found from 850 metres down to 4,080 metres."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It hunts small vent animals. Its family may eat bacteria too.",
+      "full": "It hunts other vent animals. Crabs in this family are also thought to eat bacteria and scraps."
+    },
+    "source": "wikipedia-bythograeidae"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by vents in the middle of the Atlantic.",
+      "full": "It is found at many vent fields along the Mid-Atlantic Ridge."
+    },
+    "source": "frontiers-segonzacia-mesatlantica"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-segonzacia-mesatlantica"
+  },
+  "quiz": [
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Where does this crab live?",
+        "full": "Where is the only place that this crab lives?"
+      },
+      "options": [
+        {
+          "easy": "In rivers",
+          "full": "In warm rivers"
+        },
+        {
+          "easy": "On beaches",
+          "full": "On sandy beaches"
+        },
+        {
+          "easy": "At deep-sea vents",
+          "full": "At deep-sea vents"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Hot water comes out there.",
+        "full": "Hot water pours out of the seabed there."
+      },
+      "why": {
+        "easy": "It lives only near vents.",
+        "full": "It is found only at vents on the Mid-Atlantic Ridge."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where does the mum keep her eggs?",
+        "full": "What does the female do with her eggs?"
+      },
+      "options": [
+        {
+          "easy": "Under her body",
+          "full": "She carries them under her body"
+        },
+        {
+          "easy": "In the sand",
+          "full": "She buries them in sand"
+        },
+        {
+          "easy": "In a shell",
+          "full": "She hides them in a mussel"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She takes them with her.",
+        "full": "They go wherever she goes."
+      },
+      "why": {
+        "easy": "She carries them until they hatch.",
+        "full": "She carries them beneath her body until they hatch."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it get food?",
+        "full": "How does this crab find its food?"
+      },
+      "options": [
+        {
+          "easy": "It grows leaves",
+          "full": "It makes food from sunlight"
+        },
+        {
+          "easy": "It hunts",
+          "full": "It hunts other vent animals"
+        },
+        {
+          "easy": "It asks a whale",
+          "full": "It waits for a whale"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It catches small animals.",
+        "full": "It is a predator."
+      },
+      "why": {
+        "easy": "It hunts small animals.",
+        "full": "It is one of the main hunters at these vents."
+      },
+      "source": "frontiers-segonzacia-mesatlantica"
+    }
+  ],
+  "eats": ["vent-shrimp", "small animals", "bacteria"],
+  "traits": ["has a shell", "has claws", "has ten legs", "lives in deep water", "lives on the bottom"]
+}

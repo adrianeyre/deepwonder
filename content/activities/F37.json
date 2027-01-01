@@ -1,0 +1,68 @@
+{
+  "tabs": {
+    "hunt": {
+      "easy": "Hunt",
+      "full": "Hunt"
+    },
+    "mine": {
+      "easy": "My words",
+      "full": "My words"
+    },
+    "match": {
+      "easy": "Match",
+      "full": "Match"
+    }
+  },
+  "tabsLabel": {
+    "easy": "What would you like to do?",
+    "full": "What would you like to do?"
+  },
+  "hunt": {
+    "easy": "Press an underlined word to see what it means. It goes into your Logbook.",
+    "full": "Press any underlined word for its meaning and how to say it. Each one is kept in your Logbook."
+  },
+  "another": {
+    "easy": "Another Fact",
+    "full": "Another Fact"
+  },
+  "collected": {
+    "easy": "Words collected",
+    "full": "Words in your Logbook"
+  },
+  "none": {
+    "easy": "No words yet. Go on a hunt first.",
+    "full": "No words yet. Go on a hunt first."
+  },
+  "search": {
+    "easy": "Find a word",
+    "full": "Find a word"
+  },
+  "sayIt": {
+    "easy": "Say it like this",
+    "full": "Say it like this"
+  },
+  "need": {
+    "easy": "Collect 3 words first. Then you can play.",
+    "full": "Collect at least three words first, and then this game will use them."
+  },
+  "which": {
+    "easy": "Which word means this?",
+    "full": "Which word means this?"
+  },
+  "hint": {
+    "easy": "Not that one. Read it again, slowly.",
+    "full": "Not that one. Look for a clue in the meaning."
+  },
+  "well": {
+    "easy": "That is it.",
+    "full": "That is it."
+  },
+  "more": {
+    "easy": "Next word",
+    "full": "Next word"
+  },
+  "rounds": {
+    "easy": "Words matched",
+    "full": "Words matched"
+  }
+}

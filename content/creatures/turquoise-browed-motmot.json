@@ -1,0 +1,203 @@
+{
+  "id": "turquoise-browed-motmot",
+  "name": "Turquoise-browed motmot",
+  "species": "Eumomota superciliosa",
+  "site": "cenote",
+  "group": "bird",
+  "size": {
+    "metres": 0.34,
+    "measure": "long",
+    "text": {
+      "easy": "With its long tail, it is a bit longer than a ruler.",
+      "full": "It is about 34 centimetres long. Much of that is its tail."
+    },
+    "source": "m-adw-motmot"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 2,
+    "depth": [0, 1],
+    "speed": 3.2,
+    "shy": 1.5,
+    "air": [1.2, 3],
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is green and orange, with bright blue on its head, wings and tail. Its tail ends in two little paddles.",
+    "full": "A green and rust-coloured bird with a broad turquoise stripe above each eye. Two long tail feathers end in blue and black discs, like tiny rackets."
+  },
+  "hint": {
+    "easy": "Swim up to the open pool and put your head out. Can you see bright blue wings?",
+    "full": "Come up in the middle of the sunlit pool, and look for blue wings between the rocky walls."
+  },
+  "facts": [
+    {
+      "id": "swoop",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It swoops down and grabs insects with its beak.",
+        "full": "It waits on a branch without moving. Then it swoops, and snatches an insect from a leaf or out of the air."
+      },
+      "source": "m-adw-motmot"
+    },
+    {
+      "id": "cenote",
+      "text": {
+        "easy": "It can nest in the rocky walls of a cenote.",
+        "full": "It digs a long tunnel in a bank for its nest. Where there is no bank, it uses holes in the rock of cenotes and caves."
+      },
+      "source": "m-w-motmot"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "Bits of its tail feathers fall off. That leaves two little paddles at the end.",
+        "full": "Its two longest tail feathers grow whole. The weak middle part falls away as it cleans them, which leaves a disc at each tip."
+      },
+      "source": "m-adw-motmot"
+    },
+    {
+      "id": "wag",
+      "text": {
+        "easy": "It swings its tail from side to side when danger is near.",
+        "full": "When it sees a predator, it swings its tail from side to side like a pendulum. That tells the hunter, “I have seen you.”"
+      },
+      "source": "m-w-motmot"
+    },
+    {
+      "id": "maya",
+      "text": {
+        "easy": "Maya people long ago said that it guarded the world under the ground.",
+        "full": "For the Maya, cenotes were secret doors to the underworld. This bird nests there, so they saw it as a guardian."
+      },
+      "source": "m-w-motmot"
+    },
+    {
+      "id": "parents",
+      "text": {
+        "easy": "The mum and dad both dig the nest and look after the chicks.",
+        "full": "Both parents dig the tunnel, warm the eggs and feed the chicks. The tunnel is often more than a metre long."
+      },
+      "source": "m-adw-motmot"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats insects, spiders and small lizards.",
+      "full": "It eats butterflies, beetles and caterpillars, and also worms, spiders, small lizards and fruit."
+    },
+    "source": "m-adw-motmot"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Mexico and Central America.",
+      "full": "It lives from southern Mexico to Costa Rica, and is common in the Yucatán. It likes open woods, and not thick rainforest."
+    },
+    "source": "m-adw-motmot"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of these birds.",
+      "full": "Least Concern. It is fairly common, and its numbers are steady."
+    },
+    "source": "m-adw-motmot"
+  },
+  "quiz": [
+    {
+      "id": "end",
+      "ask": {
+        "easy": "What is at the end of its tail?",
+        "full": "How do its two longest tail feathers end?"
+      },
+      "options": [
+        {
+          "easy": "A light",
+          "full": "In glowing lights"
+        },
+        {
+          "easy": "Two little paddles",
+          "full": "In discs like tiny rackets"
+        },
+        {
+          "easy": "A hook",
+          "full": "In sharp hooks"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They look like tiny bats for a ball game.",
+        "full": "Think of a game with a ball and a net."
+      },
+      "why": {
+        "easy": "Its tail ends in two little paddles.",
+        "full": "The middle of each feather falls away and leaves a disc."
+      },
+      "source": "m-adw-motmot"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "Where can it make a nest?",
+        "full": "Where can it nest if there is no earth bank to dig in?"
+      },
+      "options": [
+        {
+          "easy": "On the sea",
+          "full": "On floating plants"
+        },
+        {
+          "easy": "In the snow",
+          "full": "In the top of a palm"
+        },
+        {
+          "easy": "In a rocky wall",
+          "full": "In the rock of a cenote"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Look at the sides of the pool.",
+        "full": "Look at the walls round the sunlit pool."
+      },
+      "why": {
+        "easy": "It nests in the walls of cenotes.",
+        "full": "It uses holes in the rock of cenotes and caves."
+      },
+      "source": "m-w-motmot"
+    },
+    {
+      "id": "swing",
+      "ask": {
+        "easy": "When does it swing its tail?",
+        "full": "Why does it swing its tail when it sees a predator?"
+      },
+      "options": [
+        {
+          "easy": "When danger is near",
+          "full": "To show that it has seen the hunter"
+        },
+        {
+          "easy": "When it is asleep",
+          "full": "To cool itself down"
+        },
+        {
+          "easy": "When it eats",
+          "full": "To dry its feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It may have seen a hungry animal.",
+        "full": "It is a message, and not a way to clean itself."
+      },
+      "why": {
+        "easy": "It swings its tail when danger is near.",
+        "full": "The swinging tail tells the hunter that it has been seen."
+      },
+      "source": "m-w-motmot"
+    }
+  ],
+  "eats": ["insect", "spider", "lizard", "fruit"],
+  "traits": ["has wings", "has feathers", "breathes air", "lays eggs", "nests in a hole"]
+}

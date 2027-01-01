@@ -1,0 +1,770 @@
+[
+  {
+    "kind": "animal",
+    "id": "bearded-seal",
+    "name": "Bearded seal",
+    "species": "Erignathus barbatus",
+    "site": "arctic",
+    "group": "mammal",
+    "lives": {
+      "note": "Listed among the seals of Lancaster Sound. Adults keep to shallow water, no more than 300 m deep, and feed on the seabed.",
+      "source": "wikipedia-lancaster-sound"
+    },
+    "size": {
+      "metres": 2.3,
+      "measure": "long",
+      "source": "arctic-w-bearded-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/177862083",
+        "checked": "Head from the front: round skull, eye size, nose, and pale whiskers that curl at the ends"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/147912245",
+        "checked": "Colour of face and body, square front flippers with strong claws"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bearded_seal",
+        "checked": "Small head on a very large body, length, food and depth"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 120],
+      "speed": 1.2,
+      "shy": 3,
+      "breath": 80,
+      "haulsOut": true,
+      "special": ["feed"],
+      "grazes": true
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "harp-seal",
+    "name": "Harp seal",
+    "species": "Pagophilus groenlandicus",
+    "site": "arctic",
+    "group": "mammal",
+    "lives": {
+      "note": "Listed among the seals of Lancaster Sound. Dives reach from less than 20 m to more than 500 m.",
+      "source": "wikipedia-lancaster-sound"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "arctic-dfo-harp"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/9913610",
+        "checked": "Adult: black face, shape and place of the harp mark, pale body and flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/150875340",
+        "checked": "Shape of the head, eye size, whiskers and claws"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harp_seal",
+        "checked": "Black face, silver-grey body, and the harp from the shoulders along the sides"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 150],
+      "speed": 1.7,
+      "shy": 2.5,
+      "breath": 65,
+      "haulsOut": true,
+      "group": true,
+      "special": ["hunt"],
+      "hunts": "polar-cod",
+      "seasons": ["summer", "autumn"]
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.6
+    },
+    "when": {
+      "note": "It spends the summer in the Canadian Arctic, and most go south in the autumn.",
+      "source": "arctic-dfo-harp"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "hooded-seal",
+    "name": "Hooded seal",
+    "species": "Cystophora cristata",
+    "site": "arctic",
+    "group": "mammal",
+    "lives": {
+      "note": "Rare here: one was recorded at the eastern end of the area in September 1978. The seals hunt over the deep water of Baffin Bay next to it, at 100 to 600 m.",
+      "source": "arctic-gbif-hooded-seal"
+    },
+    "size": {
+      "metres": 2.6,
+      "measure": "long",
+      "source": "arctic-w-hooded-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/205756999",
+        "checked": "Male from the front: black face, and the nose that hangs over the mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/205756996",
+        "checked": "Pale coat with large, irregular dark blotches"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hooded_seal",
+        "checked": "Size of the male, the bag from the crown to the lip, and depth"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 300],
+      "speed": 1.5,
+      "shy": 3,
+      "breath": 85,
+      "haulsOut": true,
+      "rare": true,
+      "seasons": ["summer", "autumn"]
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.6
+    },
+    "when": {
+      "note": "After the moult in July they travel north to Davis Strait and Baffin Bay. The record here is from September.",
+      "source": "arctic-gbif-hooded-seal"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "greenland-shark",
+    "name": "Greenland shark",
+    "species": "Somniosus microcephalus",
+    "site": "arctic",
+    "group": "shark or ray",
+    "lives": {
+      "note": "Filmed by cameras with bait in Lancaster Sound, Arctic Bay and near Resolute. It lives from the surface to more than 2,000 m, usually at 200 to 600 m.",
+      "source": "arctic-sharks-nature"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "long",
+      "source": "arctic-fishbase-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/41751418",
+        "checked": "Heavy round body, small first back fin, low gill slits and lines round the skin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/349221507",
+        "checked": "Outline from the side: short round snout, tail shape, places of the fins"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+        "checked": "Colour, tiny eye with a pale parasite, no anal fin"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [180, 400],
+      "speed": 0.35,
+      "shy": 1,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "arctic-char",
+    "name": "Arctic char",
+    "species": "Salvelinus alpinus",
+    "site": "arctic",
+    "group": "bony fish",
+    "lives": {
+      "note": "Many records from the coasts of Lancaster Sound in June to August. In the sea it stays near the surface, usually in the top metre or so.",
+      "source": "arctic-gbif-char"
+    },
+    "size": {
+      "metres": 0.55,
+      "measure": "long",
+      "source": "arctic-fishbase-char"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/179035052",
+        "checked": "Blue-grey back, pale pink spots, orange belly, white front edges on the lower fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/328001799",
+        "checked": "Head, mouth and eye, small adipose fin, slightly forked tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Salvelinus-alpinus.html",
+        "checked": "Size and depth"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 6,
+      "depth": [1, 8],
+      "speed": 1,
+      "shy": 2,
+      "seasons": ["summer"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    },
+    "when": {
+      "note": "It feeds in the sea in summer, and goes back to fresh water in the autumn.",
+      "source": "arctic-dfo-char"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "greenland-halibut",
+    "name": "Greenland halibut",
+    "species": "Reinhardtius hippoglossoides",
+    "site": "arctic",
+    "group": "bony fish",
+    "lives": {
+      "note": "Caught by survey trawls at the eastern end of Lancaster Sound, from 442 m down. It lives from 1 to 2,200 m, so here only on the deepest seabed.",
+      "source": "arctic-gbif-halibut"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "arctic-fishbase-halibut"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/59565868",
+        "checked": "Outline, both long fins, tail shape and dark colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/319449753",
+        "checked": "Large mouth, gill cover, and one eye on the edge of the head"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Reinhardtius-hippoglossoides.html",
+        "checked": "Size and depth"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [330, 400],
+      "speed": 0.6,
+      "shy": 2,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "shorthorn-sculpin",
+    "name": "Shorthorn sculpin",
+    "species": "Myoxocephalus scorpius",
+    "site": "arctic",
+    "group": "bony fish",
+    "lives": {
+      "note": "Collected and photographed on the coasts of Lancaster Sound. It lives on the seabed from 0 to 451 m.",
+      "source": "arctic-gbif-sculpin"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "arctic-fishbase-sculpin"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/48520245",
+        "checked": "Two back fins with dark bars, and large fan-shaped side fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/204212919",
+        "checked": "White spots on an orange-brown belly, spines on the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/383242030",
+        "checked": "Wide head and mouth, eye, and how it sits on the seabed"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [10, 60],
+      "speed": 0.4,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "thick-billed-murre",
+    "name": "Thick-billed murre",
+    "species": "Uria lomvia",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "Listed among the birds of Lancaster Sound. It dives to 150 m, and often to 21 to 40 m.",
+      "source": "wikipedia-lancaster-sound"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "arctic-adw-murre"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/69589491",
+        "checked": "Wings, white belly, dark head and trailing feet"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/63171515",
+        "checked": "White line on the thick bill, and where black meets white"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Thick-billed_murre",
+        "checked": "How it swims with its wings, depth, and colours in summer"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 5,
+      "depth": [1, 45],
+      "speed": 2,
+      "shy": 2,
+      "breath": 50,
+      "group": true,
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.3
+    },
+    "when": {
+      "note": "It moves south in winter to water that is free of ice. The birds of Lancaster Sound move out of the region in winter.",
+      "source": "arctic-lancaster-energy"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "black-guillemot",
+    "name": "Black guillemot",
+    "species": "Cepphus grylle",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "Listed among the birds of Lancaster Sound. It dives to 15 to 20 m, and at least to 43 m.",
+      "source": "wikipedia-lancaster-sound"
+    },
+    "size": {
+      "metres": 0.32,
+      "measure": "long",
+      "source": "arctic-w-guillemot"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/110266711",
+        "checked": "Black body, slim bill, white oval on the wing and red feet"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/853141",
+        "checked": "Shape of the head and the body on the water"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_guillemot",
+        "checked": "Size, summer colours, and how it swims"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 30],
+      "speed": 1.8,
+      "shy": 2,
+      "breath": 45,
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.5
+    },
+    "when": {
+      "note": "Large numbers from the high Arctic move south in winter.",
+      "source": "arctic-w-guillemot"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "northern-fulmar",
+    "name": "Northern fulmar",
+    "species": "Fulmarus glacialis",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "Listed among the birds of Lancaster Sound.",
+      "source": "wikipedia-lancaster-sound"
+    },
+    "size": {
+      "metres": 0.46,
+      "measure": "long",
+      "source": "arctic-w-fulmar"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/95700837",
+        "checked": "Stiff, narrow wings with darker tips, thick neck and short tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/51863718",
+        "checked": "Bill with a tube on top, dark mark by the eye, grey back"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Northern_fulmar",
+        "checked": "Size, wingspan and the light form"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [0, 1],
+      "air": [2, 10],
+      "speed": 3,
+      "shy": 2,
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    },
+    "when": {
+      "note": "It breeds in the high Arctic. The birds of Lancaster Sound move out of the region in winter.",
+      "source": "arctic-lancaster-energy"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "king-eider",
+    "name": "King eider",
+    "species": "Somateria spectabilis",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "Many records from Lancaster Sound in March and from May to September. It rests on the water.",
+      "source": "arctic-gbif-king-eider"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "arctic-w-king-eider"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/195268723",
+        "checked": "Orange knob with a black edge, red bill, blue-grey crown, green cheek and black sails"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/9083500",
+        "checked": "Cream breast, white marks on the wing and beside the tail"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/King_eider",
+        "checked": "Size and the colours of the drake"
+      }
+    ],
+    "behaviour": {
+      "style": "float",
+      "count": 4,
+      "depth": [0, 1],
+      "speed": 0.8,
+      "shy": 3,
+      "seasons": ["spring", "summer"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    },
+    "when": {
+      "note": "It winters further south, off west Greenland and eastern Canada.",
+      "source": "arctic-w-king-eider"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "arctic-tern",
+    "name": "Arctic tern",
+    "species": "Sterna paradisaea",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "Listed among the birds of Lancaster Sound.",
+      "source": "wikipedia-lancaster-sound"
+    },
+    "size": {
+      "metres": 0.35,
+      "measure": "long",
+      "source": "arctic-w-tern"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/90666098",
+        "checked": "Black cap, short neck and blood-red bill"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/351193",
+        "checked": "Wings, thin dark edge behind the tips, and long tail streamers"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "checked": "Length, wingspan and summer colours"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [0, 1],
+      "air": [3, 11],
+      "speed": 3,
+      "shy": 2,
+      "seasons": ["summer"],
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.8
+    },
+    "when": {
+      "note": "It breeds in the Arctic, and then flies to the Antarctic for the other half of the year.",
+      "source": "arctic-w-tern"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sea-angel",
+    "name": "Sea angel",
+    "species": "Clione limacina",
+    "site": "arctic",
+    "group": "mollusc",
+    "lives": {
+      "note": "Photographed and netted in Lancaster Sound from July to October, from 5 m down to 475 m.",
+      "source": "arctic-gbif-clione"
+    },
+    "size": {
+      "metres": 0.05,
+      "measure": "tall",
+      "source": "arctic-w-clione"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/154334882",
+        "checked": "Clear body, red head, orange insides, red tail point and small wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/92687853",
+        "checked": "Shape and fine lines of the wings, and the two lobes of the head"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Clione_limacina",
+        "checked": "Size of the northern form, and how it rows to stay upright"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 8,
+      "depth": [2, 60],
+      "speed": 0.12,
+      "shy": 1
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9,
+      "clear": 0.55
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sea-butterfly",
+    "name": "Sea butterfly",
+    "species": "Limacina helicina",
+    "site": "arctic",
+    "group": "mollusc",
+    "lives": {
+      "note": "Netted all over Lancaster Sound from July to October, from 5 m down.",
+      "source": "arctic-gbif-limacina"
+    },
+    "size": {
+      "metres": 0.02,
+      "measure": "wide",
+      "source": "arctic-w-limacina"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/313358014",
+        "checked": "Coiled shell with fine ribs, dark body and broad wings with pale ends"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/200975953",
+        "checked": "Clear shell and its spiral"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Limacina_helicina",
+        "checked": "Size of the shell, number of turns, and depth"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 10,
+      "depth": [1, 50],
+      "speed": 0.1,
+      "shy": 1
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.2,
+      "clear": 0.15
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "arctic-comb-jelly",
+    "name": "Arctic comb jelly",
+    "species": "Mertensia ovum",
+    "site": "arctic",
+    "group": "comb jelly",
+    "lives": {
+      "note": "The most common comb jelly near Resolute, at the western end of Lancaster Sound.",
+      "source": "arctic-ctenophores-resolute"
+    },
+    "size": {
+      "metres": 0.07,
+      "measure": "tall",
+      "source": "arctic-mertensia-svalbard"
+    },
+    "references": [
+      {
+        "url": "https://www.int-res.com/articles/meps2013/476/m476p087.pdf",
+        "checked": "Size: the body is 2 cm long on average and up to 4.1 cm. The drawn height includes part of the fishing lines"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/220159870",
+        "checked": "Egg shape, eight comb rows with rainbow colours, and where the pink lines leave the body"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/231802146",
+        "checked": "Two long fishing lines with side threads"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 6,
+      "depth": [1, 40],
+      "speed": 0.1,
+      "shy": 1
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.25,
+      "clear": 0.7
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "pressure-ridge",
+    "name": "Pressure ridge",
+    "species": "Sea ice",
+    "site": "arctic",
+    "lives": {
+      "note": "Ridges form in pack ice where two floes push together, most of all along the north coast of Canada. Keels of ice scrape the seabed of Barrow Strait, the western end of Lancaster Sound.",
+      "source": "arctic-ice-scour"
+    },
+    "size": {
+      "metres": 15,
+      "measure": "wide",
+      "source": "arctic-w-ridge"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pressure_ridge_(ice)",
+        "checked": "Angular blocks of many sizes, a sail of about 2 m, and a keel that is several times deeper"
+      },
+      {
+        "url": "https://www.flickr.com/photos/10704768@N00/49401944061",
+        "checked": "Ragged upright slabs, white with frost on top and pale blue where the light comes through"
+      }
+    ],
+    "count": 3,
+    "depth": [25, 400],
+    "grows": [13, 17],
+    "tilt": 0,
+    "up": "surface",
+    "solid": {
+      "radius": 0.13,
+      "height": 0.36,
+      "across": 0.95
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "seal-breathing-hole",
+    "name": "Seal breathing hole",
+    "species": "Made by ringed seals in sea ice",
+    "site": "arctic",
+    "lives": {
+      "note": "Ringed seals live in Lancaster Sound, and keep holes open with their claws through 6 feet or more of ice.",
+      "source": "noaa-ringed-seal"
+    },
+    "size": {
+      "metres": 5,
+      "measure": "wide",
+      "source": "noaa-ringed-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.fisheries.noaa.gov/species/ringed-seal",
+        "checked": "Made with the claws of the front flippers, and how thick the ice is"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ringed_seal",
+        "checked": "Claws, and holes that are kept open in the ice"
+      },
+      {
+        "url": "https://www.flickr.com/photos/58634261@N00/6332049303",
+        "checked": "Smooth, wet, scraped ice round the rim of a seal hole in the south. The width of 5 m is our own: it fits the holes that the game has"
+      }
+    ],
+    "count": 3,
+    "depth": [10, 400],
+    "grows": [5, 5],
+    "tilt": 0,
+    "place": "holes"
+  }
+]

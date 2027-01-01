@@ -1,0 +1,1091 @@
+{
+  "pick": {
+    "easy": "Who shall we scan?",
+    "full": "Choose a Creature to scan"
+  },
+  "how": {
+    "easy": "Press a part of the picture, or a name in the list.",
+    "full": "Press a part of the scan, or choose its name from the list."
+  },
+  "bones": {
+    "easy": "Bones",
+    "full": "Skeleton"
+  },
+  "organs": {
+    "easy": "Inside parts",
+    "full": "Organs"
+  },
+  "both": {
+    "easy": "Show all",
+    "full": "Both"
+  },
+  "show": {
+    "easy": "Show",
+    "full": "Show"
+  },
+  "parts": {
+    "easy": "Parts",
+    "full": "Parts"
+  },
+  "found": {
+    "easy": "Parts found",
+    "full": "Parts found"
+  },
+  "label": {
+    "easy": "A scan of the animal, with its bones and organs glowing",
+    "full": "A blue scan of the Creature, with its skeleton and organs glowing. The parts are listed below."
+  },
+  "note": {
+    "easy": "This is a drawing made to look like a scan. Shapes and places are made simple.",
+    "full": "This is a drawing in the style of a scan, not a real X-ray. Shapes are simplified, and only some bones and organs are shown."
+  },
+  "scans": [
+    {
+      "id": "bottlenose-dolphin",
+      "source": "w-cetacea",
+      "intro": {
+        "easy": "It looks like a fish outside. Look inside!",
+        "full": "From outside it is shaped like a fish. Inside, it is a mammal."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "A long beak full of teeth. The nose hole is on top.",
+            "full": "Long jaws with many cone-shaped teeth. The nostrils open on top of the head, as a blowhole."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It bends up and down, so the tail beats up and down.",
+            "full": "A long chain of vertebrae. It bends up and down, so the tail beats up and down, unlike a fish’s."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "They guard the heart and lungs.",
+            "full": "Curved bones that protect the heart and lungs."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Arm and finger bones",
+            "full": "Arm and finger bones"
+          },
+          "text": {
+            "easy": "Inside the flipper there is an arm, a hand and long fingers!",
+            "full": "The flipper hides an arm: a short upper arm, a forearm, a wrist and long fingers. It came from the front leg of a land animal."
+          }
+        },
+        {
+          "id": "hip",
+          "name": {
+            "easy": "Tiny hip bones",
+            "full": "Tiny hip bones"
+          },
+          "text": {
+            "easy": "These little bones are all that is left of back legs. Whales came from animals that walked.",
+            "full": "Small leftovers of a pelvis. The ancestors of whales had back legs and walked on land."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "a-w-diving-reflex"
+        },
+        {
+          "id": "melon",
+          "name": {
+            "easy": "Melon",
+            "full": "Melon"
+          },
+          "text": {
+            "easy": "A fatty lump that aims its clicks.",
+            "full": "A fatty lump in the forehead that focuses its clicks into a beam."
+          }
+        }
+      ]
+    },
+    {
+      "id": "orca",
+      "source": "w-cetacea",
+      "intro": {
+        "easy": "The tall fin has no bones at all.",
+        "full": "That tall back fin has no bones in it. It is made of tough, bendy tissue."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "Strong jaws with big teeth that lock together.",
+            "full": "Strong jaws. The top teeth fit into the gaps between the bottom ones."
+          },
+          "source": "w-orca"
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It bends up and down, so the tail beats up and down.",
+            "full": "A long chain of vertebrae. It bends up and down, so the tail beats up and down, unlike a fish’s."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "They guard the heart and lungs.",
+            "full": "Curved bones that protect the heart and lungs."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Arm and finger bones",
+            "full": "Arm and finger bones"
+          },
+          "text": {
+            "easy": "Inside the flipper there is an arm, a hand and long fingers!",
+            "full": "The flipper hides an arm: a short upper arm, a forearm, a wrist and long fingers. It came from the front leg of a land animal."
+          }
+        },
+        {
+          "id": "hip",
+          "name": {
+            "easy": "Tiny hip bones",
+            "full": "Tiny hip bones"
+          },
+          "text": {
+            "easy": "These little bones are all that is left of back legs. Whales came from animals that walked.",
+            "full": "Small leftovers of a pelvis. The ancestors of whales had back legs and walked on land."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "a-w-diving-reflex"
+        }
+      ]
+    },
+    {
+      "id": "humpback-whale",
+      "source": "w-cetacea",
+      "intro": {
+        "easy": "It has no teeth. Look at its giant jaw.",
+        "full": "A giant with no teeth. Baleen plates hang from its top jaw instead."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "A huge jaw. Baleen hangs from the top, like a brush.",
+            "full": "Huge, curved jaw bones. Baleen plates hang from the upper jaw and strain food from the water."
+          },
+          "source": "w-humpback"
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It bends up and down, so the tail beats up and down.",
+            "full": "A long chain of vertebrae. It bends up and down, so the tail beats up and down, unlike a fish’s."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "They guard the heart and lungs.",
+            "full": "Curved bones that protect the heart and lungs."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Arm and finger bones",
+            "full": "Arm and finger bones"
+          },
+          "text": {
+            "easy": "Very long arms, with fingers inside.",
+            "full": "Unusually long flippers, with arm bones and very long fingers inside."
+          },
+          "source": "w-humpback"
+        },
+        {
+          "id": "hip",
+          "name": {
+            "easy": "Tiny hip bones",
+            "full": "Tiny hip bones"
+          },
+          "text": {
+            "easy": "These little bones are all that is left of back legs. Whales came from animals that walked.",
+            "full": "Small leftovers of a pelvis. The ancestors of whales had back legs and walked on land."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "a-w-diving-reflex"
+        }
+      ]
+    },
+    {
+      "id": "sperm-whale",
+      "source": "w-sperm-whale",
+      "intro": {
+        "easy": "Most of its big head is not skull.",
+        "full": "The skull is far smaller than the head. Most of the head is full of oil and wax."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "A thin bottom jaw with big teeth.",
+            "full": "A dish-shaped skull with a long, thin lower jaw. The large teeth are in the lower jaw."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It bends up and down, so the tail beats up and down.",
+            "full": "A long chain of vertebrae. It bends up and down, so the tail beats up and down, unlike a fish’s."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "They can fold in on a deep dive.",
+            "full": "They are joined with bendy cartilage, so the chest can fold in on a deep dive without breaking."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Arm and finger bones",
+            "full": "Arm and finger bones"
+          },
+          "text": {
+            "easy": "Inside the flipper there is an arm, a hand and long fingers!",
+            "full": "The flipper hides an arm: a short upper arm, a forearm, a wrist and long fingers. It came from the front leg of a land animal."
+          }
+        },
+        {
+          "id": "case",
+          "name": {
+            "easy": "Spermaceti organ",
+            "full": "Spermaceti organ"
+          },
+          "text": {
+            "easy": "A huge bag of waxy oil. It helps to make loud clicks.",
+            "full": "A huge store of waxy oil in the head, which helps to make and aim its powerful clicks."
+          }
+        },
+        {
+          "id": "brain",
+          "name": {
+            "easy": "Brain",
+            "full": "Brain"
+          },
+          "text": {
+            "easy": "The biggest brain in the world.",
+            "full": "The largest brain of any animal. It weighs about 8 kilograms."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "a-w-diving-reflex"
+        }
+      ]
+    },
+    {
+      "id": "narwhal",
+      "source": "wikipedia-narwhal",
+      "intro": {
+        "easy": "Is that a horn? No, it is a tooth!",
+        "full": "The “horn” is really a tooth."
+      },
+      "parts": [
+        {
+          "id": "tusk",
+          "name": {
+            "easy": "Tusk",
+            "full": "Tusk"
+          },
+          "text": {
+            "easy": "It is a very long tooth. It grows out through the lip.",
+            "full": "A left canine tooth that grows out through the lip in a spiral, up to 3 metres long."
+          }
+        },
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "A small skull, with just the tusk and no teeth for chewing.",
+            "full": "A small skull with a rounded forehead. The tusk is rooted in the upper jaw."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "Its neck can bend. Most whales cannot do that.",
+            "full": "Its neck bones are jointed, not joined together as in most whales, so it can turn its head."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "They guard the heart and lungs.",
+            "full": "Curved bones that protect the heart and lungs."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Arm and finger bones",
+            "full": "Arm and finger bones"
+          },
+          "text": {
+            "easy": "Inside the flipper there is an arm, a hand and long fingers!",
+            "full": "The flipper hides an arm: a short upper arm, a forearm, a wrist and long fingers. It came from the front leg of a land animal."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "a-w-diving-reflex"
+        }
+      ]
+    },
+    {
+      "id": "california-sea-lion",
+      "source": "wikipedia-california-sea-lion",
+      "intro": {
+        "easy": "It can walk on land. Can you see how?",
+        "full": "It has a hip, legs and feet, and can walk on all fours."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "Sharp teeth for catching slippery fish.",
+            "full": "A skull a little like a dog’s, with pointed teeth for gripping fish."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It is very bendy. A sea lion can touch its back feet with its nose.",
+            "full": "So flexible that a sea lion can bend its neck back to reach its hind flippers."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "They guard the heart and lungs.",
+            "full": "Curved bones that protect the heart and lungs."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Front flipper",
+            "full": "Front flipper"
+          },
+          "text": {
+            "easy": "It has arm and finger bones inside. It flies through water with these.",
+            "full": "Arm, wrist and long finger bones. Sea lions swim by beating these front flippers."
+          }
+        },
+        {
+          "id": "foot",
+          "name": {
+            "easy": "Back flippers",
+            "full": "Back flippers"
+          },
+          "text": {
+            "easy": "Leg and toe bones. They turn forward for walking.",
+            "full": "Leg, ankle and toe bones. They can turn forward, so that it can walk on land."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "a-w-diving-reflex"
+        }
+      ]
+    },
+    {
+      "id": "emperor-penguin",
+      "source": "b-penguin",
+      "intro": {
+        "easy": "It cannot fly in the air, but it has wing bones.",
+        "full": "It has the wing bones of a bird, made short and strong for swimming."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "A long, thin beak for grabbing fish.",
+            "full": "A light skull with a long, slim bill."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "A long row of small bones, from its neck to its short tail.",
+            "full": "A long chain of small bones called vertebrae, from the neck to the short, stiff tail."
+          },
+          "source": "r-bird-anatomy"
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs and breastbone",
+            "full": "Ribs and breastbone"
+          },
+          "text": {
+            "easy": "Big swimming muscles hold on here.",
+            "full": "The strong swimming muscles are fixed to the breastbone."
+          },
+          "source": "r-bird-anatomy"
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Wing bones",
+            "full": "Wing bones"
+          },
+          "text": {
+            "easy": "Flat, short bones make a stiff paddle.",
+            "full": "The same bones as in a flying bird’s wing, but shorter, flatter and stiffer."
+          }
+        },
+        {
+          "id": "foot",
+          "name": {
+            "easy": "Legs",
+            "full": "Legs"
+          },
+          "text": {
+            "easy": "It has knees! They are hidden under its feathers.",
+            "full": "It has thighs and knees, as other birds do. They are hidden under the feathers of the body."
+          },
+          "source": "r-bird-legs"
+        },
+        {
+          "id": "stomach",
+          "name": {
+            "easy": "Stomach",
+            "full": "Stomach"
+          },
+          "text": {
+            "easy": "It carries fish home for the chick.",
+            "full": "It stores food here to bring back to the chick."
+          },
+          "source": "w-emperor-penguin"
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "It breathes air, just like you.",
+            "full": "It has lungs, not gills, so it must come up for air."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood round the body. It slows down on a dive.",
+            "full": "It pumps blood round the body, and beats more slowly on a dive to save oxygen."
+          },
+          "source": "w-emperor-penguin"
+        }
+      ]
+    },
+    {
+      "id": "green-turtle",
+      "source": "b-turtle",
+      "intro": {
+        "easy": "Its shell is part of its skeleton. It can never climb out.",
+        "full": "A turtle cannot leave its shell, because the shell is part of its skeleton."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "It has a beak and no teeth.",
+            "full": "A solid skull with a beak instead of teeth."
+          }
+        },
+        {
+          "id": "shell",
+          "name": {
+            "easy": "Shell plates",
+            "full": "Shell plates"
+          },
+          "text": {
+            "easy": "Its ribs grew wide and joined up to make the shell.",
+            "full": "The ribs grew wide and flat and joined together to make the upper shell."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It is joined to the inside of the shell.",
+            "full": "Most of the backbone is joined to the inside of the shell."
+          }
+        },
+        {
+          "id": "hand",
+          "name": {
+            "easy": "Front flippers",
+            "full": "Front flippers"
+          },
+          "text": {
+            "easy": "Long finger bones make a paddle.",
+            "full": "Arm bones and very long fingers make a paddle."
+          }
+        },
+        {
+          "id": "foot",
+          "name": {
+            "easy": "Back flippers",
+            "full": "Back flippers"
+          },
+          "text": {
+            "easy": "Short and wide, for steering and digging.",
+            "full": "Shorter leg and toe bones, used for steering, and by females for digging a nest."
+          }
+        },
+        {
+          "id": "lungs",
+          "name": {
+            "easy": "Lungs",
+            "full": "Lungs"
+          },
+          "text": {
+            "easy": "They are under the top of the shell.",
+            "full": "They lie just beneath the upper shell."
+          }
+        }
+      ]
+    },
+    {
+      "id": "blacktip-reef-shark",
+      "source": "b-shark-anatomy",
+      "intro": {
+        "easy": "A shark has no bones! What holds it up?",
+        "full": "There is not one bone in a shark. The skeleton is made of cartilage, like your ears."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Jaws and skull",
+            "full": "Jaws and skull"
+          },
+          "text": {
+            "easy": "New teeth grow behind the old ones all the time.",
+            "full": "Cartilage jaws with rows of teeth. New ones move forward to replace the old."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone of cartilage",
+            "full": "Backbone of cartilage"
+          },
+          "text": {
+            "easy": "It is bendy, and it goes up into the top of the tail.",
+            "full": "Lighter and more flexible than bone. It runs up into the top half of the tail."
+          }
+        },
+        {
+          "id": "gills",
+          "name": {
+            "easy": "Gills",
+            "full": "Gills"
+          },
+          "text": {
+            "easy": "Five gaps on each side let the water out.",
+            "full": "Water goes in at the mouth, over the gills, and out through five slits on each side."
+          }
+        },
+        {
+          "id": "fins",
+          "name": {
+            "easy": "Fin supports",
+            "full": "Fin supports"
+          },
+          "text": {
+            "easy": "Rods of cartilage hold the fins stiff.",
+            "full": "Rods of cartilage keep the fins stiff."
+          }
+        },
+        {
+          "id": "liver",
+          "name": {
+            "easy": "Liver",
+            "full": "Liver"
+          },
+          "text": {
+            "easy": "It is huge and oily. Oil floats, so it helps the shark.",
+            "full": "Very large and full of oil. Oil is lighter than water, so it helps the shark not to sink."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It has two rooms, and pumps blood to the gills first.",
+            "full": "It has two main chambers, and sits just behind the gills. It pumps blood through them to collect oxygen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "clownfish",
+      "source": "b-fish-anatomy",
+      "intro": {
+        "easy": "Look for the balloon inside.",
+        "full": "A small bony fish, with a balloon of gas inside it."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "Lots of small bones that fit together.",
+            "full": "Made of many small bones that fit together, with a bony cover over the gills."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It bends from side to side.",
+            "full": "It bends from side to side, so the tail beats from side to side."
+          }
+        },
+        {
+          "id": "ribs",
+          "name": {
+            "easy": "Ribs",
+            "full": "Ribs"
+          },
+          "text": {
+            "easy": "Thin, sharp bones round its middle.",
+            "full": "Thin bones that curve round the soft parts."
+          }
+        },
+        {
+          "id": "fins",
+          "name": {
+            "easy": "Fin rays",
+            "full": "Fin rays"
+          },
+          "text": {
+            "easy": "Thin rods hold the fins open, like an umbrella.",
+            "full": "Thin rods that spread and fold the fins, like the ribs of an umbrella."
+          }
+        },
+        {
+          "id": "gills",
+          "name": {
+            "easy": "Gills",
+            "full": "Gills"
+          },
+          "text": {
+            "easy": "It breathes in water with these.",
+            "full": "They take oxygen from the water."
+          }
+        },
+        {
+          "id": "bladder",
+          "name": {
+            "easy": "Swim bladder",
+            "full": "Swim bladder"
+          },
+          "text": {
+            "easy": "A bag of gas. It stops the fish from sinking.",
+            "full": "A bag of gas that lets the fish hover without sinking or floating up."
+          }
+        },
+        {
+          "id": "heart",
+          "name": {
+            "easy": "Heart",
+            "full": "Heart"
+          },
+          "text": {
+            "easy": "It pumps blood to the gills first.",
+            "full": "It has two main chambers, and pumps blood to the gills first."
+          }
+        }
+      ]
+    },
+    {
+      "id": "seahorse",
+      "source": "w-seahorse",
+      "intro": {
+        "easy": "Its armour is made of rings.",
+        "full": "It wears its armour just under the skin."
+      },
+      "parts": [
+        {
+          "id": "skull",
+          "name": {
+            "easy": "Skull",
+            "full": "Skull"
+          },
+          "text": {
+            "easy": "A long tube of a snout, for sucking up food.",
+            "full": "A long, hollow snout that works like a straw."
+          }
+        },
+        {
+          "id": "spine",
+          "name": {
+            "easy": "Backbone",
+            "full": "Backbone"
+          },
+          "text": {
+            "easy": "It goes right down into the curly tail.",
+            "full": "It runs all the way down into the gripping tail."
+          }
+        },
+        {
+          "id": "rings",
+          "name": {
+            "easy": "Bony rings",
+            "full": "Bony rings"
+          },
+          "text": {
+            "easy": "Hard plates make rings all the way down. It has no ribs.",
+            "full": "Bony plates, joined in rings, protect the body. A seahorse has no ribs."
+          }
+        },
+        {
+          "id": "fins",
+          "name": {
+            "easy": "Back fin",
+            "full": "Back fin"
+          },
+          "text": {
+            "easy": "This tiny fin pushes it along.",
+            "full": "This small fin flutters to push the seahorse along."
+          }
+        },
+        {
+          "id": "pouch",
+          "name": {
+            "easy": "Pouch",
+            "full": "Pouch"
+          },
+          "text": {
+            "easy": "Dads carry the eggs in here.",
+            "full": "Males have a pouch at the top of the tail, where they carry the eggs."
+          }
+        }
+      ]
+    },
+    {
+      "id": "octopus",
+      "source": "w-octopus",
+      "intro": {
+        "easy": "No bones at all! But look at those hearts.",
+        "full": "No bones anywhere, but three hearts."
+      },
+      "parts": [
+        {
+          "id": "beak",
+          "name": {
+            "easy": "Beak",
+            "full": "Beak"
+          },
+          "text": {
+            "easy": "Its only hard part. It is like a parrot’s beak.",
+            "full": "The only hard part, hidden where the arms meet. It looks a little like a parrot’s beak."
+          }
+        },
+        {
+          "id": "brain",
+          "name": {
+            "easy": "Brain",
+            "full": "Brain"
+          },
+          "text": {
+            "easy": "It is shaped like a ring, and food goes through the middle.",
+            "full": "It surrounds the food pipe. Much of its nervous system is in its arms."
+          }
+        },
+        {
+          "id": "hearts",
+          "name": {
+            "easy": "Three hearts",
+            "full": "Three hearts"
+          },
+          "text": {
+            "easy": "Two push blood to the gills. One pushes it round the body.",
+            "full": "Two hearts pump blood through the gills, and one pumps it round the body."
+          }
+        },
+        {
+          "id": "gills",
+          "name": {
+            "easy": "Gills",
+            "full": "Gills"
+          },
+          "text": {
+            "easy": "It has two, inside its big round bag.",
+            "full": "Two gills inside the mantle, the large bag behind its eyes."
+          }
+        },
+        {
+          "id": "ink",
+          "name": {
+            "easy": "Ink sac",
+            "full": "Ink sac"
+          },
+          "text": {
+            "easy": "It squirts ink to hide.",
+            "full": "It stores ink, which the octopus squirts to confuse a hunter."
+          }
+        },
+        {
+          "id": "siphon",
+          "name": {
+            "easy": "Siphon",
+            "full": "Siphon"
+          },
+          "text": {
+            "easy": "It squirts water out of here to zoom away.",
+            "full": "A tube that squirts water, for jetting away."
+          }
+        },
+        {
+          "id": "arms",
+          "name": {
+            "easy": "Arms",
+            "full": "Arms"
+          },
+          "text": {
+            "easy": "Just muscle. That is why they bend anywhere.",
+            "full": "Pure muscle with no bones, so they bend at any point."
+          }
+        }
+      ]
+    }
+  ]
+}

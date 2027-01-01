@@ -1,0 +1,194 @@
+{
+  "id": "emperor-penguin",
+  "name": "Emperor penguin",
+  "species": "Aptenodytes forsteri",
+  "site": "antarctic",
+  "group": "bird",
+  "size": {
+    "metres": 1.15,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a 6-year-old child is tall.",
+      "full": "Adults measure about 115 centimetres from bill to tail. This is the tallest and heaviest of all penguins."
+    },
+    "source": "w-emperor-penguin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [1, 120],
+    "speed": 2,
+    "shy": 2.5,
+    "breath": 80,
+    "haulsOut": true
+  },
+  "look": {
+    "easy": "It has a black back, a white tummy and yellow patches by its ears.",
+    "full": "A black head and back, a white belly, a pale yellow breast and bright yellow ear patches."
+  },
+  "hint": {
+    "easy": "Look for a tall bird in a black and white coat.",
+    "full": "Watch the edge of the ice for the tallest of the swimming birds."
+  },
+  "facts": [
+    {
+      "id": "egg",
+      "text": {
+        "easy": "Dad keeps the egg warm on his feet all through the cold winter.",
+        "full": "The mother lays one egg and goes back to sea to feed. The father keeps it warm for just over two months and eats nothing in all that time."
+      },
+      "source": "aad-emperor-breeding"
+    },
+    {
+      "id": "huddle",
+      "text": {
+        "easy": "When it is very cold, the penguins stand close together to keep warm.",
+        "full": "Emperor penguins huddle together to keep out the cold. A small huddle has fewer than 200 birds, and a large one has thousands."
+      },
+      "source": "c-adw-emperor"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It is a super diver. It can go down more than 500 metres.",
+        "full": "It can dive to more than 500 metres and stay down for about 20 minutes."
+      },
+      "source": "c-aad-emperor"
+    },
+    {
+      "id": "ice",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It climbs out onto the ice to rest and to raise its chick.",
+        "full": "Emperors almost always raise their young on sea ice near the coast, and walk with a wobble or slide along on their bellies."
+      },
+      "source": "w-emperor-penguin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, krill and squid.",
+      "full": "Mostly fish, with some krill and squid."
+    },
+    "source": "w-emperor-penguin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in Antarctica.",
+      "full": "Antarctica, and nowhere else on Earth."
+    },
+    "source": "c-adw-emperor"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "It needs sea ice. The world is getting warmer and the ice is melting, so it needs our help.",
+      "full": "Endangered. A warming climate is changing the sea ice and the food that it depends on."
+    },
+    "source": "iucn-emperor-2026"
+  },
+  "quiz": [
+    {
+      "id": "egg",
+      "ask": {
+        "easy": "Who keeps the egg warm in winter?",
+        "full": "Which parent keeps the egg warm through the winter?"
+      },
+      "options": [
+        {
+          "easy": "Mum",
+          "full": "The mother"
+        },
+        {
+          "easy": "Dad",
+          "full": "The father"
+        },
+        {
+          "easy": "A seal",
+          "full": "Neither of them"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Mum has gone to sea to eat.",
+        "full": "The other parent has gone back to sea to feed."
+      },
+      "why": {
+        "easy": "Dad keeps the egg on his feet.",
+        "full": "The father cares for the egg for just over two months."
+      },
+      "source": "aad-emperor-breeding"
+    },
+    {
+      "id": "warm",
+      "ask": {
+        "easy": "How do emperor penguins keep warm together?",
+        "full": "What do emperor penguins do in the bitter cold?"
+      },
+      "options": [
+        {
+          "easy": "They huddle",
+          "full": "They huddle together"
+        },
+        {
+          "easy": "They light a fire",
+          "full": "They dig deep tunnels"
+        },
+        {
+          "easy": "They fly away",
+          "full": "They fly north"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is like a big hug.",
+        "full": "It works best with lots of birds."
+      },
+      "why": {
+        "easy": "Standing close keeps them warm.",
+        "full": "Huddling shelters them from the cold."
+      },
+      "source": "c-aad-emperor"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "Which penguin is the tallest?",
+        "full": "What is special about the emperor's size?"
+      },
+      "options": [
+        {
+          "easy": "It is the smallest penguin",
+          "full": "It is the smallest penguin"
+        },
+        {
+          "easy": "It is the same as a duck",
+          "full": "It is the same size as a duck"
+        },
+        {
+          "easy": "It is the tallest penguin",
+          "full": "It is the tallest penguin"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "An emperor is a very grand ruler.",
+        "full": "No other penguin looks down on it."
+      },
+      "why": {
+        "easy": "No other penguin is as tall.",
+        "full": "It is the tallest and the heaviest."
+      },
+      "source": "aad-mawson-2014"
+    }
+  ],
+  "eats": ["small fish", "krill", "squid"],
+  "traits": [
+    "has feathers",
+    "breathes air",
+    "lays eggs",
+    "lives in cold water",
+    "cannot fly",
+    "is black and white"
+  ]
+}

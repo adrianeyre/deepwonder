@@ -1,0 +1,188 @@
+{
+  "id": "green-anaconda",
+  "name": "Green anaconda",
+  "species": "Eunectes murinus",
+  "site": "amazon",
+  "group": "reptile",
+  "size": {
+    "metres": 4.5,
+    "measure": "long",
+    "text": {
+      "easy": "A female is about 4.6 metres long. That is as long as a car.",
+      "full": "Females average about 4.6 metres long, and males about 3 metres."
+    },
+    "source": "amazon-w-anaconda"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [1, 4],
+    "speed": 0.5,
+    "shy": 2,
+    "breath": 80,
+    "hugsBottom": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It is a huge, thick green snake with black spots.",
+    "full": "A very thick, olive-green snake with black blotches along its body and a narrow head."
+  },
+  "hint": {
+    "easy": "Look by the roots for a thick, green snake with black spots.",
+    "full": "Look near the bottom and among roots for a thick, spotted body."
+  },
+  "facts": [
+    {
+      "id": "heavy",
+      "text": {
+        "easy": "It is one of the longest and heaviest snakes in the world.",
+        "full": "It is one of the longest and heaviest snakes alive."
+      },
+      "source": "amazon-w-anaconda"
+    },
+    {
+      "id": "squeeze",
+      "text": {
+        "easy": "It has no venom. It squeezes its food.",
+        "full": "It has no venom. It coils round its prey and squeezes."
+      },
+      "source": "amazon-w-anaconda"
+    },
+    {
+      "id": "eyes",
+      "behaviour": "surface",
+      "text": {
+        "easy": "Its eyes and nose are on top of its head, so it can hide under water.",
+        "full": "Its eyes and nostrils are on top of its head, so it can breathe and watch while its body is under water."
+      },
+      "source": "amazon-w-anaconda"
+    },
+    {
+      "id": "birth",
+      "text": {
+        "easy": "It does not lay eggs. Its babies are born alive.",
+        "full": "Females give birth to live young."
+      },
+      "source": "amazon-w-anaconda"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, birds and big animals too.",
+      "full": "It eats fish, birds, reptiles and mammals, sometimes as large as a capybara or a caiman."
+    },
+    "source": "amazon-w-anaconda"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers and swamps in South America.",
+      "full": "It lives in swamps and slow rivers of the Amazon and Orinoco basins."
+    },
+    "source": "amazon-w-anaconda"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "amazon-w-anaconda"
+  },
+  "quiz": [
+    {
+      "id": "catch",
+      "ask": {
+        "easy": "How does it catch its food?",
+        "full": "How does it catch its food?"
+      },
+      "options": [
+        {
+          "easy": "It squeezes",
+          "full": "It squeezes"
+        },
+        {
+          "easy": "It stings",
+          "full": "It stings"
+        },
+        {
+          "easy": "It throws stones",
+          "full": "It throws stones"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is like a very tight hug.",
+        "full": "It is like a very tight hug."
+      },
+      "why": {
+        "easy": "It coils round its prey and squeezes.",
+        "full": "It coils round its prey and squeezes."
+      },
+      "source": "amazon-w-anaconda"
+    },
+    {
+      "id": "baby",
+      "ask": {
+        "easy": "How are its babies born?",
+        "full": "How are its babies born?"
+      },
+      "options": [
+        {
+          "easy": "Alive",
+          "full": "Alive"
+        },
+        {
+          "easy": "From big eggs",
+          "full": "From big eggs"
+        },
+        {
+          "easy": "From flowers",
+          "full": "From flowers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Most snakes do it another way.",
+        "full": "Most snakes do it another way."
+      },
+      "why": {
+        "easy": "The young are born alive.",
+        "full": "The young are born alive."
+      },
+      "source": "amazon-w-anaconda"
+    },
+    {
+      "id": "girl",
+      "ask": {
+        "easy": "Which is bigger, the mother or the father?",
+        "full": "Which is bigger, the mother or the father?"
+      },
+      "options": [
+        {
+          "easy": "The mother",
+          "full": "The mother"
+        },
+        {
+          "easy": "The father",
+          "full": "The father"
+        },
+        {
+          "easy": "They are the same",
+          "full": "They are the same"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She is about 4.6 metres long.",
+        "full": "She is about 4.6 metres long."
+      },
+      "why": {
+        "easy": "Females are much bigger than males.",
+        "full": "Females are much bigger than males."
+      },
+      "source": "amazon-w-anaconda"
+    }
+  ],
+  "eats": ["fish", "bird", "capybara"],
+  "traits": ["has scales", "breathes air", "has live young", "longer than a grown-up", "lives in rivers"]
+}

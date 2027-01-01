@@ -1,0 +1,88 @@
+{
+  "scene": {
+    "easy": "You are the bright fish in a shoal of sardines",
+    "full": "You are the bright fish in a shoal of sardines"
+  },
+  "how": {
+    "easy": "Steer the bright fish. See who follows.",
+    "full": "You are the bright fish. Steer gently, and see whether the shoal comes with you."
+  },
+  "left": {
+    "easy": "Turn left",
+    "full": "Turn left"
+  },
+  "right": {
+    "easy": "Turn right",
+    "full": "Turn right"
+  },
+  "up": {
+    "easy": "Go up",
+    "full": "Go up"
+  },
+  "down": {
+    "easy": "Go down",
+    "full": "Go down"
+  },
+  "rules": {
+    "easy": "Change the rules",
+    "full": "Change the rules"
+  },
+  "close": {
+    "easy": "Stay close",
+    "full": "Stay close"
+  },
+  "line": {
+    "easy": "Swim the same way",
+    "full": "Swim the same way"
+  },
+  "space": {
+    "easy": "Do not bump",
+    "full": "Do not bump"
+  },
+  "with": {
+    "easy": "{n} of {all} fish are with you",
+    "full": "{n} of {all} fish are with you"
+  },
+  "say": {
+    "all": {
+      "easy": "All three rules are on. The fish swim as one shoal.",
+      "full": "With all three rules, hundreds of small choices make one smooth shoal."
+    },
+    "close": {
+      "easy": "Without “stay close”, the fish drift apart.",
+      "full": "Without “stay close”, the shoal slowly comes apart."
+    },
+    "line": {
+      "easy": "Without “swim the same way”, they buzz round like bees.",
+      "full": "Without “swim the same way”, the fish mill about like a swarm."
+    },
+    "space": {
+      "easy": "Without “do not bump”, they squash together.",
+      "full": "Without “do not bump”, the fish crowd into a tight knot."
+    }
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "No fish is in charge. Each one follows three small rules.",
+        "full": "No fish leads a shoal. Models of shoals use three simple rules: go the same way as your neighbours, stay close to them, and avoid bumping into them."
+      },
+      "source": "d-schooling",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A computer scientist used rules like these to make birds flock on a screen in 1986.",
+        "full": "In 1986 the computer artist Craig Reynolds used the same three rules to make flocks move on a screen. He called them boids."
+      },
+      "source": "d-boids",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "In this game, the other fish take extra notice of you.",
+        "full": "This is a simple model. The other fish take as much notice of you as of all their other neighbours together, so that you can guide them."
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "sloanes-viperfish",
+  "name": "Sloane’s viperfish",
+  "species": "Chauliodus sloani",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a ruler.",
+      "full": "It grows to about 30 centimetres long."
+    },
+    "source": "am-chauliodus-sloani"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [500, 1500],
+    "speed": 0.35,
+    "shy": 0.6,
+    "special": ["glow", "hunt"]
+  },
+  "look": {
+    "easy": "It is thin and dark, with teeth so long that they do not fit in its mouth.",
+    "full": "A slender, dark, silvery fish with huge fangs that stay outside its closed mouth, and rows of small lights."
+  },
+  "hint": {
+    "easy": "Look in the deep for tiny lights and very long teeth.",
+    "full": "In deep water, look for rows of tiny lights along a thin fish with long fangs."
+  },
+  "facts": [
+    {
+      "id": "cage",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "When it shuts its mouth, its teeth make a cage. Little fish cannot get out.",
+        "full": "When it closes its jaws, its teeth fit together like a cage and trap its prey."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    },
+    {
+      "id": "lights",
+      "behaviour": "glow",
+      "text": {
+        "easy": "It has lights on its tummy. They help it to hide from animals below.",
+        "full": "It has light organs on its belly. It may match their light to the sea above, so that animals below cannot see its shadow."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    },
+    {
+      "id": "lure",
+      "text": {
+        "easy": "It may use a light to bring fish close to its mouth.",
+        "full": "It probably brings prey close with its light, or by dangling the long first ray of its back fin in front of its mouth."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    },
+    {
+      "id": "tuna",
+      "text": {
+        "easy": "Big bluefin tuna eat it.",
+        "full": "In the Mediterranean Sea it is an important food of the Atlantic bluefin tuna."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mostly other fish, some of them large for its size."
+    },
+    "source": "wikipedia-sloanes-viperfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in warm and cool seas all around the world.",
+      "full": "It lives in tropical and temperate waters all around the world."
+    },
+    "source": "wikipedia-sloanes-viperfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-sloanes-viperfish"
+  },
+  "quiz": [
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What do its teeth make when its mouth shuts?",
+        "full": "What do its teeth make when its mouth shuts?"
+      },
+      "options": [
+        {
+          "easy": "A cage",
+          "full": "A cage"
+        },
+        {
+          "easy": "A whistle",
+          "full": "A whistle"
+        },
+        {
+          "easy": "A spoon",
+          "full": "A spoon"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Nothing can get out.",
+        "full": "Nothing can get out."
+      },
+      "why": {
+        "easy": "Its long teeth fit together like the bars of a cage.",
+        "full": "Its long teeth fit together like the bars of a cage."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    },
+    {
+      "id": "lights",
+      "ask": {
+        "easy": "Where are its lights?",
+        "full": "Where are its lights?"
+      },
+      "options": [
+        {
+          "easy": "On its tummy",
+          "full": "On its tummy"
+        },
+        {
+          "easy": "On its tail only",
+          "full": "On its tail only"
+        },
+        {
+          "easy": "It has none",
+          "full": "It has none"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They shine down.",
+        "full": "They shine down."
+      },
+      "why": {
+        "easy": "Lights along its belly hide its shadow.",
+        "full": "Light organs on its belly and sides hide its outline from below."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Sand",
+          "full": "Sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It hunts with its teeth.",
+        "full": "It hunts with its teeth."
+      },
+      "why": {
+        "easy": "It eats other fish.",
+        "full": "It eats other fish."
+      },
+      "source": "wikipedia-sloanes-viperfish"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["has fins", "glows", "smaller than a ruler", "lives in the deep"]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "velvet-swimming-crab",
+  "name": "Velvet swimming crab",
+  "species": "Necora puber",
+  "site": "rockpools",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.22,
+    "measure": "wide",
+    "text": {
+      "easy": "Its shell is up to 10 cm wide. That is as wide as your hand.",
+      "full": "Its shell is up to 10 centimetres across."
+    },
+    "source": "wikipedia-velvet-crab"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [1, 5],
+    "speed": 0.4,
+    "shy": 1.6,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It has bright red eyes, and blue lines on its legs. Its shell is soft like velvet.",
+    "full": "A dark, flat crab with bright red eyes, blue lines on its legs and short hairs like velvet on its shell."
+  },
+  "hint": {
+    "easy": "Look under the seaweed for two bright red eyes.",
+    "full": "Lift your eyes to the dark cracks, and look for two bright red eyes looking back."
+  },
+  "facts": [
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Some people call it the devil crab, because it has red eyes and a bad temper.",
+        "full": "It is also called the devil crab, for its red eyes and its aggressive behaviour."
+      },
+      "source": "wikipedia-velvet-crab"
+    },
+    {
+      "id": "paddle",
+      "text": {
+        "easy": "Its back legs are flat like paddles. It can swim!",
+        "full": "Its last pair of legs is flat, like paddles, and it uses them to swim."
+      },
+      "source": "marlin-velvet-swimming-crab"
+    },
+    {
+      "id": "menu",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats seaweed as well as shellfish.",
+        "full": "It feeds on molluscs and crustaceans, and also eats large amounts of brown seaweed."
+      },
+      "source": "sealifebase-necora-puber"
+    },
+    {
+      "id": "velvet",
+      "text": {
+        "easy": "Tiny hairs cover its shell. They feel like velvet.",
+        "full": "Short hairs cover its shell and make it feel like velvet."
+      },
+      "source": "wikipedia-velvet-crab"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats shellfish, other crabs and seaweed.",
+      "full": "It eats molluscs, crustaceans, scraps and brown seaweed."
+    },
+    "source": "sealifebase-necora-puber"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast, from Norway to Africa.",
+      "full": "It lives in the north-east Atlantic and the Mediterranean Sea."
+    },
+    "source": "wikipedia-velvet-crab"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-necora-puber"
+  },
+  "quiz": [
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "What colour are its eyes?",
+        "full": "What colour are its eyes?"
+      },
+      "options": [
+        {
+          "easy": "Red",
+          "full": "Red"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        },
+        {
+          "easy": "White",
+          "full": "White"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Like a stop light.",
+        "full": "Like a stop light."
+      },
+      "why": {
+        "easy": "It has bright red eyes.",
+        "full": "It has bright red eyes."
+      },
+      "source": "wikipedia-velvet-crab"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why is it called a velvet crab?",
+        "full": "Why is it called a velvet crab?"
+      },
+      "options": [
+        {
+          "easy": "Soft hairs cover its shell",
+          "full": "Soft hairs cover its shell"
+        },
+        {
+          "easy": "It wears a coat",
+          "full": "It wears a coat"
+        },
+        {
+          "easy": "It sleeps on a cushion",
+          "full": "It sleeps on a cushion"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Velvet is soft.",
+        "full": "Velvet is soft."
+      },
+      "why": {
+        "easy": "Its shell is covered with tiny, soft hairs.",
+        "full": "Its shell is covered with tiny, soft hairs."
+      },
+      "source": "wikipedia-velvet-crab"
+    },
+    {
+      "id": "menu",
+      "ask": {
+        "easy": "Which of these does it eat?",
+        "full": "Which of these does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Toast",
+          "full": "Toast"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It grows on the rocks.",
+        "full": "It grows on the rocks."
+      },
+      "why": {
+        "easy": "It eats lots of brown seaweed, and shellfish too.",
+        "full": "It eats lots of brown seaweed, and shellfish too."
+      },
+      "source": "sealifebase-necora-puber"
+    }
+  ],
+  "eats": ["mollusc", "crab", "seaweed"],
+  "traits": ["has ten legs", "has claws", "lives on the shore", "lives in cool water"]
+}

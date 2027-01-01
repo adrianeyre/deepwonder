@@ -1,0 +1,191 @@
+{
+  "id": "giant-squid",
+  "name": "Giant squid",
+  "species": "Architeuthis dux",
+  "site": "deep",
+  "group": "mollusc",
+  "size": {
+    "metres": 10,
+    "measure": "long",
+    "text": {
+      "easy": "It can be about 10 metres long with its two long tentacles.",
+      "full": "Including the two long tentacles, females may reach 12 or 13 metres and males 10 metres. Without the tentacles, few are longer than 5 metres."
+    },
+    "source": "tepapa-giant-squid"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [400, 950],
+    "speed": 1,
+    "rare": true,
+    "shy": 4
+  },
+  "look": {
+    "easy": "It has eight arms, two very long tentacles and giant eyes.",
+    "full": "A long body with eight arms, two much longer tentacles and enormous eyes."
+  },
+  "hint": {
+    "easy": "This one is very hard to find. Be patient, and look into the dark.",
+    "full": "One of the hardest animals in the sea to find. Move slowly in the twilight Zone and watch the edge of your lights."
+  },
+  "facts": [
+    {
+      "id": "mystery",
+      "text": {
+        "easy": "People know very little about it. It lives far away in the deep, dark sea.",
+        "full": "Giant squid are rarely seen alive, so much is unknown. Scientists are not even sure how deep they usually live."
+      },
+      "source": "w-giant-squid"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Its eyes can be bigger than a football.",
+        "full": "It has some of the largest eyes of any living animal. They can be at least 27 centimetres across. They help it to catch faint light in the dark."
+      },
+      "source": "squid-eye-allometry"
+    },
+    {
+      "id": "first-photo",
+      "text": {
+        "easy": "Nobody took a photo of a live one in its home until 2004.",
+        "full": "In 2004, a Japanese team took the first pictures of a live giant squid in the deep sea."
+      },
+      "source": "kahaku-giant-squid"
+    },
+    {
+      "id": "suckers",
+      "text": {
+        "easy": "Its arms have hundreds of suckers. They help it to hold on to food.",
+        "full": "Hundreds of suckers line its arms and tentacles. Each one has a ring of tiny teeth to grip its food."
+      },
+      "source": "w-giant-squid"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and other squid.",
+      "full": "Deep-sea fish and other squid."
+    },
+    "source": "nhm-giant-colossal-squid"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in deep oceans.",
+      "full": "Deep oceans, possibly between 300 and 1,000 metres down. They live in all the world's oceans."
+    },
+    "source": "w-giant-squid"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "People think there are plenty of them, but they are hard to count.",
+      "full": "Least Concern, although it is very difficult to count."
+    },
+    "source": "w-giant-squid"
+  },
+  "quiz": [
+    {
+      "id": "know",
+      "ask": {
+        "easy": "How much do we know about giant squid?",
+        "full": "Why do we know so little about giant squid?"
+      },
+      "options": [
+        {
+          "easy": "We know all about them",
+          "full": "They are too small to see"
+        },
+        {
+          "easy": "Not very much",
+          "full": "They live deep down and are rarely seen"
+        },
+        {
+          "easy": "They are not real",
+          "full": "They exist only in stories"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They live far from people.",
+        "full": "Think about where they live."
+      },
+      "why": {
+        "easy": "They live so deep that people hardly ever see them.",
+        "full": "They live in deep water and are rarely seen alive."
+      },
+      "source": "nhm-giant-colossal-squid"
+    },
+    {
+      "id": "photo",
+      "ask": {
+        "easy": "When were they first photographed alive in the deep sea?",
+        "full": "When were the first pictures taken of a live one in the deep sea?"
+      },
+      "options": [
+        {
+          "easy": "In 2004",
+          "full": "In 2004"
+        },
+        {
+          "easy": "In 1804",
+          "full": "In 1804"
+        },
+        {
+          "easy": "A million years ago",
+          "full": "In 1504"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It was not so long ago.",
+        "full": "Cameras had to be able to go very deep."
+      },
+      "why": {
+        "easy": "It was in 2004.",
+        "full": "A Japanese team took them in 2004."
+      },
+      "source": "kahaku-giant-squid"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "What is so big about a giant squid?",
+        "full": "Which part is among the largest of any living animal?"
+      },
+      "options": [
+        {
+          "easy": "Its ears",
+          "full": "Its ears"
+        },
+        {
+          "easy": "Its feet",
+          "full": "Its feet"
+        },
+        {
+          "easy": "Its eyes",
+          "full": "Its eyes"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It uses them to see in the dark.",
+        "full": "They gather faint light."
+      },
+      "why": {
+        "easy": "Its eyes are huge.",
+        "full": "They can be at least 27 centimetres across."
+      },
+      "source": "squid-eye-allometry"
+    }
+  ],
+  "eats": ["deep-sea fish", "squid"],
+  "traits": [
+    "has eight arms and two tentacles",
+    "has huge eyes",
+    "has suckers",
+    "lives in the deep",
+    "rarely seen"
+  ]
+}

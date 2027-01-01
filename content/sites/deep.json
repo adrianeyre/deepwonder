@@ -1,0 +1,60 @@
+{
+  "id": "deep",
+  "name": "Deep ocean",
+  "place": "Western Atlantic Ocean",
+  "release": "1.0",
+  "position": [-68, 32],
+  "ways": ["submarine"],
+  "needsRating": 1000,
+  "terrain": {
+    "kind": "shelf",
+    "seed": 37,
+    "half": 140,
+    "shallow": 95,
+    "deep": 330
+  },
+  "depthScale": [
+    [30, 30],
+    [60, 200],
+    [130, 1000],
+    [330, 4000]
+  ],
+  "water": {
+    "colour": "#04263f",
+    "visibility": 38,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "deepcoral",
+      "count": 60,
+      "depth": [90, 330]
+    },
+    {
+      "kind": "spongecold",
+      "count": 60,
+      "depth": [90, 330]
+    },
+    {
+      "kind": "rock",
+      "count": 160,
+      "depth": [90, 330]
+    },
+    {
+      "kind": "nodule",
+      "count": 400,
+      "depth": [200, 330]
+    }
+  ],
+  "props": ["marinesnow"],
+  "sound": "deep",
+  "about": {
+    "easy": "Down here it is dark and cold. Many animals make their own light.",
+    "full": "From the twilight Zone to 4,000 metres. No sunlight reaches the bottom, and many animals make light of their own."
+  },
+  "source": "wikipedia-deep-sea",
+  "whyNotScuba": {
+    "easy": "Water is heavy. This deep, it would squash a diver. The Submarine has thick, strong walls to keep us safe.",
+    "full": "Water presses harder the deeper you go. At 1,000 metres the pressure is about 100 times what you feel at the surface, so only a strong vessel like the Submarine can go there."
+  }
+}

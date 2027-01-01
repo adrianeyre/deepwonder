@@ -1,0 +1,151 @@
+{
+  "scene": {
+    "easy": "A camera on the reef films a whole day",
+    "full": "A camera on the reef films a whole day"
+  },
+  "where": {
+    "easy": "Where will you leave the camera?",
+    "full": "Where will you leave the camera?"
+  },
+  "places": [
+    {
+      "id": "coral",
+      "name": {
+        "easy": "By the coral",
+        "full": "By the coral"
+      }
+    },
+    {
+      "id": "sand",
+      "name": {
+        "easy": "On the sand",
+        "full": "On the sand"
+      }
+    },
+    {
+      "id": "edge",
+      "name": {
+        "easy": "At the reef edge",
+        "full": "At the reef edge"
+      }
+    }
+  ],
+  "clock": {
+    "easy": "Time: {n}",
+    "full": "Time: {n}"
+  },
+  "change": {
+    "easy": "Move the camera",
+    "full": "Move the camera"
+  },
+  "coral": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "The sun comes up. The day fish wake.",
+        "full": "At dawn the day fish leave their hiding places."
+      }
+    },
+    {
+      "from": 0.3,
+      "text": {
+        "easy": "Parrotfish crunch at the reef. They scrape off algae.",
+        "full": "Parrotfish scrape algae from the reef with their beaks, and grind up the rock."
+      },
+      "source": "d-reef",
+      "fact": true
+    },
+    {
+      "from": 0.62,
+      "text": {
+        "easy": "The sun goes down. The day fish hide.",
+        "full": "As the light fades, the day fish slip into gaps in the coral."
+      }
+    },
+    {
+      "from": 0.75,
+      "text": {
+        "easy": "At night, corals put out tiny arms to catch food.",
+        "full": "Many corals stretch out their tentacles at night to catch drifting animals."
+      },
+      "source": "d-reef",
+      "fact": true
+    }
+  ],
+  "sand": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "The sand looks empty. Keep watching.",
+        "full": "The sand looks empty at first. Keep watching."
+      }
+    },
+    {
+      "from": 0.25,
+      "text": {
+        "easy": "A stingray glides by.",
+        "full": "A stingray glides past, close to the sand."
+      }
+    },
+    {
+      "from": 0.5,
+      "text": {
+        "easy": "A conch creeps along. You can only see it move because the film is fast!",
+        "full": "A queen conch creeps past. It is so slow that you only notice it in a time-lapse."
+      }
+    },
+    {
+      "from": 0.72,
+      "text": {
+        "easy": "In the dark, an octopus comes out.",
+        "full": "After dark an octopus comes by."
+      }
+    }
+  ],
+  "edge": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "Big fish swim past the edge of the reef.",
+        "full": "Silvery jacks patrol the edge of the reef in the morning light."
+      }
+    },
+    {
+      "from": 0.3,
+      "text": {
+        "easy": "A turtle swims up to breathe.",
+        "full": "A turtle passes on its way up to breathe."
+      }
+    },
+    {
+      "from": 0.55,
+      "text": {
+        "easy": "Reef sharks go by.",
+        "full": "Blacktip reef sharks cruise past as the light fades."
+      }
+    },
+    {
+      "from": 0.78,
+      "text": {
+        "easy": "At night, tiny animals swim up from the deep.",
+        "full": "At night, countless small animals rise from deeper water to feed. By the weight of the animals taking part, this is the largest migration in the world."
+      },
+      "source": "d-diel",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "A whole day takes 40 seconds here. The light changes slowly, so it does not flicker.",
+        "full": "One day is played back in 40 seconds. The light changes smoothly, and nothing flickers."
+      }
+    },
+    {
+      "text": {
+        "easy": "A camera does not scare the animals. We can see what they do when nobody is there.",
+        "full": "A camera that is left alone does not disturb animals as a diver might. The visits in this film are our own example of a day."
+      }
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "courses": [
+    {
+      "id": "reef",
+      "name": {
+        "easy": "Map the reef edge",
+        "full": "Map the reef edge"
+      },
+      "about": {
+        "easy": "Make a map of the reef.",
+        "full": "Map the reef and the slope below it."
+      },
+      "site": "reef",
+      "way": "submarine",
+      "start": [0, 18, 0],
+      "face": 0,
+      "steps": [
+        {
+          "kind": "map",
+          "text": {
+            "easy": "Use Sonar again and again. Fill in the map.",
+            "full": "Send out Sonar, move on and send it again. Each pulse fills in the seabed around you."
+          },
+          "hint": {
+            "easy": "Empty squares are gaps. Follow the arrow to the next one.",
+            "full": "Empty squares are gaps in the map. The arrow points to the nearest one."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real ships map the sea like this, in stripes.",
+          "full": "Survey ships do the same. They sweep back and forth, and a multibeam sonar measures a wide strip of seabed at a time."
+        },
+        "source": "d-hydro",
+        "fact": true
+      }
+    },
+    {
+      "id": "kelp",
+      "name": {
+        "easy": "Map the kelp coast",
+        "full": "Map the kelp coast"
+      },
+      "about": {
+        "easy": "Make a map of the seabed by the kelp.",
+        "full": "Map the seabed around the kelp forest."
+      },
+      "site": "kelp",
+      "way": "submarine",
+      "start": [0, 18, 0],
+      "face": 0,
+      "steps": [
+        {
+          "kind": "map",
+          "text": {
+            "easy": "Use Sonar again and again. Fill in the map.",
+            "full": "Send out Sonar, move on and send it again. Each pulse fills in the seabed around you."
+          },
+          "hint": {
+            "easy": "Empty squares are gaps. Follow the arrow to the next one.",
+            "full": "Empty squares are gaps in the map. The arrow points to the nearest one."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real ships map the sea like this, in stripes.",
+          "full": "Survey ships do the same. They sweep back and forth, and a multibeam sonar measures a wide strip of seabed at a time."
+        },
+        "source": "d-hydro",
+        "fact": true
+      }
+    },
+    {
+      "id": "antarctic",
+      "name": {
+        "easy": "Map an Antarctic bay",
+        "full": "Map an Antarctic bay"
+      },
+      "about": {
+        "easy": "Make a map of the cold seabed.",
+        "full": "Map the seabed under Antarctic water."
+      },
+      "site": "antarctic",
+      "way": "submarine",
+      "start": [0, 26, 0],
+      "face": 0,
+      "steps": [
+        {
+          "kind": "map",
+          "text": {
+            "easy": "Use Sonar again and again. Fill in the map.",
+            "full": "Send out Sonar, move on and send it again. Each pulse fills in the seabed around you."
+          },
+          "hint": {
+            "easy": "Empty squares are gaps. Follow the arrow to the next one.",
+            "full": "Empty squares are gaps in the map. The arrow points to the nearest one."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real ships map the sea like this, in stripes.",
+          "full": "Survey ships do the same. They sweep back and forth, and a multibeam sonar measures a wide strip of seabed at a time."
+        },
+        "source": "d-hydro",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Less than a third of the seabed has been mapped well.",
+        "full": "In 2026, only 28.7% of the seabed had been mapped. An international project is working to map the rest."
+      },
+      "source": "d-seabed2030",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Sound goes down, bounces and comes back.",
+        "full": "A ship sends sound down and times the echo. The longer it takes to return, the deeper the water."
+      },
+      "source": "d-hydro",
+      "fact": true
+    }
+  ]
+}

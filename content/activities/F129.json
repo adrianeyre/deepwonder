@@ -1,0 +1,165 @@
+{
+  "ui": {
+    "which": {
+      "easy": "Which ear bone?",
+      "full": "Ear bone"
+    },
+    "one": {
+      "easy": "Number {n}",
+      "full": "Number {n}"
+    },
+    "count": {
+      "easy": "How many rings?",
+      "full": "Your count of the dark rings"
+    },
+    "years": {
+      "easy": "{n}",
+      "full": "{n}"
+    },
+    "check": {
+      "easy": "This is my count",
+      "full": "Record this count"
+    },
+    "line": {
+      "easy": "Show a counting line",
+      "full": "Show a counting line"
+    },
+    "lineNote": {
+      "easy": "A line from the middle to the edge, with a mark at each dark ring.",
+      "full": "A line from the middle to the edge, with a mark at each dark ring."
+    },
+    "pic": {
+      "easy": "A slice of a fish’s ear bone, with pale rings and dark rings.",
+      "full": "A slice through an otolith. Wide pale bands and thin dark bands go round a dark centre, like the rings in a tree. Counting outwards along the line, there are dark rings at these distances from the centre, in per cent: {list}."
+    },
+    "picShort": {
+      "easy": "A slice of a fish’s ear bone, with pale rings and dark rings.",
+      "full": "A slice through an otolith, with wide pale bands and thin dark bands round a dark centre. Turn on the counting line to hear where each dark ring is."
+    },
+    "you": {
+      "easy": "Your count",
+      "full": "Your count"
+    },
+    "a": {
+      "easy": "Reader A",
+      "full": "Reader A"
+    },
+    "b": {
+      "easy": "Reader B",
+      "full": "Reader B"
+    },
+    "table": {
+      "easy": "What three people counted",
+      "full": "Three readers, one ear bone"
+    },
+    "reader": {
+      "easy": "Reader",
+      "full": "Reader"
+    },
+    "same": {
+      "easy": "You all agree. This fish was about {n} years old.",
+      "full": "All three counts agree. This fish was about {n} years old."
+    },
+    "close": {
+      "easy": "The counts are close, but not the same. This fish was about {a} to {b} years old.",
+      "full": "The counts are close, but not the same. This fish was about {a} to {b} years old."
+    },
+    "far": {
+      "easy": "Your count is different from the others. Turn on the line and look again.",
+      "full": "Your count is some way from the others. Turn on the counting line and look again. Scientists also count twice."
+    },
+    "seen": {
+      "easy": "Ear bones read: {n} of {all}",
+      "full": "Ear bones read: {n} of {all}"
+    }
+  },
+  "lead": {
+    "easy": "A fish has tiny stones in its ears. They grow a ring every year. Count the dark rings.",
+    "full": "Fish have small stones in their inner ears, called otoliths. One pale band and one thin dark band grow each year. Count the dark rings to estimate the age."
+  },
+  "samples": [
+    {
+      "id": "a",
+      "age": 3,
+      "k": 0.32,
+      "a": 3,
+      "b": 3
+    },
+    {
+      "id": "b",
+      "age": 6,
+      "k": 0.2,
+      "a": 6,
+      "b": 6
+    },
+    {
+      "id": "c",
+      "age": 5,
+      "k": 0.26,
+      "a": 5,
+      "b": 6,
+      "extra": 3.55
+    },
+    {
+      "id": "d",
+      "age": 12,
+      "k": 0.16,
+      "a": 12,
+      "b": 11
+    }
+  ],
+  "hints": [
+    {
+      "easy": "Start in the middle. Count each dark ring once.",
+      "full": "Start at the centre and work outwards. Count each thin dark ring once."
+    },
+    {
+      "easy": "Near the edge, the rings are close together.",
+      "full": "Old fish grow slowly, so the rings near the edge are close together. A faint ring that does not go all the way round may be a false one."
+    }
+  ],
+  "win": {
+    "easy": "It is a good guess, not a sure answer. Some rings are faint, and some are extra.",
+    "full": "The age is an estimate. Rings can be faint or crowded, and changes in food or temperature can add extra ones. So more than one person counts, and they compare."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "In summer a fish eats a lot, and a wide pale ring grows. When it eats less, a thin ring grows.",
+        "full": "When a fish is feeding well, often in summer, a wide band grows. When it eats less, a narrower one grows. Together they show one year."
+      },
+      "source": "a-noaa-otolith",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Scientists test themselves with fish whose age they know.",
+        "full": "Scientists check their skill with samples from fish of known age, and a second person counts some of them again."
+      },
+      "source": "a-noaa-otolith",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Knowing how old fish are helps people not to catch too many.",
+        "full": "Knowing the ages in a population helps scientists to work out how fishing affects it, and how to look after it."
+      },
+      "source": "a-noaa-otolith",
+      "fact": true
+    }
+  ],
+  "honest": {
+    "text": {
+      "easy": "The stones are inside the head, so these fish are dead. They come from research trips and from fishing boats.",
+      "full": "To be honest about it: the stones are inside the head, so the fish must be dead. The samples come mostly from research surveys and from fishing boats, not from fish kept as pets or in aquariums."
+    },
+    "source": "a-noaa-otolith",
+    "fact": true
+  },
+  "made": {
+    "text": {
+      "easy": "We drew these ear bones for the game.",
+      "full": "These four ear bones were drawn for the game. They are not from real fish."
+    }
+  }
+}

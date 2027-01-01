@@ -1,0 +1,195 @@
+{
+  "id": "nassau-grouper",
+  "name": "Nassau grouper",
+  "species": "Epinephelus striatus",
+  "site": "mangrove",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is often as long as your arm. A very big one is 1.2 m long.",
+      "full": "Most are 30 to 60 centimetres long, but it can reach 1.2 metres."
+    },
+    "source": "m-flmnh-grouper"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 8],
+    "speed": 0.5,
+    "shy": 1.4,
+    "hugsBottom": true,
+    "special": ["camouflage", "rest"]
+  },
+  "look": {
+    "easy": "It is pale with five dark, wavy bars. It has a big mouth and a black patch by its tail.",
+    "full": "Pale, with five uneven dark brown bars, a dark band through each eye, and a black patch on top just in front of its tail."
+  },
+  "hint": {
+    "easy": "Look low down, near the seabed. Find a stripy fish with a big mouth.",
+    "full": "Look close to the seabed. A stripy fish with thick lips may be keeping very still there."
+  },
+  "facts": [
+    {
+      "id": "camouflage",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "It hides by looking like the rocks. Then it waits for its food.",
+        "full": "It blends in with the rocks and corals round it, and waits patiently in hiding until food comes close."
+      },
+      "source": "m-flmnh-grouper"
+    },
+    {
+      "id": "colour",
+      "text": {
+        "easy": "It can change colour in a few minutes!",
+        "full": "Within minutes it can change from almost white to dark brown all over."
+      },
+      "source": "m-noaa-grouper"
+    },
+    {
+      "id": "clean",
+      "text": {
+        "easy": "Little fish clean it. It opens its mouth wide to let them in.",
+        "full": "It visits places where small cleaner fish work. It opens its mouth, and they go inside and pick off parasites."
+      },
+      "source": "m-flmnh-grouper"
+    },
+    {
+      "id": "fork",
+      "text": {
+        "easy": "It has a mark like a fork on its head.",
+        "full": "A dark mark on its forehead is shaped like a tuning fork, a tool that musicians use to find the right note."
+      },
+      "source": "m-flmnh-grouper"
+    },
+    {
+      "id": "moon",
+      "text": {
+        "easy": "In winter, many of them meet when the moon is full.",
+        "full": "In winter, near the full moon, large numbers gather to lay their eggs. One meeting in the Bahamas may have had 100,000 fish."
+      },
+      "source": "m-flmnh-grouper"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, crabs and shrimps. It sucks them in.",
+      "full": "Young ones eat fish, shrimps and crabs, and adults eat fish. It sucks its food into its big mouth and swallows it whole."
+    },
+    "source": "m-noaa-grouper"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the warm sea round Florida, the Bahamas and the Caribbean.",
+      "full": "It lives in the Caribbean and the western North Atlantic, including Florida, Bermuda and the Bahamas."
+    },
+    "source": "m-noaa-grouper"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "It is in great danger. People caught far too many.",
+      "full": "Critically Endangered. It was once very common, but too many were caught."
+    },
+    "source": "mangrove-shark-lab"
+  },
+  "quiz": [
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What can this fish change?",
+        "full": "What can this fish change within minutes?"
+      },
+      "options": [
+        {
+          "easy": "The number of its fins",
+          "full": "The number of its fins"
+        },
+        {
+          "easy": "The size of its eyes",
+          "full": "The size of its eyes"
+        },
+        {
+          "easy": "Its colour",
+          "full": "Its colour"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It can go from pale to dark.",
+        "full": "Think of how it can look almost white, and then dark brown."
+      },
+      "why": {
+        "easy": "It can change colour in a few minutes.",
+        "full": "It can change from almost white to dark brown within minutes."
+      },
+      "source": "m-noaa-grouper"
+    },
+    {
+      "id": "clean",
+      "ask": {
+        "easy": "Why does it open its mouth for little fish?",
+        "full": "Why does it open its mouth wide for small cleaner fish?"
+      },
+      "options": [
+        {
+          "easy": "So they can clean it",
+          "full": "So that they can pick off parasites"
+        },
+        {
+          "easy": "To sing to them",
+          "full": "To make a loud noise"
+        },
+        {
+          "easy": "To show its teeth",
+          "full": "To warn them to go away"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The little fish have a job.",
+        "full": "They go inside, and come out again."
+      },
+      "why": {
+        "easy": "The little fish clean its mouth.",
+        "full": "Cleaner fish go inside its mouth and pick off parasites."
+      },
+      "source": "m-flmnh-grouper"
+    },
+    {
+      "id": "moon",
+      "ask": {
+        "easy": "When do many of them meet?",
+        "full": "When do large numbers of them gather?"
+      },
+      "options": [
+        {
+          "easy": "On a summer morning",
+          "full": "In summer, when there is no moon"
+        },
+        {
+          "easy": "In winter, at full moon",
+          "full": "In winter, near the full moon"
+        },
+        {
+          "easy": "When it rains",
+          "full": "After every big storm"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look up at the sky at night.",
+        "full": "Think of the time of year, and of the night sky."
+      },
+      "why": {
+        "easy": "They meet in winter when the moon is full.",
+        "full": "They gather in winter, near the full moon, to lay their eggs."
+      },
+      "source": "m-flmnh-grouper"
+    }
+  ],
+  "eats": ["fish", "crabs", "shrimps"],
+  "traits": ["has fins", "has stripes", "can change colour", "has a big mouth", "has scales"]
+}

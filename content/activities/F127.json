@@ -1,0 +1,271 @@
+{
+  "ui": {},
+  "lead": {
+    "easy": "Pick a mouth. Then pick the food that it is made for.",
+    "full": "Look closely at each mouth. Then choose the meal that it is best shaped for."
+  },
+  "items": [
+    {
+      "id": "baleen",
+      "creature": "blue-whale",
+      "name": {
+        "easy": "Blue whale",
+        "full": "Blue whale"
+      },
+      "bin": "tiny",
+      "source": "wikipedia-blue-whale",
+      "hint": {
+        "easy": "This mouth is a giant sieve. What would a sieve catch?",
+        "full": "There are no teeth here, only a fringed sieve. Which food needs to be sieved?"
+      },
+      "why": {
+        "easy": "It takes a big gulp and pushes the water out. The fringe keeps the krill in.",
+        "full": "It gulps a cloud of krill, then squeezes the water out through its baleen plates. The krill stay behind."
+      },
+      "fact": true
+    },
+    {
+      "id": "snout",
+      "creature": "seahorse",
+      "name": {
+        "easy": "Seahorse",
+        "full": "Seahorse"
+      },
+      "bin": "tiny",
+      "source": "w-hippocampus-kuda",
+      "hint": {
+        "easy": "This mouth is a thin tube, like a straw.",
+        "full": "The mouth is at the end of a narrow tube, like a drinking straw. What would fit through it?"
+      },
+      "why": {
+        "easy": "It sucks up tiny animals through its snout.",
+        "full": "It sucks up zooplankton and very small animals through its long snout."
+      },
+      "fact": true
+    },
+    {
+      "id": "razors",
+      "creature": "wahoo",
+      "name": {
+        "easy": "Wahoo",
+        "full": "Wahoo"
+      },
+      "bin": "fish",
+      "source": "wikipedia-wahoo",
+      "hint": {
+        "easy": "These teeth are sharp all along. They hold on to something quick.",
+        "full": "A close row of sharp blades. They are good for holding something quick and smooth."
+      },
+      "why": {
+        "easy": "Its sharp teeth hold slippery fish and squid.",
+        "full": "Its large mouth is filled with razor-sharp teeth, for catching slippery fish and squid."
+      },
+      "fact": true
+    },
+    {
+      "id": "bill",
+      "creature": "atlantic-puffin",
+      "name": {
+        "easy": "Atlantic puffin",
+        "full": "Atlantic puffin"
+      },
+      "bin": "fish",
+      "source": "rspb-puffin",
+      "hint": {
+        "easy": "This bill can carry many long thin things at once.",
+        "full": "This deep bill closes like a pair of tongs, and can hold several long thin things at once."
+      },
+      "why": {
+        "easy": "It catches small fish, such as sandeels.",
+        "full": "It eats small fish, zooplankton and crabs. Around the UK, sandeels are its main food."
+      },
+      "fact": true
+    },
+    {
+      "id": "crusher",
+      "creature": "loggerhead-turtle",
+      "name": {
+        "easy": "Loggerhead turtle",
+        "full": "Loggerhead turtle"
+      },
+      "bin": "shells",
+      "source": "noaa-loggerhead",
+      "hint": {
+        "easy": "These jaws are thick and very strong.",
+        "full": "There are no teeth, but the jaws are thick and very powerful. What needs that much force?"
+      },
+      "why": {
+        "easy": "Its strong jaws can crush hard shells.",
+        "full": "Its powerful jaws can crush hard shells. Adults eat animals such as whelks."
+      },
+      "fact": true
+    },
+    {
+      "id": "pegs",
+      "creature": "california-sheephead",
+      "name": {
+        "easy": "California sheephead",
+        "full": "California sheephead"
+      },
+      "bin": "shells",
+      "source": "mba-california-sheephead",
+      "hint": {
+        "easy": "Big front teeth pull. Strong jaws crush.",
+        "full": "Big front teeth can pull at something that holds on tight to a rock."
+      },
+      "why": {
+        "easy": "It pulls shelled animals off the rocks, then crushes them.",
+        "full": "Large front teeth pull hard-shelled animals off the rocks, and powerful jaws crush them."
+      },
+      "fact": true
+    },
+    {
+      "id": "beak",
+      "creature": "parrotfish",
+      "name": {
+        "easy": "Parrotfish",
+        "full": "Parrotfish"
+      },
+      "bin": "plants",
+      "source": "w-parrotfish",
+      "hint": {
+        "easy": "This beak scrapes, like a tool for cleaning rocks.",
+        "full": "Many small teeth are packed into one hard edge, made for scraping. What grows on rocks?"
+      },
+      "why": {
+        "easy": "It scrapes algae off the reef with its beak.",
+        "full": "It scrapes algae from the reef with a beak made of many tightly packed teeth."
+      },
+      "fact": true
+    },
+    {
+      "id": "lips",
+      "creature": "west-indian-manatee",
+      "name": {
+        "easy": "West Indian manatee",
+        "full": "West Indian manatee"
+      },
+      "bin": "plants",
+      "source": "wikipedia-west-indian-manatee",
+      "hint": {
+        "easy": "This bendy snout can hold on to leaves.",
+        "full": "The thick, bendy snout works a little like a hand. The flat teeth at the back grind."
+      },
+      "why": {
+        "easy": "It grips seagrass with its bendy snout, then chews it.",
+        "full": "Its bendy snout grips plants, such as seagrass, and brings them to its mouth."
+      },
+      "fact": true
+    },
+    {
+      "id": "pegsbelow",
+      "creature": "sperm-whale",
+      "name": {
+        "easy": "Sperm whale",
+        "full": "Sperm whale"
+      },
+      "bin": "squid",
+      "source": "noaa-sperm-whale",
+      "hint": {
+        "easy": "This whale hunts in the deep, dark sea.",
+        "full": "It has big teeth in its narrow lower jaw. It hunts in deep water, for something soft with arms."
+      },
+      "why": {
+        "easy": "It eats squid from the deep sea.",
+        "full": "It eats mostly squid, along with sharks, skates and other fish from deep water."
+      },
+      "fact": true
+    },
+    {
+      "id": "molars",
+      "creature": "tambaqui",
+      "name": {
+        "easy": "Tambaqui",
+        "full": "Tambaqui"
+      },
+      "bin": "seeds",
+      "source": "wikipedia-tambaqui",
+      "hint": {
+        "easy": "These teeth look like your back teeth.",
+        "full": "These teeth look like your own back teeth. This fish swims in flooded forests, under the trees."
+      },
+      "why": {
+        "easy": "Its teeth can crush hard seeds and nuts.",
+        "full": "Its teeth are shaped rather like your back teeth, and can crush hard seeds and nuts."
+      },
+      "fact": true
+    }
+  ],
+  "bins": [
+    {
+      "id": "tiny",
+      "name": {
+        "easy": "Tiny drifting animals",
+        "full": "Tiny drifting animals"
+      }
+    },
+    {
+      "id": "fish",
+      "name": {
+        "easy": "Small, quick fish",
+        "full": "Small, quick fish"
+      }
+    },
+    {
+      "id": "shells",
+      "name": {
+        "easy": "Animals in hard shells",
+        "full": "Animals in hard shells"
+      }
+    },
+    {
+      "id": "plants",
+      "name": {
+        "easy": "Seagrass and algae",
+        "full": "Seagrass and algae"
+      }
+    },
+    {
+      "id": "squid",
+      "name": {
+        "easy": "Squid",
+        "full": "Squid"
+      }
+    },
+    {
+      "id": "seeds",
+      "name": {
+        "easy": "Seeds and nuts",
+        "full": "Seeds and nuts"
+      }
+    }
+  ],
+  "end": {
+    "easy": "A mouth is a tool. Its shape tells you what it is for.",
+    "full": "A mouth is a tool, and its shape is a good clue to what an animal eats."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "A parrotfish’s teeth never stop growing.",
+        "full": "A parrotfish’s teeth grow all the time, replacing what is worn away by scraping."
+      },
+      "source": "w-parrotfish",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A manatee grows new teeth at the back. They move slowly forwards.",
+        "full": "A manatee’s teeth wear down, so new ones form at the back and slowly move forwards. They are nicknamed marching molars."
+      },
+      "source": "wikipedia-west-indian-manatee",
+      "fact": true
+    }
+  ],
+  "note": {
+    "text": {
+      "easy": "Many of these animals eat other things too.",
+      "full": "Most of these animals eat more than one kind of food. This page shows one that each mouth suits well."
+    }
+  }
+}

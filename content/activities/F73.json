@@ -1,0 +1,88 @@
+{
+  "scene": {
+    "easy": "Sardines swirl in a bait ball off South Africa",
+    "full": "Sardines swirl in a bait ball off South Africa"
+  },
+  "calm": {
+    "easy": "A turtle glides past a quiet shoal",
+    "full": "A turtle glides past a quiet shoal"
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "The sardines swim in a tight ball. It is hard to pick out just one.",
+        "full": "Sardines pack into a tight, turning ball. It makes it hard for a hunter to pick out one fish."
+      },
+      "source": "d-bait-ball",
+      "fact": true
+    },
+    {
+      "from": 0.25,
+      "text": {
+        "easy": "Dolphins swim round them and push them up.",
+        "full": "Common dolphins do most of the herding. They work together to drive the ball towards the surface."
+      },
+      "source": "d-sardine-run",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Gannets dive in from the sky. Sharks swim in too. They take turns to rush through the ball.",
+        "full": "Cape gannets plunge in from the air, and copper sharks join in. The hunters take turns to plough through the ball, and the fish open up to let them pass."
+      },
+      "source": "d-bait-ball",
+      "fact": true
+    },
+    {
+      "from": 0.8,
+      "text": {
+        "easy": "Soon the ball is gone. The fish that are left swim away.",
+        "full": "A bait ball seldom lasts for more than ten minutes. The fish that escape join up again and swim on."
+      },
+      "source": "d-bait-ball",
+      "fact": true
+    }
+  ],
+  "quiet": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "It is quiet here. The fish turn together in the sun.",
+        "full": "The shoal turns slowly in the sunlight. Nothing is hunting here."
+      }
+    },
+    {
+      "from": 0.4,
+      "text": {
+        "easy": "Each fish watches the fish beside it.",
+        "full": "Each fish keeps level with its neighbours, so the whole shoal seems to move as one."
+      },
+      "source": "d-schooling",
+      "fact": true
+    },
+    {
+      "from": 0.7,
+      "text": {
+        "easy": "A turtle swims by. The fish make room.",
+        "full": "A loggerhead turtle passes by, and the fish simply make room."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "This happens near South Africa. It is called the sardine run.",
+        "full": "Most years, between about May and July, huge shoals of sardines move along the coast of South Africa. This is called the sardine run."
+      },
+      "source": "d-sardine-run",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Dolphins, birds and sharks all need to eat. This is how the sea works.",
+        "full": "Hunters need fish, and there are far more sardines than hunters. Both have always lived this way."
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "giant-otter",
+  "name": "Giant otter",
+  "species": "Pteronura brasiliensis",
+  "site": "amazon",
+  "group": "mammal",
+  "size": {
+    "metres": 1.6,
+    "measure": "long",
+    "text": {
+      "easy": "It can be as long as a grown-up is tall.",
+      "full": "Males are 1.5 to 1.7 metres long from head to tail, and females 1 to 1.5 metres."
+    },
+    "source": "wikipedia-giant-otter"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 4],
+    "speed": 1.4,
+    "shy": 2.5,
+    "breath": 45,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has thick brown fur and webbed feet. There are pale marks on its throat.",
+    "full": "A long, brown otter with thick fur, webbed feet, a flat tail and pale marks on its throat."
+  },
+  "hint": {
+    "easy": "Listen and look near the top. A noisy family may swim by.",
+    "full": "Look near the surface for a furry family with flat tails."
+  },
+  "facts": [
+    {
+      "id": "throat",
+      "text": {
+        "easy": "Each otter has its own pattern on its throat.",
+        "full": "Every giant otter is born with its own pattern of pale marks on its throat, so scientists can tell them apart."
+      },
+      "source": "wikipedia-giant-otter"
+    },
+    {
+      "id": "family",
+      "text": {
+        "easy": "It lives in a family. The family helps to feed the babies.",
+        "full": "Families usually have three to eight otters. Older brothers and sisters help to catch fish for the pups."
+      },
+      "source": "wikipedia-giant-otter"
+    },
+    {
+      "id": "noisy",
+      "text": {
+        "easy": "It is the noisiest otter in the world.",
+        "full": "It is the noisiest kind of otter, with different calls for alarm, anger and comfort."
+      },
+      "source": "wikipedia-giant-otter"
+    },
+    {
+      "id": "fish",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It hunts for fish in the day.",
+        "full": "It is active only in daylight and finds fish with its sharp eyesight."
+      },
+      "source": "wikipedia-giant-otter"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats almost only fish, but sometimes crabs, turtles and snakes too."
+    },
+    "source": "wikipedia-giant-otter"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by rivers in South America.",
+      "full": "It lives by rivers and lakes in South America."
+    },
+    "source": "wikipedia-giant-otter"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are not many left. They need clean rivers and forests.",
+      "full": "Endangered, mostly because its habitat is being damaged or lost."
+    },
+    "source": "wikipedia-giant-otter"
+  },
+  "quiz": [
+    {
+      "id": "mark",
+      "ask": {
+        "easy": "How can you tell two otters apart?",
+        "full": "How do scientists tell giant otters apart?"
+      },
+      "options": [
+        {
+          "easy": "By the marks on the throat",
+          "full": "By the marks on the throat"
+        },
+        {
+          "easy": "By their shoes",
+          "full": "By their ear shape"
+        },
+        {
+          "easy": "By their stripes",
+          "full": "By their stripes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look under the chin.",
+        "full": "Look under the chin."
+      },
+      "why": {
+        "easy": "Each pattern is different.",
+        "full": "Every otter has its own throat pattern."
+      },
+      "source": "wikipedia-giant-otter"
+    },
+    {
+      "id": "family",
+      "ask": {
+        "easy": "Who catches fish for the babies?",
+        "full": "Who helps to catch fish for the pups?"
+      },
+      "options": [
+        {
+          "easy": "Only the dad",
+          "full": "Only the dad"
+        },
+        {
+          "easy": "The whole family",
+          "full": "The whole family"
+        },
+        {
+          "easy": "No one",
+          "full": "No one"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They work as a team.",
+        "full": "They work as a team."
+      },
+      "why": {
+        "easy": "Everyone helps.",
+        "full": "Older brothers and sisters help too."
+      },
+      "source": "wikipedia-giant-otter"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What makes up almost all of its diet?"
+      },
+      "options": [
+        {
+          "easy": "Fruit",
+          "full": "Fruit"
+        },
+        {
+          "easy": "Grass",
+          "full": "Grass"
+        },
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It lives in the river.",
+        "full": "It lives in the river."
+      },
+      "why": {
+        "easy": "It is a very good fisher.",
+        "full": "It eats almost nothing but fish."
+      },
+      "source": "wikipedia-giant-otter"
+    }
+  ],
+  "eats": ["fish", "crabs"],
+  "traits": ["has fur", "has webbed feet", "breathes air", "lives in fresh water", "lives in groups"]
+}

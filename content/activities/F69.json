@@ -1,0 +1,278 @@
+{
+  "how": {
+    "easy": "Pick a place. Then pick two animals that you think are partners.",
+    "full": "Choose a Dive Site, then choose two living things that help each other there."
+  },
+  "sites": {
+    "easy": "Where shall we look?",
+    "full": "Where shall we look?"
+  },
+  "pick": {
+    "easy": "Pick two",
+    "full": "Choose two partners"
+  },
+  "no": {
+    "easy": "These two do not work as a team. Try a new pair.",
+    "full": "Those two may meet, but we know of no partnership between them. Try another pair."
+  },
+  "log": {
+    "easy": "Pairs you have found",
+    "full": "Your partnership record"
+  },
+  "empty": {
+    "easy": "No pairs yet. Pick a place to start.",
+    "full": "No pairs yet. Choose a place to start."
+  },
+  "gets": {
+    "easy": "What each one gets",
+    "full": "What each partner gains"
+  },
+  "both": {
+    "easy": "Both of them gain",
+    "full": "Both partners gain"
+  },
+  "done": {
+    "easy": "You found every pair!",
+    "full": "You have found every partnership."
+  },
+  "hint": {
+    "easy": "Hint",
+    "full": "Hint"
+  },
+  "names": {
+    "anemone": {
+      "easy": "Sea anemone",
+      "full": "Sea anemone"
+    },
+    "wrasse": {
+      "easy": "Cleaner wrasse",
+      "full": "Cleaner wrasse"
+    },
+    "algae": {
+      "easy": "Tiny algae",
+      "full": "Tiny algae"
+    },
+    "goby": {
+      "easy": "Shrimp goby",
+      "full": "Shrimp goby"
+    },
+    "pistol": {
+      "easy": "Snapping shrimp",
+      "full": "Snapping shrimp"
+    },
+    "remora": {
+      "easy": "Remora",
+      "full": "Remora"
+    },
+    "bacteria": {
+      "easy": "Bacteria",
+      "full": "Bacteria"
+    },
+    "cloak": {
+      "easy": "Parasitic anemone",
+      "full": "Parasitic anemone"
+    },
+    "hermit": {
+      "easy": "Hermit crab",
+      "full": "Hermit crab"
+    }
+  },
+  "pairs": [
+    {
+      "id": "clown",
+      "site": "reef",
+      "a": "clownfish",
+      "b": "anemone",
+      "hint": {
+        "easy": "An orange fish hides in something that stings.",
+        "full": "Someone orange is safe among stinging tentacles."
+      },
+      "why": {
+        "easy": "The anemone’s stings keep the clownfish safe. The clownfish chases away fish that eat anemones.",
+        "full": "Clownfish shelter among the anemone’s stinging tentacles. In return they drive off fish that eat anemones, and keep it clean."
+      },
+      "ga": {
+        "easy": "A safe home",
+        "full": "Shelter from hunters"
+      },
+      "gb": {
+        "easy": "A guard and a cleaner",
+        "full": "Protection and cleaning"
+      },
+      "source": "b-anemonefish"
+    },
+    {
+      "id": "clean",
+      "site": "reef",
+      "a": "wrasse",
+      "b": "parrotfish",
+      "hint": {
+        "easy": "A little fish is dancing. It wants to clean someone big.",
+        "full": "A small striped fish dances to show that it is open for business."
+      },
+      "why": {
+        "easy": "The little wrasse eats pests from the big fish’s skin. The big fish gets clean.",
+        "full": "A cleaner wrasse eats parasites and dead skin from larger fish. It gets a meal, and its visitors stay healthier."
+      },
+      "ga": {
+        "easy": "A meal",
+        "full": "A meal"
+      },
+      "gb": {
+        "easy": "Clean, healthy skin",
+        "full": "Fewer parasites"
+      },
+      "source": "b-cleaner-wrasse"
+    },
+    {
+      "id": "goby",
+      "site": "reef",
+      "a": "goby",
+      "b": "pistol",
+      "hint": {
+        "easy": "One digs. One keeps watch.",
+        "full": "One of them digs but sees badly. The other has sharp eyes."
+      },
+      "why": {
+        "easy": "The shrimp digs a home for both. The goby watches for danger.",
+        "full": "The shrimp digs and repairs a burrow that both use. The goby sees far better, so it keeps watch while the shrimp keeps one feeler on it."
+      },
+      "ga": {
+        "easy": "A burrow to live in",
+        "full": "A ready-made burrow"
+      },
+      "gb": {
+        "easy": "A lookout",
+        "full": "A lookout with good eyes"
+      },
+      "source": "b-amblyeleotris"
+    },
+    {
+      "id": "clam",
+      "site": "reef",
+      "a": "giant-clam",
+      "b": "algae",
+      "hint": {
+        "easy": "One is huge. One is too small to see.",
+        "full": "The biggest shell on the reef has millions of tiny guests."
+      },
+      "why": {
+        "easy": "Tiny algae live in the clam. They use sunlight to make food, and they share it.",
+        "full": "Tiny algae live inside the clam’s soft, colourful lips. They make food from sunlight and share it, and the clam gives them a safe, sunny place."
+      },
+      "ga": {
+        "easy": "Food made from sunlight",
+        "full": "Most of its food"
+      },
+      "gb": {
+        "easy": "A safe, sunny home",
+        "full": "A safe, sunny place"
+      },
+      "source": "w-giant-clam"
+    },
+    {
+      "id": "hermit",
+      "site": "rockpools",
+      "a": "hermit",
+      "b": "cloak",
+      "hint": {
+        "easy": "One lives in a shell. One rides on top.",
+        "full": "Someone in a borrowed shell is carrying a passenger with stings."
+      },
+      "why": {
+        "easy": "The anemone rides on the shell. Its stings guard the crab, and it eats the crab’s crumbs.",
+        "full": "The anemone rides on the hermit crab’s shell. Its stings help to protect the crab, and it catches food stirred up as the crab moves."
+      },
+      "ga": {
+        "easy": "A guard with stings",
+        "full": "Protection from its stings"
+      },
+      "gb": {
+        "easy": "A ride and some crumbs",
+        "full": "A ride, and scraps to eat"
+      },
+      "source": "b-calliactis"
+    },
+    {
+      "id": "jelly",
+      "site": "mangrove",
+      "a": "upside-down-jellyfish",
+      "b": "algae",
+      "hint": {
+        "easy": "Who lies on its back in the sun?",
+        "full": "One of them lies on its back in shallow water. Why might it want the sun?"
+      },
+      "why": {
+        "easy": "Algae live in the jellyfish. It lies upside down so they get sunlight, and they feed it.",
+        "full": "Algae live in this jellyfish’s arms. It lies on its back to hold them up to the sunlight, and they provide most of its food."
+      },
+      "ga": {
+        "easy": "Food made from sunlight",
+        "full": "Most of its food"
+      },
+      "gb": {
+        "easy": "A safe place in the sun",
+        "full": "Shelter and sunlight"
+      },
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "vent",
+      "site": "vents",
+      "a": "vent-shrimp",
+      "b": "bacteria",
+      "hint": {
+        "easy": "There is no sunlight here. Something tiny makes the food.",
+        "full": "No sunlight reaches this place, so its farmers use chemicals instead."
+      },
+      "why": {
+        "easy": "Bacteria live in the big space round the shrimp’s gills. They make food from the hot vent water.",
+        "full": "Bacteria grow inside the shrimp’s large gill chamber. They make food using chemicals from the vent, and the shrimp takes in much of it."
+      },
+      "ga": {
+        "easy": "Food",
+        "full": "Most of its food"
+      },
+      "gb": {
+        "easy": "A home in the good water",
+        "full": "A place in the vent water"
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    },
+    {
+      "id": "remora",
+      "site": "seamount",
+      "a": "remora",
+      "b": "whale-shark",
+      "hint": {
+        "easy": "One has a sticky pad on its head.",
+        "full": "One of them has a sucker on top of its head."
+      },
+      "why": {
+        "easy": "The remora holds on with a sucker and gets a ride. It may eat pests from the shark’s skin.",
+        "full": "The remora clings on with a sucker and gets a ride and protection. It removes some parasites, though scientists still discuss how much the shark gains."
+      },
+      "ga": {
+        "easy": "A free ride",
+        "full": "A ride and protection"
+      },
+      "gb": {
+        "easy": "Maybe cleaner skin",
+        "full": "Perhaps fewer parasites"
+      },
+      "maybe": true,
+      "source": "b-remora"
+    }
+  ],
+  "extra": {
+    "reef": ["green-turtle", "octopus"],
+    "rockpools": ["shore-crab", "common-starfish"],
+    "mangrove": ["lemon-shark", "queen-conch"],
+    "vents": ["vent-crab", "vent-snail"],
+    "seamount": ["marbled-ray", "wahoo"]
+  },
+  "maybe": {
+    "easy": "One gains, and the other may gain too",
+    "full": "One gains, and the other may gain a little"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "id": "green-turtle",
+  "name": "Green turtle",
+  "species": "Chelonia mydas",
+  "site": "reef",
+  "group": "reptile",
+  "size": {
+    "metres": 1.1,
+    "measure": "long",
+    "text": {
+      "easy": "A grown-up green turtle is about 1 metre long.",
+      "full": "An adult green turtle is usually between 90 and 120 centimetres long."
+    },
+    "source": "noaa-green-turtle"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 18],
+    "speed": 1.0,
+    "shy": 2,
+    "breath": 90,
+    "grazes": true,
+    "eats": "seagrass",
+    "special": ["feed", "rest"],
+    "side": 0.4,
+    "night": {
+      "asleep": "rest"
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "At night it sleeps under a rock or a ledge.",
+      "full": "At night, adults sleep wedged under rocks and ledges. Many go back to the same place night after night."
+    },
+    "source": "w-green-turtle"
+  },
+  "look": {
+    "easy": "It has a smooth, round shell and four long flippers. Its shell is brown or green.",
+    "full": "A smooth, teardrop-shaped shell in olive, brown or grey, with a pale underside and paddle-like flippers."
+  },
+  "hint": {
+    "easy": "Look over the seagrass. Someone with a shell is having lunch.",
+    "full": "Search the shallow seagrass, and watch for an animal with flippers going up for a breath."
+  },
+  "facts": [
+    {
+      "id": "graze",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats seagrass, a bit like a cow eating a field.",
+        "full": "Adult green turtles graze mostly on seagrasses and algae. No other sea turtle is a plant-eater like this."
+      },
+      "source": "noaa-green-turtle"
+    },
+    {
+      "id": "surface",
+      "behaviour": "surface",
+      "text": {
+        "easy": "A turtle cannot breathe water. It swims up to breathe air.",
+        "full": "Turtles are reptiles and must come up for air. On an ordinary dive they stay down for about 4 or 5 minutes, then breathe for only 1 to 3 seconds."
+      },
+      "source": "marinebio-green-turtle"
+    },
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "A turtle can sleep under the water. It can rest there for hours.",
+        "full": "Turtles can rest or sleep underwater for several hours at a time. When they are busy finding food, their dives are much shorter."
+      },
+      "source": "marinebio-green-turtle"
+    },
+    {
+      "id": "home-beach",
+      "text": {
+        "easy": "Mum turtles go back to the beach where they hatched. They lay their eggs there.",
+        "full": "Female turtles return to the beach where they hatched to lay their own eggs. This is called natal homing."
+      },
+      "source": "mba-green-turtle"
+    },
+    {
+      "id": "warm-nest",
+      "text": {
+        "easy": "Eggs in a hot nest become girls. Eggs in a cooler nest become boys.",
+        "full": "The temperature of the nest decides whether the young are male or female. Warm nests produce females and cooler nests produce males."
+      },
+      "source": "c-chelonia"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Grown-ups eat seagrass and algae. Young ones eat small animals too.",
+      "full": "Adults eat mostly seagrasses and algae. Young turtles also eat small animals such as jellyfish and crustaceans."
+    },
+    "source": "mba-green-turtle"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all around the world.",
+      "full": "Tropical and subtropical seas around the world. Some of the largest populations are on the Great Barrier Reef and in the Caribbean."
+    },
+    "source": "w-green-turtle"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Many people worked to help green turtles, and there are more of them now.",
+      "full": "Moved from Endangered to Least Concern in 2025, after years of protection. Some local groups of turtles still need help."
+    },
+    "source": "swot-green-turtle-status"
+  },
+  "quiz": [
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "What do grown-up green turtles eat most?",
+        "full": "What do adult green turtles mostly eat?"
+      },
+      "options": [
+        {
+          "easy": "Big fish",
+          "full": "Large fish"
+        },
+        {
+          "easy": "Seagrass and algae",
+          "full": "Seagrasses and algae"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs and lobsters"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is green and it grows.",
+        "full": "Think of something that grows in sunny, shallow water."
+      },
+      "why": {
+        "easy": "They graze on plants under the sea.",
+        "full": "They graze on underwater meadows."
+      },
+      "source": "noaa-green-turtle"
+    },
+    {
+      "id": "breathe",
+      "ask": {
+        "easy": "Why does a turtle swim to the top?",
+        "full": "Why does a green turtle come to the surface?"
+      },
+      "options": [
+        {
+          "easy": "To breathe",
+          "full": "To breathe air"
+        },
+        {
+          "easy": "To get warm feet",
+          "full": "To dry its shell"
+        },
+        {
+          "easy": "To see the birds",
+          "full": "To look for birds"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You do it too, all day long.",
+        "full": "It is a reptile, and reptiles have lungs."
+      },
+      "why": {
+        "easy": "Turtles need air, just like us.",
+        "full": "Turtles cannot breathe underwater, so they must come up for air."
+      },
+      "source": "noaa-green-turtle"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "Where do mum turtles lay their eggs?",
+        "full": "Where does a female green turtle go to lay her eggs?"
+      },
+      "options": [
+        {
+          "easy": "In a cave",
+          "full": "In an underwater cave"
+        },
+        {
+          "easy": "On a boat",
+          "full": "Among the corals"
+        },
+        {
+          "easy": "The beach where she hatched",
+          "full": "The beach where she hatched"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is sandy, and she has been there before.",
+        "full": "She was there once before, when she was tiny."
+      },
+      "why": {
+        "easy": "She finds her way back to her own beach.",
+        "full": "Turtles are able to return to the beach of their birth."
+      },
+      "source": "mba-green-turtle"
+    }
+  ],
+  "eats": ["seagrass", "algae"],
+  "traits": [
+    "has a shell",
+    "has flippers",
+    "breathes air",
+    "lays eggs",
+    "lives in warm water",
+    "has a pale underside"
+  ]
+}

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "cenote-sunlit-pool",
+    "site": "cenote",
+    "title": {
+      "easy": "The sunny pool",
+      "full": "The sunny pool"
+    },
+    "brief": {
+      "easy": "Start where the sun shines in. Who lives there?",
+      "full": "Begin in the sunlit part of the cenote and meet the fish that can see."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "mexican-tetra",
+        "count": 1,
+        "text": {
+          "easy": "Scan a Yucatán tetra.",
+          "full": "Scan a Yucatán tetra."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "mayan-cichlid",
+        "count": 1,
+        "text": {
+          "easy": "Scan a Mayan cichlid.",
+          "full": "Scan a Mayan cichlid."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Good start! Both of these fish can see.",
+      "full": "A good start. Now you are ready for the darker parts."
+    },
+    "reward": 1
+  },
+  {
+    "id": "cenote-no-eyes",
+    "site": "cenote",
+    "title": {
+      "easy": "Who needs eyes?",
+      "full": "Who needs eyes?"
+    },
+    "brief": {
+      "easy": "Some animals here have no eyes. Follow the lights and find one.",
+      "full": "Follow the lit line into the dark and find the fish that live without eyes."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "mexican-blind-brotula",
+        "count": 1,
+        "text": {
+          "easy": "Scan a Mexican blind brotula.",
+          "full": "Scan a Mexican blind brotula."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "blind-swamp-eel",
+        "count": 1,
+        "text": {
+          "easy": "Scan a blind swamp eel.",
+          "full": "Scan a blind swamp eel."
+        }
+      }
+    ],
+    "done": {
+      "easy": "They do not need to see in the dark!",
+      "full": "They find their way in darkness by using their other senses."
+    },
+    "reward": 2
+  },
+  {
+    "id": "cenote-tiny-cave-life",
+    "site": "cenote",
+    "title": {
+      "easy": "Tiny cave life",
+      "full": "Tiny cave life"
+    },
+    "brief": {
+      "easy": "The smallest animals here are very important. Look closely.",
+      "full": "A whole food web depends on something tiny. Find it, then look below the shimmering layer."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "cave-shrimp",
+        "count": 1,
+        "text": {
+          "easy": "Scan a cave shrimp.",
+          "full": "Scan a cave shrimp."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "remipede",
+        "count": 1,
+        "text": {
+          "easy": "Scan a remipede.",
+          "full": "Scan a remipede."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You found them. They are so small!",
+      "full": "Excellent. Small animals like these keep the whole cave alive."
+    },
+    "reward": 2
+  }
+]

@@ -1,0 +1,524 @@
+[
+  {
+    "kind": "animal",
+    "id": "cock-eyed-squid",
+    "name": "Cock-eyed squid",
+    "species": "Histioteuthis reversa",
+    "site": "deep",
+    "lives": {
+      "note": "264 records between Florida and Nova Scotia. Half of them are from 200 to 1,900 metres.",
+      "source": "deep-2-obis-histioteuthis-reversa"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "deep-2-slb-histioteuthis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/32532461",
+        "checked": "Whole animal of this species: long cone-shaped mantle, short head, four pairs of thick arms with suckers, thin tentacles with clubs, dark red skin."
+      },
+      {
+        "url": "https://www.mbari.org/animal/strawberry-squid/",
+        "checked": "Large left eye that looks up and small right eye that looks down, even rows of light organs, pale fins at the tip."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "drift",
+      "count": 3,
+      "depth": [600, 1200],
+      "speed": 0.4,
+      "shy": 3
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.4,
+      "glow": 0.8,
+      "shines": "#8fd0ff"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "glass-squid",
+    "name": "Glass squid",
+    "species": "Teuthowenia megalops",
+    "site": "deep",
+    "lives": {
+      "note": "219 records between Florida and Newfoundland, from 40 to 3,000 metres.",
+      "source": "deep-2-obis-teuthowenia-megalops"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "deep-2-w-teuthowenia-megalops"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Teuthowenia_megalops.jpg",
+        "checked": "Filmed at 872 metres off the south-east United States: balloon body, long pointed tail with narrow fins, huge gold eyes, golden gland."
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/229856341",
+        "checked": "A close relative alive: brown spots over the clear skin, the gland in the middle, short curled arms."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "drift",
+      "count": 4,
+      "depth": [600, 1400],
+      "speed": 0.25,
+      "shy": 2
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.3,
+      "clear": 0.75
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bigfin-squid",
+    "name": "Bigfin squid",
+    "species": "Magnapinna (species not yet named)",
+    "site": "deep",
+    "lives": {
+      "note": "Filmed in the Gulf of Mexico at 2,195 and 1,940 metres in 2000.",
+      "source": "deep-2-w-bigfin"
+    },
+    "size": {
+      "metres": 2.8,
+      "measure": "long",
+      "source": "deep-2-w-bigfin"
+    },
+    "references": [
+      {
+        "url": "https://www.mbari.org/animal/bigfin-squid/",
+        "checked": "Fins as broad as the mantle is long, the bend of each arm, pale threads many times longer than the body, colours."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Magnapinna.jpg",
+        "checked": "Ten arms and tentacles that all look the same, and how far they stand out before the bend."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "drift",
+      "count": 1,
+      "depth": [1900, 3500],
+      "speed": 0.25,
+      "shy": 2,
+      "rare": true
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.22
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "glass-octopus",
+    "name": "Glass octopus",
+    "species": "Vitreledonella richardi",
+    "site": "deep",
+    "lives": {
+      "note": "26 records between the Caribbean and Nova Scotia, from 170 to 1,700 metres.",
+      "source": "deep-2-obis-vitreledonella"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "deep-2-springer-vitreledonella"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/5836456",
+        "checked": "Tall narrow eyes, brown gland that stands upright, deep web, one row of suckers far apart, orange spots."
+      },
+      {
+        "url": "https://link.springer.com/article/10.1186/s41200-016-0041-6",
+        "checked": "Length of the arms compared with the body, and the total length of 45 centimetres."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "drift",
+      "count": 2,
+      "depth": [600, 1600],
+      "speed": 0.25,
+      "shy": 2,
+      "special": ["camouflage"]
+    },
+    "look": {
+      "motion": "arms",
+      "beat": 0.3,
+      "clear": 0.75
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "helmet-jelly",
+    "name": "Helmet jelly",
+    "species": "Periphylla periphylla",
+    "site": "deep",
+    "lives": {
+      "note": "108 records between Florida and Nova Scotia. Half of them are from 235 to 960 metres.",
+      "source": "deep-2-obis-periphylla"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "tall",
+      "source": "deep-2-slb-periphylla"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/106571530",
+        "checked": "Tall clear bell over a dark red cone, flaps at the rim, 12 stiff tentacles that spread out."
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/327392274",
+        "checked": "Groove round the bell, and how far up the red stomach reaches."
+      }
+    ],
+    "group": "cnidarian",
+    "behaviour": {
+      "style": "drift",
+      "count": 5,
+      "depth": [600, 1200],
+      "speed": 0.2,
+      "shy": 1
+    },
+    "look": {
+      "motion": "jelly",
+      "beat": 0.35,
+      "shines": "#6fc3ff"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "crown-jelly",
+    "name": "Crown jelly",
+    "species": "Atolla wyvillei",
+    "site": "deep",
+    "lives": {
+      "note": "29 records between the Caribbean and Nova Scotia. Half of them are from 900 to 2,200 metres.",
+      "source": "deep-2-obis-atolla"
+    },
+    "size": {
+      "metres": 0.17,
+      "measure": "wide",
+      "source": "deep-2-w-atolla"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/413302703",
+        "checked": "The groove, the ring of thick blocks, the flaps, and a tentacle between each pair of flaps."
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/17402951",
+        "checked": "Alive in the deep: flat scarlet disc with thin tentacles that hang down."
+      }
+    ],
+    "group": "cnidarian",
+    "behaviour": {
+      "style": "drift",
+      "count": 6,
+      "depth": [700, 2600],
+      "speed": 0.2,
+      "shy": 1
+    },
+    "look": {
+      "motion": "jelly",
+      "beat": 0.45,
+      "shines": "#5fb4ff"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sea-pig",
+    "name": "Sea pig (Kolga)",
+    "species": "Kolga hyalina",
+    "site": "deep",
+    "lives": {
+      "note": "Caught south of New England, and at 3,136 to 3,422 metres south of Greenland.",
+      "source": "deep-2-obis-kolga"
+    },
+    "size": {
+      "metres": 0.09,
+      "measure": "long",
+      "source": "deep-2-plos-kolga"
+    },
+    "references": [
+      {
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211009",
+        "checked": "Figure 2g: size, glassy body with the yellow loop of its gut, tube feet along each side, long points behind the mouth."
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/8480826",
+        "checked": "Another sea pig, seen from the side: how the tube feet bend and stand, and how clear the skin is."
+      }
+    ],
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "bottom",
+      "count": 12,
+      "depth": [2800, 4000],
+      "speed": 0.1,
+      "shy": 0.3,
+      "hugsBottom": true,
+      "group": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35,
+      "clear": 0.22
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "swimming-sea-cucumber",
+    "name": "Swimming sea cucumber",
+    "species": "Enypniastes eximia",
+    "site": "deep",
+    "lives": {
+      "note": "Several records in the Gulf of Mexico and off Colombia, such as at 2,432 and 1,822 metres.",
+      "source": "deep-2-obis-enypniastes"
+    },
+    "size": {
+      "metres": 0.22,
+      "measure": "tall",
+      "source": "deep-2-w-enypniastes"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Enypniastes_eximia_Puerto_Rico.jpg",
+        "checked": "Upright pose, veil at the top, clear skin with the orange loop of its gut."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Enypniastes_sp.jpg",
+        "checked": "Ribs and points of the veil, the brims beside the lower end, and the pink-red colour."
+      }
+    ],
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "drift",
+      "count": 4,
+      "depth": [1500, 3500],
+      "speed": 0.2,
+      "shy": 1,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.3,
+      "clear": 0.15
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "scarlet-shrimp",
+    "name": "Scarlet deep-sea shrimp",
+    "species": "Aristaeopsis edwardsiana",
+    "site": "deep",
+    "lives": {
+      "note": "250 records between the Caribbean and the Grand Banks. Half of them are from 530 to 720 metres.",
+      "source": "deep-2-obis-aristaeopsis"
+    },
+    "size": {
+      "metres": 0.28,
+      "measure": "long",
+      "source": "deep-2-slb-aristaeopsis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/174728570",
+        "checked": "Short toothed beak, black eyes, deep smooth shell, six plates of the tail, thin legs and large paddles, against a ruler."
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/21058984",
+        "checked": "Deep scarlet colour of a fresh one from the Grand Banks, and its long feelers."
+      }
+    ],
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 6,
+      "depth": [600, 1000],
+      "speed": 0.3,
+      "shy": 2,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "bamboo-coral",
+    "name": "Bamboo coral",
+    "species": "Keratoisis",
+    "site": "deep",
+    "lives": {
+      "note": "2,424 records between Florida and Nova Scotia, from 84 to 3,236 metres.",
+      "source": "deep-2-obis-keratoisis"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "tall",
+      "source": "deep-2-mbari-bamboo"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/253489452",
+        "checked": "Tall open tree with a bare white stem and branches that turn upwards."
+      },
+      {
+        "url": "https://www.mbari.org/animal/bamboo-coral/",
+        "checked": "Pale pieces with dark joints, and orange-pink polyps on the outer branches."
+      }
+    ],
+    "count": 70,
+    "depth": [600, 1700],
+    "grows": [0.4, 1.2],
+    "on": "rock",
+    "sway": 0.02,
+    "sink": 0.02
+  },
+  {
+    "kind": "thing",
+    "id": "bubblegum-coral",
+    "name": "Bubblegum coral",
+    "species": "Paragorgia arborea",
+    "site": "deep",
+    "lives": {
+      "note": "1,267 records between Florida and Nova Scotia, down to 2,160 metres.",
+      "source": "deep-2-obis-paragorgia"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "tall",
+      "source": "deep-2-w-paragorgia"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/142743767",
+        "checked": "Round swollen knobs at the ends and along the branches, and the pink-red colour."
+      },
+      {
+        "url": "https://www.mbari.org/animal/bubblegum-coral/",
+        "checked": "Fan shape, thick pale stem, and how the branches divide."
+      }
+    ],
+    "count": 45,
+    "depth": [600, 1300],
+    "grows": [0.6, 2.2],
+    "on": "rock",
+    "sway": 0.01,
+    "sink": 0.02,
+    "tint": ["#ffffff", "#ffe9e2", "#f4d2d2"]
+  },
+  {
+    "kind": "thing",
+    "id": "sea-pen",
+    "name": "Sea pen",
+    "species": "Pennatula aculeata",
+    "site": "deep",
+    "lives": {
+      "note": "4,871 records between Florida and Nova Scotia, from 37 to 3,316 metres.",
+      "source": "deep-2-obis-pennatula"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "tall",
+      "source": "deep-2-mun-sea-pens"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/197835638",
+        "checked": "Alive on mud: two rows of leaves with a pale line up the middle, and a pale stalk."
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/291056539",
+        "checked": "Dark red leaves with a toothed edge, and the length of the stalk, against a ruler."
+      }
+    ],
+    "count": 180,
+    "depth": [600, 2200],
+    "grows": [0.14, 0.3],
+    "on": "sand",
+    "sway": 0.05,
+    "sink": 0.12
+  },
+  {
+    "kind": "thing",
+    "id": "brine-pool",
+    "name": "Brine pool",
+    "species": "Salt lake on the seabed",
+    "site": "deep",
+    "lives": {
+      "note": "The Brine Pool in the northern Gulf of Mexico, with mussels all round it. That site and Bush Hill lie at 540 to 650 metres.",
+      "source": "deep-2-griffith-seeps"
+    },
+    "size": {
+      "metres": 7,
+      "measure": "wide",
+      "source": "deep-2-w-brine"
+    },
+    "references": [
+      {
+        "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200917/",
+        "checked": "Dark still surface, crusts of rock and orange stains at the shore."
+      },
+      {
+        "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/",
+        "checked": "Sharp winding shoreline with a dark edge, and mussels and empty shells beside it."
+      }
+    ],
+    "count": 1,
+    "depth": [600, 608],
+    "grows": [6, 8],
+    "sink": 0.108,
+    "tilt": 0.001,
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "hydrate-mound",
+    "name": "Methane hydrate mound",
+    "species": "Methane hydrate",
+    "site": "deep",
+    "lives": {
+      "note": "Mounds of it stand among the mussel beds at Bush Hill in the northern Gulf of Mexico, at 540 to 650 metres. It also lies open on the Blake Ridge off South Carolina, at about 2,155 metres.",
+      "source": "deep-2-griffith-seeps"
+    },
+    "size": {
+      "metres": 3.5,
+      "measure": "wide",
+      "source": "deep-2-blake-ridge"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Gas_hydrate_under_carbonate_rock.jpg",
+        "checked": "White ice in a hollow under an overhanging ledge, with mussels that hang from its edge."
+      },
+      {
+        "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20211201/",
+        "checked": "Orange-stained ice with holes, under a cover of grey mud."
+      }
+    ],
+    "count": 2,
+    "depth": [649, 711],
+    "grows": [3, 4],
+    "sink": 0.125,
+    "tilt": 0.001,
+    "large": true,
+    "solid": {
+      "radius": 0.36,
+      "height": 0.12
+    }
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "ui": {
+    "site": {
+      "easy": "Dive Site",
+      "full": "Dive Site"
+    },
+    "topic": {
+      "easy": "Topic",
+      "full": "Topic"
+    },
+    "free": {
+      "easy": "Free exploration",
+      "full": "Free exploration"
+    },
+    "activities": {
+      "easy": "Things to do",
+      "full": "Things to do"
+    },
+    "creatures": {
+      "easy": "Creatures at this Dive Site",
+      "full": "Creatures at this Dive Site"
+    },
+    "link": {
+      "easy": "Your link",
+      "full": "Your link"
+    },
+    "copy": {
+      "easy": "Copy the link",
+      "full": "Copy the link"
+    },
+    "copied": {
+      "easy": "The link has been copied.",
+      "full": "The link has been copied."
+    },
+    "select": {
+      "easy": "The link is selected. Press Ctrl and C, or Cmd and C on a Mac.",
+      "full": "The link is selected. Press Ctrl and C, or Cmd and C on a Mac."
+    },
+    "holds": {
+      "easy": "What the link holds",
+      "full": "What the link holds"
+    },
+    "h1": {
+      "easy": "The name of the Dive Site: {site}",
+      "full": "The name of the Dive Site: {site}"
+    },
+    "h2": {
+      "easy": "The name of the topic: {topic}",
+      "full": "The name of the topic: {topic}"
+    },
+    "h3": {
+      "easy": "Nothing else. There are no names, accounts, scores or tracking.",
+      "full": "Nothing else. There are no names, accounts, scores or tracking."
+    },
+    "how": {
+      "easy": "What the class will see",
+      "full": "What the class will see"
+    },
+    "how1": {
+      "easy": "The first screen opens as usual. Each child chooses a nickname or carries on with an earlier one.",
+      "full": "The first screen opens as usual. Each child chooses a nickname or carries on with an earlier one."
+    },
+    "how2": {
+      "easy": "The topic then opens by itself. A Creature opens the page for planning a Dive, and shows who to look for.",
+      "full": "The topic then opens by itself. A Creature opens the page for planning a Dive, and shows who to look for."
+    },
+    "how3": {
+      "easy": "No account is needed. A link that has been changed or mistyped opens the normal first screen.",
+      "full": "No account is needed. A link that has been changed or mistyped opens the normal first screen."
+    },
+    "how4": {
+      "easy": "Progress stays on each device. On shared devices, choose nicknames that do not name a child.",
+      "full": "Progress stays on each device. On shared devices, choose nicknames that do not name a child."
+    },
+    "print": {
+      "easy": "Print this for the board",
+      "full": "Print this for the board"
+    },
+    "board": {
+      "easy": "Today in deepwonder",
+      "full": "Today in deepwonder"
+    },
+    "go": {
+      "easy": "Type this address, or open the link from your teacher:",
+      "full": "Type this address, or open the link from your teacher:"
+    },
+    "gate": {
+      "easy": "Check that the Dive Site has been opened once on a school device while online, if the class will be offline.",
+      "full": "Check that the Dive Site has been opened once on a school device while online, if the class will be offline."
+    },
+    "how5": {
+      "easy": "The link opens its Dive Site for everyone in the class, even if they have not earned the Upgrade yet. No progress is skipped.",
+      "full": "The link opens its Dive Site for everyone in the class, even if they have not earned the Upgrade yet. No progress is skipped."
+    }
+  }
+}

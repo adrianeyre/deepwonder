@@ -1,0 +1,238 @@
+{
+  "ui": {
+    "shape": {
+      "easy": "Shape",
+      "full": "Shape"
+    },
+    "ball": {
+      "easy": "Ball",
+      "full": "Ball"
+    },
+    "drop": {
+      "easy": "Teardrop",
+      "full": "Teardrop"
+    },
+    "tube": {
+      "easy": "Tube",
+      "full": "Tube"
+    },
+    "box": {
+      "easy": "Box",
+      "full": "Box"
+    },
+    "size": {
+      "easy": "Size",
+      "full": "Size"
+    },
+    "small": {
+      "easy": "Small",
+      "full": "Small"
+    },
+    "medium": {
+      "easy": "Medium",
+      "full": "Medium"
+    },
+    "large": {
+      "easy": "Large",
+      "full": "Large"
+    },
+    "motor": {
+      "easy": "Motor",
+      "full": "Motor"
+    },
+    "motorN": {
+      "easy": "{n} kW",
+      "full": "{n} kW"
+    },
+    "batt": {
+      "easy": "Batteries",
+      "full": "Batteries"
+    },
+    "battN": {
+      "easy": "{n}",
+      "full": "{n}"
+    },
+    "place": {
+      "easy": "Where the batteries go",
+      "full": "Where the batteries go"
+    },
+    "placeN": {
+      "easy": "{where}",
+      "full": "{where}"
+    },
+    "front": {
+      "easy": "{n} towards the front",
+      "full": "{n} towards the front"
+    },
+    "back": {
+      "easy": "{n} towards the back",
+      "full": "{n} towards the back"
+    },
+    "mid": {
+      "easy": "In the middle",
+      "full": "In the middle"
+    },
+    "tank": {
+      "easy": "Water in the ballast tank",
+      "full": "Water in the ballast tank"
+    },
+    "pct": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "test": {
+      "easy": "Test it in the water",
+      "full": "Test it in the water"
+    },
+    "stop": {
+      "easy": "Stop the test",
+      "full": "Stop the test"
+    },
+    "tankScene": {
+      "easy": "Test tank. {what}",
+      "full": "Test tank. {what}"
+    },
+    "ready": {
+      "easy": "The Submarine is ready to test.",
+      "full": "The Submarine is ready to test."
+    },
+    "up": {
+      "easy": "It floats up.",
+      "full": "It floats up."
+    },
+    "down": {
+      "easy": "It sinks.",
+      "full": "It sinks."
+    },
+    "level": {
+      "easy": "It stays at the same depth.",
+      "full": "It stays at the same depth."
+    },
+    "noseUp": {
+      "easy": "Its nose tips up.",
+      "full": "Its nose tips up."
+    },
+    "noseDown": {
+      "easy": "Its nose tips down.",
+      "full": "Its nose tips down."
+    },
+    "flat": {
+      "easy": "It stays level.",
+      "full": "It stays level."
+    },
+    "good": {
+      "easy": "It works! It goes through the ring and has power to get home.",
+      "full": "It works. It holds its depth, stays level, goes through the ring and has enough power to get home."
+    },
+    "report": {
+      "easy": "What the test shows",
+      "full": "What the test shows"
+    },
+    "weight": {
+      "easy": "Weight",
+      "full": "Weight"
+    },
+    "weightS": {
+      "easy": "{a} kg, and it needs {b} kg to hover",
+      "full": "{a} kg, and it needs {b} kg to hover"
+    },
+    "speed": {
+      "easy": "Top speed",
+      "full": "Top speed"
+    },
+    "speedS": {
+      "easy": "{v} metres a second",
+      "full": "{v} metres a second"
+    },
+    "range": {
+      "easy": "Distance on one charge",
+      "full": "Distance on one charge"
+    },
+    "rangeS": {
+      "easy": "{a} km, and this trip needs {b} km",
+      "full": "{a} km, and this trip needs {b} km"
+    },
+    "ok": {
+      "easy": "Good",
+      "full": "Good"
+    },
+    "fix": {
+      "easy": "Needs a change",
+      "full": "Needs a change"
+    },
+    "balance": {
+      "easy": "Balance",
+      "full": "Balance"
+    },
+    "balanceS": {
+      "easy": "Tips by {n} degrees",
+      "full": "Tips by {n} degrees"
+    },
+    "pLight": {
+      "easy": "It is lighter than the water it pushes away, so it floats up. Let more water into the ballast tank.",
+      "full": "It weighs less than the water it pushes aside, so it floats up. Let more water into the ballast tank, or add batteries."
+    },
+    "pHeavy": {
+      "easy": "It is heavier than the water it pushes away, so it sinks. Let water out of the ballast tank.",
+      "full": "It weighs more than the water it pushes aside, so it sinks. Pump water out of the ballast tank."
+    },
+    "pTooHeavy": {
+      "easy": "It is too heavy even with an empty tank. Take out a battery, or make it bigger.",
+      "full": "It is too heavy even with an empty ballast tank. Take out some batteries, or choose a larger hull that pushes more water aside."
+    },
+    "pTail": {
+      "easy": "The motor makes the back heavy, so the nose tips up. Move the batteries forward.",
+      "full": "The motor is at the back and makes the tail heavy. Move the batteries forward to balance it."
+    },
+    "pNose": {
+      "easy": "The front is too heavy, so the nose tips down. Move the batteries back.",
+      "full": "The batteries make the front too heavy. Move them back until the two sides balance."
+    },
+    "pRange": {
+      "easy": "It would run out of power on the way. Add a battery, use a smaller motor or choose a smoother shape.",
+      "full": "It would run out of power before it got home. Add batteries, choose a smaller motor, or pick a shape that slips through the water more easily."
+    },
+    "hint": {
+      "easy": "Change one thing at a time. Then you can see what it did.",
+      "full": "Engineers often change one thing at a time, so that they can see what each change does."
+    },
+    "keep": {
+      "easy": "Your design is saved on this device.",
+      "full": "Your design is saved on this device."
+    },
+    "simple": {
+      "easy": "Real Submarines are harder to design. The numbers here are simple ones.",
+      "full": "This is a simple model. The weights and the smoothness of each shape are rounded for the game, and a real Submarine also has to hold back the pressure of the water."
+    },
+    "name": {
+      "easy": "Name of your Submarine",
+      "full": "Name of your Submarine"
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Water pushes back on things that move through it. This push is called drag.",
+        "full": "Drag grows with the square of the speed. Going twice as fast through the same water means four times as much drag."
+      },
+      "fact": true,
+      "source": "d-w-drag"
+    },
+    {
+      "text": {
+        "easy": "A teardrop shape slips through the water well.",
+        "full": "A teardrop hull reduces the drag on a Submarine under water."
+      },
+      "fact": true,
+      "source": "d-w-hull"
+    },
+    {
+      "text": {
+        "easy": "A Submarine takes in water to dive, and pushes it out to rise.",
+        "full": "Ballast tanks hold water to make a Submarine heavier, and air pushes the water out again to make it lighter."
+      },
+      "fact": true,
+      "source": "d-w-ballast"
+    }
+  ]
+}

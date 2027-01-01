@@ -1,0 +1,190 @@
+{
+  "id": "xiphactinus",
+  "name": "Xiphactinus",
+  "species": "Xiphactinus audax",
+  "site": "cretaceous",
+  "group": "bony fish",
+  "size": {
+    "metres": 4.5,
+    "measure": "long",
+    "text": {
+      "easy": "It was as long as a car. Some were even longer.",
+      "full": "It grew to 5 or 6 metres long."
+    },
+    "source": "l-wikipedia-xiphactinus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [8, 120],
+    "speed": 2.2,
+    "shy": 3
+  },
+  "look": {
+    "easy": "It was a huge silver fish with long teeth like nails.",
+    "full": "A huge, long fish with an upturned jaw and long, fang-like teeth."
+  },
+  "hint": {
+    "easy": "Look for a fish as long as a car, with teeth that stick out.",
+    "full": "Look for a very long, silvery fish with an upturned mouth and large fangs."
+  },
+  "facts": [
+    {
+      "id": "inside",
+      "text": {
+        "easy": "One was found with a whole big fish inside it!",
+        "full": "One fossil, 4.2 metres long, has a complete fish 1.9 metres long inside it."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    },
+    {
+      "id": "greedy",
+      "behaviour": "swim",
+      "text": {
+        "easy": "That one may have died because its food was too big.",
+        "full": "It probably died soon after it swallowed that fish, which may have hurt it inside."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name means “sword ray”.",
+        "full": "Its name comes from Latin and Greek for “sword-ray”."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    },
+    {
+      "id": "young",
+      "text": {
+        "easy": "Even young ones hunted fish.",
+        "full": "The teeth of a young one show that it ate fish too, just like the adults."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It ate other fish.",
+      "full": "It ate other fish, and swallowed them whole."
+    },
+    "source": "l-wikipedia-xiphactinus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in the sea that covered part of North America, and in other seas.",
+      "full": "Its fossils are common in Kansas, and have been found in many other places."
+    },
+    "source": "l-wikipedia-xiphactinus"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It died out long ago.",
+      "full": "Extinct. It is known only from fossils."
+    },
+    "source": "l-wikipedia-xiphactinus"
+  },
+  "quiz": [
+    {
+      "id": "inside",
+      "ask": {
+        "easy": "What was found inside one?",
+        "full": "What was found inside one?"
+      },
+      "options": [
+        {
+          "easy": "A whole fish",
+          "full": "A whole fish"
+        },
+        {
+          "easy": "A boot",
+          "full": "A boot"
+        },
+        {
+          "easy": "A bird’s egg",
+          "full": "A bird’s egg"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It was its last dinner.",
+        "full": "It was its last dinner."
+      },
+      "why": {
+        "easy": "There was a whole fish, 1.9 metres long.",
+        "full": "There was a whole fish, 1.9 metres long."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "How long was it?",
+        "full": "How long was it?"
+      },
+      "options": [
+        {
+          "easy": "As long as a car",
+          "full": "As long as a car"
+        },
+        {
+          "easy": "As long as a pencil",
+          "full": "As long as a pencil"
+        },
+        {
+          "easy": "As long as a train",
+          "full": "As long as a train"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It was longer than any bony fish you see on a reef.",
+        "full": "It was longer than any bony fish you see on a reef."
+      },
+      "why": {
+        "easy": "It was up to 5 or 6 metres long.",
+        "full": "It was up to 5 or 6 metres long."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What did it eat?",
+        "full": "What did it eat?"
+      },
+      "options": [
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Shells",
+          "full": "Shells"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It had big teeth.",
+        "full": "It had big teeth."
+      },
+      "why": {
+        "easy": "It ate other fish.",
+        "full": "It ate other fish."
+      },
+      "source": "l-wikipedia-xiphactinus"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["lived long ago", "has fins", "has scales", "is very big"],
+  "say": "zie-FAK-tin-us",
+  "lived": {
+    "ago": [100.5, 72.2],
+    "source": "l-pbdb-xiphactinus-range"
+  }
+}

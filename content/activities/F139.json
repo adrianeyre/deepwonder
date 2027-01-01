@@ -1,0 +1,398 @@
+{
+  "ui": {
+    "pic": {
+      "easy": "A picture of the sea, a mountain, a river and clouds. The drop is in this place: {where}.",
+      "full": "A picture of the sea, a mountain, a river and clouds. The drop is in this place: {where}."
+    },
+    "drop": {
+      "easy": "Your drop",
+      "full": "Your drop"
+    },
+    "sea": {
+      "easy": "Sea",
+      "full": "Sea"
+    },
+    "river": {
+      "easy": "River",
+      "full": "River"
+    },
+    "ground": {
+      "easy": "Underground",
+      "full": "Underground"
+    },
+    "ice": {
+      "easy": "Ice",
+      "full": "Ice"
+    }
+  },
+  "lead": {
+    "easy": "You are one drop of water. Where will you go?",
+    "full": "You are one drop of water in the sea. Follow the water cycle, and choose your way home. There is more than one route."
+  },
+  "start": "sea",
+  "nodes": {
+    "sea": {
+      "title": {
+        "easy": "In the sea",
+        "full": "In the sea"
+      },
+      "text": {
+        "easy": "You float at the top of the sea. The Sun is warm.",
+        "full": "You are a drop at the top of the sea. The Sun warms you."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Get warm and rise",
+            "full": "Let the Sun warm you"
+          },
+          "to": "up"
+        }
+      ]
+    },
+    "up": {
+      "title": {
+        "easy": "Evaporation",
+        "full": "Evaporation"
+      },
+      "text": {
+        "easy": "You turn into a gas that nobody can see. This is called evaporation. You leave the salt behind.",
+        "full": "The heat turns you from a liquid into a gas, called water vapour. This is evaporation. The warmer the water, the faster it happens. The salt stays behind in the sea."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Rise higher",
+            "full": "Rise into cooler air"
+          },
+          "to": "cloud"
+        }
+      ]
+    },
+    "cloud": {
+      "title": {
+        "easy": "Condensation",
+        "full": "Condensation"
+      },
+      "text": {
+        "easy": "High up, it is cold. You turn back into a tiny drop. This is called condensation. Many drops make a cloud.",
+        "full": "High up, the air is cold, and you turn back from a gas into a tiny liquid drop. This is condensation. Many droplets like you make a cloud."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Fall over the sea",
+            "full": "Stay over the sea"
+          },
+          "to": "rainsea"
+        },
+        {
+          "text": {
+            "easy": "Let the wind blow you to the hills",
+            "full": "Let the wind carry you over land"
+          },
+          "to": "wind"
+        }
+      ]
+    },
+    "rainsea": {
+      "title": {
+        "easy": "Rain on the sea",
+        "full": "Precipitation over the sea"
+      },
+      "text": {
+        "easy": "The drops join up and get heavy. You fall as rain, right into the sea.",
+        "full": "Droplets join together until they are too heavy to float. You fall as rain, straight back into the sea. Rain, snow and hail are all called precipitation."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "ending": {
+        "easy": "Home by the short way",
+        "full": "Home by the shortest route"
+      }
+    },
+    "wind": {
+      "title": {
+        "easy": "Over the hills",
+        "full": "Over the hills"
+      },
+      "text": {
+        "easy": "The wind blows your cloud over the hills. It gets colder. You are about to fall.",
+        "full": "The wind carries your cloud over the hills. The air rises and cools, and more water condenses."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Fall as rain",
+            "full": "Fall as rain"
+          },
+          "to": "rain"
+        },
+        {
+          "text": {
+            "easy": "Fall as snow",
+            "full": "Fall as snow on the mountain top"
+          },
+          "to": "snow"
+        }
+      ]
+    },
+    "rain": {
+      "title": {
+        "easy": "Rain",
+        "full": "Precipitation"
+      },
+      "text": {
+        "easy": "You fall as rain and land on the ground. This is called precipitation.",
+        "full": "You fall as rain. Water that falls from clouds, as rain, snow, sleet or hail, is called precipitation."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Run into a stream",
+            "full": "Run down into a stream"
+          },
+          "to": "river"
+        },
+        {
+          "text": {
+            "easy": "Soak into the soil",
+            "full": "Soak into the soil"
+          },
+          "to": "soil"
+        }
+      ]
+    },
+    "river": {
+      "title": {
+        "easy": "River",
+        "full": "Run-off"
+      },
+      "text": {
+        "easy": "You run down the hill to a stream, then a river. The river takes you to the sea.",
+        "full": "You run downhill over the ground, into a stream and then a river. The river carries you back to the sea."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "ending": {
+        "easy": "Home by river",
+        "full": "Home by river"
+      }
+    },
+    "soil": {
+      "title": {
+        "easy": "In the soil",
+        "full": "Soaking in"
+      },
+      "text": {
+        "easy": "You soak down into the dark soil. A root is close by.",
+        "full": "You soak down between the grains of soil. The root of a tree is close by."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Go into the root",
+            "full": "Go into the root"
+          },
+          "to": "plant"
+        },
+        {
+          "text": {
+            "easy": "Go deeper",
+            "full": "Sink deeper"
+          },
+          "to": "ground"
+        }
+      ]
+    },
+    "ground": {
+      "title": {
+        "easy": "Groundwater",
+        "full": "Groundwater"
+      },
+      "text": {
+        "easy": "You creep along under the ground. It takes a very long time. At last you reach a river and the sea.",
+        "full": "You move slowly through the ground, as groundwater. It can take a very long time, but at last you seep into a river, and reach the sea."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "ending": {
+        "easy": "Home by the slow way underground",
+        "full": "Home underground, the slow way"
+      }
+    },
+    "plant": {
+      "title": {
+        "easy": "Transpiration",
+        "full": "Transpiration"
+      },
+      "text": {
+        "easy": "A tree drinks you. You go up to a leaf, and out into the air. This is called transpiration.",
+        "full": "A root takes you in, and you travel up to a leaf. There you leave as water vapour. This is transpiration. Now you are back in the air."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Rise up to a cloud again",
+            "full": "Rise and join a cloud again"
+          },
+          "to": "cloud2"
+        }
+      ]
+    },
+    "cloud2": {
+      "title": {
+        "easy": "Condensation, again",
+        "full": "A second cloud"
+      },
+      "text": {
+        "easy": "You are in a cloud again. This time, the wind blows you out to sea.",
+        "full": "You cool, condense, and join another cloud. This time the wind blows out to sea."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Fall as rain",
+            "full": "Fall as rain"
+          },
+          "to": "raintree"
+        }
+      ]
+    },
+    "raintree": {
+      "title": {
+        "easy": "Rain on the sea",
+        "full": "Precipitation over the sea"
+      },
+      "text": {
+        "easy": "You fall into the sea. What a long trip!",
+        "full": "You fall as rain into the sea. You have gone through a tree and two clouds to get here."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "ending": {
+        "easy": "Home by way of a tree",
+        "full": "Home by way of a tree"
+      }
+    },
+    "snow": {
+      "title": {
+        "easy": "Snow and ice",
+        "full": "Snow and ice"
+      },
+      "text": {
+        "easy": "You fall as a snowflake. You land on ice, and stay there for a long, long time.",
+        "full": "You fall as a snowflake, and land on a glacier. Water can stay locked in ice for a very long time."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Wait for warm weather",
+            "full": "Wait for the ice to melt"
+          },
+          "to": "melt"
+        },
+        {
+          "text": {
+            "easy": "Go straight into the air",
+            "full": "Turn straight into vapour"
+          },
+          "to": "sublime"
+        }
+      ]
+    },
+    "melt": {
+      "title": {
+        "easy": "Melting",
+        "full": "Melting"
+      },
+      "text": {
+        "easy": "The ice melts. You run down the mountain in a cold stream, all the way to the sea.",
+        "full": "The ice melts, and you are liquid again. You run down the mountain in a cold stream, all the way to the sea."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "ending": {
+        "easy": "Home from the ice",
+        "full": "Home from the ice"
+      }
+    },
+    "sublime": {
+      "title": {
+        "easy": "Sublimation",
+        "full": "Sublimation"
+      },
+      "text": {
+        "easy": "Sometimes ice turns into gas without melting. This is called sublimation. Up you go!",
+        "full": "Sometimes ice turns straight into water vapour, without melting first. This is called sublimation. You are back in the air."
+      },
+      "source": "a-met-water",
+      "fact": true,
+      "choices": [
+        {
+          "text": {
+            "easy": "Join a cloud again",
+            "full": "Join a cloud again"
+          },
+          "to": "cloud2"
+        }
+      ]
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "In Year 4 at school in England, children learn about evaporation and condensation in the water cycle.",
+        "full": "This matches the Year 4 science curriculum in England: the part played by evaporation and condensation in the water cycle, and how temperature changes the speed of evaporation."
+      },
+      "source": "a-ks2",
+      "fact": true
+    }
+  ],
+  "warmth": {
+    "title": {
+      "easy": "Try it: warm water",
+      "full": "Try it: how temperature changes evaporation"
+    },
+    "temp": {
+      "easy": "How warm is the water?",
+      "full": "Temperature of the water"
+    },
+    "c": {
+      "easy": "{n} °C",
+      "full": "{n} °C"
+    },
+    "rate": {
+      "easy": "How fast it dries up",
+      "full": "Speed of evaporation, compared with 10 °C"
+    },
+    "x": {
+      "easy": "{n} times",
+      "full": "{n} times"
+    },
+    "note": {
+      "text": {
+        "easy": "This is worked out for still, dry air.",
+        "full": "This uses the pressure of water vapour at each temperature. Wind and damp air change it too."
+      }
+    }
+  }
+}

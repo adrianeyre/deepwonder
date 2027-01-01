@@ -1,0 +1,195 @@
+{
+  "id": "moon-jellyfish",
+  "name": "Moon jellyfish",
+  "species": "Aurelia aurita",
+  "site": "scotland",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.25,
+    "measure": "wide",
+    "text": {
+      "easy": "It is about as wide as a dinner plate.",
+      "full": "It is usually about 25 centimetres wide, and can grow to 40 centimetres."
+    },
+    "source": "m-marlin-moon-jelly"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 8,
+    "depth": [2, 16],
+    "speed": 0.15,
+    "shy": 0.2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a clear jellyfish with four purple rings.",
+    "full": "A clear, round jellyfish with four purple horseshoe shapes in the middle and a short fringe round its edge."
+  },
+  "hint": {
+    "easy": "Look for a see-through plate that opens and closes.",
+    "full": "Look for something clear and round, near the surface. Count the four rings in the middle."
+  },
+  "facts": [
+    {
+      "id": "rings",
+      "text": {
+        "easy": "The four rings are where its eggs are made.",
+        "full": "The four horseshoe shapes are the parts that make its eggs or sperm."
+      },
+      "source": "m-marlin-moon-jelly"
+    },
+    {
+      "id": "pulse",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It squeezes its body to push itself along.",
+        "full": "It squeezes its bell to push itself slowly forwards. It is a weak swimmer, so wind and currents carry it about."
+      },
+      "source": "m-swt-moon-jelly"
+    },
+    {
+      "id": "brain",
+      "text": {
+        "easy": "It has no brain, no heart and no blood.",
+        "full": "It lives without a brain, a heart or blood. About 95 per cent of it is water."
+      },
+      "source": "m-swt-moon-jelly"
+    },
+    {
+      "id": "feed",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats tiny things that float in the sea.",
+        "full": "It feeds on plankton, the tiny living things that drift in the sea."
+      },
+      "source": "m-marlin-moon-jelly"
+    },
+    {
+      "id": "common",
+      "text": {
+        "easy": "You can see more of these than any other jellyfish in Britain.",
+        "full": "It is the most common jellyfish in British seas, above all in sheltered water off the west of Scotland."
+      },
+      "source": "m-swt-moon-jelly"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats plankton, fish eggs and tiny shrimps.",
+      "full": "It eats plankton, fish eggs, shrimps and small molluscs."
+    },
+    "source": "m-swt-moon-jelly"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives all round Scotland.",
+      "full": "It lives in all the seas round Scotland, and along the Atlantic coast of Europe."
+    },
+    "source": "m-swt-moon-jelly"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "There are lots, but nobody has counted them all.",
+      "full": "Not Evaluated for the world list. It is very common round Britain."
+    },
+    "source": "m-gbif-status-moon-jelly"
+  },
+  "quiz": [
+    {
+      "id": "none",
+      "ask": {
+        "easy": "What does it not have?",
+        "full": "Which of these does a moon jellyfish live without?"
+      },
+      "options": [
+        {
+          "easy": "A brain",
+          "full": "A brain"
+        },
+        {
+          "easy": "A mouth",
+          "full": "A mouth"
+        },
+        {
+          "easy": "A body",
+          "full": "A bell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You are using yours now.",
+        "full": "You think with yours."
+      },
+      "why": {
+        "easy": "It has no brain.",
+        "full": "It has no brain, no heart and no blood."
+      },
+      "source": "m-swt-moon-jelly"
+    },
+    {
+      "id": "rings",
+      "ask": {
+        "easy": "How many rings are in the middle?",
+        "full": "How many horseshoe shapes does it have in the middle?"
+      },
+      "options": [
+        {
+          "easy": "Two",
+          "full": "Two"
+        },
+        {
+          "easy": "Ten",
+          "full": "Ten"
+        },
+        {
+          "easy": "Four",
+          "full": "Four"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "A car has this many wheels.",
+        "full": "It is the same as the number of legs on a dog."
+      },
+      "why": {
+        "easy": "It has four rings.",
+        "full": "It has four horseshoe shapes, which make its eggs or sperm."
+      },
+      "source": "m-marlin-moon-jelly"
+    },
+    {
+      "id": "move",
+      "ask": {
+        "easy": "How does it move?",
+        "full": "How does a moon jellyfish push itself along?"
+      },
+      "options": [
+        {
+          "easy": "It walks",
+          "full": "It walks on its tentacles"
+        },
+        {
+          "easy": "It squeezes its body",
+          "full": "It squeezes its bell"
+        },
+        {
+          "easy": "It flaps its fins",
+          "full": "It flaps two wide fins"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Open your hand, then close it.",
+        "full": "Think of an umbrella that opens and closes."
+      },
+      "why": {
+        "easy": "It squeezes to push itself along.",
+        "full": "It squeezes its bell, and that pushes it slowly forwards."
+      },
+      "source": "m-swt-moon-jelly"
+    }
+  ],
+  "eats": ["plankton", "fish eggs", "shrimp"],
+  "traits": ["is see-through", "has tentacles", "has no bones", "can sting", "drifts with the sea"]
+}

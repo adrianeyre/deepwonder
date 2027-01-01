@@ -1,0 +1,142 @@
+{
+  "arctic-gbif-hooded-seal": {
+    "title": "Hooded seal seen off north Baffin Island, 73.5 N 81.0 W, September 1978 (occurrence record)",
+    "publisher": "GBIF, PIROP Northwest Atlantic 1965-1992",
+    "url": "https://api.gbif.org/v1/occurrence/3087223792"
+  },
+  "arctic-gbif-halibut": {
+    "title": "Greenland halibut: records between 73.3 and 75.2 N and 78 and 95 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Reinhardtius%20hippoglossoides&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "arctic-gbif-sculpin": {
+    "title": "Shorthorn sculpin: records between 73.3 and 75.2 N and 78 and 95 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Myoxocephalus%20scorpius&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "arctic-gbif-char": {
+    "title": "Arctic char: records between 73.3 and 75.2 N and 78 and 95 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Salvelinus%20alpinus&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "arctic-gbif-clione": {
+    "title": "Clione limacina: records between 73.3 and 75.2 N and 78 and 95 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Clione%20limacina&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "arctic-gbif-limacina": {
+    "title": "Limacina helicina: records between 73.3 and 75.2 N and 78 and 95 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Limacina%20helicina&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "arctic-gbif-king-eider": {
+    "title": "King eider: records between 73.3 and 75.2 N and 78 and 95 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Somateria%20spectabilis&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "arctic-sharks-nature": {
+    "title": "First estimates of Greenland shark (Somniosus microcephalus) local abundances in Arctic waters",
+    "publisher": "Scientific Reports, 2018",
+    "url": "https://www.nature.com/articles/s41598-017-19115-x"
+  },
+  "arctic-lancaster-energy": {
+    "title": "Energy flow through the marine ecosystem of the Lancaster Sound region, Arctic Canada",
+    "publisher": "Arctic, 1992",
+    "url": "https://doi.org/10.14430/arctic1413"
+  },
+  "arctic-ctenophores-resolute": {
+    "title": "Natural history of ctenophores in the Resolute Passage area of the Canadian High Arctic",
+    "publisher": "Marine Ecology Progress Series, 1992",
+    "url": "https://www.int-res.com/abstracts/meps/v86/meps086133"
+  },
+  "arctic-ice-scour": {
+    "title": "Ice scour disturbance to benthic communities in the Canadian High Arctic",
+    "publisher": "Marine Ecology Progress Series, 1998",
+    "url": "https://doi.org/10.3354/meps166001"
+  },
+  "arctic-dfo-harp": {
+    "title": "Harp seal",
+    "publisher": "Fisheries and Oceans Canada",
+    "url": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/harpseal-phoquegroenland-eng.html"
+  },
+  "arctic-dfo-char": {
+    "title": "Arctic char",
+    "publisher": "Fisheries and Oceans Canada",
+    "url": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/arctic-char-omble-chevalier-eng.html"
+  },
+  "arctic-fishbase-shark": {
+    "title": "Greenland shark",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Somniosus-microcephalus.html"
+  },
+  "arctic-fishbase-halibut": {
+    "title": "Greenland halibut",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Reinhardtius-hippoglossoides.html"
+  },
+  "arctic-fishbase-sculpin": {
+    "title": "Shorthorn sculpin",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Myoxocephalus-scorpius.html"
+  },
+  "arctic-fishbase-char": {
+    "title": "Arctic char",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salvelinus-alpinus.html"
+  },
+  "arctic-w-bearded-seal": {
+    "title": "Bearded seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bearded_seal"
+  },
+  "arctic-w-hooded-seal": {
+    "title": "Hooded seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hooded_seal"
+  },
+  "arctic-w-guillemot": {
+    "title": "Black guillemot",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Black_guillemot"
+  },
+  "arctic-w-fulmar": {
+    "title": "Northern fulmar",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Northern_fulmar"
+  },
+  "arctic-w-king-eider": {
+    "title": "King eider",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/King_eider"
+  },
+  "arctic-w-tern": {
+    "title": "Arctic tern",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arctic_tern"
+  },
+  "arctic-w-clione": {
+    "title": "Clione limacina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clione_limacina"
+  },
+  "arctic-w-limacina": {
+    "title": "Limacina helicina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Limacina_helicina"
+  },
+  "arctic-w-ridge": {
+    "title": "Pressure ridge (ice)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pressure_ridge_(ice)"
+  },
+  "arctic-adw-murre": {
+    "title": "Uria lomvia (thick-billed murre)",
+    "publisher": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Uria_lomvia/"
+  },
+  "arctic-mertensia-svalbard": {
+    "title": "Aggregations of predators and prey affect predation impact of the Arctic ctenophore Mertensia ovum",
+    "publisher": "Marine Ecology Progress Series, 2013",
+    "url": "https://www.int-res.com/articles/meps2013/476/m476p087.pdf"
+  }
+}

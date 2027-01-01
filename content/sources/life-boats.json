@@ -1,0 +1,182 @@
+{
+  "l-aandr-boats": {
+    "title": "Beautifully crafted wooden boats from A and R Way Boatbuilding",
+    "publisher": "A & R Way Boatbuilding",
+    "url": "https://www.aandrwayboatbuilding.co.uk/new-range/"
+  },
+  "l-wembury": {
+    "title": "Wembury",
+    "publisher": "National Trust",
+    "url": "https://www.nationaltrust.org.uk/visit/devon/wembury"
+  },
+  "l-tide-network": {
+    "title": "UK National Tide Gauge Network",
+    "publisher": "National Tidal and Sea Level Facility",
+    "url": "https://ntslf.org/tides/uk-network"
+  },
+  "l-noaa-old-gauge": {
+    "title": "How are Tides Measured? - The Old System",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides10_oldmeasure.html"
+  },
+  "l-nlb-ardnamurchan": {
+    "title": "Ardnamurchan",
+    "publisher": "Northern Lighthouse Board",
+    "url": "https://www.nlb.org.uk/lighthouses/ardnamurchan/"
+  },
+  "l-islay-tidal": {
+    "title": "Sound of Islay Demonstration Tidal Array",
+    "publisher": "Tethys, Pacific Northwest National Laboratory",
+    "url": "https://tethys.pnnl.gov/project-sites/sound-islay-demonstration-tidal-array"
+  },
+  "l-azores-ships": {
+    "title": "The Azores in Detail",
+    "publisher": "Azauw Vessel Support",
+    "url": "https://azauw.com/azores"
+  },
+  "l-whoi-tag-dives": {
+    "title": "Historic Dives: Two Deep-Sea Submersibles Exploring Earth's Inner Space on the Mid-Atlantic Ridge",
+    "publisher": "Woods Hole Oceanographic Institution",
+    "url": "https://www.whoi.edu/press-room/news-release/historic-dives-two-deep-sea-submersibles-exploring-earths-inner-space-on-the-mid-atlantic-ridge/"
+  },
+  "l-amundsen-2021": {
+    "title": "2021 Expedition",
+    "publisher": "Amundsen Science",
+    "url": "https://amundsenscience.com/expeditions/2021-expedition/"
+  },
+  "l-michaelmas-catamaran": {
+    "title": "Michaelmas Cay Experience",
+    "publisher": "Ocean Spirit Cruises",
+    "url": "https://oceanspirit.com.au/the-experience"
+  },
+  "l-usap-field-manual": {
+    "title": "United States Antarctic Program Field Manual",
+    "publisher": "United States Antarctic Program",
+    "url": "https://www.eol.ucar.edu/sites/default/files/files_live/private/usap-field-manual.pdf"
+  },
+  "l-ukaht-lockroy": {
+    "title": "Base A, Port Lockroy",
+    "publisher": "UK Antarctic Heritage Trust",
+    "url": "https://www.ukaht.org/antarctica/port-lockroy/"
+  },
+  "l-mamiraua-people": {
+    "title": "Amazon River Communities: the people who live in and help preserve the Mamirauá Reserve",
+    "publisher": "Uakari Lodge",
+    "url": "https://en.uakarilodge.com.br/post/amazon-river-communities-the-people-who-live-in-and-help-preserve-the-mamirau%C3%A1-reserve"
+  },
+  "l-mamiraua-canoes": {
+    "title": "Tapioca Saves the Giant Fish",
+    "publisher": "National Wildlife Federation",
+    "url": "https://www.nwf.org/Magazines/National-Wildlife/2003/Tapioca-Saves-the-Giant-Fish"
+  },
+  "l-shuar-dugout": {
+    "title": "A Shuar Dugout from the Ecuadorian Amazon",
+    "publisher": "Indigenous Boats",
+    "url": "http://indigenousboats.blogspot.com/2017/"
+  },
+  "l-dinghy": {
+    "title": "Dinghy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dinghy"
+  },
+  "l-sea-kayak": {
+    "title": "Sea kayak",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_kayak"
+  },
+  "l-mount-batten": {
+    "title": "Mount Batten",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mount_Batten"
+  },
+  "l-wayfarer": {
+    "title": "Wayfarer (dinghy)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wayfarer_(dinghy)"
+  },
+  "l-plymouth-lifeboat": {
+    "title": "Plymouth Lifeboat Station",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plymouth_Lifeboat_Station"
+  },
+  "l-severn-class": {
+    "title": "Severn-class lifeboat",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Severn-class_lifeboat"
+  },
+  "l-dartmouth-jetty": {
+    "title": "Dartmouth railway station",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dartmouth_railway_station"
+  },
+  "l-mallaig": {
+    "title": "Mallaig",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mallaig"
+  },
+  "l-fishing-trawler": {
+    "title": "Fishing trawler",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fishing_trawler"
+  },
+  "l-meygen": {
+    "title": "MeyGen",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/MeyGen"
+  },
+  "l-robin-rigg": {
+    "title": "Robin Rigg Wind Farm",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Robin_Rigg_Wind_Farm"
+  },
+  "l-vestas-v90": {
+    "title": "Vestas V90",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vestas_V90"
+  },
+  "l-california-oil": {
+    "title": "Offshore oil and gas in California",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Offshore_oil_and_gas_in_California"
+  },
+  "l-platform-holly": {
+    "title": "Platform Holly",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Platform_Holly"
+  },
+  "l-feeder-ship": {
+    "title": "Feeder ship",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Feeder_ship"
+  },
+  "l-rickmer-rickmers": {
+    "title": "Rickmer Rickmers",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rickmer_Rickmers"
+  },
+  "l-stad-amsterdam": {
+    "title": "Stad Amsterdam",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stad_Amsterdam"
+  },
+  "l-rv-atlantis": {
+    "title": "RV Atlantis (AGOR-25)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/RV_Atlantis_(AGOR-25)"
+  },
+  "l-ccgs-amundsen": {
+    "title": "CCGS Amundsen",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/CCGS_Amundsen"
+  },
+  "l-catamaran": {
+    "title": "Catamaran",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Catamaran"
+  },
+  "l-stilt-house": {
+    "title": "Stilt house",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stilt_house"
+  }
+}

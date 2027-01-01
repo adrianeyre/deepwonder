@@ -1,0 +1,185 @@
+{
+  "id": "pale-ghost-shark",
+  "name": "Pale ghost shark",
+  "species": "Hydrolagus pallidus",
+  "site": "vents",
+  "group": "shark or ray",
+  "size": {
+    "metres": 1.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is as long as a six-year-old child is tall.",
+      "full": "The ones filmed on the Mid-Atlantic Ridge are around 1.2 metres long."
+    },
+    "source": "l-vent-fauna-handbook"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [3480, 3650],
+    "speed": 0.45,
+    "shy": 3
+  },
+  "look": {
+    "easy": "It is pale grey, with big eyes and a thin tail.",
+    "full": "A pale grey or white fish with a large head, big eyes, wide front fins and a body that narrows to a thin tail."
+  },
+  "hint": {
+    "easy": "Look for a pale shape that glides over the rocks near the vents.",
+    "full": "Look near the vent field for a pale fish that glides on wide front fins."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "It is called a ghost shark, but it is not really a shark. It is a cousin of sharks.",
+        "full": "It is not a true shark. It is a chimaera, a relative of sharks and rays."
+      },
+      "source": "wikipedia-hydrolagus-pallidus"
+    },
+    {
+      "id": "egg",
+      "text": {
+        "easy": "The mother lays eggs in hard cases.",
+        "full": "It lays eggs, each in a case like horn."
+      },
+      "source": "fishbase-hydrolagus-pallidus"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It has been found more than 3 kilometres down.",
+        "full": "It lives from 800 to 3,650 metres down."
+      },
+      "source": "wikipedia-hydrolagus-pallidus",
+      "behaviour": "swim"
+    },
+    {
+      "id": "new",
+      "text": {
+        "easy": "For a long time, people mixed it up with another ghost shark.",
+        "full": "Scientists have counted it as a species of its own only since 1990."
+      },
+      "source": "wikipedia-hydrolagus-pallidus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Scientists do not know much about its food. It likely eats small animals on the seabed.",
+      "full": "Its diet is poorly known. Chimaeras feed mostly on invertebrates of the seabed."
+    },
+    "source": "wikipedia-chimaera"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in the north-east Atlantic, from Iceland to the Canary Islands.",
+      "full": "It lives in the north-east Atlantic, near Iceland, the Canary Islands and the Mid-Atlantic Ridge."
+    },
+    "source": "wikipedia-hydrolagus-pallidus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe. Fishing nets in the deep may hurt it one day.",
+      "full": "Least Concern. Deep trawling could become a threat."
+    },
+    "source": "wikipedia-hydrolagus-pallidus"
+  },
+  "quiz": [
+    {
+      "id": "shark",
+      "ask": {
+        "easy": "Is a ghost shark a real shark?",
+        "full": "What is a ghost shark?"
+      },
+      "options": [
+        {
+          "easy": "No, it is a cousin of sharks",
+          "full": "A relative of sharks"
+        },
+        {
+          "easy": "Yes, it is the biggest one",
+          "full": "The largest shark"
+        },
+        {
+          "easy": "No, it is a whale",
+          "full": "A whale"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name plays a trick on you.",
+        "full": "Its name plays a trick on you."
+      },
+      "why": {
+        "easy": "It is a cousin of sharks.",
+        "full": "It is a chimaera, which is related to sharks and rays."
+      },
+      "source": "wikipedia-hydrolagus-pallidus"
+    },
+    {
+      "id": "egg",
+      "ask": {
+        "easy": "How do its babies start?",
+        "full": "How do its babies start?"
+      },
+      "options": [
+        {
+          "easy": "In eggs with hard cases",
+          "full": "In eggs with hard cases"
+        },
+        {
+          "easy": "In a nest of sticks",
+          "full": "In a nest of sticks"
+        },
+        {
+          "easy": "In a pouch",
+          "full": "In a pouch"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The cases are tough.",
+        "full": "The cases are tough."
+      },
+      "why": {
+        "easy": "The mother lays eggs in hard cases.",
+        "full": "The mother lays eggs in hard cases."
+      },
+      "source": "fishbase-hydrolagus-pallidus"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is it?",
+        "full": "What colour is it?"
+      },
+      "options": [
+        {
+          "easy": "Pale grey",
+          "full": "Pale grey"
+        },
+        {
+          "easy": "Bright red",
+          "full": "Bright red"
+        },
+        {
+          "easy": "Green with stripes",
+          "full": "Green with stripes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a ghost.",
+        "full": "Think of a ghost."
+      },
+      "why": {
+        "easy": "It is pale grey or white.",
+        "full": "It is pale grey or white."
+      },
+      "source": "wikipedia-hydrolagus-pallidus"
+    }
+  ],
+  "eats": ["small animals"],
+  "traits": ["has fins", "is pale", "lays eggs", "lives in the deep"]
+}

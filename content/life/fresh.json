@@ -1,0 +1,690 @@
+[
+  {
+    "kind": "animal",
+    "id": "black-grayling",
+    "name": "Black Baikal grayling",
+    "species": "Thymallus baicalensis",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives over stony shores of the lake: at 10-20 m in summer, and at 3-12 m from autumn. Shown from 3 to 20 m.",
+      "source": "l-baikal-ru-grayling"
+    },
+    "size": {
+      "metres": 0.34,
+      "measure": "long",
+      "source": "l-wikipedia-thymallus-baicalensis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/14941088",
+        "checked": "Outline, long first fin, place of the red patch and red fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/20772180",
+        "checked": "Rows of scales, silver side and dark head"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Thymallus_baicalensis",
+        "checked": "Rows of red spots on a dark olive first fin"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [3, 20],
+      "speed": 0.8,
+      "shy": 2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "lenok",
+    "name": "Lenok",
+    "species": "Brachymystax lenok",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "The Red Book of Buryatia says that it is found along the shores of Lake Baikal from the edge of the water down to 15-20 m.",
+      "source": "l-buryatia-red-book-lenok"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "l-fishbase-brachymystax-lenok"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/244145497",
+        "checked": "Outline, small mouth, dark spots and reddish tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/244144927",
+        "checked": "Blunt snout that hangs over the mouth, and the eye"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [3, 18],
+      "speed": 0.8,
+      "shy": 2.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "taimen",
+    "name": "Siberian taimen",
+    "species": "Hucho taimen",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "A page of Irkutsk State University says that it is met along the open shores of the lake, nearer to river mouths. It gives no depth, so 3-18 m, much like that of the grayling here, is our choice.",
+      "source": "l-isu-taimen"
+    },
+    "size": {
+      "metres": 1.1,
+      "measure": "long",
+      "source": "l-wikipedia-siberian-taimen"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/81905063",
+        "checked": "Long body, flat head, large mouth and red tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/440915907",
+        "checked": "Small dark spots on a pale side, and red anal and tail fins"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Hucho-taimen.html",
+        "checked": "Small cross-shaped spots on the head and sides"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [3, 18],
+      "speed": 1.1,
+      "shy": 3,
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "stone-sculpin",
+    "name": "Stone sculpin",
+    "species": "Paracottus knerii",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives on stones and sand from the shallows down to 50 m, and at most 100 m.",
+      "source": "l-wikipedia-stone-sculpin"
+    },
+    "size": {
+      "metres": 0.09,
+      "measure": "long",
+      "source": "l-fishbase-paracottus-knerii"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/29487796",
+        "checked": "Broad head, eyes on top, blotched back and large banded front fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/343437658",
+        "checked": "Shape from above and colour against stones"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 8,
+      "depth": [3, 45],
+      "speed": 0.15,
+      "shy": 0.8,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "northern-pike",
+    "name": "Northern pike",
+    "species": "Esox lucius",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "The Baikal Nature Reserve lists it in the coastal waters of the lake. It is a fish of the warm, shallow bays, so it stays between 3 and 8 m here.",
+      "source": "l-baikal-reserve-fauna"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "l-fishbase-esox-lucius"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/147901078",
+        "checked": "Outline, flat snout, fins set far back and pale spots in rows"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/486754787",
+        "checked": "Shape seen from below, belly and barred fins"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [3, 8],
+      "speed": 0.4,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "baikal-copepod",
+    "name": "Baikal copepod",
+    "species": "Epischura baikalensis",
+    "site": "baikal",
+    "group": "crustacean",
+    "lives": {
+      "note": "Lives through the whole depth of the lake and makes up 80-90% of its animal plankton. Shown in the upper 45 m, where most of a Dive takes place.",
+      "source": "l-wikipedia-epischurella"
+    },
+    "size": {
+      "metres": 0.002,
+      "measure": "long",
+      "source": "l-wikipedia-epischurella"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/8204706",
+        "checked": "A relative of the same genus: oval body, long feelers and forked tail"
+      },
+      {
+        "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/coastal/owc/OWCAtlas_Copepods.pdf",
+        "checked": "Another relative, Epischura lacustris: body from the side, narrow waist, and feelers as long as the body"
+      }
+    ],
+    "behaviour": {
+      "style": "swarm",
+      "count": 12,
+      "depth": [2, 45],
+      "speed": 0.06,
+      "shy": 0.1
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.2,
+      "crowd": 40,
+      "clear": 0.25
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "baikal-branching-sponge",
+    "name": "Baikal branching sponge",
+    "species": "Lubomirskia baikalensis",
+    "site": "baikal",
+    "lives": {
+      "note": "Grows on stones and rocks from 1 m down. It has branches from 3-4 m, and makes forests at 5-12 m. It is green where there is light.",
+      "source": "l-wikipedia-lubomirskia"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "tall",
+      "source": "l-baikal-ru-sponges"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/71360346",
+        "checked": "Thickness of the fingers, round tips and dark green colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/565368318",
+        "checked": "Many upright branches that part near the foot"
+      },
+      {
+        "url": "http://baikal.ru/en/baikal/excursion/porifera.html",
+        "checked": "Bright green forests near the shore"
+      }
+    ],
+    "count": 200,
+    "depth": [3.5, 25],
+    "grows": [0.25, 0.95],
+    "sink": 0.05,
+    "tint": ["#ffffff", "#e6f0c8", "#cfe3b0"],
+    "on": "rock"
+  },
+  {
+    "kind": "animal",
+    "id": "morelets-crocodile",
+    "name": "Morelet's crocodile",
+    "species": "Crocodylus moreletii",
+    "site": "cenote",
+    "group": "reptile",
+    "lives": {
+      "note": "A local newspaper reports one that lives in Casa Cenote in Tulum, and that the species lives in cenotes that join mangroves. The depth, near the surface, is our choice.",
+      "source": "l-tulum-times-crocodile"
+    },
+    "size": {
+      "metres": 2.1,
+      "measure": "long",
+      "source": "l-wikipedia-morelets-crocodile"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/14087969",
+        "checked": "Blunt snout, bands on the tail and pale lower side"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/55396967",
+        "checked": "How it hangs in the water with its legs back, and the length of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/41295171",
+        "checked": "Rows of plates and the legs"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [0.5, 6],
+      "speed": 0.6,
+      "shy": 1.5,
+      "breath": 60
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "mesoamerican-slider",
+    "name": "Mesoamerican slider",
+    "species": "Trachemys venusta",
+    "site": "cenote",
+    "group": "reptile",
+    "lives": {
+      "note": "The American Turtle Observatory says that the cenotes of the coast of Quintana Roo are home to it. The depth is our choice. The length is that of the whole animal with its head, tail and feet: the shell is about 26 cm of it.",
+      "source": "l-american-turtle-observatory"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "l-usgs-trachemys-venusta"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/32965363",
+        "checked": "Outline from above, rings on every plate and webbed feet"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/337372556",
+        "checked": "Stripes on the head and neck, and the yellow lower shell"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/424317276",
+        "checked": "Height of the shell and the rim"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [0.5, 8],
+      "speed": 0.35,
+      "shy": 1.2,
+      "breath": 60
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "yucatan-molly",
+    "name": "Yucatan molly",
+    "species": "Poecilia velifera",
+    "site": "cenote",
+    "group": "bony fish",
+    "lives": {
+      "note": "A guide by ECOSUR says that it is one of the main mollies of the cenotes, and feeds on the bottom. The depth, in the light near the surface, is our choice.",
+      "source": "ecosur-cenote-fishes"
+    },
+    "size": {
+      "metres": 0.09,
+      "measure": "long",
+      "source": "l-wikipedia-poecilia-velifera"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/60110836",
+        "checked": "Outline of a male, lines of pale spots and orange head"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/46761207",
+        "checked": "Height and pattern of the raised fin, and the round tail"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 18,
+      "depth": [1, 8],
+      "speed": 0.35,
+      "shy": 0.8,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "pale-catfish",
+    "name": "Pale catfish",
+    "species": "Rhamdia guatemalensis",
+    "site": "cenote",
+    "group": "bony fish",
+    "lives": {
+      "note": "A guide by ECOSUR says that it is the one fish found even in the oldest cenotes, and is very common. The depth, near the bottom, is our choice.",
+      "source": "ecosur-cenote-fishes"
+    },
+    "size": {
+      "metres": 0.27,
+      "measure": "long",
+      "source": "ecosur-cenote-fishes"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/39054722",
+        "checked": "Broad flat head and shape from above"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/8018360",
+        "checked": "Length of the whiskers, fins on the back and forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/33980569",
+        "checked": "Paler red-brown colour and lower whiskers"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [9, 20],
+      "speed": 0.35,
+      "shy": 1,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cave-isopod",
+    "name": "Cave isopod",
+    "species": "Creaseriella anops",
+    "site": "cenote",
+    "group": "crustacean",
+    "lives": {
+      "note": "A study of 22 flooded caves of Yucatan and Quintana Roo found it at 8-18 m in the Ox Bel Ha system near Tulum, and says that it has no eyes and no colour.",
+      "source": "l-creaseriella-size"
+    },
+    "size": {
+      "metres": 0.02,
+      "measure": "long",
+      "source": "l-creaseriella-size"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/62451953",
+        "checked": "Oval outline, plates and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/2426000",
+        "checked": "Seven pairs of legs, feelers and tail fan"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/492094217",
+        "checked": "Width of the tail plate"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 12,
+      "depth": [8, 18.5],
+      "speed": 0.03,
+      "shy": 0.3,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blind-cave-prawn",
+    "name": "Blind cave prawn",
+    "species": "Creaseria morleyi",
+    "site": "cenote",
+    "group": "crustacean",
+    "lives": {
+      "note": "A review of cave animals of Mexico says that it is known from more than 30 cenotes and caves of Campeche, Quintana Roo and Yucatan, and lists it in caves near Tulum. The depth is our choice. The length has the claws, held out in front, in it.",
+      "source": "l-mexican-cave-animals"
+    },
+    "size": {
+      "metres": 0.075,
+      "measure": "long",
+      "source": "l-creaseria-growth"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/6300985",
+        "checked": "Long thin claws, feelers, tail fan and amber colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/6395418",
+        "checked": "Paler colour, and body from the side"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 7,
+      "depth": [9, 20],
+      "speed": 0.06,
+      "shy": 0.6,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "stalagmite",
+    "name": "Stalagmites",
+    "species": "Limestone stalagmites",
+    "site": "cenote",
+    "lives": {
+      "note": "A stalagmite was collected at 17.7 m in the flooded Naharon cave near Tulum. It grew when the sea was lower and the cave was dry.",
+      "source": "l-naharon-stalagmite"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "tall",
+      "source": "l-wikipedia-stalagmite"
+    },
+    "references": [
+      {
+        "url": "https://www.nps.gov/subjects/caves/speleothems.htm",
+        "checked": "Round tops, swollen steps and groups on one mound"
+      },
+      {
+        "url": "https://xray-mag.com/content/mexicos-quintana-roo-cave-diving-yucatan-peninsula",
+        "checked": "Pale colour and rough skin under water in cenotes near Tulum"
+      }
+    ],
+    "count": 22,
+    "depth": [10, 19],
+    "grows": [0.8, 3.4],
+    "sink": 0.05,
+    "solid": {
+      "radius": 0.12,
+      "height": 0.85
+    },
+    "tint": ["#ffffff", "#efe2c6", "#d9cdb4"]
+  },
+  {
+    "kind": "thing",
+    "id": "cave-column",
+    "name": "Cave column",
+    "species": "Joined stalactite and stalagmite",
+    "site": "cenote",
+    "lives": {
+      "note": "A magazine report shows pillars from floor to roof in flooded cenotes near Tulum, in caves down to 18 m. The cave here is deeper than most of them, so the columns are tall.",
+      "source": "l-xray-mag-cenotes"
+    },
+    "size": {
+      "metres": 17.55,
+      "measure": "tall",
+      "source": "l-nps-speleothems"
+    },
+    "references": [
+      {
+        "url": "https://www.nps.gov/subjects/caves/speleothems.htm",
+        "checked": "Narrow waist, fluted shaft and wide foot"
+      },
+      {
+        "url": "https://xray-mag.com/content/mexicos-quintana-roo-cave-diving-yucatan-peninsula",
+        "checked": "Pillars among stalactites and stalagmites under water"
+      }
+    ],
+    "count": 4,
+    "depth": [17, 18],
+    "at": [
+      [-17, 30, 0.4],
+      [18, 35, 2.1],
+      [-29, 45, 3.6],
+      [-9, -17, 5]
+    ],
+    "grows": [17.55, 17.55],
+    "sink": 0.02,
+    "solid": {
+      "radius": 0.05,
+      "height": 1
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "flowstone-curtain",
+    "name": "Flowstone curtain",
+    "species": "Limestone drapery",
+    "site": "cenote",
+    "lives": {
+      "note": "A dive guide lists flowstone curtains in the flooded cenote Dreamgate, near Playa del Carmen. It gives no size, so 3-4.4 m is our choice.",
+      "source": "l-dreamgate-curtains"
+    },
+    "size": {
+      "metres": 3.5,
+      "measure": "tall",
+      "source": "l-dreamgate-curtains"
+    },
+    "references": [
+      {
+        "url": "https://www.nps.gov/subjects/caves/speleothems.htm",
+        "checked": "Thin sheet with brown and cream bands along its lower edge"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Flowstone",
+        "checked": "Folds that hang side by side, and the saw-tooth edge"
+      }
+    ],
+    "count": 8,
+    "depth": [4, 24],
+    "up": "ceiling",
+    "at": [
+      [-18, 22, 0.9],
+      [22, 24, -0.7],
+      [-17, -13, 2.2],
+      [13, -18, 0.4],
+      [-5, -25, 1.5],
+      [25, -6, 2.8],
+      [-6, 46, 0.3],
+      [25, 45, 1.9]
+    ],
+    "grows": [3, 4.4],
+    "tint": ["#ffffff", "#f2e4c8"]
+  },
+  {
+    "kind": "thing",
+    "id": "hanging-tree-roots",
+    "name": "Hanging tree roots",
+    "species": "Roots of forest trees",
+    "site": "cenote",
+    "lives": {
+      "note": "A travel report says that tree roots hang with the stalactites from the roof of cenote Tak Be Ha in Tulum. They are placed round the open pool, below the forest. No source gives a length, so 3-5 m is our choice.",
+      "source": "l-tak-be-ha-roots"
+    },
+    "size": {
+      "metres": 3.8,
+      "measure": "tall",
+      "source": "l-tak-be-ha-roots"
+    },
+    "references": [
+      {
+        "url": "https://artandlibrary.com/diving-the-cenotes-of-tulum/",
+        "checked": "Roots and stalactites side by side on the wall and roof of the cave"
+      },
+      {
+        "url": "http://aerialgeologist.blogspot.com/2013/05/cancun-trip-cenote-snorkeling.html",
+        "checked": "Long, almost straight cords, thin ones wound round thick ones, down to the water"
+      }
+    ],
+    "count": 10,
+    "depth": [4, 24],
+    "up": "ceiling",
+    "at": [
+      [9.2, 12.6, 0],
+      [15.2, 6.1, 2.4],
+      [15.6, -2.7, 4.8],
+      [12.5, -11.2, 0.9],
+      [4.3, -14.9, 3.3],
+      [-4.3, -15, 5.7],
+      [-12.2, -11, 1.8],
+      [-15.6, -2.7, 4.2],
+      [-15.6, 6.3, 0.4],
+      [-9.1, 12.5, 2.8]
+    ],
+    "grows": [3, 5.2],
+    "sway": 0.05
+  }
+]

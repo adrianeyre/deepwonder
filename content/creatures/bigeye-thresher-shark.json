@@ -1,0 +1,204 @@
+{
+  "id": "bigeye-thresher-shark",
+  "name": "Bigeye thresher shark",
+  "species": "Alopias superciliosus",
+  "site": "bluewater",
+  "group": "shark or ray",
+  "size": {
+    "metres": 3.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 and a half metres long. Half of that is its tail!",
+      "full": "It is commonly about 3.5 metres long. The top half of its tail is almost as long as the rest of the shark."
+    },
+    "source": "m-fishbase-bigeye-thresher"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 2,
+    "depth": [150, 430],
+    "speed": 1.5,
+    "shy": 3,
+    "special": ["feed"],
+    "night": {
+      "depth": [12, 90]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "By day it is deep down. At night it swims up to feed.",
+      "full": "Tagged sharks in the Atlantic were about 350 metres down by day, and about 70 metres down at night."
+    },
+    "source": "m-iccat-bigeye-thresher"
+  },
+  "look": {
+    "easy": "It has huge dark eyes and a very long tail.",
+    "full": "A purple-grey shark with huge eyes that look up, a deep groove on each side of its head, and a tail like a long strap."
+  },
+  "hint": {
+    "easy": "Go down deep by day, or come back at night. Look for a very long tail.",
+    "full": "By day, take the submarine down into the dark. At night it comes up, where a diver may meet it."
+  },
+  "facts": [
+    {
+      "id": "whip",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It hits fish with its long tail. Then it eats them.",
+        "full": "It stuns small fish and squid with its long tail, and then eats them."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Its big eyes help it to see in the dark.",
+        "full": "Its eyes are large and point up. They are made for seeing in dim light."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "updown",
+      "text": {
+        "easy": "It goes down in the day and up at night.",
+        "full": "It spends the day in deep water, and comes up towards the surface at night to eat."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "warm",
+      "text": {
+        "easy": "Its blood helps it to stay warm in cold water.",
+        "full": "Special blood vessels keep its body warmer than the sea around it, so it can live in cold, deep water."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "A mother has about two babies at a time.",
+        "full": "A mother gives birth to two to four live pups, and usually to two."
+      },
+      "source": "m-fishbase-bigeye-thresher"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats fish such as herring, hake and small tuna, and also squid and crustaceans."
+    },
+    "source": "m-flmnh-bigeye-thresher"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in warm and mild oceans nearly all round the world, mostly in the open sea. It is found round the Azores."
+    },
+    "source": "m-iccat-bigeye-thresher"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "Vulnerable. It has few babies, so it needs our care.",
+      "full": "Vulnerable. It grows slowly and has few young, so fishing can quickly make its number smaller."
+    },
+    "source": "m-fishbase-bigeye-thresher"
+  },
+  "quiz": [
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "What is its long tail for?",
+        "full": "What does this shark do with its long tail?"
+      },
+      "options": [
+        {
+          "easy": "To hit fish",
+          "full": "It stuns its food"
+        },
+        {
+          "easy": "To hold on to rocks",
+          "full": "It holds on to rocks"
+        },
+        {
+          "easy": "To dig in sand",
+          "full": "It digs in the sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Swish!",
+        "full": "It helps the shark to catch a meal."
+      },
+      "why": {
+        "easy": "It hits fish with its tail.",
+        "full": "It stuns fish and squid with its tail before it eats them."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "night",
+      "ask": {
+        "easy": "When does it swim up?",
+        "full": "When does it come up from the deep?"
+      },
+      "options": [
+        {
+          "easy": "At lunchtime",
+          "full": "At noon"
+        },
+        {
+          "easy": "In the morning",
+          "full": "When the sun rises"
+        },
+        {
+          "easy": "At night",
+          "full": "At night"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The moon may be out.",
+        "full": "It is dark both up there and down here."
+      },
+      "why": {
+        "easy": "It comes up at night to eat.",
+        "full": "It spends the day deep down, and comes up at night."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "Why are its eyes so big?",
+        "full": "Why does it need such large eyes?"
+      },
+      "options": [
+        {
+          "easy": "To look pretty",
+          "full": "To frighten whales"
+        },
+        {
+          "easy": "To see in the dark",
+          "full": "To see in dim light"
+        },
+        {
+          "easy": "To keep warm",
+          "full": "To keep its head warm"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is dark deep down.",
+        "full": "Not much light gets that far down."
+      },
+      "why": {
+        "easy": "They help it to see in the dark.",
+        "full": "Its eyes are made for seeing in dim light."
+      },
+      "source": "m-flmnh-bigeye-thresher"
+    }
+  ],
+  "eats": ["small fish", "squid"],
+  "traits": ["has fins", "has a long tail", "has big eyes", "has live young", "longer than a grown-up"]
+}

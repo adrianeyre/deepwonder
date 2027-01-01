@@ -1,0 +1,200 @@
+{
+  "id": "electric-eel",
+  "name": "Electric eel",
+  "species": "Electrophorus varii",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is longer than 1 metre.",
+      "full": "The ones here are usually more than 1 metre long."
+    },
+    "source": "amazon-fb-eel"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [2, 7],
+    "speed": 0.4,
+    "shy": 1.5,
+    "breath": 90,
+    "hugsBottom": true,
+    "special": ["rest"],
+    "night": {
+      "style": "roam",
+      "special": ["hunt"]
+    }
+  },
+  "look": {
+    "easy": "It is long and round like a snake, with a flat head and a long fin under it.",
+    "full": "A long, dark, rounded fish with a broad, flat head and one fin that runs along its belly."
+  },
+  "hint": {
+    "easy": "Look on the muddy bottom for a long, dark shape.",
+    "full": "Look on the muddy riverbed for a long, dark body that waves only the fin below it."
+  },
+  "facts": [
+    {
+      "id": "shock",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It makes electricity! Its shock can stop a fish from moving.",
+        "full": "It makes electric shocks to stun its prey. This kind can reach 572 volts."
+      },
+      "source": "wikipedia-electrophorus-varii"
+    },
+    {
+      "id": "air",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It is a fish, but it must breathe air.",
+        "full": "It gets most of its oxygen from air, and comes up about every two minutes."
+      },
+      "source": "amazon-w-eel"
+    },
+    {
+      "id": "noteel",
+      "text": {
+        "easy": "It is not an eel. Its cousins are knifefish.",
+        "full": "It is not a true eel. It belongs to the knifefishes."
+      },
+      "source": "amazon-w-eel"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "The father makes a nest with his spit.",
+        "full": "The male makes a nest from his saliva, and guards it."
+      },
+      "source": "amazon-w-eel"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mainly fish."
+    },
+    "source": "amazon-w-eel"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers in the Amazon lowlands.",
+      "full": "It lives in lowland rivers all over the Amazon Basin."
+    },
+    "source": "wikipedia-electrophorus-varii"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "amazon-w-eel"
+  },
+  "quiz": [
+    {
+      "id": "shock",
+      "ask": {
+        "easy": "What can it make?",
+        "full": "What can it make?"
+      },
+      "options": [
+        {
+          "easy": "Electricity",
+          "full": "Electricity"
+        },
+        {
+          "easy": "Honey",
+          "full": "Honey"
+        },
+        {
+          "easy": "Ink",
+          "full": "Ink"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It makes a lamp work.",
+        "full": "It makes a lamp work."
+      },
+      "why": {
+        "easy": "It makes electricity to stun fish.",
+        "full": "It makes electricity to stun fish."
+      },
+      "source": "wikipedia-electrophorus-varii"
+    },
+    {
+      "id": "air",
+      "ask": {
+        "easy": "Why does it come up to the top?",
+        "full": "Why does it come up to the top?"
+      },
+      "options": [
+        {
+          "easy": "To breathe",
+          "full": "To breathe"
+        },
+        {
+          "easy": "To see the sun",
+          "full": "To see the sun"
+        },
+        {
+          "easy": "To fly",
+          "full": "To fly"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You do it all day too.",
+        "full": "You do it all day too."
+      },
+      "why": {
+        "easy": "It has to breathe air.",
+        "full": "It has to breathe air."
+      },
+      "source": "amazon-w-eel"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What is its nest made of?",
+        "full": "What is its nest made of?"
+      },
+      "options": [
+        {
+          "easy": "Spit",
+          "full": "Spit"
+        },
+        {
+          "easy": "Bricks",
+          "full": "Bricks"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It comes from the father’s mouth.",
+        "full": "It comes from the father’s mouth."
+      },
+      "why": {
+        "easy": "The father makes it with his saliva.",
+        "full": "The father makes it with his saliva."
+      },
+      "source": "amazon-w-eel"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["has fins", "has no scales", "breathes air", "lives in rivers", "lives in warm water"],
+  "night": {
+    "text": {
+      "easy": "It rests by day and hunts at night.",
+      "full": "It is active at night."
+    },
+    "source": "amazon-w-eel"
+  }
+}

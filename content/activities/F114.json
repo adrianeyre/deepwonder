@@ -1,0 +1,70 @@
+{
+  "place": {
+    "easy": "A mangrove in Southeast Asia. Archerfish live here.",
+    "full": "This is a mangrove estuary in Southeast Asia, where archerfish really live."
+  },
+  "scene": {
+    "easy": "An archerfish looks up through the water at a leaf",
+    "full": "An archerfish looks up through the water at a leaf"
+  },
+  "angle": {
+    "easy": "Angle of the jet",
+    "full": "Angle of the jet"
+  },
+  "shoot": {
+    "easy": "Squirt",
+    "full": "Squirt"
+  },
+  "show": {
+    "easy": "Show where the light bends",
+    "full": "Show where the light bends"
+  },
+  "high": {
+    "easy": "Too high. Try a smaller angle.",
+    "full": "The water flew over the leaf. Try a smaller angle."
+  },
+  "low": {
+    "easy": "Too low. Try a bigger angle.",
+    "full": "The water fell short of the leaf. Try a bigger angle."
+  },
+  "hit": {
+    "easy": "Splash! You hit the leaf.",
+    "full": "Splash! The water reached the leaf."
+  },
+  "again": {
+    "easy": "Move the leaf",
+    "full": "Move the leaf"
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Light bends when it goes from air into water. So the leaf is not where it seems to be.",
+        "full": "Light bends as it passes from air into water. This is called refraction. To the fish, the leaf seems higher than it really is."
+      },
+      "source": "d-refraction",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "An archerfish gets this right. It learns by trying and by watching.",
+        "full": "Archerfish allow for the bending light and aim at the true position. Young ones improve with practice, and by watching others."
+      },
+      "source": "d-archerfish",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "It squirts water at an insect on a leaf. The insect falls, and the fish eats.",
+        "full": "An archerfish squirts a jet of water at an insect on a plant above, and eats it when it falls. It can hit targets about 1.5 metres away."
+      },
+      "source": "d-archerfish",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Miss as often as you like. There is always more water!",
+        "full": "Try as many times as you like. In this puzzle there is only a leaf to aim at."
+      }
+    }
+  ]
+}

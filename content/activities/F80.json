@@ -1,0 +1,3953 @@
+{
+  "met": {
+    "easy": "About animals you have met",
+    "full": "About Creatures that you have Scanned"
+  },
+  "sea": {
+    "easy": "About the sea",
+    "full": "About the sea"
+  },
+  "boat": {
+    "easy": "About diving and the boat",
+    "full": "About diving and the boat"
+  },
+  "rest": {
+    "easy": "About animals you may meet soon",
+    "full": "About Creatures that you may meet later"
+  },
+  "says": {
+    "easy": "The Captain says",
+    "full": "The Captain says"
+  },
+  "pick": {
+    "easy": "Pick a question below.",
+    "full": "Choose any question below."
+  },
+  "asked": {
+    "easy": "Questions asked",
+    "full": "Questions asked"
+  },
+  "all": [
+    {
+      "id": "blue",
+      "ask": {
+        "easy": "Why is the sea blue?",
+        "full": "Why is the sea blue?"
+      },
+      "text": {
+        "easy": "Water soaks up red light. Blue light is left for us to see.",
+        "full": "Water absorbs the red part of sunlight. The blue part is left, and that is what we see."
+      },
+      "fact": true,
+      "source": "c-blue"
+    },
+    {
+      "id": "salty",
+      "ask": {
+        "easy": "Why is the sea salty?",
+        "full": "Why is the sea salty?"
+      },
+      "text": {
+        "easy": "Rain washes salt out of rocks. Rivers carry it to the sea.",
+        "full": "Most of the salt comes from rocks on land. Rain wears it away, and rivers carry it to the sea."
+      },
+      "fact": true,
+      "source": "c-salty"
+    },
+    {
+      "id": "deep",
+      "ask": {
+        "easy": "How deep is the sea?",
+        "full": "How deep is the ocean?"
+      },
+      "text": {
+        "easy": "On average it is more than 3 kilometres deep.",
+        "full": "On average it is 3,682 metres deep. That is nearly four kilometres."
+      },
+      "fact": true,
+      "source": "c-depth"
+    },
+    {
+      "id": "dark",
+      "ask": {
+        "easy": "Is it dark at the bottom?",
+        "full": "How far down does sunlight go?"
+      },
+      "text": {
+        "easy": "Yes. Below 1,000 metres there is no sunlight at all.",
+        "full": "There is little sunlight below 200 metres, and none reaches past 1,000 metres."
+      },
+      "fact": true,
+      "source": "c-light"
+    },
+    {
+      "id": "air",
+      "ask": {
+        "easy": "Does the sea help us to breathe?",
+        "full": "Does the sea help us to breathe?"
+      },
+      "text": {
+        "easy": "Yes. Tiny living things in the sea make about half of the oxygen on Earth.",
+        "full": "Yes. Scientists think that about half of the oxygen made on Earth comes from the ocean, mostly from drifting plankton."
+      },
+      "fact": true,
+      "source": "c-oxygen"
+    },
+    {
+      "id": "plankton",
+      "ask": {
+        "easy": "Where does food in the sea begin?",
+        "full": "Where does food in the sea begin?"
+      },
+      "text": {
+        "easy": "With tiny living things called phytoplankton. They need sunlight.",
+        "full": "With phytoplankton. They are tiny, plant-like living things that grow in sunlight, and many animals depend on them."
+      },
+      "fact": true,
+      "source": "c-phyto"
+    },
+    {
+      "id": "snow",
+      "ask": {
+        "easy": "Does it snow in the sea?",
+        "full": "What is marine snow?"
+      },
+      "text": {
+        "easy": "In a way! Tiny scraps of food drift down like snow.",
+        "full": "It is a shower of tiny scraps, such as bits of dead plankton, which drift down and feed animals in the deep."
+      },
+      "fact": true,
+      "source": "c-snow"
+    },
+    {
+      "id": "vents",
+      "ask": {
+        "easy": "Is there hot water under the sea?",
+        "full": "What is a hydrothermal vent?"
+      },
+      "text": {
+        "easy": "Yes. In some places, hot water comes out of the seabed.",
+        "full": "It is an opening in the seabed. Sea water sinks into cracks, is heated by hot rock below, and flows out again."
+      },
+      "fact": true,
+      "source": "c-vents"
+    },
+    {
+      "id": "corals",
+      "ask": {
+        "easy": "What is coral bleaching?",
+        "full": "What is coral bleaching?"
+      },
+      "text": {
+        "easy": "When the sea is too warm, corals lose their colour. They can get better if it cools.",
+        "full": "When water is too warm, corals push out the algae that live inside them, and turn white. A bleached coral is still alive, and can recover."
+      },
+      "fact": true,
+      "source": "c-bleaching"
+    },
+    {
+      "id": "light",
+      "ask": {
+        "easy": "Why do lighthouses have big lenses?",
+        "full": "Why do lighthouses have such large lenses?"
+      },
+      "text": {
+        "easy": "The lens gathers the light into one strong beam.",
+        "full": "The lens gathers light that would spread out, and sends it to sea as a strong beam."
+      },
+      "fact": true,
+      "source": "c-fresnel"
+    },
+    {
+      "id": "rip",
+      "ask": {
+        "easy": "What if the sea pulls me away?",
+        "full": "What should I do in a rip current?"
+      },
+      "text": {
+        "easy": "Do not swim against it. Lie back and float. Put your hand up and shout for help.",
+        "full": "Do not swim against it. If you can stand, wade. If you can, swim along the shore until you are free. If you are tired, float on your back. Raise a hand and shout for help."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "id": "flags",
+      "ask": {
+        "easy": "Where is it safe to swim?",
+        "full": "Where should I swim at the beach?"
+      },
+      "text": {
+        "easy": "Swim between the red and yellow flags. A lifeguard is watching there.",
+        "full": "Swim at a lifeguarded beach, between the red and yellow flags."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "id": "bell",
+      "ask": {
+        "easy": "How did people dive long ago?",
+        "full": "How did people dive before Scuba?"
+      },
+      "text": {
+        "easy": "They sat in a big bell with air inside.",
+        "full": "One way was a diving bell: a heavy chamber, open at the bottom, that kept air inside as it was lowered."
+      },
+      "fact": true,
+      "source": "c-bell"
+    },
+    {
+      "id": "turtle1",
+      "creature": "green-turtle",
+      "ask": {
+        "easy": "Can a turtle breathe under water?",
+        "full": "Can turtles breathe under water?"
+      },
+      "text": {
+        "easy": "No. It comes up for air, then dives again.",
+        "full": "No. They are reptiles and must come up for air, but a resting turtle can stay down for several hours."
+      },
+      "fact": true,
+      "source": "w-green-turtle"
+    },
+    {
+      "id": "turtle2",
+      "creature": "green-turtle",
+      "ask": {
+        "easy": "Do turtles go home?",
+        "full": "How do turtles choose a beach for their eggs?"
+      },
+      "text": {
+        "easy": "Yes. A mother goes back to the beach where she hatched.",
+        "full": "Females return to the beach where they hatched. This is called natal homing."
+      },
+      "fact": true,
+      "source": "w-green-turtle"
+    },
+    {
+      "id": "clown",
+      "creature": "clownfish",
+      "ask": {
+        "easy": "Why is a clownfish not stung?",
+        "full": "Why do anemones not sting clownfish?"
+      },
+      "text": {
+        "easy": "It has slime on its skin that keeps it safe.",
+        "full": "A layer of mucus on a clownfish’s skin protects it from the stings."
+      },
+      "fact": true,
+      "source": "wikipedia-clownfish"
+    },
+    {
+      "id": "manta",
+      "creature": "manta-ray",
+      "ask": {
+        "easy": "What does a manta ray eat?",
+        "full": "What does a manta ray eat?"
+      },
+      "text": {
+        "easy": "It only eats tiny animals that drift in the sea.",
+        "full": "Only tiny drifting animals called zooplankton. It swims with its mouth open and sieves them from the water."
+      },
+      "fact": true,
+      "source": "w-manta"
+    },
+    {
+      "id": "octo",
+      "creature": "octopus",
+      "ask": {
+        "easy": "How does an octopus hide?",
+        "full": "How does an octopus hide?"
+      },
+      "text": {
+        "easy": "It changes its colour and its bumps to match the seabed.",
+        "full": "It changes the colour, pattern and texture of its skin. One researcher counted about 1,000 changes in seven hours."
+      },
+      "fact": true,
+      "source": "w-octopus-cyanea"
+    },
+    {
+      "id": "parrot",
+      "creature": "parrotfish",
+      "ask": {
+        "easy": "Do fish make sand?",
+        "full": "Is it true that parrotfish make sand?"
+      },
+      "text": {
+        "easy": "Parrotfish do! They grind up rock and poo it out as sand.",
+        "full": "Yes. They grind up the coral rock that they swallow, and pass it out as sand."
+      },
+      "fact": true,
+      "source": "w-parrotfish"
+    },
+    {
+      "id": "clam",
+      "creature": "giant-clam",
+      "ask": {
+        "easy": "Can a giant clam trap a diver?",
+        "full": "Can a giant clam trap a diver?"
+      },
+      "text": {
+        "easy": "No. A grown-up clam cannot even shut all the way.",
+        "full": "It is very unlikely. Adults cannot shut their shells completely."
+      },
+      "fact": true,
+      "source": "w-giant-clam"
+    },
+    {
+      "id": "horse",
+      "creature": "seahorse",
+      "ask": {
+        "easy": "Do seahorse dads have the babies?",
+        "full": "Is it true that seahorse fathers carry the eggs?"
+      },
+      "text": {
+        "easy": "Yes. The dad carries the eggs in a pouch.",
+        "full": "Yes. He carries them in a pouch for 9 to 45 days, until tiny seahorses swim out."
+      },
+      "fact": true,
+      "source": "w-seahorse"
+    },
+    {
+      "id": "dolphin",
+      "creature": "bottlenose-dolphin",
+      "ask": {
+        "easy": "Is a dolphin a fish?",
+        "full": "Is a dolphin a fish?"
+      },
+      "text": {
+        "easy": "No. It is a mammal, like you, and it breathes air.",
+        "full": "No. Dolphins are mammals with lungs, and breathe through a blowhole on top of the head."
+      },
+      "fact": true,
+      "source": "w-bottlenose"
+    },
+    {
+      "id": "shark",
+      "creature": "blacktip-reef-shark",
+      "ask": {
+        "easy": "Do sharks lay eggs?",
+        "full": "Do blacktip reef sharks lay eggs?"
+      },
+      "text": {
+        "easy": "Not this one. Its pups are born swimming.",
+        "full": "No. Mothers give birth to live young, usually with four pups at a time."
+      },
+      "fact": true,
+      "source": "w-blacktip"
+    },
+    {
+      "id": "emperor",
+      "creature": "emperor-penguin",
+      "ask": {
+        "easy": "How do penguins keep warm?",
+        "full": "How do emperor penguins keep warm?"
+      },
+      "text": {
+        "easy": "They stand close together in a big huddle.",
+        "full": "They huddle in groups of ten to several hundred birds, each leaning on a neighbour."
+      },
+      "fact": true,
+      "source": "w-emperor-penguin"
+    },
+    {
+      "id": "krill",
+      "creature": "krill",
+      "ask": {
+        "easy": "How many krill are there?",
+        "full": "How many krill are there?"
+      },
+      "text": {
+        "easy": "So many that nobody can count them. Together they weigh as much as millions of whales.",
+        "full": "Too many to count. Scientists estimate that all the Antarctic krill together weigh about 400 million tonnes."
+      },
+      "fact": true,
+      "source": "w-krill"
+    },
+    {
+      "id": "orca",
+      "creature": "orca",
+      "ask": {
+        "easy": "Is a killer whale a whale?",
+        "full": "Are killer whales really whales?"
+      },
+      "text": {
+        "easy": "It is the biggest kind of dolphin.",
+        "full": "They belong to the dolphin family, and are its largest members."
+      },
+      "fact": true,
+      "source": "w-orca"
+    },
+    {
+      "id": "hump",
+      "creature": "humpback-whale",
+      "ask": {
+        "easy": "Do whales sing?",
+        "full": "Do whales really sing?"
+      },
+      "text": {
+        "easy": "Yes. Male humpbacks sing long songs.",
+        "full": "Yes. Male humpbacks sing complicated songs, and can repeat each one many times."
+      },
+      "fact": true,
+      "source": "w-humpback"
+    },
+    {
+      "id": "weddell",
+      "creature": "weddell-seal",
+      "ask": {
+        "easy": "How does a seal breathe under ice?",
+        "full": "How does a seal breathe under the ice?"
+      },
+      "text": {
+        "easy": "It keeps holes open in the ice and comes up for air.",
+        "full": "Weddell seals keep breathing holes open in the ice, and come up to them for air."
+      },
+      "fact": true,
+      "source": "w-weddell-seal"
+    },
+    {
+      "id": "ice",
+      "creature": "icefish",
+      "ask": {
+        "easy": "Why does an icefish not freeze?",
+        "full": "Why does an icefish not freeze?"
+      },
+      "text": {
+        "easy": "It has something in its blood that stops ice.",
+        "full": "Its blood contains natural antifreeze, which keeps ice from forming inside its body."
+      },
+      "fact": true,
+      "source": "w-blackfin-icefish"
+    },
+    {
+      "id": "angler",
+      "creature": "anglerfish",
+      "ask": {
+        "easy": "Why does an anglerfish have a light?",
+        "full": "What makes an anglerfish’s light?"
+      },
+      "text": {
+        "easy": "The light brings food close. Tiny living things inside make it glow.",
+        "full": "Bacteria that live inside her lure make it glow, and the light brings food close."
+      },
+      "fact": true,
+      "source": "w-humpback-anglerfish"
+    },
+    {
+      "id": "squid",
+      "creature": "giant-squid",
+      "ask": {
+        "easy": "How big is a giant squid’s eye?",
+        "full": "How big is a giant squid’s eye?"
+      },
+      "text": {
+        "easy": "As big as a dinner plate!",
+        "full": "At least 27 centimetres across, which is about the size of a dinner plate."
+      },
+      "fact": true,
+      "source": "w-giant-squid"
+    },
+    {
+      "id": "sperm",
+      "creature": "sperm-whale",
+      "ask": {
+        "easy": "How long can a whale stay down?",
+        "full": "How long can a sperm whale hold its breath?"
+      },
+      "text": {
+        "easy": "A sperm whale can dive for 45 minutes.",
+        "full": "Its dives often reach 600 metres, and can last for 45 minutes."
+      },
+      "fact": true,
+      "source": "noaa-sperm-whale"
+    },
+    {
+      "id": "vampire",
+      "creature": "vampire-squid",
+      "ask": {
+        "easy": "Does a vampire squid bite?",
+        "full": "Is a vampire squid a vampire?"
+      },
+      "text": {
+        "easy": "No. It eats tiny scraps that fall like snow.",
+        "full": "No, and it is not a squid either. It eats marine snow, the tiny scraps that sink from above."
+      },
+      "fact": true,
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "id": "dumbo",
+      "creature": "dumbo-octopus",
+      "ask": {
+        "easy": "Which octopus lives the deepest?",
+        "full": "Which octopus lives the deepest?"
+      },
+      "text": {
+        "easy": "The dumbo octopus. It has fins like big ears.",
+        "full": "Dumbo octopuses. Some live as deep as 7,000 metres."
+      },
+      "fact": true,
+      "source": "aop-dumbo-octopus"
+    },
+    {
+      "id": "whaleshark",
+      "creature": "whale-shark",
+      "ask": {
+        "easy": "What is the biggest fish?",
+        "full": "What is the biggest fish in the sea?"
+      },
+      "text": {
+        "easy": "The whale shark. It is slow and gentle.",
+        "full": "The whale shark. The longest one reliably measured was 18.8 metres, and it is no danger to people."
+      },
+      "fact": true,
+      "source": "wikipedia-whale-shark"
+    },
+    {
+      "id": "bluewhale",
+      "creature": "blue-whale",
+      "ask": {
+        "easy": "What is the biggest animal?",
+        "full": "What is the biggest animal that has ever lived?"
+      },
+      "text": {
+        "easy": "The blue whale. It is bigger than any dinosaur we know.",
+        "full": "The blue whale is the largest animal known to have ever existed. It can weigh as much as 200 tonnes."
+      },
+      "fact": true,
+      "source": "wikipedia-blue-whale"
+    },
+    {
+      "id": "fur",
+      "creature": "sea-otter",
+      "ask": {
+        "easy": "How does a sea otter keep warm?",
+        "full": "How does a sea otter keep warm?"
+      },
+      "text": {
+        "easy": "It has the thickest fur of any animal.",
+        "full": "With fur. It has the densest fur of any animal, and no thick layer of blubber like other marine mammals."
+      },
+      "source": "mba-sea-otter",
+      "fact": true
+    },
+    {
+      "id": "tusk",
+      "creature": "narwhal",
+      "ask": {
+        "easy": "What is a narwhal’s tusk?",
+        "full": "What is a narwhal’s tusk?"
+      },
+      "text": {
+        "easy": "It is really a long tooth!",
+        "full": "It is a tooth that grows in a spiral through the upper lip. It can be 1.5 to 3 metres long."
+      },
+      "source": "wikipedia-narwhal",
+      "fact": true
+    },
+    {
+      "id": "pink",
+      "creature": "amazon-river-dolphin",
+      "ask": {
+        "easy": "Are there really pink dolphins?",
+        "full": "Are there really pink dolphins?"
+      },
+      "text": {
+        "easy": "Yes, in the Amazon. They are born grey, and turn pink as they grow up.",
+        "full": "Yes, in the Amazon. Young river dolphins are dark grey. They grow paler with age, and adults turn pink."
+      },
+      "source": "wikipedia-amazon-river-dolphin",
+      "fact": true
+    },
+    {
+      "id": "lake",
+      "creature": "baikal-seal",
+      "ask": {
+        "easy": "Can a seal live in a lake?",
+        "full": "Can a seal live in a lake?"
+      },
+      "text": {
+        "easy": "Yes. The Baikal seal lives only in one lake, far from the sea.",
+        "full": "Yes. The Baikal seal lives only in Lake Baikal. It is one of the few seals that live entirely in fresh water."
+      },
+      "source": "wikipedia-baikal-seal",
+      "fact": true
+    },
+    {
+      "id": "noeyes",
+      "creature": "mexican-blind-brotula",
+      "ask": {
+        "easy": "How does a fish with no eyes find its way?",
+        "full": "How does a fish with no eyes find its way?"
+      },
+      "text": {
+        "easy": "Special parts of its head help it to find its way in the dark.",
+        "full": "The blind brotula has sense organs on its head, which help it to find its way in the dark."
+      },
+      "source": "wikipedia-mexican-blind-brotula",
+      "fact": true
+    },
+    {
+      "id": "dino",
+      "creature": "mosasaur",
+      "ask": {
+        "easy": "Was a mosasaur a dinosaur?",
+        "full": "Was a mosasaur a dinosaur?"
+      },
+      "text": {
+        "easy": "No. It was a cousin of lizards and snakes.",
+        "full": "No. Mosasaurs were marine reptiles, from the same group as lizards and snakes."
+      },
+      "source": "wikipedia-mosasaur",
+      "fact": true
+    },
+    {
+      "id": "sneeze",
+      "creature": "marine-iguana",
+      "ask": {
+        "easy": "Why does a marine iguana sneeze?",
+        "full": "Why does a marine iguana sneeze?"
+      },
+      "text": {
+        "easy": "It is blowing salt out of its nose.",
+        "full": "It is getting rid of salt. Special glands take extra salt from its blood, and it blows the salt out of its nostrils."
+      },
+      "source": "wikipedia-marine-iguana",
+      "fact": true
+    },
+    {
+      "id": "cousin",
+      "creature": "west-indian-manatee",
+      "ask": {
+        "easy": "Which big land animal is a cousin of the manatee?",
+        "full": "Which big land animal is a cousin of the manatee?"
+      },
+      "text": {
+        "easy": "The elephant!",
+        "full": "The elephant. A manatee’s bendy snout can even grip plants, a little like an elephant’s trunk."
+      },
+      "source": "wikipedia-west-indian-manatee",
+      "fact": true
+    },
+    {
+      "id": "deepfish",
+      "creature": "mariana-snailfish",
+      "ask": {
+        "easy": "How deep can a fish live?",
+        "full": "How deep can a fish live?"
+      },
+      "text": {
+        "easy": "The Mariana snailfish can live 8 kilometres down. It is one of the deepest fish of all.",
+        "full": "The Mariana snailfish lives about 6,200 to 8,000 metres down, which makes it one of the deepest-living fish known."
+      },
+      "source": "wikipedia-pseudoliparis-swirei",
+      "fact": true
+    },
+    {
+      "id": "arm",
+      "creature": "common-starfish",
+      "ask": {
+        "easy": "Can a starfish grow a new arm?",
+        "full": "Can a starfish grow a new arm?"
+      },
+      "text": {
+        "easy": "Yes! It takes a year or two.",
+        "full": "Yes. A common starfish can regrow a lost arm within one to two years."
+      },
+      "source": "marlin-common-starfish",
+      "fact": true
+    },
+    {
+      "id": "plunge",
+      "creature": "cape-gannet",
+      "ask": {
+        "easy": "How does a gannet hit the water without getting hurt?",
+        "full": "How does a gannet hit the water without getting hurt?"
+      },
+      "text": {
+        "easy": "Air under its skin works like bubble wrap.",
+        "full": "Air sacs under the skin of its face and chest cushion the splash, a bit like bubble wrap."
+      },
+      "source": "wikipedia-gannet",
+      "fact": true
+    },
+    {
+      "id": "eels",
+      "creature": "european-eel",
+      "ask": {
+        "easy": "Where do eels come from?",
+        "full": "Where do eels come from?"
+      },
+      "text": {
+        "easy": "They begin life in the sea. They live in rivers for years, and then swim back to the sea.",
+        "full": "They begin life in the ocean and spend most of their lives in rivers and coastal waters. Then they swim thousands of kilometres to breed in the Sargasso Sea."
+      },
+      "source": "wikipedia-european-eel",
+      "fact": true
+    },
+    {
+      "id": "basking",
+      "creature": "basking-shark",
+      "ask": {
+        "easy": "Is a basking shark dangerous?",
+        "full": "Is a basking shark dangerous?"
+      },
+      "text": {
+        "easy": "No. It is very big, but it does not hurt people.",
+        "full": "No. It is the second-largest fish alive, but it is not aggressive and is harmless to people."
+      },
+      "source": "wikipedia-basking-shark",
+      "fact": true
+    },
+    {
+      "id": "nosun",
+      "creature": "vent-shrimp",
+      "ask": {
+        "easy": "What do vent shrimps eat, with no sunlight?",
+        "full": "What do vent shrimps eat, with no sunlight?"
+      },
+      "text": {
+        "easy": "Tiny living things grow inside the shrimp’s head. They give the shrimp its food.",
+        "full": "Bacteria live in the large gill chamber near the shrimp’s head. They use chemicals from the vent to make food, and supply most of what it needs."
+      },
+      "source": "wikipedia-rimicaris-exoculata",
+      "fact": true
+    },
+    {
+      "id": "adelie-penguin",
+      "creature": "adelie-penguin",
+      "ask": {
+        "easy": "Where do Adélie penguins go in winter?",
+        "full": "Where do Adélie penguins go in winter?"
+      },
+      "text": {
+        "easy": "They move to where there is some sunlight.",
+        "full": "Most of them move north through the pack ice, to places that have light for at least part of the day."
+      },
+      "fact": true,
+      "source": "w-adelie-penguin"
+    },
+    {
+      "id": "african-penguin",
+      "creature": "african-penguin",
+      "ask": {
+        "easy": "Why is a penguin black and white?",
+        "full": "Why is an African penguin black and white?"
+      },
+      "text": {
+        "easy": "It makes the penguin hard to see in the water.",
+        "full": "It is hard to spot. From above, its black back blends in with dark water. From below, its white front is hard to see."
+      },
+      "fact": true,
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "amazonian-manatee",
+      "creature": "amazonian-manatee",
+      "ask": {
+        "easy": "How much does a manatee eat?",
+        "full": "How much can an Amazonian manatee eat in a day?"
+      },
+      "text": {
+        "easy": "A lot! It eats big piles of water plants every day.",
+        "full": "In one day it can eat water plants weighing up to eight per cent of its own body weight."
+      },
+      "fact": true,
+      "source": "adw-amazonian-manatee"
+    },
+    {
+      "id": "ammonite",
+      "creature": "ammonite",
+      "ask": {
+        "easy": "How did an ammonite float?",
+        "full": "How did an ammonite keep from sinking?"
+      },
+      "text": {
+        "easy": "It had gas inside its shell.",
+        "full": "The older parts of its shell held gas, which kept it from sinking."
+      },
+      "fact": true,
+      "source": "wikipedia-ammonoidea"
+    },
+    {
+      "id": "archelon",
+      "creature": "archelon",
+      "ask": {
+        "easy": "What was Archelon’s beak for?",
+        "full": "What was Archelon’s hooked beak for?"
+      },
+      "text": {
+        "easy": "It was probably for crunching food with hard shells.",
+        "full": "It had strong jaws as well, so it probably crushed animals with hard shells."
+      },
+      "fact": true,
+      "source": "wikipedia-archelon"
+    },
+    {
+      "id": "atlantic-puffin",
+      "creature": "atlantic-puffin",
+      "ask": {
+        "easy": "How does a puffin hold so many fish?",
+        "full": "How does a puffin catch several fish in one dive?"
+      },
+      "text": {
+        "easy": "Its tongue holds the fish in place.",
+        "full": "It holds the fish that it has caught in place with its tongue, so it can go on to catch more."
+      },
+      "fact": true,
+      "source": "wikipedia-atlantic-puffin"
+    },
+    {
+      "id": "baikal-amphipod",
+      "creature": "baikal-amphipod",
+      "ask": {
+        "easy": "What does a giant amphipod eat?",
+        "full": "What does a Baikal giant amphipod eat?"
+      },
+      "text": {
+        "easy": "It eats small animals and scraps.",
+        "full": "The spiny giant amphipods of Lake Baikal mainly eat other animals, but will also take scraps."
+      },
+      "fact": true,
+      "source": "wikipedia-lake-baikal"
+    },
+    {
+      "id": "baikal-sculpin",
+      "creature": "baikal-sculpin",
+      "ask": {
+        "easy": "Does the Baikal sculpin live in other lakes?",
+        "full": "Does the Baikal yellowfin sculpin live in other lakes?"
+      },
+      "text": {
+        "easy": "No. It lives only in and around Lake Baikal.",
+        "full": "No. Its whole group of sculpins is found only in Lake Baikal and the rivers around it."
+      },
+      "fact": true,
+      "source": "wikipedia-cottocomephorus"
+    },
+    {
+      "id": "baikal-sturgeon",
+      "creature": "baikal-sturgeon",
+      "ask": {
+        "easy": "When is a sturgeon grown up?",
+        "full": "How old is a sturgeon before it can have young?"
+      },
+      "text": {
+        "easy": "It takes a long time: more than 10 years.",
+        "full": "It is not ready to breed until it is more than 10 years old."
+      },
+      "fact": true,
+      "source": "wikipedia-siberian-sturgeon"
+    },
+    {
+      "id": "beadlet-anemone",
+      "creature": "beadlet-anemone",
+      "ask": {
+        "easy": "Do sea anemones fight?",
+        "full": "Do sea anemones fight?"
+      },
+      "text": {
+        "easy": "Yes. This one stings other anemones that come too close.",
+        "full": "Yes. A beadlet anemone uses stinging cells to fight other anemones for space."
+      },
+      "fact": true,
+      "source": "wikipedia-beadlet-anemone"
+    },
+    {
+      "id": "beluga",
+      "creature": "beluga",
+      "ask": {
+        "easy": "Can a beluga turn its head?",
+        "full": "Can a beluga turn its head?"
+      },
+      "text": {
+        "easy": "Yes. It can nod, and look from side to side.",
+        "full": "Yes. Unlike most whales, a beluga has a flexible neck, so it can nod and turn its head."
+      },
+      "fact": true,
+      "source": "noaa-beluga-whale"
+    },
+    {
+      "id": "bigeye-trevally",
+      "creature": "bigeye-trevally",
+      "ask": {
+        "easy": "What does a bigeye trevally eat?",
+        "full": "What does a bigeye trevally eat?"
+      },
+      "text": {
+        "easy": "It eats fish, squid and shrimps.",
+        "full": "It mostly eats fish, along with squid and crustaceans."
+      },
+      "fact": true,
+      "source": "fishbase-caranx-sexfasciatus"
+    },
+    {
+      "id": "blind-swamp-eel",
+      "creature": "blind-swamp-eel",
+      "ask": {
+        "easy": "How does a blind swamp eel feel its way?",
+        "full": "How does a blind swamp eel sense things in the dark?"
+      },
+      "text": {
+        "easy": "Tiny holes in its head help it to feel.",
+        "full": "Its rounded head has many tiny pores that help it to sense things."
+      },
+      "fact": true,
+      "source": "wikipedia-ophisternon-infernale"
+    },
+    {
+      "id": "blue-shark",
+      "creature": "blue-shark",
+      "ask": {
+        "easy": "Do blue sharks travel far?",
+        "full": "Do blue sharks travel far?"
+      },
+      "text": {
+        "easy": "Yes. They swim very long trips across the sea.",
+        "full": "Yes. They travel great distances. In the Atlantic they circle clockwise with the currents."
+      },
+      "fact": true,
+      "source": "wikipedia-blue-shark"
+    },
+    {
+      "id": "bowhead-whale",
+      "creature": "bowhead-whale",
+      "ask": {
+        "easy": "Do bowhead whales sing?",
+        "full": "Do bowhead whales sing?"
+      },
+      "text": {
+        "easy": "Yes. They sing lots of different songs.",
+        "full": "Yes. In one group near Greenland, scientists recorded 184 different songs in four years."
+      },
+      "fact": true,
+      "source": "wikipedia-bowhead-whale"
+    },
+    {
+      "id": "brown-crab",
+      "creature": "brown-crab",
+      "ask": {
+        "easy": "Who helps a crab when its new shell is soft?",
+        "full": "How does a male brown crab protect a female?"
+      },
+      "text": {
+        "easy": "A dad crab keeps the mum safe.",
+        "full": "When she sheds her old shell, he makes a cage around her with his legs."
+      },
+      "fact": true,
+      "source": "wikipedia-cancer-pagurus"
+    },
+    {
+      "id": "brydes-whale",
+      "creature": "brydes-whale",
+      "ask": {
+        "easy": "How do you say this whale’s name?",
+        "full": "How do you say the name of Bryde’s whale?"
+      },
+      "text": {
+        "easy": "You say \"BROO-dus\".",
+        "full": "You say \"BROO-dus\". It is named after Johan Bryde, a Norwegian who worked in South Africa."
+      },
+      "fact": true,
+      "source": "noaa-brydes-whale"
+    },
+    {
+      "id": "california-sea-lion",
+      "creature": "california-sea-lion",
+      "ask": {
+        "easy": "Can a sea lion walk?",
+        "full": "Can a sea lion walk?"
+      },
+      "text": {
+        "easy": "Yes. On land it can walk on all four flippers.",
+        "full": "Yes. On land it can turn its back flippers forwards and walk on all fours."
+      },
+      "fact": true,
+      "source": "wikipedia-california-sea-lion"
+    },
+    {
+      "id": "california-sheephead",
+      "creature": "california-sheephead",
+      "ask": {
+        "easy": "How long can a sheephead live?",
+        "full": "How long can a California sheephead live?"
+      },
+      "text": {
+        "easy": "It can live for more than 50 years.",
+        "full": "It can live for over 50 years."
+      },
+      "fact": true,
+      "source": "wikipedia-california-sheephead"
+    },
+    {
+      "id": "cave-shrimp",
+      "creature": "cave-shrimp",
+      "ask": {
+        "easy": "What do cave animals look like?",
+        "full": "How are animals that live only in caves different?"
+      },
+      "text": {
+        "easy": "They often have tiny eyes, or no eyes.",
+        "full": "They often have small eyes or none, very little colour, and long legs or feelers."
+      },
+      "fact": true,
+      "source": "frontiers-typhlatya"
+    },
+    {
+      "id": "common-dolphin",
+      "creature": "common-dolphin",
+      "ask": {
+        "easy": "Why do dolphins swim next to boats?",
+        "full": "Why do dolphins swim beside boats?"
+      },
+      "text": {
+        "easy": "They like to ride the waves that boats make.",
+        "full": "They ride the waves that boats push up. They even do this with large whales."
+      },
+      "fact": true,
+      "source": "wikipedia-common-dolphin"
+    },
+    {
+      "id": "common-prawn",
+      "creature": "common-prawn",
+      "ask": {
+        "easy": "Can a prawn hear?",
+        "full": "Can a prawn hear?"
+      },
+      "text": {
+        "easy": "Yes. Scientists found out that it can hear sounds.",
+        "full": "Yes. Scientists have shown that the common prawn can detect sounds."
+      },
+      "fact": true,
+      "source": "wikipedia-palaemon-serratus"
+    },
+    {
+      "id": "copper-shark",
+      "creature": "copper-shark",
+      "ask": {
+        "easy": "What are a copper shark’s teeth like?",
+        "full": "How can scientists tell a copper shark from similar sharks?"
+      },
+      "text": {
+        "easy": "Its top teeth are thin and hooked.",
+        "full": "They can look at its upper teeth, which are narrow and hooked."
+      },
+      "fact": true,
+      "source": "wikipedia-copper-shark"
+    },
+    {
+      "id": "cuckoo-wrasse",
+      "creature": "cuckoo-wrasse",
+      "ask": {
+        "easy": "How did the cuckoo wrasse get its name?",
+        "full": "How did the cuckoo wrasse get its name?"
+      },
+      "text": {
+        "easy": "It is named after a flower.",
+        "full": "Cornish fishermen thought that its marks looked like bluebells. In Cornish, a bluebell is called the cuckoo flower."
+      },
+      "fact": true,
+      "source": "wikipedia-cuckoo-wrasse"
+    },
+    {
+      "id": "elasmosaur",
+      "creature": "elasmosaur",
+      "ask": {
+        "easy": "Could an elasmosaur breathe under water?",
+        "full": "Could an elasmosaur breathe under water?"
+      },
+      "text": {
+        "easy": "No. It came up to breathe air.",
+        "full": "No. Plesiosaurs breathed air, so an elasmosaur had to return to the surface."
+      },
+      "fact": true,
+      "source": "wikipedia-plesiosaur"
+    },
+    {
+      "id": "galapagos-penguin",
+      "creature": "galapagos-penguin",
+      "ask": {
+        "easy": "Do penguins keep the same partner?",
+        "full": "Does a Galápagos penguin keep the same partner?"
+      },
+      "text": {
+        "easy": "This penguin does. The two of them hide their eggs from the hot sun.",
+        "full": "Yes, each penguin keeps only one mate. The pair hides its eggs from the hot sun in caves and cracks in the rock."
+      },
+      "fact": true,
+      "source": "wikipedia-galapagos-penguin"
+    },
+    {
+      "id": "galapagos-sea-lion",
+      "creature": "galapagos-sea-lion",
+      "ask": {
+        "easy": "How does a sea lion turn so fast?",
+        "full": "How does a sea lion change direction so easily?"
+      },
+      "text": {
+        "easy": "It can move each flipper on its own.",
+        "full": "It can control each of its flippers separately."
+      },
+      "fact": true,
+      "source": "wikipedia-galapagos-sea-lion"
+    },
+    {
+      "id": "garibaldi",
+      "creature": "garibaldi",
+      "ask": {
+        "easy": "Why is the garibaldi special in California?",
+        "full": "Why is the garibaldi special in California?"
+      },
+      "text": {
+        "easy": "It is the special sea fish of California.",
+        "full": "It is California’s official marine state fish, and it is protected from fishing there."
+      },
+      "fact": true,
+      "source": "wikipedia-garibaldi-fish"
+    },
+    {
+      "id": "giant-isopod",
+      "creature": "giant-isopod",
+      "ask": {
+        "easy": "How long can a giant isopod go without food?",
+        "full": "How long can a giant isopod go without food?"
+      },
+      "text": {
+        "easy": "For years!",
+        "full": "For years. One giant isopod in Japan is said to have lived for five years without eating."
+      },
+      "fact": true,
+      "source": "nhm-giant-isopods"
+    },
+    {
+      "id": "giant-otter",
+      "creature": "giant-otter",
+      "ask": {
+        "easy": "Are giant otters noisy?",
+        "full": "Are giant otters noisy?"
+      },
+      "text": {
+        "easy": "Yes. They are the noisiest otters in the world.",
+        "full": "Yes. It is the noisiest kind of otter, with different calls for alarm, anger and comfort."
+      },
+      "fact": true,
+      "source": "wikipedia-giant-otter"
+    },
+    {
+      "id": "golomyanka",
+      "creature": "golomyanka",
+      "ask": {
+        "easy": "What does a golomyanka do at night?",
+        "full": "What does a golomyanka do at night?"
+      },
+      "text": {
+        "easy": "It swims up to eat.",
+        "full": "It rises to feed, sometimes to within 10 metres of the surface. In the day it mostly stays below 100 metres."
+      },
+      "fact": true,
+      "source": "wikipedia-comephorus"
+    },
+    {
+      "id": "grey-seal",
+      "creature": "grey-seal",
+      "ask": {
+        "easy": "What does the grey seal’s science name mean?",
+        "full": "What does the grey seal’s scientific name mean?"
+      },
+      "text": {
+        "easy": "It means hook-nosed sea pig!",
+        "full": "It means hook-nosed pig of the sea."
+      },
+      "fact": true,
+      "source": "noaa-grey-seal"
+    },
+    {
+      "id": "grey-snapper",
+      "creature": "grey-snapper",
+      "ask": {
+        "easy": "Can a grey snapper live in a river?",
+        "full": "Can a grey snapper live in a river?"
+      },
+      "text": {
+        "easy": "Yes. It can live in salty water and in fresh water.",
+        "full": "Yes. It can live in the sea and also in rivers and lakes."
+      },
+      "fact": true,
+      "source": "florida-museum-gray-snapper"
+    },
+    {
+      "id": "gulper-eel",
+      "creature": "gulper-eel",
+      "ask": {
+        "easy": "Can a gulper eel see well?",
+        "full": "Can a gulper eel see well?"
+      },
+      "text": {
+        "easy": "No. Its eyes are very small.",
+        "full": "Probably not. Its tiny eyes may notice faint light, but they do not make clear pictures."
+      },
+      "fact": true,
+      "source": "w-pelican-eel"
+    },
+    {
+      "id": "hadal-amphipod",
+      "creature": "hadal-amphipod",
+      "ask": {
+        "easy": "What happens when food falls to the deepest seabed?",
+        "full": "What happens when food falls to the deepest seabed?"
+      },
+      "text": {
+        "easy": "Lots of hungry amphipods rush to eat it.",
+        "full": "Amphipods crowd in. When scientists sent down traps with fish inside, one trap caught about 50 of them."
+      },
+      "fact": true,
+      "source": "plos-hirondellea-wood"
+    },
+    {
+      "id": "hadal-prawn",
+      "creature": "hadal-prawn",
+      "ask": {
+        "easy": "Does the hadal prawn live in only one place?",
+        "full": "Does the hadal prawn live only in the Mariana Trench?"
+      },
+      "text": {
+        "easy": "No. It lives in more than one ocean.",
+        "full": "No. Prawns like this have been filmed in eight ocean trenches, including one in the Atlantic."
+      },
+      "fact": true,
+      "source": "swan-2021-hadal-decapods"
+    },
+    {
+      "id": "hadal-sea-cucumber",
+      "creature": "hadal-sea-cucumber",
+      "ask": {
+        "easy": "Which way does a deep sea cucumber face?",
+        "full": "Which way do deep-sea sea cucumbers face?"
+      },
+      "text": {
+        "easy": "It faces into the moving water.",
+        "full": "The ones in the deepest trench were seen facing into the current, as others in the deep sea do."
+      },
+      "fact": true,
+      "source": "echinoblog-challenger-deep"
+    },
+    {
+      "id": "hermit-crab",
+      "creature": "hermit-crab",
+      "ask": {
+        "easy": "Are a hermit crab’s claws the same size?",
+        "full": "Are a hermit crab’s claws the same size?"
+      },
+      "text": {
+        "easy": "No. Its right claw is very big.",
+        "full": "No. Its right claw is much bigger than its left."
+      },
+      "fact": true,
+      "source": "marlin-hermit-crab"
+    },
+    {
+      "id": "king-angelfish",
+      "creature": "king-angelfish",
+      "ask": {
+        "easy": "Do young king angelfish look like the grown-ups?",
+        "full": "Do young king angelfish look like the adults?"
+      },
+      "text": {
+        "easy": "No. Young ones have blue stripes.",
+        "full": "No. Young ones have blue stripes across the body, which disappear as they grow up."
+      },
+      "fact": true,
+      "source": "wikipedia-holacanthus-passer"
+    },
+    {
+      "id": "lanternfish",
+      "creature": "lanternfish",
+      "ask": {
+        "easy": "Are there many lanternfish?",
+        "full": "How common are lanternfish?"
+      },
+      "text": {
+        "easy": "Yes, so many! They live in deep seas all over the world.",
+        "full": "Very common. They may make up as much as 65 per cent of the weight of all deep-sea fish."
+      },
+      "fact": true,
+      "source": "w-lanternfish"
+    },
+    {
+      "id": "lemon-shark",
+      "creature": "lemon-shark",
+      "ask": {
+        "easy": "What can a shark feel that we cannot?",
+        "full": "What can a lemon shark sense that we cannot?"
+      },
+      "text": {
+        "easy": "It can sense tiny bits of electricity from fish.",
+        "full": "Special sensors in its head detect the weak electricity that other animals make."
+      },
+      "fact": true,
+      "source": "wikipedia-lemon-shark"
+    },
+    {
+      "id": "leopard-seal",
+      "creature": "leopard-seal",
+      "ask": {
+        "easy": "Do leopard seals live in groups?",
+        "full": "Do leopard seals live in groups?"
+      },
+      "text": {
+        "easy": "No. A leopard seal lives alone most of the time.",
+        "full": "No. They spend most of their lives alone, except for mothers with a new pup."
+      },
+      "fact": true,
+      "source": "w-leopard-seal"
+    },
+    {
+      "id": "leopard-shark",
+      "creature": "leopard-shark",
+      "ask": {
+        "easy": "Is a leopard shark dangerous?",
+        "full": "Is a leopard shark dangerous?"
+      },
+      "text": {
+        "easy": "No. It is not a danger to people.",
+        "full": "No. Leopard sharks are considered harmless to humans."
+      },
+      "fact": true,
+      "source": "wikipedia-leopard-shark"
+    },
+    {
+      "id": "lions-mane-jellyfish",
+      "creature": "lions-mane-jellyfish",
+      "ask": {
+        "easy": "How long are this jellyfish’s tentacles?",
+        "full": "How long are a lion’s mane jellyfish’s tentacles?"
+      },
+      "text": {
+        "easy": "Some are as long as three buses.",
+        "full": "The tentacles of large ones can trail for 30 metres or more."
+      },
+      "fact": true,
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    },
+    {
+      "id": "loggerhead-turtle",
+      "creature": "loggerhead-turtle",
+      "ask": {
+        "easy": "Where do young loggerhead turtles grow up?",
+        "full": "Where do young loggerhead turtles grow up?"
+      },
+      "text": {
+        "easy": "Far out at sea. They stay there for many years.",
+        "full": "In the open ocean. They spend the first 7 to 15 years of their lives there."
+      },
+      "fact": true,
+      "source": "noaa-loggerhead"
+    },
+    {
+      "id": "mahi-mahi",
+      "creature": "mahi-mahi",
+      "ask": {
+        "easy": "Does a mahi-mahi grow up fast?",
+        "full": "How quickly does a mahi-mahi grow up?"
+      },
+      "text": {
+        "easy": "Yes. It can have babies before it is one year old.",
+        "full": "Very quickly. It can have young of its own when it is only 4 to 5 months old."
+      },
+      "fact": true,
+      "source": "noaa-mahi-mahi"
+    },
+    {
+      "id": "marbled-ray",
+      "creature": "marbled-ray",
+      "ask": {
+        "easy": "How many babies does a marbled ray have?",
+        "full": "How many young does a marbled ray have?"
+      },
+      "text": {
+        "easy": "A mum has a few babies at a time.",
+        "full": "A mother gives birth to up to seven live pups, each already about 34 centimetres wide."
+      },
+      "fact": true,
+      "source": "wikipedia-round-ribbontail-ray"
+    },
+    {
+      "id": "mayan-cichlid",
+      "creature": "mayan-cichlid",
+      "ask": {
+        "easy": "Is the Mayan cichlid a big fish?",
+        "full": "How does its size compare with other fish in cenotes?"
+      },
+      "text": {
+        "easy": "It is one of the biggest fish in the cenotes.",
+        "full": "The Mayan cichlid is one of the largest fish found in cenotes."
+      },
+      "fact": true,
+      "source": "ecosur-cenote-fishes"
+    },
+    {
+      "id": "mexican-tetra",
+      "creature": "mexican-tetra",
+      "ask": {
+        "easy": "What does a Yucatán tetra eat?",
+        "full": "What does a Yucatán tetra eat?"
+      },
+      "text": {
+        "easy": "It eats plants and tiny animals.",
+        "full": "It eats small water animals and some plant material. Young fish eat plankton."
+      },
+      "fact": true,
+      "source": "wikipedia-astyanax-altior"
+    },
+    {
+      "id": "ocean-sunfish",
+      "creature": "ocean-sunfish",
+      "ask": {
+        "easy": "How does a sunfish get clean?",
+        "full": "Why does a sunfish let small fish pick at its skin?"
+      },
+      "text": {
+        "easy": "Small fish clean its skin.",
+        "full": "They eat its parasites. More than 40 kinds of parasite can live on a sunfish."
+      },
+      "fact": true,
+      "source": "wikipedia-ocean-sunfish"
+    },
+    {
+      "id": "omul",
+      "creature": "omul",
+      "ask": {
+        "easy": "How do omul find food?",
+        "full": "How do omul find food?"
+      },
+      "text": {
+        "easy": "They swim together to look for it.",
+        "full": "They gather in shoals, and move up and down in the water to find it."
+      },
+      "fact": true,
+      "source": "wikipedia-omul"
+    },
+    {
+      "id": "polar-cod",
+      "creature": "polar-cod",
+      "ask": {
+        "easy": "Is an Arctic cod the same as a polar cod?",
+        "full": "Is an Arctic cod the same as a polar cod?"
+      },
+      "text": {
+        "easy": "Yes. This fish has two names.",
+        "full": "It can be. This fish is known as polar cod or Arctic cod, depending on where you live."
+      },
+      "fact": true,
+      "source": "wikipedia-boreogadus-saida"
+    },
+    {
+      "id": "portuguese-man-o-war",
+      "creature": "portuguese-man-o-war",
+      "ask": {
+        "easy": "Can a Portuguese man o’ war hide?",
+        "full": "How can a Portuguese man o’ war escape from an attack?"
+      },
+      "text": {
+        "easy": "Yes. It can let out its air and hide under the water.",
+        "full": "If something attacks at the surface, it can let the gas out of its float and sink for a short time."
+      },
+      "fact": true,
+      "source": "wikipedia-portuguese-man-o-war"
+    },
+    {
+      "id": "prickly-shark",
+      "creature": "prickly-shark",
+      "ask": {
+        "easy": "How does a slow shark catch its food?",
+        "full": "How does such a slow shark catch its food?"
+      },
+      "text": {
+        "easy": "It may suck the food into its mouth.",
+        "full": "The prickly shark moves slowly, so scientists think that it sucks food into its mouth."
+      },
+      "fact": true,
+      "source": "wikipedia-prickly-shark"
+    },
+    {
+      "id": "purple-sea-urchin",
+      "creature": "purple-sea-urchin",
+      "ask": {
+        "easy": "How long can a sea urchin live?",
+        "full": "How long can a purple sea urchin live?"
+      },
+      "text": {
+        "easy": "It may live for as long as 70 years.",
+        "full": "It may live for as long as 70 years."
+      },
+      "fact": true,
+      "source": "wikipedia-strongylocentrotus-purpuratus"
+    },
+    {
+      "id": "queen-conch",
+      "creature": "queen-conch",
+      "ask": {
+        "easy": "How can you tell that a queen conch is grown up?",
+        "full": "How can you tell that a queen conch is an adult?"
+      },
+      "text": {
+        "easy": "Look at its shell. Grown-ups have a wide lip on it.",
+        "full": "Only adults have a wide lip on the shell. It becomes thicker as they get older."
+      },
+      "fact": true,
+      "source": "wikipedia-aliger-gigas"
+    },
+    {
+      "id": "red-bellied-piranha",
+      "creature": "red-bellied-piranha",
+      "ask": {
+        "easy": "Are piranhas as scary as in films?",
+        "full": "Are piranhas as fierce as they look in films?"
+      },
+      "text": {
+        "easy": "No. They mostly eat dead animals and plants.",
+        "full": "No. Films make them look fierce, but they are mainly scavengers."
+      },
+      "fact": true,
+      "source": "wikipedia-red-bellied-piranha"
+    },
+    {
+      "id": "red-lipped-batfish",
+      "creature": "red-lipped-batfish",
+      "ask": {
+        "easy": "Why does a batfish have bright lips?",
+        "full": "What are a batfish’s bright lips for?"
+      },
+      "text": {
+        "easy": "They may help it to find a mate.",
+        "full": "Scientists think that they may help these fish to recognise their own kind when they breed."
+      },
+      "fact": true,
+      "source": "wikipedia-red-lipped-batfish"
+    },
+    {
+      "id": "remipede",
+      "creature": "remipede",
+      "ask": {
+        "easy": "How does a remipede catch its food?",
+        "full": "Is a remipede venomous?"
+      },
+      "text": {
+        "easy": "It uses venom to catch tiny shrimps.",
+        "full": "Yes. It is one of very few crustaceans known to use venom, which it injects into other small crustaceans."
+      },
+      "fact": true,
+      "source": "wikipedia-xibalbanus-tulumensis"
+    },
+    {
+      "id": "ringed-seal",
+      "creature": "ringed-seal",
+      "ask": {
+        "easy": "How did the ringed seal get its name?",
+        "full": "How did the ringed seal get its name?"
+      },
+      "text": {
+        "easy": "From the rings on its fur.",
+        "full": "It is named after the light rings around the dark spots on its coat."
+      },
+      "fact": true,
+      "source": "wikipedia-ringed-seal"
+    },
+    {
+      "id": "sardine",
+      "creature": "sardine",
+      "ask": {
+        "easy": "How many fish are in the sardine run?",
+        "full": "How many fish take part in the sardine run?"
+      },
+      "text": {
+        "easy": "Billions of them!",
+        "full": "Billions of sardines move north along the east coast of South Africa."
+      },
+      "fact": true,
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "sargassum-crab",
+      "creature": "sargassum-crab",
+      "ask": {
+        "easy": "How does this crab hide?",
+        "full": "How does a Sargassum swimming crab catch its food?"
+      },
+      "text": {
+        "easy": "Its colour matches the seaweed.",
+        "full": "Its brown and white patches hide it among the weed, where it waits for small animals."
+      },
+      "fact": true,
+      "source": "wikipedia-portunus-sayi"
+    },
+    {
+      "id": "sargassum-fish",
+      "creature": "sargassum-fish",
+      "ask": {
+        "easy": "Can a sargassum fish change colour?",
+        "full": "Can a sargassum fish change colour?"
+      },
+      "text": {
+        "easy": "Yes. It can change its colour quickly.",
+        "full": "Yes. It can change quickly from light to dark, and back again."
+      },
+      "fact": true,
+      "source": "wikipedia-sargassum-fish"
+    },
+    {
+      "id": "sargassum-pipefish",
+      "creature": "sargassum-pipefish",
+      "ask": {
+        "easy": "Do scientists know all about this pipefish?",
+        "full": "How much do scientists know about this pipefish?"
+      },
+      "text": {
+        "easy": "No. They still have a lot to learn.",
+        "full": "Not very much. They have not studied it a lot, so there is still plenty to discover."
+      },
+      "fact": true,
+      "source": "wikipedia-syngnathus-pelagicus"
+    },
+    {
+      "id": "scalloped-hammerhead",
+      "creature": "scalloped-hammerhead",
+      "ask": {
+        "easy": "How does a hammerhead catch a stingray?",
+        "full": "How does a hammerhead catch a stingray?"
+      },
+      "text": {
+        "easy": "It can use its head to hold the stingray down.",
+        "full": "Its head is a tool. The shark can use it to pin a stingray to the seabed."
+      },
+      "fact": true,
+      "source": "wikipedia-scalloped-hammerhead"
+    },
+    {
+      "id": "shanny",
+      "creature": "shanny",
+      "ask": {
+        "easy": "Who looks after a shanny’s eggs?",
+        "full": "Who looks after a shanny’s eggs?"
+      },
+      "text": {
+        "easy": "The dad guards them.",
+        "full": "The male does. He guards eggs laid by several females."
+      },
+      "fact": true,
+      "source": "fishbase-lipophrys-pholis"
+    },
+    {
+      "id": "shore-crab",
+      "creature": "shore-crab",
+      "ask": {
+        "easy": "How can I spot a shore crab?",
+        "full": "How can I recognise a shore crab?"
+      },
+      "text": {
+        "easy": "Count five points on each side of its shell.",
+        "full": "Look for five points on each side of its shell, behind the eyes."
+      },
+      "fact": true,
+      "source": "wikipedia-carcinus-maenas"
+    },
+    {
+      "id": "silky-shark",
+      "creature": "silky-shark",
+      "ask": {
+        "easy": "What does a silky shark eat?",
+        "full": "What does a silky shark eat?"
+      },
+      "text": {
+        "easy": "It eats fish and squid.",
+        "full": "It mainly eats bony fish, squid and octopus."
+      },
+      "fact": true,
+      "source": "wikipedia-silky-shark"
+    },
+    {
+      "id": "silver-arowana",
+      "creature": "silver-arowana",
+      "ask": {
+        "easy": "Why does an arowana’s mouth point up?",
+        "full": "Why does an arowana’s mouth open upwards?"
+      },
+      "text": {
+        "easy": "This helps it to catch food at the top of the water.",
+        "full": "It opens like a drawbridge, which suits an animal that feeds at the surface."
+      },
+      "fact": true,
+      "source": "wikipedia-silver-arowana"
+    },
+    {
+      "id": "southern-stingray",
+      "creature": "southern-stingray",
+      "ask": {
+        "easy": "How does a stingray breathe under the sand?",
+        "full": "How does a stingray breathe when it is buried?"
+      },
+      "text": {
+        "easy": "It takes in water through holes near its eyes.",
+        "full": "It takes in water through openings near its eyes, called spiracles."
+      },
+      "fact": true,
+      "source": "wikipedia-southern-stingray"
+    },
+    {
+      "id": "tambaqui",
+      "creature": "tambaqui",
+      "ask": {
+        "easy": "Does a tambaqui eat animals?",
+        "full": "Does a tambaqui eat animals?"
+      },
+      "text": {
+        "easy": "Yes. It eats insects and snails too.",
+        "full": "Yes. It eats zooplankton, insects and snails as well as plants."
+      },
+      "fact": true,
+      "source": "wikipedia-tambaqui"
+    },
+    {
+      "id": "upside-down-jellyfish",
+      "creature": "upside-down-jellyfish",
+      "ask": {
+        "easy": "Can an upside-down jellyfish sting me?",
+        "full": "Can an upside-down jellyfish sting me?"
+      },
+      "text": {
+        "easy": "Yes, so we keep our distance.",
+        "full": "Yes. At least one kind even releases stinging cells into the water, so keep your distance."
+      },
+      "fact": true,
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "vent-anemone",
+      "creature": "vent-anemone",
+      "ask": {
+        "easy": "Do bacteria help to feed the vent anemone?",
+        "full": "Do bacteria help to feed the vent anemone?"
+      },
+      "text": {
+        "easy": "No. It has to catch its own food.",
+        "full": "No. Scientists have found no helpful bacteria inside it, so it has to catch its own food."
+      },
+      "fact": true,
+      "source": "ifremer-ashadze-vent-community"
+    },
+    {
+      "id": "vent-crab",
+      "creature": "vent-crab",
+      "ask": {
+        "easy": "How deep can a vent crab live?",
+        "full": "How deep can a vent crab live?"
+      },
+      "text": {
+        "easy": "More than 4 kilometres down.",
+        "full": "It has been found from 850 metres down to 4,080 metres."
+      },
+      "fact": true,
+      "source": "frontiers-segonzacia-mesatlantica"
+    },
+    {
+      "id": "vent-eelpout",
+      "creature": "vent-eelpout",
+      "ask": {
+        "easy": "Is a vent eelpout a hunter?",
+        "full": "Is a vent eelpout a hunter?"
+      },
+      "text": {
+        "easy": "Yes. It hunts other animals at the vents.",
+        "full": "Yes. It is one of the predators of the vent community, though little is known about exactly what it eats."
+      },
+      "fact": true,
+      "source": "ifremer-ashadze-vent-community"
+    },
+    {
+      "id": "vent-mussel",
+      "creature": "vent-mussel",
+      "ask": {
+        "easy": "Can a vent mussel catch food?",
+        "full": "Can a vent mussel catch food for itself?"
+      },
+      "text": {
+        "easy": "Yes. It catches bits of food from the water.",
+        "full": "Yes. It can filter small bits of food from the water as they sink from above."
+      },
+      "fact": true,
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "vent-snail",
+      "creature": "vent-snail",
+      "ask": {
+        "easy": "Does this snail live at only one vent?",
+        "full": "Does the emerald vent snail live at only one vent?"
+      },
+      "text": {
+        "easy": "No. It lives at many vents.",
+        "full": "No. It has been found at several vent fields on the ridge, including TAG and Snake Pit."
+      },
+      "fact": true,
+      "source": "conservation-biology-vent-gastropods"
+    },
+    {
+      "id": "wahoo",
+      "creature": "wahoo",
+      "ask": {
+        "easy": "Does a wahoo have sharp teeth?",
+        "full": "What are a wahoo’s teeth like?"
+      },
+      "text": {
+        "easy": "Yes. It has a long mouth and very sharp teeth.",
+        "full": "They are razor-sharp, for catching fish and squid."
+      },
+      "fact": true,
+      "source": "wikipedia-wahoo"
+    },
+    {
+      "id": "walrus",
+      "creature": "walrus",
+      "ask": {
+        "easy": "What does a walrus do with its tusks?",
+        "full": "What does a walrus do with its tusks?"
+      },
+      "text": {
+        "easy": "They help it to climb onto the ice.",
+        "full": "It uses them to help it to climb out of the water onto the ice."
+      },
+      "fact": true,
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "white-marlin",
+      "creature": "white-marlin",
+      "ask": {
+        "easy": "How far can a white marlin swim?",
+        "full": "How far can a white marlin travel?"
+      },
+      "text": {
+        "easy": "A very long way: thousands of kilometres.",
+        "full": "One tagged white marlin was found again 6,517 kilometres away."
+      },
+      "fact": true,
+      "source": "wikipedia-atlantic-white-marlin"
+    },
+    {
+      "id": "yellowfin-tuna",
+      "creature": "yellowfin-tuna",
+      "ask": {
+        "easy": "What does a yellowfin tuna eat?",
+        "full": "What does a yellowfin tuna eat?"
+      },
+      "text": {
+        "easy": "It eats fish, squid and shrimps.",
+        "full": "It eats fish, squid and crustaceans that swim in the open ocean."
+      },
+      "fact": true,
+      "source": "wikipedia-yellowfin-tuna"
+    },
+    {
+      "id": "m-eel-glass",
+      "creature": "american-eel",
+      "ask": {
+        "easy": "What is a glass eel?",
+        "full": "What is a glass eel? Is it made of glass?"
+      },
+      "text": {
+        "easy": "It is a tiny eel that you can see through!",
+        "full": "It is a young eel, just after its leaf shape has changed. It is so clear that you can see through it."
+      },
+      "fact": true,
+      "source": "m-asmfc-american-eel"
+    },
+    {
+      "id": "m-flyingfish-height",
+      "creature": "atlantic-flyingfish",
+      "ask": {
+        "easy": "How high can a flyingfish go?",
+        "full": "How high above the waves can a flyingfish glide?"
+      },
+      "text": {
+        "easy": "Higher than your head, if you are little!",
+        "full": "Sometimes more than 1 metre above the water."
+      },
+      "fact": true,
+      "source": "m-natgeo-flying-fish"
+    },
+    {
+      "id": "m-cahow-name",
+      "creature": "bermuda-petrel",
+      "ask": {
+        "easy": "Why is this bird also called a cahow?",
+        "full": "Why do people call the Bermuda petrel the cahow?"
+      },
+      "text": {
+        "easy": "That is how its call sounds!",
+        "full": "The name comes from its strange, eerie cry."
+      },
+      "fact": true,
+      "source": "m-wikipedia-bermuda-petrel"
+    },
+    {
+      "id": "m-tropicbird-meal",
+      "creature": "white-tailed-tropicbird",
+      "ask": {
+        "easy": "Can it eat a big fish?",
+        "full": "How big a fish can a tropicbird eat?"
+      },
+      "text": {
+        "easy": "Yes! It swallows it in one go.",
+        "full": "It can swallow a fish that weighs up to 18 per cent of its own weight, whole."
+      },
+      "fact": true,
+      "source": "m-bnt-tropicbird"
+    },
+    {
+      "id": "m-thresher-safe",
+      "creature": "bigeye-thresher-shark",
+      "ask": {
+        "easy": "Is this shark a danger to us?",
+        "full": "Is a bigeye thresher a danger to people?"
+      },
+      "text": {
+        "easy": "No. People think that it is harmless.",
+        "full": "It is thought to be harmless to people. There are no reports of an attack without a cause."
+      },
+      "fact": true,
+      "source": "m-flmnh-bigeye-thresher"
+    },
+    {
+      "id": "m-skipjack-scales",
+      "creature": "skipjack-tuna",
+      "ask": {
+        "easy": "Is a skipjack covered in scales?",
+        "full": "Does a skipjack tuna have scales all over?"
+      },
+      "text": {
+        "easy": "No. It has just a few, behind its head.",
+        "full": "No. It has scales only in a band behind its head and along a thin line on each side."
+      },
+      "fact": true,
+      "source": "m-noaa-skipjack"
+    },
+    {
+      "id": "m-remora-harm",
+      "creature": "common-remora",
+      "ask": {
+        "easy": "Does the remora hurt the shark?",
+        "full": "Does a remora harm the animal that it rides on?"
+      },
+      "text": {
+        "easy": "No. It just comes along for the ride.",
+        "full": "No. It gets food and safety, and it does not harm its host."
+      },
+      "fact": true,
+      "source": "m-azores-remora"
+    },
+    {
+      "id": "m-bottlenose-friends",
+      "creature": "northern-bottlenose-whale",
+      "ask": {
+        "easy": "Do these whales have friends?",
+        "full": "Do bottlenose whales live alone?"
+      },
+      "text": {
+        "easy": "Yes! They meet up in groups at the top of the sea.",
+        "full": "No. Between dives they meet at the surface in groups of 4 to 20."
+      },
+      "fact": true,
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "gannet-nostrils",
+      "creature": "northern-gannet",
+      "ask": {
+        "easy": "Where are a gannet's nose holes?",
+        "full": "Why can't I see a gannet's nostrils?"
+      },
+      "text": {
+        "easy": "They are inside its mouth.",
+        "full": "They are inside its mouth, and not on the outside of its beak."
+      },
+      "fact": true,
+      "source": "m-bute-gannet"
+    },
+    {
+      "id": "eagle-size",
+      "creature": "white-tailed-eagle",
+      "ask": {
+        "easy": "How big is a white-tailed eagle?",
+        "full": "Is the white-tailed eagle the biggest eagle?"
+      },
+      "text": {
+        "easy": "It is the biggest hunting bird in Britain.",
+        "full": "It is the largest bird of prey in Britain, and the fourth largest eagle in the world."
+      },
+      "fact": true,
+      "source": "m-naturescot-eagle"
+    },
+    {
+      "id": "monkfish-walk",
+      "creature": "monkfish",
+      "ask": {
+        "easy": "Can a fish walk?",
+        "full": "Can a monkfish walk?"
+      },
+      "text": {
+        "easy": "This one can. It walks on its fins.",
+        "full": "Yes. It can use its fins like feet to walk along the seabed."
+      },
+      "fact": true,
+      "source": "m-w-monkfish"
+    },
+    {
+      "id": "moon-water",
+      "creature": "moon-jellyfish",
+      "ask": {
+        "easy": "What is a jellyfish made of?",
+        "full": "How much of a moon jellyfish is water?"
+      },
+      "text": {
+        "easy": "Nearly all of it is water.",
+        "full": "About 95 per cent of it is water."
+      },
+      "fact": true,
+      "source": "m-swt-moon-jelly"
+    },
+    {
+      "id": "stickleback-spines",
+      "creature": "fifteen-spined-stickleback",
+      "ask": {
+        "easy": "Does it always have 15 spines?",
+        "full": "Does a fifteen-spined stickleback always have 15 spines?"
+      },
+      "text": {
+        "easy": "No. Some have a few more, and some have one less.",
+        "full": "Not always. It can have from 14 to 17."
+      },
+      "fact": true,
+      "source": "m-marlin-stickleback"
+    },
+    {
+      "id": "limpet-rays",
+      "creature": "blue-rayed-limpet",
+      "ask": {
+        "easy": "How many blue lines does it have?",
+        "full": "Do all blue-rayed limpets have blue lines?"
+      },
+      "text": {
+        "easy": "It can have up to eight. Tiny babies have none.",
+        "full": "Adults have two to eight. The very youngest have none."
+      },
+      "fact": true,
+      "source": "m-marlin-blue-rayed-limpet"
+    },
+    {
+      "id": "oyster-name",
+      "creature": "oystercatcher",
+      "ask": {
+        "easy": "Does it eat oysters?",
+        "full": "Does an oystercatcher really catch oysters?"
+      },
+      "text": {
+        "easy": "Not many. It likes cockles and mussels.",
+        "full": "Oysters are not a large part of its food. It eats more cockles and mussels."
+      },
+      "fact": true,
+      "source": "m-w-oystercatcher"
+    },
+    {
+      "id": "petrel-storm",
+      "creature": "wilsons-storm-petrel",
+      "ask": {
+        "easy": "Is the storm petrel scared of storms?",
+        "full": "What does a storm petrel do in a storm?"
+      },
+      "text": {
+        "easy": "No. It flies low between the waves, even in big winds.",
+        "full": "It is at home on very rough seas. In a gale it flies low, in the dips between the waves."
+      },
+      "fact": true,
+      "source": "m-audubon-wilsons-storm-petrel"
+    },
+    {
+      "id": "giant-petrel-white",
+      "creature": "southern-giant-petrel",
+      "ask": {
+        "easy": "Are some giant petrels white?",
+        "full": "Are all southern giant petrels grey-brown?"
+      },
+      "text": {
+        "easy": "Yes. A few are nearly all white.",
+        "full": "No. Up to about one in twenty is white all over, apart from a few dark feathers."
+      },
+      "fact": true,
+      "source": "m-aad-southern-giant-petrel"
+    },
+    {
+      "id": "silverfish-colour",
+      "creature": "antarctic-silverfish",
+      "ask": {
+        "easy": "Is the silverfish really silver?",
+        "full": "Is the Antarctic silverfish really silver?"
+      },
+      "text": {
+        "easy": "When it is alive, it is pink too.",
+        "full": "When it is alive, it is pink with a silver shine. It turns fully silver only after it has died."
+      },
+      "fact": true,
+      "source": "m-fishbase-silverfish"
+    },
+    {
+      "id": "ivory-gull-wet",
+      "creature": "ivory-gull",
+      "ask": {
+        "easy": "Why does the ivory gull keep off the water in winter?",
+        "full": "Why does an ivory gull avoid landing on water in winter?"
+      },
+      "text": {
+        "easy": "Drops of water could freeze on its feathers.",
+        "full": "In the Arctic winter, drops of water could freeze on its feathers."
+      },
+      "fact": true,
+      "source": "m-wikipedia-ivory-gull"
+    },
+    {
+      "id": "duck-chicks",
+      "creature": "long-tailed-duck",
+      "ask": {
+        "easy": "Can baby long-tailed ducks dive?",
+        "full": "How soon can long-tailed ducklings dive?"
+      },
+      "text": {
+        "easy": "Yes. They can dive when they are still very small.",
+        "full": "They leave the nest soon after they hatch, and can swim and dive well while they are still quite small."
+      },
+      "fact": true,
+      "source": "m-audubon-long-tailed-duck"
+    },
+    {
+      "id": "burbot-old",
+      "creature": "burbot",
+      "ask": {
+        "easy": "How old can a burbot get?",
+        "full": "How long can a burbot live?"
+      },
+      "text": {
+        "easy": "It can live for about 20 years.",
+        "full": "The oldest on record was 20 years old, and some may live a little longer."
+      },
+      "fact": true,
+      "source": "m-fishbase-burbot"
+    },
+    {
+      "id": "perch-hump",
+      "creature": "eurasian-perch",
+      "ask": {
+        "easy": "Why do some perch have a hump?",
+        "full": "Why do some perch have a hump on their back?"
+      },
+      "text": {
+        "easy": "A hump grows behind the head when they get big.",
+        "full": "When a perch gets larger, a hump grows between its head and the fin on its back."
+      },
+      "fact": true,
+      "source": "m-wikipedia-european-perch"
+    },
+    {
+      "id": "garden-eel-grass",
+      "creature": "galapagos-garden-eel",
+      "ask": {
+        "easy": "Why is it called a garden eel?",
+        "full": "Why are they called garden eels?"
+      },
+      "text": {
+        "easy": "Lots of them together look like plants in a garden.",
+        "full": "They live in large colonies on the sand, and from far away a colony looks like a garden."
+      },
+      "fact": true,
+      "source": "m-fb-galapagos-garden-eel"
+    },
+    {
+      "id": "seahorse-life",
+      "creature": "pacific-seahorse",
+      "ask": {
+        "easy": "How long does a seahorse live?",
+        "full": "How long does a Pacific seahorse live?"
+      },
+      "text": {
+        "easy": "It lives for about 3 to 5 years.",
+        "full": "In the wild it lives for about 3 to 5 years."
+      },
+      "fact": true,
+      "source": "m-adw-pacific-seahorse"
+    },
+    {
+      "id": "nazca-age",
+      "creature": "nazca-booby",
+      "ask": {
+        "easy": "How long does a Nazca booby live?",
+        "full": "How long can a Nazca booby expect to live?"
+      },
+      "text": {
+        "easy": "It lives for about 23 years.",
+        "full": "About 23 years, on average."
+      },
+      "fact": true,
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "gull-ring",
+      "creature": "swallow-tailed-gull",
+      "ask": {
+        "easy": "Why does this gull have a red ring?",
+        "full": "Does this gull always have a red ring round its eye?"
+      },
+      "text": {
+        "easy": "It has a red ring when it has a nest. At other times the ring is black.",
+        "full": "No. The ring is red in the nesting season. At other times it is black, and the head is white."
+      },
+      "fact": true,
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    {
+      "id": "ridley-age",
+      "creature": "olive-ridley-turtle",
+      "ask": {
+        "easy": "How old can this turtle get?",
+        "full": "How long does an olive ridley turtle live?"
+      },
+      "text": {
+        "easy": "It may live for 30 to 50 years.",
+        "full": "Nobody knows for sure. Scientists think that it lives for 30 to 50 years."
+      },
+      "fact": true,
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "puffer-name",
+      "creature": "guineafowl-puffer",
+      "ask": {
+        "easy": "Is a guineafowl a fish?",
+        "full": "Why is this fish named after a bird?"
+      },
+      "text": {
+        "easy": "No, it is a bird. This fish has white spots too.",
+        "full": "A guineafowl is a dark bird with white spots, and this fish is black with white spots."
+      },
+      "fact": true,
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "cocos-name",
+      "creature": "cocos-booby",
+      "ask": {
+        "easy": "Where does its name come from?",
+        "full": "Why is it called the Cocos booby?"
+      },
+      "text": {
+        "easy": "It is named after Cocos Island, which is right here.",
+        "full": "It is named after Cocos Island, which is the island above this Dive Site."
+      },
+      "fact": true,
+      "source": "m-audubon-cocos-booby"
+    },
+    {
+      "id": "knifefish-nose",
+      "creature": "black-ghost-knifefish",
+      "ask": {
+        "easy": "Is it black all over?",
+        "full": "Is the knifefish black all over?"
+      },
+      "text": {
+        "easy": "Nearly! It has a white mark on its nose, and two white rings on its tail.",
+        "full": "Nearly. It has two white rings on its tail, and a white mark on its nose that can run down its back."
+      },
+      "fact": true,
+      "source": "m-wikipedia-knifefish"
+    },
+    {
+      "id": "puffer-home",
+      "creature": "amazon-puffer",
+      "ask": {
+        "easy": "Does it stay in one place?",
+        "full": "Does the puffer guard a home of its own?"
+      },
+      "text": {
+        "easy": "No. It moves around, and it does not mind other puffers.",
+        "full": "No. Unlike many puffers that live in rivers, it travels, and it does not defend a place of its own."
+      },
+      "fact": true,
+      "source": "m-wikipedia-puffer"
+    },
+    {
+      "id": "piraiba-name",
+      "creature": "piraiba",
+      "ask": {
+        "easy": "Does a young one have another name?",
+        "full": "Do people use another name for a young one?"
+      },
+      "text": {
+        "easy": "Yes. People in Brazil call a young one a filhote.",
+        "full": "Yes. In Brazil a large one is called a piraíba, and a smaller one is called a filhote."
+      },
+      "fact": true,
+      "source": "m-wikipedia-piraiba"
+    },
+    {
+      "id": "hoatzin-noisy",
+      "creature": "hoatzin",
+      "ask": {
+        "easy": "How many eggs does it lay?",
+        "full": "How many eggs does a hoatzin lay?"
+      },
+      "text": {
+        "easy": "Two or three. The nest is in a tree, over the water.",
+        "full": "Two or three, in a nest of sticks in a tree that hangs over the water."
+      },
+      "fact": true,
+      "source": "m-wikipedia-hoatzin"
+    },
+    {
+      "id": "globidens-others",
+      "creature": "globidens",
+      "ask": {
+        "easy": "Did the others in its family have round teeth?",
+        "full": "Did other mosasaurs have round teeth like these?"
+      },
+      "text": {
+        "easy": "No. Most of them had sharp teeth, to catch fish.",
+        "full": "No. Most mosasaurs had sharp teeth, which are good for holding slippery fish and squid."
+      },
+      "fact": true,
+      "source": "m-wikipedia-globidens"
+    },
+    {
+      "id": "enchoteuthis-ink",
+      "creature": "enchoteuthis",
+      "ask": {
+        "easy": "Could it squirt ink?",
+        "full": "Could Enchoteuthis squirt ink?"
+      },
+      "text": {
+        "easy": "Probably! Some fossils of its family still have a bag for ink.",
+        "full": "Probably. Ink sacs have been found in fossils of its close relatives."
+      },
+      "fact": true,
+      "source": "m-incertaesedis-enchoteuthis"
+    },
+    {
+      "id": "ischyrhiza-baby",
+      "creature": "ischyrhiza",
+      "ask": {
+        "easy": "How big was a baby one?",
+        "full": "How long was a newborn Ischyrhiza?"
+      },
+      "text": {
+        "easy": "About half a metre. That is as long as your arm.",
+        "full": "About half a metre, as scientists worked out from its backbone."
+      },
+      "fact": true,
+      "source": "m-sternes-ischyrhiza"
+    },
+    {
+      "id": "toxochelys-shark",
+      "creature": "toxochelys",
+      "ask": {
+        "easy": "Did anything eat it?",
+        "full": "Did anything eat Toxochelys?"
+      },
+      "text": {
+        "easy": "Yes. Sharks did. Part of one was found inside a shark.",
+        "full": "Yes. A skull was found together with the fossil of a shark, where its stomach had been."
+      },
+      "fact": true,
+      "source": "m-oceansofkansas-turtles"
+    },
+    {
+      "id": "m-reef-shark-size",
+      "creature": "caribbean-reef-shark",
+      "ask": {
+        "easy": "How big is this shark when it is born?",
+        "full": "How big is a reef shark when it is born?"
+      },
+      "text": {
+        "easy": "About as long as your arm.",
+        "full": "About 70 centimetres long. It can grow to almost three metres."
+      },
+      "fact": true,
+      "source": "m-lab-sharks"
+    },
+    {
+      "id": "m-grouper-age",
+      "creature": "nassau-grouper",
+      "ask": {
+        "easy": "How old can a grouper be?",
+        "full": "How long can a Nassau grouper live?"
+      },
+      "text": {
+        "easy": "It can be 29 years old. That is a grown-up!",
+        "full": "Up to about 29 years, which is a long life for a fish."
+      },
+      "fact": true,
+      "source": "m-noaa-grouper"
+    },
+    {
+      "id": "m-angelfish-hatch",
+      "creature": "queen-angelfish",
+      "ask": {
+        "easy": "Do its eggs take long to hatch?",
+        "full": "How long do queen angelfish eggs take to hatch?"
+      },
+      "text": {
+        "easy": "No. They hatch in less than a day!",
+        "full": "Only about 15 to 20 hours. The eggs float in the water until then."
+      },
+      "fact": true,
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "m-catshark-home",
+      "creature": "chain-catshark",
+      "ask": {
+        "easy": "Are all sharks big?",
+        "full": "Is the chain catshark a young shark?"
+      },
+      "text": {
+        "easy": "No. This one is small, even when it is a grown-up.",
+        "full": "No. It is a small kind of shark. A grown-up is usually less than half a metre long."
+      },
+      "fact": true,
+      "source": "m-adw-chain-catshark"
+    },
+    {
+      "id": "m-lizardfish-down",
+      "creature": "highfin-lizardfish",
+      "ask": {
+        "easy": "How deep can this fish live?",
+        "full": "How deep does the highfin lizardfish live?"
+      },
+      "text": {
+        "easy": "Almost 5 km down!",
+        "full": "From about 1,550 metres down to about 4,900 metres."
+      },
+      "fact": true,
+      "source": "m-fishbase-lizardfish"
+    },
+    {
+      "id": "m-lobster-cousins",
+      "creature": "blind-deep-sea-lobster",
+      "ask": {
+        "easy": "Does it have any cousins?",
+        "full": "Are there other lobsters like this one?"
+      },
+      "text": {
+        "easy": "Yes. It has lots, and none of them can see.",
+        "full": "Yes. There are 38 living kinds in its family, and all of them are blind."
+      },
+      "fact": true,
+      "source": "m-w-polychelidae"
+    },
+    {
+      "id": "m-ray-safe",
+      "creature": "pacific-electric-ray",
+      "ask": {
+        "easy": "Does the electric ray eat its food in bits?",
+        "full": "How does an electric ray eat such large fish?"
+      },
+      "text": {
+        "easy": "No. It eats a fish in one go!",
+        "full": "It turns the fish round with its body and swallows it whole, head first."
+      },
+      "fact": true,
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "m-fringehead-bottle",
+      "creature": "sarcastic-fringehead",
+      "ask": {
+        "easy": "Can a fish live in a bottle?",
+        "full": "Could a fish really live in a bottle?"
+      },
+      "text": {
+        "easy": "Yes! This one sometimes does.",
+        "full": "Yes. A sarcastic fringehead sometimes makes its home in a bottle or a can. Bigger fish choose bigger homes."
+      },
+      "fact": true,
+      "source": "m-aop-fringehead"
+    },
+    {
+      "id": "m-ochre-dry",
+      "creature": "ochre-star",
+      "ask": {
+        "easy": "Can a starfish live out of the sea?",
+        "full": "How does an ochre star live when the tide goes out?"
+      },
+      "text": {
+        "easy": "It can for a while, when the tide is low.",
+        "full": "It is tough. It can lose almost a third of its weight in water and still live until the sea comes back."
+      },
+      "fact": true,
+      "source": "m-adw-ochre-star"
+    },
+    {
+      "id": "m-squid-night",
+      "creature": "chokka-squid",
+      "ask": {
+        "easy": "When does the squid eat?",
+        "full": "When does a chokka squid hunt for food?"
+      },
+      "text": {
+        "easy": "It eats mostly at night.",
+        "full": "Adults feed mostly at night. They are drawn to lights, but most stay in the shadow at the edge."
+      },
+      "fact": true,
+      "source": "m-sanbi-chokka"
+    },
+    {
+      "id": "m-albatross-age",
+      "creature": "indian-yellow-nosed-albatross",
+      "ask": {
+        "easy": "How old is the albatross when it has a chick?",
+        "full": "How old is this albatross before it has its first egg?"
+      },
+      "text": {
+        "easy": "It is about eight years old.",
+        "full": "It starts to breed when it is about eight years old. It then lays one egg in a year."
+      },
+      "fact": true,
+      "source": "m-w-yellow-nosed"
+    },
+    {
+      "id": "m-motmot-clock",
+      "creature": "turquoise-browed-motmot",
+      "ask": {
+        "easy": "Why do people call it the clock bird?",
+        "full": "Why is the motmot called the “clock bird” in the Yucatán?"
+      },
+      "text": {
+        "easy": "Its tail swings like part of an old clock.",
+        "full": "Its tail swings from side to side like the pendulum of a clock."
+      },
+      "fact": true,
+      "source": "m-w-motmot"
+    },
+    {
+      "id": "m-firemouth-babies",
+      "creature": "firemouth-cichlid",
+      "ask": {
+        "easy": "How many eggs does the firemouth lay?",
+        "full": "How many eggs does a firemouth cichlid lay?"
+      },
+      "text": {
+        "easy": "It lays lots. It can lay 500!",
+        "full": "It lays between 100 and 500 eggs at a time, on a stone or a piece of sunken wood."
+      },
+      "fact": true,
+      "source": "m-fishbase-firemouth"
+    },
+    {
+      "id": "about-arapaima",
+      "creature": "arapaima",
+      "ask": {
+        "easy": "Arapaima: what is special about it?",
+        "full": "Arapaima: what is special about it?"
+      },
+      "text": {
+        "easy": "It is a fish, but it must breathe air. It takes a loud gulp.",
+        "full": "It has to come up every 5 to 15 minutes for a loud gulp of air."
+      },
+      "fact": true,
+      "source": "wikipedia-arapaima-gigas"
+    },
+    {
+      "id": "about-arctic-tern",
+      "creature": "arctic-tern",
+      "ask": {
+        "easy": "Arctic tern: what is special about it?",
+        "full": "Arctic tern: what is special about it?"
+      },
+      "text": {
+        "easy": "It flies from the Arctic to Antarctica and back each year. No other animal travels so far.",
+        "full": "Each year it flies from the Arctic to the Antarctic and back. It is the longest migration of any animal."
+      },
+      "fact": true,
+      "source": "arctic-w-tern"
+    },
+    {
+      "id": "about-bat-ray",
+      "creature": "bat-ray",
+      "ask": {
+        "easy": "Bat ray: what is special about it?",
+        "full": "Bat ray: what is special about it?"
+      },
+      "text": {
+        "easy": "It flaps its wings to blow away the sand. Then it finds the clams under it.",
+        "full": "It flaps its fins to move the sand, and digs pits with its snout to reach buried clams."
+      },
+      "fact": true,
+      "source": "wikipedia-bat-ray"
+    },
+    {
+      "id": "about-black-caiman",
+      "creature": "black-caiman",
+      "ask": {
+        "easy": "Black caiman: what is special about it?",
+        "full": "Black caiman: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the biggest hunter in the Amazon.",
+        "full": "It is the largest predator in the Amazon basin."
+      },
+      "fact": true,
+      "source": "amazon-w-caiman"
+    },
+    {
+      "id": "about-black-swallower",
+      "creature": "black-swallower",
+      "ask": {
+        "easy": "Black swallower: what is special about it?",
+        "full": "Black swallower: what is special about it?"
+      },
+      "text": {
+        "easy": "It can swallow a fish that is longer than itself!",
+        "full": "It can swallow prey more than twice its own length and 10 times its weight."
+      },
+      "fact": true,
+      "source": "wikipedia-black-swallower"
+    },
+    {
+      "id": "about-blind-cave-prawn",
+      "creature": "blind-cave-prawn",
+      "ask": {
+        "easy": "Blind cave prawn: what is special about it?",
+        "full": "Blind cave prawn: what is special about it?"
+      },
+      "text": {
+        "easy": "It cannot see. It is always dark in its cave.",
+        "full": "It is blind. Its eyes are small and have no colour."
+      },
+      "fact": true,
+      "source": "zenodo-creaseria-hunter"
+    },
+    {
+      "id": "about-blue-dragon",
+      "creature": "blue-dragon",
+      "ask": {
+        "easy": "Blue dragon: what is special about it?",
+        "full": "Blue dragon: what is special about it?"
+      },
+      "text": {
+        "easy": "It floats upside down.",
+        "full": "It floats upside down, with its blue underside towards the sky."
+      },
+      "fact": true,
+      "source": "l-wikipedia-glaucus-atlanticus"
+    },
+    {
+      "id": "about-blue-footed-booby",
+      "creature": "blue-footed-booby",
+      "ask": {
+        "easy": "Blue-footed booby: what is special about it?",
+        "full": "Blue-footed booby: what is special about it?"
+      },
+      "text": {
+        "easy": "The male dances. He lifts up one blue foot and then the other.",
+        "full": "The male shows off his feet in a dance. He lifts them up and down in front of the female."
+      },
+      "fact": true,
+      "source": "wikipedia-blue-footed-booby"
+    },
+    {
+      "id": "about-blue-tang",
+      "creature": "blue-tang",
+      "ask": {
+        "easy": "Blue tang: what is special about it?",
+        "full": "Blue tang: what is special about it?"
+      },
+      "text": {
+        "easy": "It eats algae off the coral. That helps the coral to grow.",
+        "full": "It eats algae that could otherwise smother the coral."
+      },
+      "fact": true,
+      "source": "wikipedia-paracanthurus"
+    },
+    {
+      "id": "about-brown-pelican",
+      "creature": "brown-pelican",
+      "ask": {
+        "easy": "Brown pelican: what is special about it?",
+        "full": "Brown pelican: what is special about it?"
+      },
+      "text": {
+        "easy": "It dives into the sea with its beak first. Most pelicans do not dive.",
+        "full": "It dives into the water bill first. Only one other kind of pelican, the Peruvian, does that."
+      },
+      "fact": true,
+      "source": "mangrove-w-pelican"
+    },
+    {
+      "id": "about-bull-shark",
+      "creature": "bull-shark",
+      "ask": {
+        "easy": "Bull shark: what is special about it?",
+        "full": "Bull shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It can live in the sea and in rivers.",
+        "full": "It can live in both salt and fresh water."
+      },
+      "fact": true,
+      "source": "wikipedia-bull-shark"
+    },
+    {
+      "id": "about-cape-fur-seal",
+      "creature": "cape-fur-seal",
+      "ask": {
+        "easy": "Cape fur seal: what is special about it?",
+        "full": "Cape fur seal: what is special about it?"
+      },
+      "text": {
+        "easy": "You can see its ears. Most seals have only small holes.",
+        "full": "It has small ear flaps on the outside of its head, which true seals do not have."
+      },
+      "fact": true,
+      "source": "wikipedia-arctocephalus-pusillus"
+    },
+    {
+      "id": "about-chambered-nautilus",
+      "creature": "chambered-nautilus",
+      "ask": {
+        "easy": "Chambered nautilus: what is special about it?",
+        "full": "Chambered nautilus: what is special about it?"
+      },
+      "text": {
+        "easy": "It has about 90 tentacles, and none of them has suckers.",
+        "full": "It has about 90 tentacles without suckers, unlike the arms of an octopus or squid."
+      },
+      "fact": true,
+      "source": "wikipedia-chambered-nautilus"
+    },
+    {
+      "id": "about-chinstrap-penguin",
+      "creature": "chinstrap-penguin",
+      "ask": {
+        "easy": "Chinstrap penguin: what is special about it?",
+        "full": "Chinstrap penguin: what is special about it?"
+      },
+      "text": {
+        "easy": "The line under its chin looks like the strap of a helmet.",
+        "full": "It is named after the thin black band under its head, which makes it look as if it wears a helmet."
+      },
+      "fact": true,
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    {
+      "id": "about-colossal-squid",
+      "creature": "colossal-squid",
+      "ask": {
+        "easy": "Colossal squid: what is special about it?",
+        "full": "Colossal squid: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the heaviest animal without a backbone.",
+        "full": "It is the heaviest known squid, and the largest known invertebrate."
+      },
+      "fact": true,
+      "source": "adw-mesonychoteuthis-hamiltoni"
+    },
+    {
+      "id": "about-compass-jellyfish",
+      "creature": "compass-jellyfish",
+      "ask": {
+        "easy": "Compass jellyfish: what is special about it?",
+        "full": "Compass jellyfish: what is special about it?"
+      },
+      "text": {
+        "easy": "The brown lines look like the points of a compass.",
+        "full": "Its name comes from its brown markings, which look like the points of a compass."
+      },
+      "fact": true,
+      "source": "wikipedia-chrysaora-hysoscella"
+    },
+    {
+      "id": "about-cookiecutter-shark",
+      "creature": "cookiecutter-shark",
+      "ask": {
+        "easy": "Cookiecutter shark: what is special about it?",
+        "full": "Cookiecutter shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It bites out a round piece of a bigger animal, like a cutter in biscuit dough.",
+        "full": "It holds on with its lips, and then twists to cut out a round plug of flesh."
+      },
+      "fact": true,
+      "source": "life-w-cookiecutter-shark"
+    },
+    {
+      "id": "about-crabeater-seal",
+      "creature": "crabeater-seal",
+      "ask": {
+        "easy": "Crabeater seal: what is special about it?",
+        "full": "Crabeater seal: what is special about it?"
+      },
+      "text": {
+        "easy": "It does not eat crabs! It eats krill.",
+        "full": "In spite of its name it does not eat crabs. Its food is almost all krill."
+      },
+      "fact": true,
+      "source": "wikipedia-crabeater-seal"
+    },
+    {
+      "id": "about-cretoxyrhina",
+      "creature": "cretoxyrhina",
+      "ask": {
+        "easy": "Ginsu shark: what is special about it?",
+        "full": "Ginsu shark: what is special about it?"
+      },
+      "text": {
+        "easy": "Its teeth were as long as your finger and as sharp as knives.",
+        "full": "Its teeth were up to 8 centimetres long and razor-like, for stabbing and slicing."
+      },
+      "fact": true,
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    {
+      "id": "about-crown-of-thorns-starfish",
+      "creature": "crown-of-thorns-starfish",
+      "ask": {
+        "easy": "Crown-of-thorns starfish: what is special about it?",
+        "full": "Crown-of-thorns starfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It eats coral. It leaves only the white skeleton.",
+        "full": "It eats the living part of hard corals, and leaves the white skeleton."
+      },
+      "fact": true,
+      "source": "wikipedia-crown-of-thorns-starfish"
+    },
+    {
+      "id": "about-cushion-star",
+      "creature": "cushion-star",
+      "ask": {
+        "easy": "Cushion star: what is special about it?",
+        "full": "Cushion star: what is special about it?"
+      },
+      "text": {
+        "easy": "To eat, it pushes its tummy out of its mouth!",
+        "full": "It feeds by turning its stomach out through its mouth, on to the rock."
+      },
+      "fact": true,
+      "source": "wikipedia-asterina-gibbosa"
+    },
+    {
+      "id": "about-dog-whelk",
+      "creature": "dog-whelk",
+      "ask": {
+        "easy": "Dog whelk: what is special about it?",
+        "full": "Dog whelk: what is special about it?"
+      },
+      "text": {
+        "easy": "It drills a hole in a shell. Then it sucks out the soup inside!",
+        "full": "It bores a hole through the shell of its prey, turns the animal inside into liquid and sucks it out."
+      },
+      "fact": true,
+      "source": "sealifebase-nucella-lapillus"
+    },
+    {
+      "id": "about-dugong",
+      "creature": "dugong",
+      "ask": {
+        "easy": "Dugong: what is special about it?",
+        "full": "Dugong: what is special about it?"
+      },
+      "text": {
+        "easy": "It eats seagrass, roots and all.",
+        "full": "It eats whole seagrass plants, with their roots, and leaves trails across the seabed."
+      },
+      "fact": true,
+      "source": "wikipedia-dugong"
+    },
+    {
+      "id": "about-electric-eel",
+      "creature": "electric-eel",
+      "ask": {
+        "easy": "Electric eel: what is special about it?",
+        "full": "Electric eel: what is special about it?"
+      },
+      "text": {
+        "easy": "It makes electricity! Its shock can stop a fish from moving.",
+        "full": "It makes electric shocks to stun its prey. This kind can reach 572 volts."
+      },
+      "fact": true,
+      "source": "wikipedia-electrophorus-varii"
+    },
+    {
+      "id": "about-epaulette-shark",
+      "creature": "epaulette-shark",
+      "ask": {
+        "easy": "Epaulette shark: what is special about it?",
+        "full": "Epaulette shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It walks on its fins! It wriggles from side to side and pushes off the bottom.",
+        "full": "It seems to walk. It bends its body from side to side and pushes off the seabed with its paddle-shaped fins."
+      },
+      "fact": true,
+      "source": "wikipedia-epaulette-shark"
+    },
+    {
+      "id": "about-eurasian-otter",
+      "creature": "eurasian-otter",
+      "ask": {
+        "easy": "Eurasian otter: what is special about it?",
+        "full": "Eurasian otter: what is special about it?"
+      },
+      "text": {
+        "easy": "It is not a sea otter. It lives by rivers too.",
+        "full": "It is not the sea otter of the Pacific. Most live by rivers and lakes, and some live on the coast."
+      },
+      "fact": true,
+      "source": "wikipedia-eurasian-otter"
+    },
+    {
+      "id": "about-european-lobster",
+      "creature": "european-lobster",
+      "ask": {
+        "easy": "European lobster: what is special about it?",
+        "full": "European lobster: what is special about it?"
+      },
+      "text": {
+        "easy": "A live lobster is blue. It turns red only when it is cooked.",
+        "full": "A living lobster is blue. It turns red only when it is cooked."
+      },
+      "fact": true,
+      "source": "wikipedia-homarus-gammarus"
+    },
+    {
+      "id": "about-fangtooth",
+      "creature": "fangtooth",
+      "ask": {
+        "easy": "Fangtooth: what is special about it?",
+        "full": "Fangtooth: what is special about it?"
+      },
+      "text": {
+        "easy": "It has been found 5 kilometres down.",
+        "full": "Adults live between 500 and 5,000 metres down."
+      },
+      "fact": true,
+      "source": "wikipedia-anoplogaster-cornuta"
+    },
+    {
+      "id": "about-fin-whale",
+      "creature": "fin-whale",
+      "ask": {
+        "easy": "Fin whale: what is special about it?",
+        "full": "Fin whale: what is special about it?"
+      },
+      "text": {
+        "easy": "Only the blue whale is longer.",
+        "full": "It is the second-longest animal in the whale family, after the blue whale."
+      },
+      "fact": true,
+      "source": "wikipedia-fin-whale"
+    },
+    {
+      "id": "about-flapper-skate",
+      "creature": "flapper-skate",
+      "ask": {
+        "easy": "Flapper skate: what is special about it?",
+        "full": "Flapper skate: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the biggest skate in the world.",
+        "full": "It is the largest species of skate."
+      },
+      "fact": true,
+      "source": "wikipedia-flapper-skate"
+    },
+    {
+      "id": "about-flightless-cormorant",
+      "creature": "flightless-cormorant",
+      "ask": {
+        "easy": "Flightless cormorant: what is special about it?",
+        "full": "Flightless cormorant: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the only cormorant that cannot fly.",
+        "full": "It is the only cormorant in the world that has lost the power of flight."
+      },
+      "fact": true,
+      "source": "galapagos-w-cormorant"
+    },
+    {
+      "id": "about-freshwater-angelfish",
+      "creature": "freshwater-angelfish",
+      "ask": {
+        "easy": "Freshwater angelfish: what is special about it?",
+        "full": "Freshwater angelfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It is so thin that it can hide between plants.",
+        "full": "Its thin shape lets it hide among roots and plants."
+      },
+      "fact": true,
+      "source": "wikipedia-pterophyllum"
+    },
+    {
+      "id": "about-frilled-shark",
+      "creature": "frilled-shark",
+      "ask": {
+        "easy": "Frilled shark: what is special about it?",
+        "full": "Frilled shark: what is special about it?"
+      },
+      "text": {
+        "easy": "The frill is made by its gills. Most sharks have five pairs of gills. This one has six.",
+        "full": "Its name comes from the fringed edges of its six pairs of gill slits."
+      },
+      "fact": true,
+      "source": "wikipedia-frilled-shark"
+    },
+    {
+      "id": "about-gentoo-penguin",
+      "creature": "gentoo-penguin",
+      "ask": {
+        "easy": "Gentoo penguin: what is special about it?",
+        "full": "Gentoo penguin: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the fastest penguin under water.",
+        "full": "It is the fastest swimmer of all penguins, and can reach 36 kilometres an hour."
+      },
+      "fact": true,
+      "source": "b-gentoo"
+    },
+    {
+      "id": "about-giant-moray",
+      "creature": "giant-moray",
+      "ask": {
+        "easy": "Giant moray: what is special about it?",
+        "full": "Giant moray: what is special about it?"
+      },
+      "text": {
+        "easy": "It hunts with a fish called a grouper. The eel looks in the holes, and the grouper waits outside.",
+        "full": "It sometimes hunts together with the roving coral grouper. Prey that hides from one may be caught by the other."
+      },
+      "fact": true,
+      "source": "wikipedia-giant-moray"
+    },
+    {
+      "id": "about-giant-oceanic-manta",
+      "creature": "giant-oceanic-manta",
+      "ask": {
+        "easy": "Giant oceanic manta ray: what is special about it?",
+        "full": "Giant oceanic manta ray: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the biggest ray in the world.",
+        "full": "It is the largest ray in the world."
+      },
+      "fact": true,
+      "source": "d-oceanic-manta"
+    },
+    {
+      "id": "about-giant-pacific-octopus",
+      "creature": "giant-pacific-octopus",
+      "ask": {
+        "easy": "Giant Pacific octopus: what is special about it?",
+        "full": "Giant Pacific octopus: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the biggest octopus in the world.",
+        "full": "It is the largest species of octopus."
+      },
+      "fact": true,
+      "source": "wikipedia-giant-pacific-octopus"
+    },
+    {
+      "id": "about-giant-sea-spider",
+      "creature": "giant-sea-spider",
+      "ask": {
+        "easy": "Giant sea spider: what is special about it?",
+        "full": "Giant sea spider: what is special about it?"
+      },
+      "text": {
+        "easy": "It has no lungs and no gills. It breathes through its skin.",
+        "full": "It has no lungs or gills. Oxygen passes into it through tiny holes in its hard skin."
+      },
+      "fact": true,
+      "source": "wikipedia-colossendeis-megalonyx"
+    },
+    {
+      "id": "about-glass-octopus",
+      "creature": "glass-octopus",
+      "ask": {
+        "easy": "Glass octopus: what is special about it?",
+        "full": "Glass octopus: what is special about it?"
+      },
+      "text": {
+        "easy": "Its body is clear like glass. That makes it hard to find.",
+        "full": "Its body is transparent and nearly colourless, which hides it in open water."
+      },
+      "fact": true,
+      "source": "wikipedia-glass-octopus"
+    },
+    {
+      "id": "about-goblin-shark",
+      "creature": "goblin-shark",
+      "ask": {
+        "easy": "Goblin shark: what is special about it?",
+        "full": "Goblin shark: what is special about it?"
+      },
+      "text": {
+        "easy": "Its jaws shoot out of its face to grab a fish!",
+        "full": "Its jaws can shoot far forwards to snatch prey."
+      },
+      "fact": true,
+      "source": "wikipedia-goblin-shark"
+    },
+    {
+      "id": "about-great-barracuda",
+      "creature": "great-barracuda",
+      "ask": {
+        "easy": "Great barracuda: what is special about it?",
+        "full": "Great barracuda: what is special about it?"
+      },
+      "text": {
+        "easy": "It waits, and then it shoots forward faster than a car in town.",
+        "full": "It hunts by surprise, in short bursts of up to 58 kilometres an hour."
+      },
+      "fact": true,
+      "source": "wikipedia-great-barracuda"
+    },
+    {
+      "id": "about-great-hammerhead",
+      "creature": "great-hammerhead",
+      "ask": {
+        "easy": "Great hammerhead: what is special about it?",
+        "full": "Great hammerhead: what is special about it?"
+      },
+      "text": {
+        "easy": "It swings its head over the sand to feel for hidden stingrays.",
+        "full": "It swings its head above the seabed and senses the weak electricity of stingrays that hide in the sand."
+      },
+      "fact": true,
+      "source": "d-hammerhead"
+    },
+    {
+      "id": "about-great-white-shark",
+      "creature": "great-white-shark",
+      "ask": {
+        "easy": "Great white shark: what is special about it?",
+        "full": "Great white shark: what is special about it?"
+      },
+      "text": {
+        "easy": "Its teeth can be longer than your finger.",
+        "full": "Its triangular teeth can be 7.5 centimetres long."
+      },
+      "fact": true,
+      "source": "wikipedia-great-white-shark"
+    },
+    {
+      "id": "about-greater-blue-ringed-octopus",
+      "creature": "greater-blue-ringed-octopus",
+      "ask": {
+        "easy": "Greater blue-ringed octopus: what is special about it?",
+        "full": "Greater blue-ringed octopus: what is special about it?"
+      },
+      "text": {
+        "easy": "The blue rings are a warning. They say: I am poisonous!",
+        "full": "Its blue rings warn other animals that it is highly venomous."
+      },
+      "fact": true,
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    },
+    {
+      "id": "about-green-anaconda",
+      "creature": "green-anaconda",
+      "ask": {
+        "easy": "Green anaconda: what is special about it?",
+        "full": "Green anaconda: what is special about it?"
+      },
+      "text": {
+        "easy": "It is one of the longest and heaviest snakes in the world.",
+        "full": "It is one of the longest and heaviest snakes alive."
+      },
+      "fact": true,
+      "source": "amazon-w-anaconda"
+    },
+    {
+      "id": "about-greenland-shark",
+      "creature": "greenland-shark",
+      "ask": {
+        "easy": "Greenland shark: what is special about it?",
+        "full": "Greenland shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It lives longer than any other animal with a backbone. It can live for more than 270 years!",
+        "full": "It has the longest known life of any animal with a backbone. The oldest studied was at least 272 years old."
+      },
+      "fact": true,
+      "source": "wikipedia-greenland-shark"
+    },
+    {
+      "id": "about-harbour-porpoise",
+      "creature": "harbour-porpoise",
+      "ask": {
+        "easy": "Harbour porpoise: what is special about it?",
+        "full": "Harbour porpoise: what is special about it?"
+      },
+      "text": {
+        "easy": "It is one of the smallest of all the whales and dolphins.",
+        "full": "It is one of the smallest cetaceans, the group of whales, dolphins and porpoises."
+      },
+      "fact": true,
+      "source": "wikipedia-harbour-porpoise"
+    },
+    {
+      "id": "about-harbour-seal",
+      "creature": "harbour-seal",
+      "ask": {
+        "easy": "Harbour seal: what is special about it?",
+        "full": "Harbour seal: what is special about it?"
+      },
+      "text": {
+        "easy": "A pup can swim in the first hours of its life.",
+        "full": "Pups can swim and dive within hours of being born."
+      },
+      "fact": true,
+      "source": "wikipedia-harbor-seal"
+    },
+    {
+      "id": "about-harp-seal",
+      "creature": "harp-seal",
+      "ask": {
+        "easy": "Harp seal: what is special about it?",
+        "full": "Harp seal: what is special about it?"
+      },
+      "text": {
+        "easy": "The black shape on its back looks like a harp.",
+        "full": "Its name comes from the black mark on its back, which is shaped like a harp."
+      },
+      "fact": true,
+      "source": "wikipedia-harp-seal"
+    },
+    {
+      "id": "about-hawksbill-turtle",
+      "creature": "hawksbill-turtle",
+      "ask": {
+        "easy": "Hawksbill turtle: what is special about it?",
+        "full": "Hawksbill turtle: what is special about it?"
+      },
+      "text": {
+        "easy": "It eats sponges. Some of them are poisonous, but they do not hurt the turtle.",
+        "full": "Sponges make up most of its food, and some of them are toxic to other animals."
+      },
+      "fact": true,
+      "source": "adw-eretmochelys-imbricata"
+    },
+    {
+      "id": "about-hesperornis",
+      "creature": "hesperornis",
+      "ask": {
+        "easy": "Hesperornis: what is special about it?",
+        "full": "Hesperornis: what is special about it?"
+      },
+      "text": {
+        "easy": "It was a bird with teeth!",
+        "full": "It had teeth as well as a beak."
+      },
+      "fact": true,
+      "source": "l-wikipedia-hesperornis"
+    },
+    {
+      "id": "about-hooded-seal",
+      "creature": "hooded-seal",
+      "ask": {
+        "easy": "Hooded seal: what is special about it?",
+        "full": "Hooded seal: what is special about it?"
+      },
+      "text": {
+        "easy": "The male can blow a big red balloon out of his nose!",
+        "full": "The male can blow up the lining of one nostril, which comes out like a large balloon."
+      },
+      "fact": true,
+      "source": "arctic-w-hooded-seal"
+    },
+    {
+      "id": "about-horn-shark",
+      "creature": "horn-shark",
+      "ask": {
+        "easy": "Horn shark: what is special about it?",
+        "full": "Horn shark: what is special about it?"
+      },
+      "text": {
+        "easy": "The mother lays an egg shaped like a screw. She pushes it into a crack.",
+        "full": "Females lay eggs in cases shaped like a screw, and wedge them into cracks."
+      },
+      "fact": true,
+      "source": "wikipedia-horn-shark"
+    },
+    {
+      "id": "about-humphead-wrasse",
+      "creature": "humphead-wrasse",
+      "ask": {
+        "easy": "Humphead wrasse: what is special about it?",
+        "full": "Humphead wrasse: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the biggest wrasse in the world.",
+        "full": "It is the largest of the wrasses, a family of more than 600 kinds of fish."
+      },
+      "fact": true,
+      "source": "wikipedia-humphead-wrasse"
+    },
+    {
+      "id": "about-leatherback-turtle",
+      "creature": "leatherback-turtle",
+      "ask": {
+        "easy": "Leatherback turtle: what is special about it?",
+        "full": "Leatherback turtle: what is special about it?"
+      },
+      "text": {
+        "easy": "It has no hard shell. Its back is covered with tough skin.",
+        "full": "Other sea turtles have a hard shell. This one has a back of thick, leathery skin."
+      },
+      "fact": true,
+      "source": "c-leatherback"
+    },
+    {
+      "id": "about-lined-seahorse",
+      "creature": "lined-seahorse",
+      "ask": {
+        "easy": "Lined seahorse: what is special about it?",
+        "full": "Lined seahorse: what is special about it?"
+      },
+      "text": {
+        "easy": "The father carries the eggs in a pouch on his tummy.",
+        "full": "The mother puts her eggs in the father’s pouch, where they grow for about 20 days."
+      },
+      "fact": true,
+      "source": "wikipedia-lined-seahorse"
+    },
+    {
+      "id": "about-lumpsucker",
+      "creature": "lumpsucker",
+      "ask": {
+        "easy": "Lumpsucker: what is special about it?",
+        "full": "Lumpsucker: what is special about it?"
+      },
+      "text": {
+        "easy": "It has a sucker on its tummy. It can stick to a rock in big waves.",
+        "full": "Its belly fins form a strong sucker, which holds it to rocks."
+      },
+      "fact": true,
+      "source": "scotland-w-cyclopterus"
+    },
+    {
+      "id": "about-magnificent-frigatebird",
+      "creature": "magnificent-frigatebird",
+      "ask": {
+        "easy": "Magnificent frigatebird: what is special about it?",
+        "full": "Magnificent frigatebird: what is special about it?"
+      },
+      "text": {
+        "easy": "The male blows up his red throat like a balloon.",
+        "full": "In the breeding season the male blows up his red throat pouch like a balloon."
+      },
+      "fact": true,
+      "source": "galapagos-w-frigatebird"
+    },
+    {
+      "id": "about-mandarinfish",
+      "creature": "mandarinfish",
+      "ask": {
+        "easy": "Mandarinfish: what is special about it?",
+        "full": "Mandarinfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It has no scales. It has smelly slime instead!",
+        "full": "It has a smelly, bitter slime in place of scales, which may keep away disease and hungry animals."
+      },
+      "fact": true,
+      "source": "wikipedia-synchiropus-splendidus"
+    },
+    {
+      "id": "about-matamata-turtle",
+      "creature": "matamata-turtle",
+      "ask": {
+        "easy": "Matamata: what is special about it?",
+        "full": "Matamata: what is special about it?"
+      },
+      "text": {
+        "easy": "Its head looks like a dead leaf and its shell looks like bark.",
+        "full": "Its shell looks like bark and its head like fallen leaves, so it is hard to see."
+      },
+      "fact": true,
+      "source": "wikipedia-mata-mata"
+    },
+    {
+      "id": "about-megamouth-shark",
+      "creature": "megamouth-shark",
+      "ask": {
+        "easy": "Megamouth shark: what is special about it?",
+        "full": "Megamouth shark: what is special about it?"
+      },
+      "text": {
+        "easy": "Nobody knew about it until 1976. Then one got caught on a ship near Hawaii.",
+        "full": "It was discovered in 1976, when one got tangled in the sea anchor of a ship near Hawaii."
+      },
+      "fact": true,
+      "source": "wikipedia-megamouth-shark"
+    },
+    {
+      "id": "about-minke-whale",
+      "creature": "minke-whale",
+      "ask": {
+        "easy": "Minke whale: what is special about it?",
+        "full": "Minke whale: what is special about it?"
+      },
+      "text": {
+        "easy": "It is big, but for a whale it is small.",
+        "full": "It is the second smallest of the whales that have baleen."
+      },
+      "fact": true,
+      "source": "wikipedia-common-minke-whale"
+    },
+    {
+      "id": "about-morelets-crocodile",
+      "creature": "morelets-crocodile",
+      "ask": {
+        "easy": "Morelet's crocodile: what is special about it?",
+        "full": "Morelet's crocodile: what is special about it?"
+      },
+      "text": {
+        "easy": "It builds a nest like a big hill.",
+        "full": "It builds a mound for a nest, about 3 metres wide and 1 metre high."
+      },
+      "fact": true,
+      "source": "wikipedia-morelets-crocodile"
+    },
+    {
+      "id": "about-northern-pike",
+      "creature": "northern-pike",
+      "ask": {
+        "easy": "Northern pike: what is special about it?",
+        "full": "Northern pike: what is special about it?"
+      },
+      "text": {
+        "easy": "It waits very still. Then it shoots out to catch a fish.",
+        "full": "It lies in wait, perfectly still, and then strikes with great speed."
+      },
+      "fact": true,
+      "source": "wikipedia-northern-pike"
+    },
+    {
+      "id": "about-oarfish",
+      "creature": "oarfish",
+      "ask": {
+        "easy": "Oarfish: what is special about it?",
+        "full": "Oarfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the longest bony fish in the world.",
+        "full": "It is the longest bony fish in the world."
+      },
+      "fact": true,
+      "source": "b-oarfish"
+    },
+    {
+      "id": "about-oceanic-whitetip-shark",
+      "creature": "oceanic-whitetip-shark",
+      "ask": {
+        "easy": "Oceanic whitetip shark: what is special about it?",
+        "full": "Oceanic whitetip shark: what is special about it?"
+      },
+      "text": {
+        "easy": "Its science name means “long hands”. Its fins are very long.",
+        "full": "Its scientific name means “long hands”, for its very large side fins."
+      },
+      "fact": true,
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    {
+      "id": "about-pale-ghost-shark",
+      "creature": "pale-ghost-shark",
+      "ask": {
+        "easy": "Pale ghost shark: what is special about it?",
+        "full": "Pale ghost shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It is called a ghost shark, but it is not really a shark. It is a cousin of sharks.",
+        "full": "It is not a true shark. It is a chimaera, a relative of sharks and rays."
+      },
+      "fact": true,
+      "source": "wikipedia-hydrolagus-pallidus"
+    },
+    {
+      "id": "about-polar-bear",
+      "creature": "polar-bear",
+      "ask": {
+        "easy": "Polar bear: what is special about it?",
+        "full": "Polar bear: what is special about it?"
+      },
+      "text": {
+        "easy": "Under its white fur, its skin is black.",
+        "full": "Its fur looks white, but its skin is black, with a thick layer of fat below."
+      },
+      "fact": true,
+      "source": "wikipedia-polar-bear"
+    },
+    {
+      "id": "about-pteranodon",
+      "creature": "pteranodon",
+      "ask": {
+        "easy": "Pteranodon: what is special about it?",
+        "full": "Pteranodon: what is special about it?"
+      },
+      "text": {
+        "easy": "It was not a dinosaur. It was a flying reptile called a pterosaur.",
+        "full": "It was not a dinosaur but a pterosaur, from a group closely related to dinosaurs."
+      },
+      "fact": true,
+      "source": "l-wikipedia-pteranodon"
+    },
+    {
+      "id": "about-ragged-tooth-shark",
+      "creature": "ragged-tooth-shark",
+      "ask": {
+        "easy": "Ragged-tooth shark: what is special about it?",
+        "full": "Ragged-tooth shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It goes to the top and swallows air. Then it can float still in the water.",
+        "full": "It is the only shark known to gulp air and keep it in its stomach, so that it can hang still in the water."
+      },
+      "fact": true,
+      "source": "wikipedia-sand-tiger-shark"
+    },
+    {
+      "id": "about-red-lionfish",
+      "creature": "red-lionfish",
+      "ask": {
+        "easy": "Red lionfish: what is special about it?",
+        "full": "Red lionfish: what is special about it?"
+      },
+      "text": {
+        "easy": "The spines on its back have venom. They keep other animals away.",
+        "full": "It has venomous spines on its back, belly and tail-end fins. It uses them only to defend itself."
+      },
+      "fact": true,
+      "source": "wikipedia-red-lionfish"
+    },
+    {
+      "id": "about-reef-stonefish",
+      "creature": "reef-stonefish",
+      "ask": {
+        "easy": "Reef stonefish: what is special about it?",
+        "full": "Reef stonefish: what is special about it?"
+      },
+      "text": {
+        "easy": "It has more venom than any other fish. Never step on one!",
+        "full": "It is the most venomous fish in the world."
+      },
+      "fact": true,
+      "source": "wikipedia-synanceia-verrucosa"
+    },
+    {
+      "id": "about-rissos-dolphin",
+      "creature": "rissos-dolphin",
+      "ask": {
+        "easy": "Risso's dolphin: what is special about it?",
+        "full": "Risso's dolphin: what is special about it?"
+      },
+      "text": {
+        "easy": "Its skin is covered with white scratches. Most come from play and fights with other dolphins.",
+        "full": "Its many white scars come mostly from other Risso’s dolphins, as they play and fight."
+      },
+      "fact": true,
+      "source": "wikipedia-rissos-dolphin"
+    },
+    {
+      "id": "about-sally-lightfoot-crab",
+      "creature": "sally-lightfoot-crab",
+      "ask": {
+        "easy": "Sally Lightfoot crab: what is special about it?",
+        "full": "Sally Lightfoot crab: what is special about it?"
+      },
+      "text": {
+        "easy": "Young crabs are black. They hide on the black rocks.",
+        "full": "Young crabs are black or dark brown, which hides them on dark lava rock."
+      },
+      "fact": true,
+      "source": "wikipedia-grapsus-grapsus"
+    },
+    {
+      "id": "about-sea-angel",
+      "creature": "sea-angel",
+      "ask": {
+        "easy": "Sea angel: what is special about it?",
+        "full": "Sea angel: what is special about it?"
+      },
+      "text": {
+        "easy": "It is a slug that swims! It has no shell.",
+        "full": "It is a sea slug that lives in open water, and it has no shell."
+      },
+      "fact": true,
+      "source": "arctic-w-clione"
+    },
+    {
+      "id": "about-shortfin-mako",
+      "creature": "shortfin-mako",
+      "ask": {
+        "easy": "Shortfin mako: what is special about it?",
+        "full": "Shortfin mako: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the fastest shark in the world. It is as fast as a car.",
+        "full": "It is the fastest shark known, with bursts of up to 74 kilometres an hour."
+      },
+      "fact": true,
+      "source": "b-mako"
+    },
+    {
+      "id": "about-shy-albatross",
+      "creature": "shy-albatross",
+      "ask": {
+        "easy": "Shy albatross: what is special about it?",
+        "full": "Shy albatross: what is special about it?"
+      },
+      "text": {
+        "easy": "It can dive 5 metres down to catch a fish.",
+        "full": "It takes most food from the surface, but it can dive as deep as 5 metres."
+      },
+      "fact": true,
+      "source": "l-wikipedia-shy-albatross"
+    },
+    {
+      "id": "about-silvertip-shark",
+      "creature": "silvertip-shark",
+      "ask": {
+        "easy": "Silvertip shark: what is special about it?",
+        "full": "Silvertip shark: what is special about it?"
+      },
+      "text": {
+        "easy": "The white edges on its fins gave it its name.",
+        "full": "It can easily be told from the grey reef shark by the white edges of its fins."
+      },
+      "fact": true,
+      "source": "wikipedia-silvertip-shark"
+    },
+    {
+      "id": "about-sloanes-viperfish",
+      "creature": "sloanes-viperfish",
+      "ask": {
+        "easy": "Sloane’s viperfish: what is special about it?",
+        "full": "Sloane’s viperfish: what is special about it?"
+      },
+      "text": {
+        "easy": "When it shuts its mouth, its teeth make a cage. Little fish cannot get out.",
+        "full": "When it closes its jaws, its teeth fit together like a cage and trap its prey."
+      },
+      "fact": true,
+      "source": "wikipedia-sloanes-viperfish"
+    },
+    {
+      "id": "about-smalltooth-sawfish",
+      "creature": "smalltooth-sawfish",
+      "ask": {
+        "easy": "Smalltooth sawfish: what is special about it?",
+        "full": "Smalltooth sawfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It hits fish with its saw.",
+        "full": "It swings its saw through a shoal to stun or stab small fish."
+      },
+      "fact": true,
+      "source": "wikipedia-smalltooth-sawfish"
+    },
+    {
+      "id": "about-snakelocks-anemone",
+      "creature": "snakelocks-anemone",
+      "ask": {
+        "easy": "Snakelocks anemone: what is special about it?",
+        "full": "Snakelocks anemone: what is special about it?"
+      },
+      "text": {
+        "easy": "Tiny plants called algae live inside it. They need sun, so it picks sunny pools.",
+        "full": "Algae live inside its tentacles and need light, so it lives in the sunniest pools."
+      },
+      "fact": true,
+      "source": "wikipedia-snakelocks-anemone"
+    },
+    {
+      "id": "about-southern-elephant-seal",
+      "creature": "southern-elephant-seal",
+      "ask": {
+        "easy": "Southern elephant seal: what is special about it?",
+        "full": "Southern elephant seal: what is special about it?"
+      },
+      "text": {
+        "easy": "It is the biggest seal in the world.",
+        "full": "It is the largest of all seals."
+      },
+      "fact": true,
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    {
+      "id": "about-southern-right-whale",
+      "creature": "southern-right-whale",
+      "ask": {
+        "easy": "Southern right whale: what is special about it?",
+        "full": "Southern right whale: what is special about it?"
+      },
+      "text": {
+        "easy": "It holds its tail up in the wind like a sail!",
+        "full": "It sometimes holds its tail out of the water and lets the wind push it, like a sail."
+      },
+      "fact": true,
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    {
+      "id": "about-spotted-sea-hare",
+      "creature": "spotted-sea-hare",
+      "ask": {
+        "easy": "Spotted sea hare: what is special about it?",
+        "full": "Spotted sea hare: what is special about it?"
+      },
+      "text": {
+        "easy": "It is a kind of snail, but you cannot see its shell. It is thin and hidden inside.",
+        "full": "It is a mollusc, and its thin shell is mostly hidden inside its body."
+      },
+      "fact": true,
+      "source": "wikipedia-aplysia-punctata"
+    },
+    {
+      "id": "about-sunflower-star",
+      "creature": "sunflower-star",
+      "ask": {
+        "easy": "Sunflower star: what is special about it?",
+        "full": "Sunflower star: what is special about it?"
+      },
+      "text": {
+        "easy": "Most starfish have five arms. This one can have 24!",
+        "full": "Adults usually have 16 to 24 arms."
+      },
+      "fact": true,
+      "source": "wikipedia-sunflower-sea-star"
+    },
+    {
+      "id": "about-supergiant-amphipod",
+      "creature": "supergiant-amphipod",
+      "ask": {
+        "easy": "Supergiant amphipod: what is special about it?",
+        "full": "Supergiant amphipod: what is special about it?"
+      },
+      "text": {
+        "easy": "No other amphipod is as big.",
+        "full": "It is the world’s largest amphipod, a group of animals like sandhoppers."
+      },
+      "fact": true,
+      "source": "sealifebase-alicella-gigantea"
+    },
+    {
+      "id": "about-swimming-sea-cucumber",
+      "creature": "swimming-sea-cucumber",
+      "ask": {
+        "easy": "Swimming sea cucumber: what is special about it?",
+        "full": "Swimming sea cucumber: what is special about it?"
+      },
+      "text": {
+        "easy": "Most sea cucumbers crawl. This one swims!",
+        "full": "It has webs like fins at its front and back, and can swim as much as 1,000 metres up from the seabed."
+      },
+      "fact": true,
+      "source": "deep-2-w-enypniastes"
+    },
+    {
+      "id": "about-swordfish",
+      "creature": "swordfish",
+      "ask": {
+        "easy": "Swordfish: what is special about it?",
+        "full": "Swordfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It hits fish with its sword from side to side.",
+        "full": "It slashes large prey with its sword, and swallows small prey whole."
+      },
+      "fact": true,
+      "source": "l-wikipedia-swordfish"
+    },
+    {
+      "id": "about-taimen",
+      "creature": "taimen",
+      "ask": {
+        "easy": "Siberian taimen: what is special about it?",
+        "full": "Siberian taimen: what is special about it?"
+      },
+      "text": {
+        "easy": "It is a giant cousin of the salmon.",
+        "full": "It seems to be the largest member of the salmon family in the world."
+      },
+      "fact": true,
+      "source": "wikipedia-hucho-taimen"
+    },
+    {
+      "id": "about-tasselled-wobbegong",
+      "creature": "tasselled-wobbegong",
+      "ask": {
+        "easy": "Tasselled wobbegong: what is special about it?",
+        "full": "Tasselled wobbegong: what is special about it?"
+      },
+      "text": {
+        "easy": "The frilly beard and the spots make it look like part of the reef.",
+        "full": "Its fringe and blotchy pattern hide its outline against the coral."
+      },
+      "fact": true,
+      "source": "wikipedia-tasselled-wobbegong"
+    },
+    {
+      "id": "about-tiger-shark",
+      "creature": "tiger-shark",
+      "ask": {
+        "easy": "Tiger shark: what is special about it?",
+        "full": "Tiger shark: what is special about it?"
+      },
+      "text": {
+        "easy": "It eats almost anything it finds.",
+        "full": "It has a reputation for eating almost anything."
+      },
+      "fact": true,
+      "source": "wikipedia-tiger-shark"
+    },
+    {
+      "id": "about-tripodfish",
+      "creature": "tripodfish",
+      "ask": {
+        "easy": "Tripodfish: what is special about it?",
+        "full": "Tripodfish: what is special about it?"
+      },
+      "text": {
+        "easy": "It stands on the mud on three long fins, like a stool.",
+        "full": "It rests on the seabed on very long rays from two belly fins and its tail."
+      },
+      "fact": true,
+      "source": "wikipedia-bathypterois-grallator"
+    },
+    {
+      "id": "about-velvet-swimming-crab",
+      "creature": "velvet-swimming-crab",
+      "ask": {
+        "easy": "Velvet swimming crab: what is special about it?",
+        "full": "Velvet swimming crab: what is special about it?"
+      },
+      "text": {
+        "easy": "Some people call it the devil crab, because it has red eyes and a bad temper.",
+        "full": "It is also called the devil crab, for its red eyes and its aggressive behaviour."
+      },
+      "fact": true,
+      "source": "wikipedia-velvet-crab"
+    },
+    {
+      "id": "about-vent-squat-lobster",
+      "creature": "vent-squat-lobster",
+      "ask": {
+        "easy": "Vent squat lobster: what is special about it?",
+        "full": "Vent squat lobster: what is special about it?"
+      },
+      "text": {
+        "easy": "It looks like a small lobster, but it is not one. Hermit crabs are its closer cousins.",
+        "full": "In spite of its name it is more closely related to hermit crabs and porcelain crabs than to lobsters."
+      },
+      "fact": true,
+      "source": "wikipedia-squat-lobster"
+    },
+    {
+      "id": "about-violet-sea-snail",
+      "creature": "violet-sea-snail",
+      "ask": {
+        "easy": "Violet sea snail: what is special about it?",
+        "full": "Violet sea snail: what is special about it?"
+      },
+      "text": {
+        "easy": "It makes a boat from bubbles!",
+        "full": "It makes a raft of air bubbles covered with slime, and hangs from it."
+      },
+      "fact": true,
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    {
+      "id": "about-waved-albatross",
+      "creature": "waved-albatross",
+      "ask": {
+        "easy": "Waved albatross: what is special about it?",
+        "full": "Waved albatross: what is special about it?"
+      },
+      "text": {
+        "easy": "Its feathers have a pattern like little waves.",
+        "full": "It is named after the wave-like pattern on the feathers of adults."
+      },
+      "fact": true,
+      "source": "wikipedia-waved-albatross"
+    },
+    {
+      "id": "about-wolf-eel",
+      "creature": "wolf-eel",
+      "ask": {
+        "easy": "Wolf eel: what is special about it?",
+        "full": "Wolf eel: what is special about it?"
+      },
+      "text": {
+        "easy": "It is not a wolf and it is not an eel. It is a fish.",
+        "full": "In spite of its name it is not a true eel. It belongs to the wolffish family."
+      },
+      "fact": true,
+      "source": "wikipedia-wolf-eel"
+    },
+    {
+      "id": "about-worm-pipefish",
+      "creature": "worm-pipefish",
+      "ask": {
+        "easy": "Worm pipefish: what is special about it?",
+        "full": "Worm pipefish: what is special about it?"
+      },
+      "text": {
+        "easy": "It is a cousin of the seahorse.",
+        "full": "It belongs to the same family as seahorses."
+      },
+      "fact": true,
+      "source": "wikipedia-worm-pipefish"
+    },
+    {
+      "id": "about-xiphactinus",
+      "creature": "xiphactinus",
+      "ask": {
+        "easy": "Xiphactinus: what is special about it?",
+        "full": "Xiphactinus: what is special about it?"
+      },
+      "text": {
+        "easy": "One was found with a whole big fish inside it!",
+        "full": "One fossil, 4.2 metres long, has a complete fish 1.9 metres long inside it."
+      },
+      "fact": true,
+      "source": "l-wikipedia-xiphactinus"
+    },
+    {
+      "id": "about-xenophyophore",
+      "creature": "xenophyophore",
+      "ask": {
+        "easy": "Xenophyophores: what is special about it?",
+        "full": "Xenophyophores: what is special about it?"
+      },
+      "text": {
+        "easy": "It is not an animal and not a plant. It is one giant cell!",
+        "full": "It is not an animal. It is a single living cell, and it is one of the largest cells known."
+      },
+      "fact": true,
+      "source": "wikipedia-xenophyophorea"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "rockpools-first-look",
+    "site": "rockpools",
+    "title": {
+      "easy": "A first look in the pools",
+      "full": "A first look in the pools"
+    },
+    "brief": {
+      "easy": "Rockpools are full of life. Move slowly and look closely.",
+      "full": "When the tide goes out, rockpools shelter many small animals. Take your time and look closely."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "shore-crab",
+        "text": {
+          "easy": "Scan a shore crab.",
+          "full": "Scan a shore crab. Try looking under the seaweed."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "beadlet-anemone",
+        "text": {
+          "easy": "Scan an animal that looks like a flower.",
+          "full": "Scan a beadlet anemone on the rock."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Well done! The pools are full of surprises.",
+      "full": "Well done. You have met two of the toughest animals on the shore."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "rockpools-borrowed-home",
+    "site": "rockpools",
+    "title": {
+      "easy": "A borrowed home",
+      "full": "A borrowed home"
+    },
+    "brief": {
+      "easy": "Someone here lives in a shell that is not its own.",
+      "full": "One animal here lives in a second-hand shell, and another shelters in the cracks."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "hermit-crab",
+        "text": {
+          "easy": "Scan a hermit crab.",
+          "full": "Scan a hermit crab in its borrowed shell."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "shanny",
+        "behaviour": "hide",
+        "text": {
+          "easy": "See a shanny hide.",
+          "full": "Watch a shanny slip into its shelter."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You found both of them!",
+      "full": "Good looking. A safe place to shelter matters a lot on the shore."
+    },
+    "reward": 1,
+    "after": ["rockpools-first-look"]
+  },
+  {
+    "id": "rockpools-feet-and-feelers",
+    "site": "rockpools",
+    "title": {
+      "easy": "Feet and feelers",
+      "full": "Feet and feelers"
+    },
+    "brief": {
+      "easy": "One animal has tube feet. One has very long feelers.",
+      "full": "Animals on the shore find their way in different ways. Find one with tube feet and one with long feelers."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "common-starfish",
+        "behaviour": "crawl",
+        "text": {
+          "easy": "See a starfish crawl.",
+          "full": "Watch a common starfish creep along on its tube feet."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "common-prawn",
+        "text": {
+          "easy": "Scan a see-through prawn.",
+          "full": "Scan a common prawn. It is almost see-through."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Super! You have very sharp eyes.",
+      "full": "Excellent. Those two are easy to miss."
+    },
+    "reward": 2,
+    "after": ["rockpools-first-look"]
+  }
+]

@@ -1,0 +1,186 @@
+{
+  "id": "glass-octopus",
+  "name": "Glass octopus",
+  "species": "Vitreledonella richardi",
+  "site": "deep",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.45,
+    "measure": "long",
+    "text": {
+      "easy": "It is up to 45 cm long, arms and all. That is about as long as your arm.",
+      "full": "It reaches a total length of about 45 centimetres, arms included."
+    },
+    "source": "wikipedia-glass-octopus"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 2,
+    "depth": [600, 1600],
+    "speed": 0.25,
+    "shy": 2,
+    "special": ["camouflage"]
+  },
+  "look": {
+    "easy": "You can see right through it! Only its eyes and its tummy show.",
+    "full": "A transparent, jelly-like octopus. Only its eyes and some of its insides can be seen."
+  },
+  "hint": {
+    "easy": "Look for two small eyes with nothing round them.",
+    "full": "In deep water, look for an animal as clear as glass, with only its eyes showing."
+  },
+  "facts": [
+    {
+      "id": "clear",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "Its body is clear like glass. That makes it hard to find.",
+        "full": "Its body is transparent and nearly colourless, which hides it in open water."
+      },
+      "source": "wikipedia-glass-octopus"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Its eyes are long and thin. From below, they make only a small shadow.",
+        "full": "Its eyes are narrow cylinders. This shape is thought to make their outline smaller when they are seen from below."
+      },
+      "source": "wikipedia-glass-octopus"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "The mother carries hundreds of eggs inside her body.",
+        "full": "The female keeps hundreds of eggs inside her mantle until they hatch."
+      },
+      "source": "wikipedia-glass-octopus"
+    },
+    {
+      "id": "whale",
+      "text": {
+        "easy": "Some whales eat it.",
+        "full": "The northern bottlenose whale eats it."
+      },
+      "source": "wikipedia-glass-octopus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It may eat soft animals. Scientists are still finding out.",
+      "full": "Little is known. Its weak beak suggests that adults eat soft-bodied animals."
+    },
+    "source": "wikipedia-glass-octopus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep, in warm oceans all around the world.",
+      "full": "It lives in tropical and subtropical oceans all around the world."
+    },
+    "source": "wikipedia-glass-octopus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe, but people hardly ever see it.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-glass-octopus"
+  },
+  "quiz": [
+    {
+      "id": "clear",
+      "ask": {
+        "easy": "Why is it hard to see?",
+        "full": "Why is it hard to see?"
+      },
+      "options": [
+        {
+          "easy": "It is see-through",
+          "full": "It is see-through"
+        },
+        {
+          "easy": "It is tiny",
+          "full": "It is tiny"
+        },
+        {
+          "easy": "It hides in a shell",
+          "full": "It hides in a shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a window.",
+        "full": "Think of a window."
+      },
+      "why": {
+        "easy": "Its body is clear like glass.",
+        "full": "It is transparent and nearly colourless."
+      },
+      "source": "wikipedia-glass-octopus"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where does the mother keep her eggs?",
+        "full": "Where does the mother keep her eggs?"
+      },
+      "options": [
+        {
+          "easy": "Inside her body",
+          "full": "Inside her body"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        },
+        {
+          "easy": "In the sand",
+          "full": "In the sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She takes them with her.",
+        "full": "She takes them with her."
+      },
+      "why": {
+        "easy": "She carries hundreds of eggs inside her body.",
+        "full": "She carries hundreds of eggs inside her body."
+      },
+      "source": "wikipedia-glass-octopus"
+    },
+    {
+      "id": "arms",
+      "ask": {
+        "easy": "How many arms does it have?",
+        "full": "How many arms does it have?"
+      },
+      "options": [
+        {
+          "easy": "Eight",
+          "full": "Eight"
+        },
+        {
+          "easy": "Five",
+          "full": "Five"
+        },
+        {
+          "easy": "Ten",
+          "full": "Ten"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is an octopus.",
+        "full": "It is an octopus."
+      },
+      "why": {
+        "easy": "Like every octopus, it has eight arms.",
+        "full": "Like every octopus, it has eight arms."
+      },
+      "source": "wikipedia-glass-octopus"
+    }
+  ],
+  "eats": ["small animals"],
+  "traits": ["has eight arms", "has no bones", "is see-through", "lives in the deep"]
+}

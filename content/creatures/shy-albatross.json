@@ -1,0 +1,186 @@
+{
+  "id": "shy-albatross",
+  "name": "Shy albatross",
+  "species": "Thalassarche cauta",
+  "site": "sardinerun",
+  "group": "bird",
+  "size": {
+    "metres": 2.4,
+    "measure": "wide",
+    "text": {
+      "easy": "Its wings are about 2.4 metres wide. That is wider than a bed is long.",
+      "full": "Its wings measure 2.2 to 2.56 metres across."
+    },
+    "source": "l-wikipedia-shy-albatross"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 2,
+    "depth": [0, 120],
+    "speed": 10,
+    "shy": 2.5,
+    "air": [2, 14]
+  },
+  "look": {
+    "easy": "It is white with dark wings. It has a grey face and a big beak.",
+    "full": "A large white bird with a slate-grey back and wings, a pale grey face and a strong, hooked bill."
+  },
+  "hint": {
+    "easy": "Look up for very long dark wings that hardly flap.",
+    "full": "Look up for a big white bird with long, dark wings held out straight."
+  },
+  "facts": [
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It can dive 5 metres down to catch a fish.",
+        "full": "It takes most food from the surface, but it can dive as deep as 5 metres."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    },
+    {
+      "id": "far",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It can fly 1,000 km in one day.",
+        "full": "Some can fly 1,000 kilometres in 24 hours."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "It can live for about 60 years.",
+        "full": "It can live for about 60 years."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "It nests on only three small islands.",
+        "full": "It breeds on only three islands, all of them off Tasmania."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and crabs.",
+      "full": "It eats fish, squid, crustaceans and sea squirts."
+    },
+    "source": "l-wikipedia-shy-albatross"
+  },
+  "range": {
+    "text": {
+      "easy": "It nests near Australia. It flies as far as South Africa to find food.",
+      "full": "It breeds off Tasmania in Australia, and travels as far as South Africa."
+    },
+    "source": "l-wikipedia-shy-albatross"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are not many. People used to kill them for their feathers.",
+      "full": "Near Threatened. Once hunted for its feathers, it now has about 15,000 pairs."
+    },
+    "source": "l-wikipedia-shy-albatross"
+  },
+  "quiz": [
+    {
+      "id": "day",
+      "ask": {
+        "easy": "How far can it fly in a day?",
+        "full": "How far can it fly in a day?"
+      },
+      "options": [
+        {
+          "easy": "1,000 km",
+          "full": "1,000 km"
+        },
+        {
+          "easy": "1 km",
+          "full": "1 km"
+        },
+        {
+          "easy": "10 metres",
+          "full": "10 metres"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Very, very far.",
+        "full": "Very, very far."
+      },
+      "why": {
+        "easy": "It can fly 1,000 kilometres.",
+        "full": "It can fly 1,000 kilometres."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    },
+    {
+      "id": "old",
+      "ask": {
+        "easy": "How long can it live?",
+        "full": "How long can it live?"
+      },
+      "options": [
+        {
+          "easy": "About 60 years",
+          "full": "About 60 years"
+        },
+        {
+          "easy": "One year",
+          "full": "One year"
+        },
+        {
+          "easy": "500 years",
+          "full": "500 years"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "As long as a grandparent.",
+        "full": "As long as a grandparent."
+      },
+      "why": {
+        "easy": "It can live for about 60 years.",
+        "full": "It can live for about 60 years."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "Where does it nest?",
+        "full": "Where does it nest?"
+      },
+      "options": [
+        {
+          "easy": "On three small islands",
+          "full": "On three small islands"
+        },
+        {
+          "easy": "On every beach",
+          "full": "On every beach"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are near Australia.",
+        "full": "They are near Australia."
+      },
+      "why": {
+        "easy": "It nests only on three islands off Tasmania.",
+        "full": "It nests only on three islands off Tasmania."
+      },
+      "source": "l-wikipedia-shy-albatross"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["has feathers", "can fly", "breathes air", "lays eggs"]
+}

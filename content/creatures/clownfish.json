@@ -1,0 +1,204 @@
+{
+  "id": "clownfish",
+  "name": "Clownfish",
+  "species": "Amphiprion percula",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.08,
+    "measure": "long",
+    "text": {
+      "easy": "The biggest are about 11 cm long. That is a bit longer than your finger.",
+      "full": "Clownfish of this kind can reach 11 centimetres long, but many are smaller."
+    },
+    "source": "fishbase-amphiprion-percula"
+  },
+  "behaviour": {
+    "style": "anemone",
+    "count": 9,
+    "depth": [2, 14],
+    "speed": 0.5,
+    "shy": 1.1,
+    "special": ["hide", "feed"],
+    "side": 0.45,
+    "night": {
+      "asleep": "hide"
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "At night it rests deep in its anemone.",
+      "full": "It spends the night resting deep among the tentacles of its anemone."
+    },
+    "source": "wikipedia-clownfish"
+  },
+  "look": {
+    "easy": "It is orange with three white bands. Each band has a thin black edge.",
+    "full": "Bright orange with three white bands, each edged in black."
+  },
+  "hint": {
+    "easy": "Look for wavy tentacles in the shallows. Someone small lives there.",
+    "full": "Search the shallows for an anemone. A small, stripy fish may be living among its tentacles."
+  },
+  "facts": [
+    {
+      "id": "home",
+      "text": {
+        "easy": "A clownfish lives in a sea anemone. The anemone can sting, but slimy skin keeps the fish safe.",
+        "full": "Clownfish live among the stinging tentacles of sea anemones. A layer of mucus on their skin protects them from the stings."
+      },
+      "source": "wikipedia-clownfish"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "When something big comes close, the clownfish hides in its anemone.",
+        "full": "When a clownfish feels threatened, it darts back into its anemone, where few predators will follow."
+      },
+      "source": "c-percula"
+    },
+    {
+      "id": "family",
+      "text": {
+        "easy": "The biggest fish in the group is the mum. The next biggest is the dad.",
+        "full": "The largest clownfish in a group is the breeding female, and the second largest is the breeding male."
+      },
+      "source": "fishbase-amphiprion-percula"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "All clownfish start life as males. If the mum is gone, the dad can turn into a female.",
+        "full": "Every clownfish begins life as a male. If the female is lost, the largest male changes into a female and takes her place."
+      },
+      "source": "c-percula"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals and algae that drift past.",
+      "full": "Clownfish eat plankton and algae, and sometimes scraps left by their anemone."
+    },
+    "source": "wikipedia-clownfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on warm reefs near Australia and New Guinea.",
+      "full": "This species lives in the western Pacific, from northern Queensland to New Guinea, the Solomon Islands and Vanuatu."
+    },
+    "source": "fishbase-amphiprion-percula"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them, but they need healthy anemones.",
+      "full": "Least Concern, but it needs healthy anemones to live in."
+    },
+    "source": "fishbase-amphiprion-percula"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does a clownfish live?",
+        "full": "Which animal does a clownfish make its home in?"
+      },
+      "options": [
+        {
+          "easy": "A sea anemone",
+          "full": "A sea anemone"
+        },
+        {
+          "easy": "A shell",
+          "full": "An empty shell"
+        },
+        {
+          "easy": "A cave",
+          "full": "A dark cave"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has wavy tentacles.",
+        "full": "Think of something with stinging tentacles."
+      },
+      "why": {
+        "easy": "The tentacles sting other animals, so the fish is safe.",
+        "full": "The anemone's stings keep most predators away."
+      },
+      "source": "fishbase-amphiprion-percula"
+    },
+    {
+      "id": "biggest",
+      "ask": {
+        "easy": "Who is the biggest fish in the group?",
+        "full": "In a group of clownfish, which one is the largest?"
+      },
+      "options": [
+        {
+          "easy": "The dad",
+          "full": "The breeding male"
+        },
+        {
+          "easy": "The mum",
+          "full": "The breeding female"
+        },
+        {
+          "easy": "The baby",
+          "full": "The youngest fish"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "She lays the eggs.",
+        "full": "It is the one that lays the eggs."
+      },
+      "why": {
+        "easy": "The mum is the biggest. The dad is next.",
+        "full": "The female is the largest, followed by her mate."
+      },
+      "source": "fishbase-amphiprion-percula"
+    },
+    {
+      "id": "sting",
+      "ask": {
+        "easy": "Why does the anemone not hurt the clownfish?",
+        "full": "What protects a clownfish from the anemone's stings?"
+      },
+      "options": [
+        {
+          "easy": "Hard scales",
+          "full": "Armoured scales"
+        },
+        {
+          "easy": "Swimming fast",
+          "full": "Its speed"
+        },
+        {
+          "easy": "Slimy skin",
+          "full": "Mucus on its skin"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It feels slippery.",
+        "full": "It is something slippery that covers the fish."
+      },
+      "why": {
+        "easy": "Slime covers its skin and keeps it safe.",
+        "full": "A coat of mucus stops the stinging cells from firing."
+      },
+      "source": "wikipedia-clownfish"
+    }
+  ],
+  "eats": ["plankton", "algae"],
+  "traits": [
+    "has fins",
+    "has stripes",
+    "is orange",
+    "lives in warm water",
+    "has scales",
+    "smaller than your hand"
+  ]
+}

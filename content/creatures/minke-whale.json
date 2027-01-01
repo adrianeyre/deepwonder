@@ -1,0 +1,205 @@
+{
+  "id": "minke-whale",
+  "name": "Minke whale",
+  "species": "Balaenoptera acutorostrata",
+  "site": "scotland",
+  "group": "mammal",
+  "size": {
+    "metres": 8,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 8 metres long. That is as long as two cars.",
+      "full": "Adults in the North Atlantic average about 8 to 8.5 metres long."
+    },
+    "source": "wikipedia-common-minke-whale"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [2, 32],
+    "speed": 1.8,
+    "shy": 4,
+    "breath": 80,
+    "rare": true,
+    "seasons": ["spring", "summer", "autumn"],
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is dark grey with a white belly. It has a white band on each flipper.",
+    "full": "A slim, dark whale with a pointed snout, a white belly and a white band across each flipper."
+  },
+  "hint": {
+    "easy": "Listen for a puff at the surface. Then look for a white band on a flipper.",
+    "full": "Watch the surface for a small back fin, then look for a white band on each flipper."
+  },
+  "facts": [
+    {
+      "id": "small",
+      "text": {
+        "easy": "It is big, but for a whale it is small.",
+        "full": "It is the second smallest of the whales that have baleen."
+      },
+      "source": "wikipedia-common-minke-whale"
+    },
+    {
+      "id": "baleen",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It has no teeth. It has plates like brushes, which catch the fish.",
+        "full": "In place of teeth it has baleen, plates with fringes that strain its food from the water."
+      },
+      "source": "adw-balaenoptera-acutorostrata"
+    },
+    {
+      "id": "calf",
+      "text": {
+        "easy": "The mother has one baby at a time.",
+        "full": "A female gives birth to one calf, after 10 to 11 months."
+      },
+      "source": "adw-balaenoptera-acutorostrata"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It is not a fish. It comes up to breathe through holes on top of its head.",
+        "full": "It is a mammal, and comes to the surface to breathe through its blowholes."
+      },
+      "source": "wikipedia-common-minke-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish and krill.",
+      "full": "It eats small fish and krill, and its food differs from place to place."
+    },
+    "source": "wikipedia-common-minke-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the northern seas.",
+      "full": "It lives in the North Atlantic and the North Pacific."
+    },
+    "source": "wikipedia-common-minke-whale"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-common-minke-whale"
+  },
+  "quiz": [
+    {
+      "id": "band",
+      "ask": {
+        "easy": "Where does it have a white band?",
+        "full": "Where does it have a white band?"
+      },
+      "options": [
+        {
+          "easy": "On its flippers",
+          "full": "On its flippers"
+        },
+        {
+          "easy": "On its nose",
+          "full": "On its nose"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its sides.",
+        "full": "Look at its sides."
+      },
+      "why": {
+        "easy": "Each flipper has a white band.",
+        "full": "Each flipper has a white band."
+      },
+      "source": "wikipedia-common-minke-whale"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What does it have in place of teeth?",
+        "full": "What does it have in place of teeth?"
+      },
+      "options": [
+        {
+          "easy": "Plates like brushes",
+          "full": "Plates like brushes"
+        },
+        {
+          "easy": "A beak",
+          "full": "A beak"
+        },
+        {
+          "easy": "Nothing at all",
+          "full": "Nothing at all"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They catch its food.",
+        "full": "They catch its food."
+      },
+      "why": {
+        "easy": "It has baleen, which strains food from the water.",
+        "full": "It has baleen, which strains food from the water."
+      },
+      "source": "adw-balaenoptera-acutorostrata"
+    },
+    {
+      "id": "baby",
+      "ask": {
+        "easy": "How many babies does it have at a time?",
+        "full": "How many babies does it have at a time?"
+      },
+      "options": [
+        {
+          "easy": "One",
+          "full": "One"
+        },
+        {
+          "easy": "Ten",
+          "full": "Ten"
+        },
+        {
+          "easy": "A hundred",
+          "full": "A hundred"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Just like most people.",
+        "full": "Just like most people."
+      },
+      "why": {
+        "easy": "It has one calf at a time.",
+        "full": "It has one calf at a time."
+      },
+      "source": "adw-balaenoptera-acutorostrata"
+    }
+  ],
+  "eats": ["small fish", "krill"],
+  "traits": [
+    "breathes air",
+    "is a mammal",
+    "has baleen",
+    "has live young",
+    "longer than a car",
+    "lives in cool water"
+  ],
+  "say": "MINK-ee",
+  "season": {
+    "text": {
+      "easy": "It comes to Scotland from spring to autumn, when there is a lot of food.",
+      "full": "Most are seen off western Scotland from spring to autumn, when they come to feed."
+    },
+    "source": "scotland-hwdt-minke"
+  }
+}

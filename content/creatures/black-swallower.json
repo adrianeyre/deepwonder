@@ -1,0 +1,186 @@
+{
+  "id": "black-swallower",
+  "name": "Black swallower",
+  "species": "Chiasmodon niger",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.22,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a pencil or a little longer.",
+      "full": "It averages 15 to 20 centimetres long, and the longest known was 25 centimetres."
+    },
+    "source": "wikipedia-black-swallower"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [800, 2600],
+    "speed": 0.4,
+    "shy": 2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is thin and black, with long teeth and a tummy that can stretch like a balloon.",
+    "full": "A slender, black fish without scales, with long fangs and a belly that stretches like a balloon."
+  },
+  "hint": {
+    "easy": "Look in the deep for a small black fish with a very big tummy.",
+    "full": "In deep water, look for a small, black fish with a huge, stretched belly."
+  },
+  "facts": [
+    {
+      "id": "swallow",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can swallow a fish that is longer than itself!",
+        "full": "It can swallow prey more than twice its own length and 10 times its weight."
+      },
+      "source": "wikipedia-black-swallower"
+    },
+    {
+      "id": "record",
+      "text": {
+        "easy": "One was 19 cm long. It had eaten a fish that was 86 cm long!",
+        "full": "In 2007 one was found that was 19 centimetres long, with a fish 86 centimetres long in its stomach."
+      },
+      "source": "wikipedia-black-swallower"
+    },
+    {
+      "id": "scales",
+      "text": {
+        "easy": "It has no scales.",
+        "full": "Its body has no scales."
+      },
+      "source": "wikipedia-black-swallower"
+    },
+    {
+      "id": "young",
+      "text": {
+        "easy": "Young ones live nearer to the surface.",
+        "full": "Young ones live in shallower water than the adults."
+      },
+      "source": "life-fb-chiasmodon-niger"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid, and swallows them whole.",
+      "full": "It eats bony fish and cephalopods, which it swallows whole."
+    },
+    "source": "wikipedia-black-swallower"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in warm oceans all around the world.",
+      "full": "It lives in deep tropical and subtropical waters all around the world."
+    },
+    "source": "wikipedia-black-swallower"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-black-swallower"
+  },
+  "quiz": [
+    {
+      "id": "tummy",
+      "ask": {
+        "easy": "What can its tummy do?",
+        "full": "What can its tummy do?"
+      },
+      "options": [
+        {
+          "easy": "Stretch like a balloon",
+          "full": "Stretch like a balloon"
+        },
+        {
+          "easy": "Glow like a lamp",
+          "full": "Glow like a lamp"
+        },
+        {
+          "easy": "Make music",
+          "full": "Make music"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It needs room for a big lunch.",
+        "full": "It needs room for a big lunch."
+      },
+      "why": {
+        "easy": "Its tummy stretches, so that it can hold a very big fish.",
+        "full": "Its tummy stretches, so that it can hold a very big fish."
+      },
+      "source": "wikipedia-black-swallower"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "How big a fish can it swallow?",
+        "full": "How big a fish can it swallow?"
+      },
+      "options": [
+        {
+          "easy": "Longer than itself",
+          "full": "Longer than itself"
+        },
+        {
+          "easy": "Only tiny ones",
+          "full": "Only tiny ones"
+        },
+        {
+          "easy": "None at all",
+          "full": "None at all"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is hard to believe!",
+        "full": "It is hard to believe!"
+      },
+      "why": {
+        "easy": "It can swallow a fish more than twice as long as itself.",
+        "full": "It can swallow a fish more than twice as long as itself."
+      },
+      "source": "wikipedia-black-swallower"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is it?",
+        "full": "What colour is it?"
+      },
+      "options": [
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "Yellow",
+          "full": "Yellow"
+        },
+        {
+          "easy": "Pink",
+          "full": "Pink"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its name.",
+        "full": "Look at its name."
+      },
+      "why": {
+        "easy": "It is brown-black all over.",
+        "full": "It is brown-black all over."
+      },
+      "source": "wikipedia-black-swallower"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["has fins", "has no scales", "smaller than a ruler", "lives in the deep"]
+}

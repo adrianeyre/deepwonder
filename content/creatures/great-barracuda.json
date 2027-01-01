@@ -1,0 +1,186 @@
+{
+  "id": "great-barracuda",
+  "name": "Great barracuda",
+  "species": "Sphyraena barracuda",
+  "site": "mangrove",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 1 metre long. That is as long as a guitar.",
+      "full": "Adults are usually 60 to 100 centimetres long."
+    },
+    "source": "wikipedia-great-barracuda"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [0.8, 7],
+    "speed": 1.2,
+    "shy": 1.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is long and silver, with big sharp teeth.",
+    "full": "A long, silvery fish with a blue-grey back, a large jaw and fang-like teeth."
+  },
+  "hint": {
+    "easy": "Look for a long silver fish that hangs still in the water.",
+    "full": "Look near the surface for a long, silver fish that hangs almost still."
+  },
+  "facts": [
+    {
+      "id": "fast",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It waits, and then it shoots forward faster than a car in town.",
+        "full": "It hunts by surprise, in short bursts of up to 58 kilometres an hour."
+      },
+      "source": "wikipedia-great-barracuda"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "It has teeth even on the roof of its mouth!",
+        "full": "Its teeth are like fangs and of many sizes, and some are on the roof of its mouth."
+      },
+      "source": "wikipedia-great-barracuda"
+    },
+    {
+      "id": "young",
+      "text": {
+        "easy": "Young ones hide in the mangroves until they are big.",
+        "full": "Young ones live near the shore, in mangroves and seagrass, and move out to reefs as they grow."
+      },
+      "source": "wikipedia-great-barracuda"
+    },
+    {
+      "id": "thin",
+      "text": {
+        "easy": "From the front it is very thin, so fish do not see it.",
+        "full": "From the front its body is narrow, and with its silver colour that makes it hard for prey to see."
+      },
+      "source": "adw-sphyraena-barracuda"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mostly fish. It can bite large ones into pieces."
+    },
+    "source": "wikipedia-great-barracuda"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in warm parts of the Atlantic, Indian and Pacific oceans."
+    },
+    "source": "wikipedia-great-barracuda"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-great-barracuda"
+  },
+  "quiz": [
+    {
+      "id": "young",
+      "ask": {
+        "easy": "Where do young ones hide?",
+        "full": "Where do young ones hide?"
+      },
+      "options": [
+        {
+          "easy": "In the mangroves",
+          "full": "In the mangroves"
+        },
+        {
+          "easy": "In the clouds",
+          "full": "In the clouds"
+        },
+        {
+          "easy": "In a shell",
+          "full": "In a shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look for tree roots in the water.",
+        "full": "Look for tree roots in the water."
+      },
+      "why": {
+        "easy": "They live in mangroves and seagrass near the shore.",
+        "full": "They live in mangroves and seagrass near the shore."
+      },
+      "source": "wikipedia-great-barracuda"
+    },
+    {
+      "id": "hunt",
+      "ask": {
+        "easy": "How does it hunt?",
+        "full": "How does it hunt?"
+      },
+      "options": [
+        {
+          "easy": "It waits, then rushes",
+          "full": "It waits, then rushes"
+        },
+        {
+          "easy": "It digs",
+          "full": "It digs"
+        },
+        {
+          "easy": "It sings",
+          "full": "It sings"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Surprise!",
+        "full": "Surprise!"
+      },
+      "why": {
+        "easy": "It waits, and then rushes at its prey in a short, fast burst.",
+        "full": "It waits, and then rushes at its prey in a short, fast burst."
+      },
+      "source": "wikipedia-great-barracuda"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "Where does it have teeth?",
+        "full": "Where does it have teeth?"
+      },
+      "options": [
+        {
+          "easy": "On the roof of its mouth too",
+          "full": "On the roof of its mouth too"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        },
+        {
+          "easy": "It has none",
+          "full": "It has none"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look up!",
+        "full": "Look up!"
+      },
+      "why": {
+        "easy": "It has some on the roof of its mouth.",
+        "full": "It has some on the roof of its mouth."
+      },
+      "source": "wikipedia-great-barracuda"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["has fins", "has scales", "is silver", "lives in warm water"]
+}

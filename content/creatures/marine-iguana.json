@@ -1,0 +1,199 @@
+{
+  "id": "marine-iguana",
+  "name": "Marine iguana",
+  "species": "Amblyrhynchus cristatus",
+  "site": "galapagos",
+  "group": "reptile",
+  "size": {
+    "metres": 0.9,
+    "measure": "long",
+    "text": {
+      "easy": "Its body can be as long as your arm. Its tail is even longer.",
+      "full": "The body measures between 12 and 56 centimetres, and the tail adds between 17 and 84 centimetres more."
+    },
+    "source": "wikipedia-marine-iguana"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 9],
+    "speed": 0.6,
+    "shy": 1.5,
+    "breath": 100,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"],
+    "grazes": true,
+    "side": 0.6
+  },
+  "look": {
+    "easy": "It is a dark lizard with a blunt nose. Spines run along its back.",
+    "full": "A dark lizard with a blunt snout, a flattened tail and a row of spines along its back."
+  },
+  "hint": {
+    "easy": "Look near rocks where seaweed grows. Someone there has claws and a long tail.",
+    "full": "Search the shallow, weedy rocks. This swimmer holds on with claws and has a flattened tail."
+  },
+  "facts": [
+    {
+      "id": "swimmer",
+      "text": {
+        "easy": "It is the only lizard that feeds in the sea.",
+        "full": "Marine iguanas are the only living lizards that spend long periods in salt water, where they feed."
+      },
+      "source": "wikipedia-marine-iguana"
+    },
+    {
+      "id": "graze",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It holds on to rocks with its claws and eats seaweed.",
+        "full": "Long, sharp claws help it to hold on to rocks in strong currents while it grazes on algae."
+      },
+      "source": "wikipedia-marine-iguana"
+    },
+    {
+      "id": "salt",
+      "text": {
+        "easy": "It gets rid of salt through its nose. It looks like a sneeze.",
+        "full": "Special glands take extra salt from its blood. The iguana then blows the salt out of its nostrils, rather like a sneeze."
+      },
+      "source": "wikipedia-marine-iguana"
+    },
+    {
+      "id": "bask",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "After a swim, it rests on the rocks in the sun.",
+        "full": "Marine iguanas live in colonies on rocky shores, where they often bask."
+      },
+      "source": "wikipedia-marine-iguana"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats seaweed.",
+      "full": "Algae from the sea make up almost its whole diet."
+    },
+    "source": "wikipedia-marine-iguana"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in the Galápagos Islands.",
+      "full": "It is found only on the Galápagos Islands of Ecuador."
+    },
+    "source": "wikipedia-marine-iguana"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It needs our care. It lives in just one group of islands.",
+      "full": "Vulnerable. It lives only in the Galápagos, and its numbers and even its body size can shrink when food runs short in El Niño years."
+    },
+    "source": "wikipedia-marine-iguana"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does a marine iguana eat?",
+        "full": "What makes up almost all of its diet?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Algae"
+        },
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Birds",
+          "full": "Birds"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It grows on rocks.",
+        "full": "It grows on rocks under the water."
+      },
+      "why": {
+        "easy": "It grazes on seaweed.",
+        "full": "It grazes on algae growing in the sea."
+      },
+      "source": "wikipedia-marine-iguana"
+    },
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "How does it get rid of salt?",
+        "full": "How does a marine iguana get rid of extra salt?"
+      },
+      "options": [
+        {
+          "easy": "Through its tail",
+          "full": "Through its tail"
+        },
+        {
+          "easy": "Through its nose",
+          "full": "It blows it from its nostrils"
+        },
+        {
+          "easy": "Through its feet",
+          "full": "Through its feet"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It looks like a sneeze.",
+        "full": "Think of a sneeze."
+      },
+      "why": {
+        "easy": "It blows salty drops from its nose.",
+        "full": "Glands at its nostrils push the salt out."
+      },
+      "source": "wikipedia-marine-iguana"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "Where do marine iguanas live in the wild?"
+      },
+      "options": [
+        {
+          "easy": "Scotland",
+          "full": "Scotland"
+        },
+        {
+          "easy": "The Arctic",
+          "full": "The Arctic"
+        },
+        {
+          "easy": "The Galápagos Islands",
+          "full": "The Galápagos Islands"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You are visiting it now.",
+        "full": "It is the Dive Site where you Scanned it."
+      },
+      "why": {
+        "easy": "It lives nowhere else.",
+        "full": "They are found only in the Galápagos."
+      },
+      "source": "wikipedia-marine-iguana"
+    }
+  ],
+  "eats": ["algae"],
+  "traits": [
+    "has scales",
+    "has claws",
+    "eats plants",
+    "breathes air",
+    "has a long tail",
+    "lives in warm water"
+  ]
+}

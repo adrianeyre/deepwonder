@@ -1,0 +1,206 @@
+{
+  "id": "common-remora",
+  "name": "Common remora",
+  "species": "Remora remora",
+  "site": "bluewater",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.4,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 40 cm long. That is a bit longer than a ruler.",
+      "full": "It is commonly about 40 centimetres long. The longest was 86 centimetres."
+    },
+    "source": "m-fishbase-remora"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 150],
+    "speed": 1.4,
+    "shy": 1,
+    "clings": {
+      "to": "blue-shark",
+      "at": [
+        [0.08, -0.0575],
+        [0.235, -0.0575]
+      ]
+    }
+  },
+  "look": {
+    "easy": "It is a dark fish with a sucker on top of its head.",
+    "full": "A stout, dark fish with a flat head. On top is an oval sucker with rows of slats, like a window blind."
+  },
+  "hint": {
+    "easy": "Find a blue shark. Then look at its tummy.",
+    "full": "Look closely at the blue sharks. One of them may have a passenger underneath."
+  },
+  "facts": [
+    {
+      "id": "ride",
+      "behaviour": "hold",
+      "text": {
+        "easy": "It sticks to a shark and gets a free ride!",
+        "full": "It holds on to sharks, turtles and other large animals with the sucker on its head, and travels along with them."
+      },
+      "source": "m-azores-remora"
+    },
+    {
+      "id": "disc",
+      "text": {
+        "easy": "Its sucker used to be a fin.",
+        "full": "The sucker on its head is a back fin that has changed shape. It has 16 to 20 slats that move to make it stick."
+      },
+      "source": "m-adw-remora"
+    },
+    {
+      "id": "months",
+      "text": {
+        "easy": "It can stay on one animal for a very long time.",
+        "full": "A remora can stay with the same animal for up to three months."
+      },
+      "source": "m-wikipedia-common-remora"
+    },
+    {
+      "id": "breathe",
+      "text": {
+        "easy": "It needs moving water to breathe.",
+        "full": "It cannot live in still water. It needs water to flow fast over its gills, and a swimming shark gives it that."
+      },
+      "source": "m-adw-remora"
+    },
+    {
+      "id": "clean",
+      "text": {
+        "easy": "It eats tiny pests from the shark’s skin.",
+        "full": "It eats small parasites that live on the animal it rides, and scraps of that animal’s food."
+      },
+      "source": "m-wikipedia-common-remora"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny pests from the shark, and left-over bits of food.",
+      "full": "It eats food scraps, plankton and small parasites called copepods."
+    },
+    "source": "m-wikipedia-common-remora"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in the warmer parts of all the oceans, and is one of six kinds of remora found in the Azores."
+    },
+    "source": "m-azores-remora"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger.",
+      "full": "Least Concern. It was last checked in 2012."
+    },
+    "source": "m-fishbase-remora"
+  },
+  "quiz": [
+    {
+      "id": "hold",
+      "ask": {
+        "easy": "How does it hold on to a shark?",
+        "full": "How does a remora hold on to a shark?"
+      },
+      "options": [
+        {
+          "easy": "With its teeth",
+          "full": "It bites with its teeth"
+        },
+        {
+          "easy": "With its tail",
+          "full": "It wraps its tail round it"
+        },
+        {
+          "easy": "With a sucker",
+          "full": "It has a sucker on its head"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is on top of its head.",
+        "full": "It used to be a fin."
+      },
+      "why": {
+        "easy": "It has a sucker on its head.",
+        "full": "It sticks on with the sucker on top of its head."
+      },
+      "source": "m-adw-remora"
+    },
+    {
+      "id": "water",
+      "ask": {
+        "easy": "What does it need to breathe?",
+        "full": "Why does moving water matter to a remora?"
+      },
+      "options": [
+        {
+          "easy": "Moving water",
+          "full": "It needs it to breathe"
+        },
+        {
+          "easy": "Air",
+          "full": "It makes it change colour"
+        },
+        {
+          "easy": "Mud",
+          "full": "It keeps it asleep"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "A swimming shark gives it this.",
+        "full": "Think of its gills."
+      },
+      "why": {
+        "easy": "It needs water that moves.",
+        "full": "It needs water to flow fast over its gills."
+      },
+      "source": "m-adw-remora"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat from the shark?",
+        "full": "What does a remora take from the animal it rides?"
+      },
+      "options": [
+        {
+          "easy": "Its teeth",
+          "full": "Loose teeth"
+        },
+        {
+          "easy": "Tiny pests",
+          "full": "Small parasites"
+        },
+        {
+          "easy": "Its fins",
+          "full": "Bits of its fins"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are very small.",
+        "full": "The shark may be glad to lose them."
+      },
+      "why": {
+        "easy": "It eats tiny pests.",
+        "full": "It eats small parasites that live on the animal."
+      },
+      "source": "m-wikipedia-common-remora"
+    }
+  ],
+  "eats": ["parasites", "food scraps", "plankton"],
+  "traits": [
+    "has fins",
+    "is long and thin",
+    "lives in warm water",
+    "has a flat head",
+    "rides on other animals"
+  ]
+}

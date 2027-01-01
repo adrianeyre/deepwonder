@@ -1,0 +1,111 @@
+[
+  {
+    "id": "kelp-forest-neighbours",
+    "site": "kelp",
+    "title": {
+      "easy": "Kelp forest neighbours",
+      "full": "Kelp forest neighbours"
+    },
+    "brief": {
+      "easy": "Two bright fish live by the rocks. Can you find them?",
+      "full": "The rocks below the kelp are home to two colourful fish. See if you can meet them both."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "garibaldi",
+        "text": {
+          "easy": "Scan a bright orange fish.",
+          "full": "Scan a garibaldi, the bright orange fish of the rocky reef."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "california-sheephead",
+        "text": {
+          "easy": "Scan a fish with a white chin.",
+          "full": "Scan a California sheephead. Look for its white chin."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Lovely! You have met two reef neighbours.",
+      "full": "Well done. Those two fish spend their lives among these rocks."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "kelp-chain",
+    "site": "kelp",
+    "title": {
+      "easy": "Who helps the kelp?",
+      "full": "Who helps the kelp?"
+    },
+    "brief": {
+      "easy": "Otters eat urchins. Urchins eat kelp. Let us find them all!",
+      "full": "Otters, urchins and kelp all depend on one another. Find the animals in this food chain."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "purple-sea-urchin",
+        "text": {
+          "easy": "Scan a spiky purple urchin.",
+          "full": "Scan a purple sea urchin on the rocks."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "sea-otter",
+        "text": {
+          "easy": "Scan a sea otter.",
+          "full": "Scan a sea otter near the surface."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Now you know how otters help the kelp.",
+      "full": "Well spotted. By eating urchins, otters help the kelp forest to grow."
+    },
+    "reward": 2,
+    "after": ["kelp-forest-neighbours"]
+  },
+  {
+    "id": "kelp-up-for-air",
+    "site": "kelp",
+    "title": {
+      "easy": "Up for air",
+      "full": "Up for air"
+    },
+    "brief": {
+      "easy": "Some animals here breathe air, just like you.",
+      "full": "Two of the animals here are mammals, so they have to breathe air. Watch what they do."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "sea-otter",
+        "behaviour": "surface",
+        "text": {
+          "easy": "See an otter at the top of the water.",
+          "full": "Watch a sea otter at the surface."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "california-sea-lion",
+        "text": {
+          "easy": "Scan a sea lion.",
+          "full": "Scan a California sea lion as it twists through the water."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Great watching! They both need air.",
+      "full": "Good observing. Sea otters and sea lions are both mammals, and both breathe air."
+    },
+    "reward": 1,
+    "after": []
+  }
+]

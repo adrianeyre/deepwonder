@@ -1,0 +1,182 @@
+{
+  "mangrove-isra": {
+    "title": "Bimini Islands: Important Shark and Ray Area",
+    "publisher": "IUCN SSC Shark Specialist Group",
+    "url": "https://sharkrayareas.org/portfolio-item/bimini-islands-isra/"
+  },
+  "mangrove-sos": {
+    "title": "Meet the creatures of Bimini",
+    "publisher": "Save Our Seas Foundation",
+    "url": "https://saveourseas.com/meet-the-creatures-of-bimini/"
+  },
+  "mangrove-shark-lab": {
+    "title": "Fauna of Bimini",
+    "publisher": "Bimini Biological Field Station",
+    "url": "https://www.biminisharklab.com/fauna-of-bimini"
+  },
+  "mangrove-lab-trees": {
+    "title": "A bit about mangroves",
+    "publisher": "Bimini Biological Field Station",
+    "url": "https://www.biminisharklab.com/post/a-bit-about-mangroves-by-intern-sophia-pelletier"
+  },
+  "mangrove-sawfish": {
+    "title": "Occurrence and habitat use of the critically endangered smalltooth sawfish Pristis pectinata in the Bahamas",
+    "publisher": "Journal of Fish Biology, NOAA Institutional Repository",
+    "url": "https://repository.library.noaa.gov/view/noaa/63107"
+  },
+  "mangrove-nursery": {
+    "title": "Bimini Islands: a characterization of the two major nursery areas",
+    "publisher": "SpringerPlus",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053571/"
+  },
+  "mangrove-bank-seagrass": {
+    "title": "Seagrass and algae across the Great Bahama Bank, with a station near Bimini",
+    "publisher": "Marine Ecology Progress Series 411",
+    "url": "https://www.vliz.be/imisdocs/publications/322095.pdf"
+  },
+  "mangrove-dolphin-study": {
+    "title": "Interactions between Atlantic spotted and bottlenose dolphins off Bimini",
+    "publisher": "Dolphin Communication Project",
+    "url": "https://www.dolphincommunicationproject.org/wp-content/uploads/kelthesis.pdf"
+  },
+  "mangrove-coral-cards": {
+    "title": "Guide for the identification of the shallow water corals of the wider Caribbean",
+    "publisher": "University of Puerto Rico",
+    "url": "https://npshistory.com/publications/viis/coral-id-cards-en.pdf"
+  },
+  "mangrove-rg-wineglass": {
+    "title": "White mermaid's wine glass",
+    "publisher": "Reef Guide",
+    "url": "https://reefguide.org/keys/whitemermaidswineglass.html"
+  },
+  "mangrove-rg-tube": {
+    "title": "Yellow tube sponge",
+    "publisher": "Reef Guide",
+    "url": "https://reefguide.org/carib/yellowtube.html"
+  },
+  "mangrove-fb-nurse": {
+    "title": "Ginglymostoma cirratum",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Ginglymostoma-cirratum.html"
+  },
+  "mangrove-fb-hammerhead": {
+    "title": "Sphyrna mokarran",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sphyrna-mokarran.html"
+  },
+  "mangrove-fb-bull": {
+    "title": "Carcharhinus leucas",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-leucas.html"
+  },
+  "mangrove-fb-stingray": {
+    "title": "Urobatis jamaicensis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Urobatis-jamaicensis.html"
+  },
+  "mangrove-fb-bonefish": {
+    "title": "Albula vulpes",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Albula-vulpes.html"
+  },
+  "mangrove-fb-tarpon": {
+    "title": "Megalops atlanticus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Megalops-atlanticus.html"
+  },
+  "mangrove-fb-barracuda": {
+    "title": "Sphyraena barracuda",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sphyraena-barracuda.html"
+  },
+  "mangrove-fb-puffer": {
+    "title": "Sphoeroides testudineus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sphoeroides-testudineus.html"
+  },
+  "mangrove-w-puffer": {
+    "title": "Checkered puffer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Checkered_puffer"
+  },
+  "mangrove-fb-schoolmaster": {
+    "title": "Lutjanus apodus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lutjanus-apodus.html"
+  },
+  "mangrove-fb-grunt": {
+    "title": "Haemulon sciurus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Haemulon-sciurus.html"
+  },
+  "mangrove-fb-sergeant": {
+    "title": "Abudefduf saxatilis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html"
+  },
+  "mangrove-fb-foureye": {
+    "title": "Chaetodon capistratus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Chaetodon-capistratus.html"
+  },
+  "mangrove-fb-seahorse": {
+    "title": "Hippocampus erectus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hippocampus-erectus.html"
+  },
+  "mangrove-w-squid": {
+    "title": "Caribbean reef squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Caribbean_reef_squid"
+  },
+  "mangrove-w-pelican": {
+    "title": "Brown pelican",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brown_pelican"
+  },
+  "mangrove-w-elkhorn": {
+    "title": "Elkhorn coral",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Elkhorn_coral"
+  },
+  "mangrove-w-pillar": {
+    "title": "Dendrogyra cylindrus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dendrogyra_cylindrus"
+  },
+  "mangrove-w-lettuce": {
+    "title": "Agaricia agaricites",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Agaricia_agaricites"
+  },
+  "mangrove-w-zoanthid": {
+    "title": "Parazoanthus swiftii",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parazoanthus_swiftii"
+  },
+  "mangrove-w-wineglass": {
+    "title": "Acetabularia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Acetabularia"
+  },
+  "mangrove-w-turtle-grass": {
+    "title": "Thalassia testudinum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thalassia_testudinum"
+  },
+  "mangrove-w-manatee-grass": {
+    "title": "Syringodium filiforme",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Syringodium_filiforme"
+  },
+  "mangrove-w-black": {
+    "title": "Avicennia germinans",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Avicennia_germinans"
+  },
+  "mangrove-w-white": {
+    "title": "Laguncularia racemosa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Laguncularia_racemosa"
+  }
+}

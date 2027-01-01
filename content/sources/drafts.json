@@ -1,0 +1,627 @@
+{
+  "wikipedia-hawksbill-sea-turtle": {
+    "title": "Hawksbill sea turtle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle"
+  },
+  "adw-eretmochelys-imbricata": {
+    "title": "Eretmochelys imbricata",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Eretmochelys_imbricata/"
+  },
+  "wikipedia-red-lionfish": {
+    "title": "Red lionfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Red_lionfish"
+  },
+  "wikipedia-greater-blue-ringed-octopus": {
+    "title": "Greater blue-ringed octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Greater_blue-ringed_octopus"
+  },
+  "adw-hapalochlaena-lunulata": {
+    "title": "Hapalochlaena lunulata",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Hapalochlaena_lunulata/"
+  },
+  "adw-nautilus-pompilius": {
+    "title": "Nautilus pompilius",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Nautilus_pompilius/"
+  },
+  "wikipedia-chambered-nautilus": {
+    "title": "Chambered nautilus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chambered_nautilus"
+  },
+  "wikipedia-tiger-shark": {
+    "title": "Tiger shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tiger_shark"
+  },
+  "adw-galeocerdo-cuvier": {
+    "title": "Galeocerdo cuvier",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Galeocerdo_cuvier/"
+  },
+  "wikipedia-tasselled-wobbegong": {
+    "title": "Tasselled wobbegong",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tasselled_wobbegong"
+  },
+  "wikipedia-epaulette-shark": {
+    "title": "Epaulette shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Epaulette_shark"
+  },
+  "fishbase-hemiscyllium-ocellatum": {
+    "title": "Hemiscyllium ocellatum",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hemiscyllium-ocellatum.html"
+  },
+  "wikipedia-dugong": {
+    "title": "Dugong",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dugong"
+  },
+  "adw-dugong-dugon": {
+    "title": "Dugong dugon",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Dugong_dugon/"
+  },
+  "wikipedia-humphead-wrasse": {
+    "title": "Humphead wrasse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Humphead_wrasse"
+  },
+  "fishbase-cheilinus-undulatus": {
+    "title": "Cheilinus undulatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Cheilinus-undulatus.html"
+  },
+  "wikipedia-synanceia-verrucosa": {
+    "title": "Synanceia verrucosa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Synanceia_verrucosa"
+  },
+  "wikipedia-anoplogaster-cornuta": {
+    "title": "Anoplogaster cornuta",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anoplogaster_cornuta"
+  },
+  "adw-anoplogaster-cornuta": {
+    "title": "Anoplogaster cornuta",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Anoplogaster_cornuta/"
+  },
+  "wikipedia-megamouth-shark": {
+    "title": "Megamouth shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Megamouth_shark"
+  },
+  "wikipedia-glass-octopus": {
+    "title": "Glass octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glass_octopus"
+  },
+  "wikipedia-sloanes-viperfish": {
+    "title": "Sloane's viperfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sloane's_viperfish"
+  },
+  "sealifebase-enypniastes-eximia": {
+    "title": "Enypniastes eximia",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Enypniastes-eximia.html"
+  },
+  "wikipedia-hydrolagus-pallidus": {
+    "title": "Hydrolagus pallidus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hydrolagus_pallidus"
+  },
+  "fishbase-hydrolagus-pallidus": {
+    "title": "Hydrolagus pallidus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hydrolagus-pallidus.html"
+  },
+  "wikipedia-chimaera": {
+    "title": "Chimaera",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chimaera"
+  },
+  "wikipedia-silvertip-shark": {
+    "title": "Silvertip shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silvertip_shark"
+  },
+  "adw-carcharhinus-albimarginatus": {
+    "title": "Carcharhinus albimarginatus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Carcharhinus_albimarginatus/"
+  },
+  "wikipedia-great-white-shark": {
+    "title": "Great white shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Great_white_shark"
+  },
+  "wikipedia-giant-pacific-octopus": {
+    "title": "Giant Pacific octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_Pacific_octopus"
+  },
+  "adw-enteroctopus-dofleini": {
+    "title": "Enteroctopus dofleini",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Enteroctopus_dofleini/"
+  },
+  "wikipedia-wolf-eel": {
+    "title": "Wolf eel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wolf_eel"
+  },
+  "wikipedia-sunflower-sea-star": {
+    "title": "Sunflower sea star",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sunflower_sea_star"
+  },
+  "wikipedia-snakelocks-anemone": {
+    "title": "Snakelocks anemone",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Snakelocks_anemone"
+  },
+  "adw-anemonia-viridis": {
+    "title": "Anemonia viridis",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Anemonia_viridis/"
+  },
+  "wikipedia-velvet-crab": {
+    "title": "Velvet crab",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Velvet_crab"
+  },
+  "sealifebase-necora-puber": {
+    "title": "Necora puber",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Necora-puber.html"
+  },
+  "sealifebase-nucella-lapillus": {
+    "title": "Nucella lapillus",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Nucella-lapillus.html"
+  },
+  "wikipedia-dog-whelk": {
+    "title": "Dog whelk",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dog_whelk"
+  },
+  "wikipedia-asterina-gibbosa": {
+    "title": "Asterina gibbosa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Asterina_gibbosa"
+  },
+  "adw-asterina-gibbosa": {
+    "title": "Asterina gibbosa",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Asterina_gibbosa/"
+  },
+  "wikipedia-aplysia-punctata": {
+    "title": "Aplysia punctata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aplysia_punctata"
+  },
+  "sealifebase-aplysia-punctata": {
+    "title": "Aplysia punctata",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Aplysia-punctata.html"
+  },
+  "wikipedia-worm-pipefish": {
+    "title": "Worm pipefish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Worm_pipefish"
+  },
+  "fishbase-nerophis-lumbriciformis": {
+    "title": "Nerophis lumbriciformis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Nerophis-lumbriciformis.html"
+  },
+  "wikipedia-common-minke-whale": {
+    "title": "Common minke whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_minke_whale"
+  },
+  "adw-balaenoptera-acutorostrata": {
+    "title": "Balaenoptera acutorostrata",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Balaenoptera_acutorostrata/"
+  },
+  "wikipedia-harbour-porpoise": {
+    "title": "Harbour porpoise",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Harbour_porpoise"
+  },
+  "adw-phocoena-phocoena": {
+    "title": "Phocoena phocoena",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Phocoena_phocoena/"
+  },
+  "wikipedia-synchiropus-splendidus": {
+    "title": "Synchiropus splendidus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Synchiropus_splendidus"
+  },
+  "wikipedia-giant-moray": {
+    "title": "Giant moray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_moray"
+  },
+  "wikipedia-colossal-squid": {
+    "title": "Colossal squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Colossal_squid"
+  },
+  "adw-mesonychoteuthis-hamiltoni": {
+    "title": "Mesonychoteuthis hamiltoni",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Mesonychoteuthis_hamiltoni/"
+  },
+  "sealifebase-colossendeis-megalonyx": {
+    "title": "Colossendeis megalonyx",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Colossendeis-megalonyx.html"
+  },
+  "wikipedia-colossendeis-megalonyx": {
+    "title": "Colossendeis megalonyx",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Colossendeis_megalonyx"
+  },
+  "wikipedia-squat-lobster": {
+    "title": "Squat lobster",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Squat_lobster"
+  },
+  "sealifebase-munidopsis-crassa": {
+    "title": "Munidopsis crassa",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Munidopsis-crassa.html"
+  },
+  "wikipedia-goblin-shark": {
+    "title": "Goblin shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Goblin_shark"
+  },
+  "wikipedia-frilled-shark": {
+    "title": "Frilled shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Frilled_shark"
+  },
+  "wikipedia-black-swallower": {
+    "title": "Black swallower",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Black_swallower"
+  },
+  "wikipedia-bathypterois-grallator": {
+    "title": "Bathypterois grallator",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bathypterois_grallator"
+  },
+  "sealifebase-alicella-gigantea": {
+    "title": "Alicella gigantea",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Alicella-gigantea.html"
+  },
+  "wikipedia-harbor-seal": {
+    "title": "Harbor seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Harbor_seal"
+  },
+  "adw-phoca-vitulina": {
+    "title": "Phoca vitulina",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Phoca_vitulina/"
+  },
+  "wikipedia-bat-ray": {
+    "title": "Bat ray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bat_ray"
+  },
+  "adw-heterodontus-francisci": {
+    "title": "Heterodontus francisci",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Heterodontus_francisci/"
+  },
+  "wikipedia-horn-shark": {
+    "title": "Horn shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Horn_shark"
+  },
+  "adw-paracanthurus-hepatus": {
+    "title": "Paracanthurus hepatus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Paracanthurus_hepatus/"
+  },
+  "wikipedia-paracanthurus": {
+    "title": "Paracanthurus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Paracanthurus"
+  },
+  "wikipedia-crown-of-thorns-starfish": {
+    "title": "Crown-of-thorns starfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Crown-of-thorns_starfish"
+  },
+  "adw-acanthaster-planci": {
+    "title": "Acanthaster planci",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Acanthaster_planci/"
+  },
+  "wikipedia-rissos-dolphin": {
+    "title": "Risso's dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Risso's_dolphin"
+  },
+  "wikipedia-dolphin": {
+    "title": "Dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dolphin"
+  },
+  "adw-grampus-griseus": {
+    "title": "Grampus griseus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Grampus_griseus/"
+  },
+  "wikipedia-eurasian-otter": {
+    "title": "Eurasian otter",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eurasian_otter"
+  },
+  "adw-lutra-lutra": {
+    "title": "Lutra lutra",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Lutra_lutra/"
+  },
+  "wikipedia-flapper-skate": {
+    "title": "Flapper skate",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flapper_skate"
+  },
+  "wikipedia-homarus-gammarus": {
+    "title": "Homarus gammarus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Homarus_gammarus"
+  },
+  "sealifebase-homarus-gammarus": {
+    "title": "Homarus gammarus",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Homarus-gammarus.html"
+  },
+  "wikipedia-chrysaora-hysoscella": {
+    "title": "Chrysaora hysoscella",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chrysaora_hysoscella"
+  },
+  "wikipedia-southern-elephant-seal": {
+    "title": "Southern elephant seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Southern_elephant_seal"
+  },
+  "adw-lobodon-carcinophaga": {
+    "title": "Lobodon carcinophaga",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Lobodon_carcinophaga/"
+  },
+  "wikipedia-crabeater-seal": {
+    "title": "Crabeater seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Crabeater_seal"
+  },
+  "iucn-2026-antarctic": {
+    "title": "Emperor penguin and Antarctic fur seal now Endangered due to climate change",
+    "publisher": "IUCN",
+    "url": "https://iucn.org/press-release/202604/emperor-penguin-and-antarctic-fur-seal-now-endangered-due-climate-change-iucn"
+  },
+  "wikipedia-fin-whale": {
+    "title": "Fin whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fin_whale"
+  },
+  "adw-pygoscelis-papua": {
+    "title": "Pygoscelis papua",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Pygoscelis_papua/"
+  },
+  "adw-pygoscelis-antarcticus": {
+    "title": "Pygoscelis antarcticus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Pygoscelis_antarcticus/"
+  },
+  "wikipedia-chinstrap-penguin": {
+    "title": "Chinstrap penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+  },
+  "wikipedia-polar-bear": {
+    "title": "Polar bear",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Polar_bear"
+  },
+  "adw-somniosus-microcephalus": {
+    "title": "Somniosus microcephalus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Somniosus_microcephalus/"
+  },
+  "wikipedia-greenland-shark": {
+    "title": "Greenland shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Greenland_shark"
+  },
+  "adw-cystophora-cristata": {
+    "title": "Cystophora cristata",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Cystophora_cristata/"
+  },
+  "wikipedia-harp-seal": {
+    "title": "Harp seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Harp_seal"
+  },
+  "sealifebase-clione-limacina": {
+    "title": "Clione limacina",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Clione-limacina.html"
+  },
+  "wikipedia-blue-footed-booby": {
+    "title": "Blue-footed booby",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue-footed_booby"
+  },
+  "wikipedia-waved-albatross": {
+    "title": "Waved albatross",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Waved_albatross"
+  },
+  "adw-phoebastria-irrorata": {
+    "title": "Phoebastria irrorata",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Phoebastria_irrorata/"
+  },
+  "adw-fregata-magnificens": {
+    "title": "Fregata magnificens",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Fregata_magnificens/"
+  },
+  "adw-grapsus-grapsus": {
+    "title": "Grapsus grapsus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Grapsus_grapsus/"
+  },
+  "wikipedia-grapsus-grapsus": {
+    "title": "Grapsus grapsus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grapsus_grapsus"
+  },
+  "zenodo-creaseria-hunter": {
+    "title": "Predatory behavior of the cave shrimp Creaseria morleyi, the blind hunter of the Yucatán cenotes",
+    "publisher": "Zenodo",
+    "url": "https://zenodo.org/records/4967638"
+  },
+  "wikipedia-mata-mata": {
+    "title": "Mata mata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mata_mata"
+  },
+  "wikipedia-american-crocodile": {
+    "title": "American crocodile",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/American_crocodile"
+  },
+  "wikipedia-bull-shark": {
+    "title": "Bull shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bull_shark"
+  },
+  "wikipedia-smalltooth-sawfish": {
+    "title": "Smalltooth sawfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Smalltooth_sawfish"
+  },
+  "wikipedia-sawfish": {
+    "title": "Sawfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sawfish"
+  },
+  "wikipedia-great-barracuda": {
+    "title": "Great barracuda",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Great_barracuda"
+  },
+  "adw-sphyraena-barracuda": {
+    "title": "Sphyraena barracuda",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Sphyraena_barracuda/"
+  },
+  "wikipedia-lined-seahorse": {
+    "title": "Lined seahorse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lined_seahorse"
+  },
+  "adw-pelecanus-occidentalis": {
+    "title": "Pelecanus occidentalis",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Pelecanus_occidentalis/"
+  },
+  "wikipedia-electrophorus-varii": {
+    "title": "Electrophorus varii",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Electrophorus_varii"
+  },
+  "wikipedia-arapaima-gigas": {
+    "title": "Arapaima gigas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arapaima_gigas"
+  },
+  "wikipedia-amazon-mata-mata": {
+    "title": "Amazon mata mata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amazon_mata_mata"
+  },
+  "wikipedia-pterophyllum": {
+    "title": "Pterophyllum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pterophyllum"
+  },
+  "wikipedia-pterophyllum-scalare": {
+    "title": "Pterophyllum scalare",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pterophyllum_scalare"
+  },
+  "wikipedia-morelets-crocodile": {
+    "title": "Morelet's crocodile",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Morelet's_crocodile"
+  },
+  "adw-crocodylus-moreletii": {
+    "title": "Crocodylus moreletii",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Crocodylus_moreletii/"
+  },
+  "wikipedia-xenophyophorea": {
+    "title": "Xenophyophorea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xenophyophorea"
+  },
+  "wikipedia-sand-tiger-shark": {
+    "title": "Sand tiger shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sand_tiger_shark"
+  },
+  "wikipedia-arctocephalus-pusillus": {
+    "title": "Arctocephalus pusillus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arctocephalus_pusillus"
+  },
+  "adw-isurus-oxyrinchus": {
+    "title": "Isurus oxyrinchus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Isurus_oxyrinchus/"
+  },
+  "wikipedia-northern-pike": {
+    "title": "Northern pike",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Northern_pike"
+  },
+  "wikipedia-hucho-taimen": {
+    "title": "Hucho taimen",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hucho_taimen"
+  },
+  "sealifebase-glaucus-atlanticus": {
+    "title": "Glaucus atlanticus",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Glaucus-atlanticus.html"
+  },
+  "sealifebase-janthina-janthina": {
+    "title": "Janthina janthina",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Janthina-janthina.html"
+  }
+}

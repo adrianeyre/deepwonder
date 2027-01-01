@@ -1,0 +1,657 @@
+[
+  {
+    "kind": "thing",
+    "id": "viking-longship",
+    "name": "Viking longship",
+    "species": "Small longship of the Viking Age",
+    "site": "scotland",
+    "lives": {
+      "note": "Two oak stems for a Norse boat, dated to 880 to 1050, were found on Eigg in the Inner Hebrides, and the source describes longships in these waters. No Norse ship has been found on the seabed here, so this is an invented wreck. Shipworm would have eaten most of a real one; it is shown more whole than it would be, so that it can be recognised.",
+      "source": "l-eigg-boat-stems"
+    },
+    "size": {
+      "metres": 17.1,
+      "measure": "long",
+      "source": "l-skuldelev-ships"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Skuldelev_ships",
+        "checked": "Slim hull, overlapping planks, ribs and proportions of the small longship Skuldelev 5"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gokstad_ship",
+        "checked": "Curved stems at both ends, line of the top edge, cross beams and the steering oar on the right side"
+      }
+    ],
+    "count": 1,
+    "depth": [26, 35],
+    "grows": [17.1, 17.1],
+    "sink": 0.055,
+    "at": [[-8, -29, 1.83]],
+    "period": "About 1000",
+    "solid": {
+      "radius": 0.075,
+      "height": 0.09,
+      "length": 0.9
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "greek-trireme",
+    "name": "Greek trireme",
+    "species": "Modern copy of an Athenian trireme",
+    "site": "mangrove",
+    "lives": {
+      "note": "No wreck of a trireme has ever been found, and none could lie at any of our Dive Sites. This is a modern full-size copy, like the reconstruction Olympias, sunk as if for a film. Films have left props and ships on the seabed of The Bahamas (at Nassau, not at Bimini). It must never be presented as an ancient wreck. The least wrong place, not a real find.",
+      "source": "l-nassau-film-wrecks"
+    },
+    "size": {
+      "metres": 36.2,
+      "measure": "long",
+      "source": "l-olympias-trireme"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Olympias_(trireme)",
+        "checked": "Long narrow hull, openings for the oars, outrigger, bronze ram, eye on the bow and curved stern"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Trireme",
+        "checked": "Three rows of oars, and the ram and stern on ancient reliefs"
+      },
+      {
+        "url": "https://honorfrostfoundation.org/wp-content/uploads/2023/06/An-investigation-into-the-absence-of-ancient-Greek-triremes-in-the-archaeological-record.pdf",
+        "checked": "That no wreck of a trireme is known, so its shape comes from reconstructions"
+      }
+    ],
+    "count": 1,
+    "depth": [2.5, 5],
+    "grows": [36.2, 36.2],
+    "sink": 0.05,
+    "at": [[-40, -46, 0.26]],
+    "period": "Modern copy of a ship of about 480 BC",
+    "solid": {
+      "radius": 0.062,
+      "height": 0.07,
+      "length": 0.92
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "roman-merchant-ship",
+    "name": "Roman merchant ship",
+    "species": "Roman merchant ship with a load of amphorae",
+    "site": "rockpools",
+    "lives": {
+      "note": "A Roman merchant ship of about AD 280, 22 to 25 m long, was found in the harbour of St Peter Port in Guernsey, in the English Channel. No Roman wreck is proven in South-West England itself. The load of amphorae is a choice, so that the ship can be recognised; the ship of Guernsey carried mostly pitch at the end.",
+      "source": "l-st-peter-port-ship"
+    },
+    "size": {
+      "metres": 18.8,
+      "measure": "long",
+      "source": "l-st-peter-port-ship"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ships_of_ancient_Rome",
+        "checked": "Broad round hull, curved sternpost and steering oar on reliefs and models"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Blackfriars_shipwrecks",
+        "checked": "Heavy frames, flat bottom and proportions (16 to 17 m by 6 m), from the description"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 6],
+    "grows": [18.8, 18.8],
+    "sink": 0.05,
+    "at": [[-23, -26, 2.88]],
+    "period": "About AD 280",
+    "solid": {
+      "radius": 0.13,
+      "height": 0.11,
+      "length": 0.88
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "spanish-galleon",
+    "name": "Spanish galleon",
+    "species": "Spanish treasure galleon",
+    "site": "deep",
+    "lives": {
+      "note": "A Spanish ship of the treasure fleet of 1622 was found at a depth of 405 m near the Dry Tortugas in the Straits of Florida. This one is invented and lies deeper, about 4,000 m, because only there is the seabed of this Dive Site level enough. Wood is shown more whole than it would really be.",
+      "source": "l-tortugas-wreck"
+    },
+    "size": {
+      "metres": 32.1,
+      "measure": "long",
+      "source": "l-galleon"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Galleon",
+        "checked": "High stern, low beak, gun ports, ribs and deck of the old Portuguese plan, and the replica galleon"
+      },
+      {
+        "url": "https://mass.cultureelerfgoed.nl/tortuga-wreck",
+        "checked": "What the wreck of a ship of the treasure fleet is like: guns, ballast and scattered timber"
+      }
+    ],
+    "count": 1,
+    "depth": [3600, 4000],
+    "grows": [32.1, 32.1],
+    "sink": 0.06,
+    "at": [[-12, -129, 1.31]],
+    "period": "About 1620",
+    "solid": {
+      "radius": 0.125,
+      "height": 0.2,
+      "length": 0.85
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "chinese-junk",
+    "name": "Chinese junk",
+    "species": "Chinese-Californian fishing junk",
+    "site": "kelp",
+    "lives": {
+      "note": "Chinese shipwrights built junks at several places on the coast of California in the 1800s, and the wrecks of two of them have been excavated at China Camp, in San Francisco Bay. A wreck in open water in a kelp forest is a choice.",
+      "source": "l-california-shrimp-junk"
+    },
+    "size": {
+      "metres": 13.6,
+      "measure": "long",
+      "source": "l-california-shrimp-junk"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Grace_Quan",
+        "checked": "Size (12.9 m by 3.2 m), square bow and stern, big hanging rudder and low open deck"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Junk_(ship)",
+        "checked": "High stern, single mast and the sail stiffened with battens"
+      }
+    ],
+    "count": 1,
+    "depth": [7, 15],
+    "grows": [13.6, 13.6],
+    "sink": 0.06,
+    "at": [[-19, 11, 1.31]],
+    "period": "About 1890",
+    "solid": {
+      "radius": 0.12,
+      "height": 0.18,
+      "length": 0.82
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "clipper",
+    "name": "Clipper",
+    "species": "Composite clipper (front part)",
+    "site": "sardinerun",
+    "lives": {
+      "note": "The source lists sailing ships of the 1800s wrecked on the Wild Coast, one of them a British iron ship built in 1874. None of them is called a clipper there, so the kind of ship is a choice: clippers passed this coast on their way round the Cape. Only the front half is shown: a whole clipper was 55 to 65 m long.",
+      "source": "l-wild-coast-wrecks"
+    },
+    "size": {
+      "metres": 35.7,
+      "measure": "long",
+      "source": "l-composite-clipper"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/City_of_Adelaide_(1864)",
+        "checked": "Planks on iron frames, section of the hull, beam of 10 m and metal below the waterline"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cutty_Sark",
+        "checked": "Hollow bow, long bowsprit, line of the deck and the gilded scroll at the bow"
+      }
+    ],
+    "count": 1,
+    "depth": [18, 25],
+    "grows": [35.7, 35.7],
+    "sink": 0.045,
+    "at": [[-15, 93, 1.57]],
+    "period": "About 1870",
+    "solid": {
+      "radius": 0.115,
+      "height": 0.24,
+      "length": 0.7
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "paddle-steamer",
+    "name": "Paddle steamer",
+    "species": "Wooden side-wheel paddle steamer",
+    "site": "kelp",
+    "lives": {
+      "note": "A side-wheel steamer of the Gold Rush was wrecked at Anacapa Island in California in 1853, with everybody saved; its paddle wheels, shaft and engine parts lie on sand and rock among kelp. That wreck is shallow and broken up. This one is invented, smaller, more whole, and lies at 200 m, where the seabed is level.",
+      "source": "l-winfield-scott-nps"
+    },
+    "size": {
+      "metres": 38.4,
+      "measure": "long",
+      "source": "l-winfield-scott-nps"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/SS_Winfield_Scott",
+        "checked": "Side wheels in the middle, tall thin funnel, masts and long low hull in the old print"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Paddle_steamer",
+        "checked": "Wheel with its floats, paddle box and the engine between the wheels"
+      },
+      {
+        "url": "https://sanctuaries.noaa.gov/maritime/expeditions/ws_2005.html",
+        "checked": "Which parts of a wrecked paddle steamer last: shaft, supports, cylinder and side levers"
+      }
+    ],
+    "count": 1,
+    "depth": [170, 200],
+    "grows": [38.4, 38.4],
+    "sink": 0.03,
+    "at": [[-22, -79, 1.83]],
+    "period": "About 1855",
+    "solid": {
+      "radius": 0.085,
+      "height": 0.14,
+      "length": 0.85
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "polar-exploration-ship",
+    "name": "Polar exploration ship",
+    "species": "Wooden ship for exploring the Arctic",
+    "site": "arctic",
+    "lives": {
+      "note": "A wooden three-masted ship that helped in the search for lost explorers was crushed by ice in Lancaster Sound in 1853. It stands upright on the seabed at 100 m with two masts, and its whole crew was saved. This ship is invented, and lies shallower, where divers can reach it.",
+      "source": "l-breadalbane"
+    },
+    "size": {
+      "metres": 37.3,
+      "measure": "long",
+      "source": "l-breadalbane"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/RRS_Discovery",
+        "checked": "Stout wooden hull, three masts, thin funnel and iron on the bow"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)",
+        "checked": "Rig, crow's nest and how ice breaks such a hull"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Breadalbane_(ship)",
+        "checked": "Size (38 m by 7.3 m), standing masts and the hole in the bow"
+      }
+    ],
+    "count": 1,
+    "depth": [11, 18],
+    "grows": [37.3, 37.3],
+    "sink": 0.04,
+    "at": [[-23, 85, 1.57]],
+    "period": "About 1850",
+    "solid": {
+      "radius": 0.115,
+      "height": 0.18,
+      "length": 0.8
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "steam-trawler",
+    "name": "Steam trawler",
+    "species": "Steam fishing trawler",
+    "site": "scotland",
+    "lives": {
+      "note": "A steel steam trawler ran on a reef in fog at the Cairns of Coll in the Inner Hebrides in 1927 and sank after its crew was saved. It lies at about 66 m, with the usual parts of a trawler still to be seen. This one is invented and lies at 40 m, the deepest seabed of this Dive Site.",
+      "source": "l-jan-volders"
+    },
+    "size": {
+      "metres": 32.7,
+      "measure": "long",
+      "source": "l-viola-trawler"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Viola_(trawler)",
+        "checked": "Size (33 m by 6.6 m), high bow, straight stem, mast, wheelhouse, funnel and rust"
+      },
+      {
+        "url": "https://www.scottishshipwrecks.com/jan-volders/",
+        "checked": "Order of the parts from bow to stern: raised bow, fish hold, boiler, engine"
+      }
+    ],
+    "count": 1,
+    "depth": [36, 40],
+    "grows": [32.7, 32.7],
+    "sink": 0.035,
+    "at": [[-26, -59, 1.83]],
+    "period": "About 1910",
+    "solid": {
+      "radius": 0.095,
+      "height": 0.14,
+      "length": 0.9
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "cargo-ship",
+    "name": "Cargo ship",
+    "species": "Steam cargo ship (front part)",
+    "site": "deep",
+    "lives": {
+      "note": "A cargo ship that was probably lost in the Second World War was mapped by sonar off Virginia and North Carolina in 2019. The source gives no depth. This one is invented and has no name or flag. Only the front part is shown, 36 m of a ship of more than 100 m. A shipwreck of a war can be a grave, so it is described as an old cargo ship and nothing more.",
+      "source": "l-deep-freighter"
+    },
+    "size": {
+      "metres": 40.3,
+      "measure": "long",
+      "source": "l-liberty-ship"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Liberty_ship",
+        "checked": "Straight sides, raised bow, hatches, mast with loading booms and winches"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/SS_Thistlegorm",
+        "checked": "Broken hull, decks and winches of a cargo ship under water"
+      }
+    ],
+    "count": 1,
+    "depth": [3500, 4000],
+    "grows": [40.3, 40.3],
+    "sink": 0.05,
+    "at": [[-96, -102, 1.83]],
+    "period": "1920s to 1940s",
+    "solid": {
+      "radius": 0.17,
+      "height": 0.26,
+      "length": 0.8
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "seaplane",
+    "name": "Seaplane",
+    "species": "Twin-engined flying boat",
+    "site": "galapagos",
+    "lives": {
+      "note": "A flying boat ran out of fuel and came down on the sea off the Galápagos in January 1942. All its crew lived, and it sank while it was being towed. Its wreck has not been found. This one has no markings, and lies at 200 m, where the seabed is level.",
+      "source": "l-galapagos-flying-boat"
+    },
+    "size": {
+      "metres": 19.4,
+      "measure": "long",
+      "source": "l-catalina"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Consolidated_PBY_Catalina",
+        "checked": "Boat-shaped hull, wing on a pylon with struts, engines close together, side windows like blisters, and tail"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:PBY-5_of_VP-52_sinking_off_Galapagos_in_January_1942.jpg",
+        "checked": "Nose, engines and wing of the flying boat that sank off the Galápagos"
+      }
+    ],
+    "count": 1,
+    "depth": [180, 200],
+    "grows": [19.4, 19.4],
+    "sink": 0.05,
+    "at": [[-7, -70, 1.05]],
+    "period": "1930s to 1940s",
+    "solid": {
+      "radius": 0.09,
+      "height": 0.17,
+      "length": 0.85
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "propeller-aeroplane",
+    "name": "Propeller aeroplane",
+    "species": "Small twin-engined aeroplane",
+    "site": "mangrove",
+    "lives": {
+      "note": "Two twin-engined propeller aeroplanes of the 1930s and 1940s lie half under water beside South Bimini, where they came down near the airport in the 1980s, and visitors have found the remains of other ones there. This is a smaller kind, chosen to fit under 3 m of water.",
+      "source": "l-bimini-planes"
+    },
+    "size": {
+      "metres": 10.2,
+      "measure": "long",
+      "source": "l-beech-18"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Beechcraft_Model_18",
+        "checked": "Pointed nose, low tapered wing, round engines, row of windows and two tail fins, also on the three-view drawing"
+      },
+      {
+        "url": "https://www.ruudleeuw.com/search103.htm",
+        "checked": "How such aeroplanes lie in the shallow sea at Bimini"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 4],
+    "grows": [10.2, 10.2],
+    "sink": 0.09,
+    "at": [[-7, -40, 0.26]],
+    "period": "1940s to 1960s",
+    "solid": {
+      "radius": 0.11,
+      "height": 0.2,
+      "length": 0.85
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "steam-locomotive",
+    "name": "Steam locomotive",
+    "species": "Russian goods locomotive",
+    "site": "baikal",
+    "lives": {
+      "note": "The source says that wagons and steam locomotives lie on the bottom of Baikal, below the railway along its shore, where more than 1,200 rockfalls came down between 1930 and 1962. Divers have found a wagon at about 30 m. The source gives no place or depth for an engine. The kind of engine is a choice.",
+      "source": "l-baikal-trains"
+    },
+    "size": {
+      "metres": 9.85,
+      "measure": "long",
+      "source": "l-russian-class-o"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Russian_locomotive_class_O",
+        "checked": "Eight driving wheels, 9.7 m long, tall chimney, two domes, cab and rods"
+      },
+      {
+        "url": "https://vsluh.net/5974-kladbische-zatonuvshih-poezdov-maloizvestnye-jepizody-iz-istorii-bajkala.html",
+        "checked": "How an engine and wagons came down the bank into the lake"
+      }
+    ],
+    "count": 1,
+    "depth": [18, 26],
+    "grows": [9.85, 9.85],
+    "sink": 0.075,
+    "at": [[-11, 37, 1.05]],
+    "period": "About 1900",
+    "solid": {
+      "radius": 0.13,
+      "height": 0.4,
+      "length": 0.92
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "lorry",
+    "name": "Lorry",
+    "species": "Light Soviet lorry of the 1930s",
+    "site": "baikal",
+    "lives": {
+      "note": "Lorries still break through the ice of Baikal: the source tells of two in 2021, one of which sank to more than 55 m, with nobody hurt. An old lorry of the 1930s is a choice; no source shows one of that age.",
+      "source": "l-baikal-lorries"
+    },
+    "size": {
+      "metres": 5.34,
+      "measure": "long",
+      "source": "l-gaz-aa"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/GAZ-AA",
+        "checked": "Narrow bonnet, upright cab, round mudguards, wooden bed and double back wheels"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/GAZ-MM",
+        "checked": "Bed with drop sides, wheels and proportions of the later version"
+      }
+    ],
+    "count": 1,
+    "depth": [9, 15],
+    "grows": [5.34, 5.34],
+    "sink": 0.075,
+    "at": [[-26, 58, 0.79]],
+    "period": "1930s",
+    "solid": {
+      "radius": 0.18,
+      "height": 0.38,
+      "length": 0.95
+    },
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "motorcycle",
+    "name": "Motorcycle",
+    "species": "Soviet motorcycle of about 1950",
+    "site": "baikal",
+    "lives": {
+      "note": "In 2017 rescuers counted what they had raised from the bottom of Baikal: 92 cars, 18 boats, six snowmobiles and also two motorcycles. The kind of motorcycle is a choice.",
+      "source": "l-baikal-vehicles"
+    },
+    "size": {
+      "metres": 2.16,
+      "measure": "long",
+      "source": "l-izh-49"
+    },
+    "references": [
+      {
+        "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%96-49",
+        "checked": "Size (2.12 m long, 0.98 m high), single cylinder, two silencers, drop-shaped tank and sprung saddle"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dnepr_(motorcycle)",
+        "checked": "Spoked wheels, mudguards, lamp and saddle of a Soviet motorcycle of that time"
+      }
+    ],
+    "count": 1,
+    "depth": [7, 13],
+    "grows": [2.16, 2.16],
+    "sink": 0.06,
+    "at": [[-17, 70, 1.31]],
+    "period": "About 1950",
+    "solid": {
+      "radius": 0.13,
+      "height": 0.3,
+      "length": 0.9
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "megalodon-tooth",
+    "name": "Megalodon tooth",
+    "species": "Otodus megalodon (fossil tooth)",
+    "site": "bluewater",
+    "lives": {
+      "note": "Fossil teeth of megalodon are known from the rocks of Santa Maria in the Azores. The source is about an island and not about the deep seabed: teeth on the seabed in other oceans were recorded at 350 to 5,570 m (DIVE Magazine). Teeth on the deep seabed near the Azores are therefore likely, but not proven.",
+      "source": "l-azores-fossil-sharks"
+    },
+    "size": {
+      "metres": 0.13,
+      "measure": "long",
+      "source": "l-megalodon"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Megalodon",
+        "checked": "Broad triangle, fine teeth on the edge, dark band below the root and two root lobes"
+      },
+      {
+        "url": "https://revistes.ub.edu/index.php/GEOACTA/article/download/GeologicaActa2015.13.3.1/17589/0",
+        "checked": "Shape, proportions and dark crust of teeth that trawlers brought up off Portugal"
+      },
+      {
+        "url": "https://divemagazine.com/scuba-diving-news/first-ever-find-of-a-megalodon-tooth-in-situ-on-the-sea-floor",
+        "checked": "How a tooth lies on the deep seabed"
+      }
+    ],
+    "count": 3,
+    "depth": [2700, 3000],
+    "grows": [0.11, 0.16],
+    "at": [
+      [-10, 68, 0.6],
+      [-11.2, 69.4, 2.4],
+      [-9.1, 70.3, 4.4]
+    ],
+    "period": "More than 3.5 million years old"
+  },
+  {
+    "kind": "thing",
+    "id": "triggerfish-nest",
+    "name": "Triggerfish nest",
+    "species": "Nest of the yellowmargin triggerfish, Pseudobalistes flavimarginatus",
+    "site": "reef",
+    "lives": {
+      "note": "The yellowmargin triggerfish lives on reefs across the Indo-Pacific at 2 to 80 m. It nests in channels with a sandy floor and in shallow cuts through a barrier reef. This nest takes the place of the pufferfish sand circle, because no Dive Site has that pufferfish. The depth inside the range of the fish is a choice.",
+      "source": "l-yellowmargin-triggerfish"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "wide",
+      "source": "l-yellowmargin-triggerfish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Pseudobalistes-flavimarginatus.html",
+        "checked": "A round dip in the sand, up to 2 m wide and 0.7 m deep, with pieces of rubble over the eggs"
+      },
+      {
+        "url": "https://www.monaconatureencyclopedia.com/pseudobalistes-flavimarginatus/?lang=en",
+        "checked": "How it is made: the fish blows the sand away with its mouth, so the rim is soft and heaped"
+      }
+    ],
+    "count": 3,
+    "depth": [7, 19],
+    "grows": [1.6, 2.0],
+    "sink": 0.05,
+    "at": [
+      [-54, 22.5, 0],
+      [-37.5, 10.5, 2],
+      [64.5, 10.5, 4]
+    ]
+  }
+]

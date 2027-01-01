@@ -1,0 +1,235 @@
+{
+  "id": "hoatzin",
+  "name": "Hoatzin",
+  "species": "Opisthocomus hoazin",
+  "say": "WAHT-sin",
+  "site": "amazon",
+  "group": "bird",
+  "size": {
+    "metres": 0.65,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 65 cm long, with its long tail.",
+      "full": "It is about 65 centimetres long from its bill to the tip of its long tail."
+    },
+    "source": "m-wikipedia-hoatzin"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 4,
+    "depth": [0, 9],
+    "speed": 4,
+    "shy": 3,
+    "air": [3, 7],
+    "special": ["glide"]
+  },
+  "look": {
+    "easy": "It has a blue face, red eyes and spiky feathers on its head.",
+    "full": "A large brown bird with a bare blue face, red eyes, a tall spiky crest and a long tail with a pale tip."
+  },
+  "hint": {
+    "easy": "Look up from the top of the water. It flies low by the trees.",
+    "full": "Come to the surface and look up. It flies low, and its spiky crest and long tail are easy to see."
+  },
+  "facts": [
+    {
+      "id": "fly",
+      "behaviour": "glide",
+      "text": {
+        "easy": "It is not good at flying. It flaps hard, and then it glides a little way.",
+        "full": "It is a weak flyer. It flaps hard, glides a short way, and seldom goes far."
+      },
+      "source": "m-wlt-hoatzin"
+    },
+    {
+      "id": "tummy",
+      "text": {
+        "easy": "It eats leaves. A big pouch in its chest breaks them down, as in a cow's tummy.",
+        "full": "It eats leaves, and tiny living things in its very large crop help to break them down, much as in a cow."
+      },
+      "source": "m-wikipedia-hoatzin"
+    },
+    {
+      "id": "room",
+      "text": {
+        "easy": "The pouch takes up so much room that it has less muscle to fly with.",
+        "full": "The crop, a pouch for food, is so large that there is less room for the muscles that it flies with."
+      },
+      "source": "m-earthsky-hoatzin"
+    },
+    {
+      "id": "claws",
+      "text": {
+        "easy": "The chicks have claws on their wings. They use them to climb.",
+        "full": "A chick has two claws on each wing. It uses them to climb through the branches."
+      },
+      "source": "m-wikipedia-hoatzin"
+    },
+    {
+      "id": "jump",
+      "text": {
+        "easy": "If there is danger, the chicks jump into the water and swim.",
+        "full": "If a predator comes near, the chicks drop from the nest into the water, swim away, and climb back up later."
+      },
+      "source": "m-adw-hoatzin"
+    },
+    {
+      "id": "smell",
+      "text": {
+        "easy": "Some people call it the stinkbird. It smells a bit like a cow shed.",
+        "full": "The leaves in its crop give it a smell like manure, so some people call it the stinkbird."
+      },
+      "source": "m-wikipedia-hoatzin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats leaves, and some flowers and fruit.",
+      "full": "It eats mostly leaves, with some flowers and fruit. It takes leaves from more than 50 kinds of plant."
+    },
+    "source": "m-wikipedia-hoatzin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by rivers and lakes in South America.",
+      "full": "It lives in flooded forests and swamps, and beside rivers, in the north of South America."
+    },
+    "source": "m-adw-hoatzin"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still many. But they lose their homes when people cut down the forest.",
+      "full": "Least Concern. It is still common in many places, but its numbers are probably falling as forest is lost."
+    },
+    "source": "m-wikipedia-hoatzin"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does a hoatzin eat most of all?"
+      },
+      "options": [
+        {
+          "easy": "Leaves",
+          "full": "Leaves"
+        },
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Snow",
+          "full": "Snow"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They grow on trees.",
+        "full": "A cow eats something like this too."
+      },
+      "why": {
+        "easy": "It eats leaves.",
+        "full": "It eats mostly leaves, which are broken down in its large crop."
+      },
+      "source": "m-wikipedia-hoatzin"
+    },
+    {
+      "id": "claws",
+      "ask": {
+        "easy": "What do the chicks have on their wings?",
+        "full": "What helps a chick to climb?"
+      },
+      "options": [
+        {
+          "easy": "Bells",
+          "full": "Bells on its feet"
+        },
+        {
+          "easy": "Claws",
+          "full": "Two claws on each wing"
+        },
+        {
+          "easy": "Wheels",
+          "full": "A sticky tail"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Cats have them on their paws.",
+        "full": "They are small, sharp and curved."
+      },
+      "why": {
+        "easy": "They climb with their claws.",
+        "full": "Each wing of a chick has two claws."
+      },
+      "source": "m-wikipedia-hoatzin"
+    },
+    {
+      "id": "danger",
+      "ask": {
+        "easy": "What do chicks do if there is danger?",
+        "full": "What does a chick do if a predator comes near?"
+      },
+      "options": [
+        {
+          "easy": "They roar",
+          "full": "It roars"
+        },
+        {
+          "easy": "They fly to the moon",
+          "full": "It flies high into the sky"
+        },
+        {
+          "easy": "They jump into the water",
+          "full": "It drops into the water and swims"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They get wet.",
+        "full": "The nest hangs over a river."
+      },
+      "why": {
+        "easy": "They jump in and swim.",
+        "full": "It swims away, and climbs back up later."
+      },
+      "source": "m-adw-hoatzin"
+    },
+    {
+      "id": "flying",
+      "ask": {
+        "easy": "Is it good at flying?",
+        "full": "Why is a hoatzin a weak flyer?"
+      },
+      "options": [
+        {
+          "easy": "Yes, the best of all",
+          "full": "It has no feathers"
+        },
+        {
+          "easy": "No, it is clumsy",
+          "full": "Its large crop leaves less room for muscles"
+        },
+        {
+          "easy": "It has no wings",
+          "full": "It is afraid of the sky"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It only flies a little way.",
+        "full": "Think of its big pouch for food."
+      },
+      "why": {
+        "easy": "It has less muscle to fly with.",
+        "full": "The crop takes up room that flying muscles would need."
+      },
+      "source": "m-earthsky-hoatzin"
+    }
+  ],
+  "eats": ["leaves", "flowers", "fruit"],
+  "traits": ["has feathers", "has wings", "lays eggs", "eats plants", "lives in groups"]
+}

@@ -1,0 +1,197 @@
+{
+  "ui": {
+    "thing": {
+      "easy": "What shall we float?",
+      "full": "What shall we float?"
+    },
+    "lake": {
+      "easy": "Lake",
+      "full": "Lake"
+    },
+    "sea": {
+      "easy": "Sea",
+      "full": "Sea"
+    },
+    "dead": {
+      "easy": "Dead Sea",
+      "full": "Dead Sea"
+    },
+    "own": {
+      "easy": "Mix your own water",
+      "full": "Mix your own water"
+    },
+    "under": {
+      "easy": "{n}% under water",
+      "full": "{n}% under water"
+    },
+    "sinks": {
+      "easy": "Sinks",
+      "full": "Sinks"
+    },
+    "floats": {
+      "easy": "Floats",
+      "full": "Floats"
+    },
+    "salt": {
+      "easy": "Salt in each kilogram",
+      "full": "Salt in each kilogram"
+    },
+    "g": {
+      "easy": "{n} g",
+      "full": "{n} g"
+    },
+    "dens": {
+      "easy": "One litre of water weighs",
+      "full": "Mass of one litre of water"
+    },
+    "kg": {
+      "easy": "{n} kg",
+      "full": "{n} kg"
+    },
+    "thingD": {
+      "easy": "One litre of this weighs",
+      "full": "Mass of one litre of this"
+    },
+    "pic": {
+      "easy": "Three tanks: a lake, the sea and the Dead Sea. {a} {b} {c}",
+      "full": "Three tanks of water, side by side. {a} {b} {c}"
+    },
+    "picOne": {
+      "easy": "{place}: {what}.",
+      "full": "{place}: {what}."
+    },
+    "seen": {
+      "easy": "Tested: {n} of {all}",
+      "full": "Tested: {n} of {all}"
+    },
+    "mix": {
+      "easy": "Your water",
+      "full": "Your water"
+    }
+  },
+  "ask": {
+    "easy": "Where will it float?",
+    "full": "In which water will it float?"
+  },
+  "options": [
+    {
+      "easy": "In none of them",
+      "full": "In none of them"
+    },
+    {
+      "easy": "Only in the Dead Sea",
+      "full": "Only in the Dead Sea"
+    },
+    {
+      "easy": "In the sea and the Dead Sea",
+      "full": "In the sea and the Dead Sea"
+    },
+    {
+      "easy": "In all three",
+      "full": "In all three"
+    }
+  ],
+  "right": {
+    "easy": "You worked it out.",
+    "full": "Your prediction matches the result."
+  },
+  "wrong": {
+    "easy": "A surprise. Look at the numbers.",
+    "full": "Not what you expected. Compare the numbers to see why."
+  },
+  "waters": [
+    {
+      "id": "lake",
+      "salt": 0,
+      "density": 1
+    },
+    {
+      "id": "sea",
+      "salt": 35,
+      "density": 1.025
+    },
+    {
+      "id": "dead",
+      "salt": 342,
+      "density": 1.24
+    }
+  ],
+  "things": [
+    {
+      "id": "egg",
+      "name": {
+        "easy": "An egg",
+        "full": "A fresh hen’s egg"
+      },
+      "density": 1.08,
+      "source": "a-w-density",
+      "why": {
+        "easy": "An egg is a little heavier than sea water. Only very salty water can hold it up.",
+        "full": "People have known for hundreds of years that eggs float on very salty water. The density used here is a typical figure for a fresh egg, and old eggs are lighter."
+      }
+    },
+    {
+      "id": "person",
+      "name": {
+        "easy": "A person",
+        "full": "A person with air in their lungs"
+      },
+      "density": 0.97,
+      "source": "a-openstax",
+      "why": {
+        "easy": "A person only just floats in a lake. In the Dead Sea, they float high, like a cork.",
+        "full": "A person is only slightly less dense than fresh water, and floats low in a lake. In the Dead Sea, about a fifth of the body is above the water."
+      }
+    },
+    {
+      "id": "ice",
+      "name": {
+        "easy": "Ice",
+        "full": "A block of ice"
+      },
+      "density": 0.917,
+      "source": "a-w-ice",
+      "why": {
+        "easy": "Ice floats in all of them. It rides highest in the saltiest water.",
+        "full": "Ice is less dense than water, so it floats in all three. It rides highest in the saltiest water."
+      }
+    },
+    {
+      "id": "nail",
+      "name": {
+        "easy": "A nail",
+        "full": "An iron nail"
+      },
+      "density": 7.87,
+      "source": "a-w-density",
+      "why": {
+        "easy": "Iron is much heavier than any water. It sinks each time.",
+        "full": "Iron is far denser than any of these waters, so the nail sinks in all three."
+      }
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "The Dead Sea is a lake. It is nearly ten times as salty as the sea.",
+        "full": "The Dead Sea is really a lake. It is 9.6 times as salty as the ocean, and one litre has a mass of 1.24 kg."
+      },
+      "source": "a-w-dead",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A litre of sea water holds about 35 grams of salt.",
+        "full": "Each kilogram of sea water holds about 35 grams of dissolved salts. That makes it denser than fresh water."
+      },
+      "source": "a-w-seawater",
+      "fact": true
+    }
+  ],
+  "safe": {
+    "text": {
+      "easy": "Real swimmers in the Dead Sea lie on their backs, and keep the water out of their eyes.",
+      "full": "Floating easily is not the same as being safe. In any water, stay with a Grown-up."
+    }
+  }
+}

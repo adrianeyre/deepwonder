@@ -1,0 +1,343 @@
+{
+  "ui": {
+    "which": {
+      "easy": "Which repair?",
+      "full": "Choose a repair"
+    },
+    "fixed": {
+      "easy": "Fixed",
+      "full": "Fixed"
+    },
+    "hint": {
+      "easy": "Hint",
+      "full": "Hint"
+    },
+    "battery": {
+      "easy": "Battery",
+      "full": "Battery"
+    },
+    "lamp": {
+      "easy": "Lamp",
+      "full": "Lamp"
+    },
+    "lampN": {
+      "easy": "Lamp {n}",
+      "full": "Lamp {n}"
+    },
+    "on": {
+      "easy": "bright",
+      "full": "bright"
+    },
+    "dim": {
+      "easy": "dim",
+      "full": "dim"
+    },
+    "off": {
+      "easy": "off",
+      "full": "off"
+    },
+    "gapA": {
+      "easy": "Gap A",
+      "full": "Gap A"
+    },
+    "gapB": {
+      "easy": "Gap B",
+      "full": "Gap B"
+    },
+    "none": {
+      "easy": "Nothing",
+      "full": "Nothing"
+    },
+    "copper": {
+      "easy": "Copper wire",
+      "full": "Copper wire"
+    },
+    "spoon": {
+      "easy": "Steel spoon",
+      "full": "Steel spoon"
+    },
+    "rubber": {
+      "easy": "Rubber band",
+      "full": "Rubber band"
+    },
+    "wood": {
+      "easy": "Wooden stick",
+      "full": "Wooden stick"
+    },
+    "picA": {
+      "easy": "A battery, a lamp and wires in a loop, with two gaps. The lamp is {s}.",
+      "full": "A loop with a 6-volt battery and a lamp. In gap A: {a}. In gap B: {b}. The lamp is {s}."
+    },
+    "current": {
+      "easy": "Electricity flowing",
+      "full": "Current"
+    },
+    "amps": {
+      "easy": "{n} A",
+      "full": "{n} A"
+    },
+    "volts": {
+      "easy": "Voltage across lamp {n}",
+      "full": "Voltage across lamp {n}"
+    },
+    "v": {
+      "easy": "{n} V",
+      "full": "{n} V"
+    },
+    "end1": {
+      "easy": "Join the right side of lamp 1 to",
+      "full": "Join the right side of lamp 1 to"
+    },
+    "end2": {
+      "easy": "Join the left side of lamp 2 to",
+      "full": "Join the left side of lamp 2 to"
+    },
+    "mid": {
+      "easy": "the other lamp",
+      "full": "the other lamp"
+    },
+    "minus": {
+      "easy": "the battery’s − end",
+      "full": "the battery’s − end"
+    },
+    "plus": {
+      "easy": "the battery’s + end",
+      "full": "the battery’s + end"
+    },
+    "picB": {
+      "easy": "Two lamps and a battery. Lamp 1 is {a}. Lamp 2 is {b}.",
+      "full": "A 6-volt battery with two lamps. Lamp 1 is {a}, and lamp 2 is {b}."
+    },
+    "how": {
+      "easy": "Join the two switches",
+      "full": "Join the two switches"
+    },
+    "series": {
+      "easy": "One after the other",
+      "full": "One after the other"
+    },
+    "parallel": {
+      "easy": "Side by side",
+      "full": "Side by side"
+    },
+    "s1": {
+      "easy": "Front hatch",
+      "full": "Front hatch"
+    },
+    "s2": {
+      "easy": "Back hatch",
+      "full": "Back hatch"
+    },
+    "t1": {
+      "easy": "Front hatch shut",
+      "full": "Front hatch shut"
+    },
+    "t2": {
+      "easy": "Back hatch shut",
+      "full": "Back hatch shut"
+    },
+    "test": {
+      "easy": "Test it like this",
+      "full": "Test with the hatches like this"
+    },
+    "picC": {
+      "easy": "A battery, a lamp and two switches. The lamp is {s}.",
+      "full": "A battery, a lamp and two switches joined {how}. Front hatch: {a}. Back hatch: {b}. The lamp is {s}."
+    },
+    "shut": {
+      "easy": "shut",
+      "full": "shut"
+    },
+    "open": {
+      "easy": "open",
+      "full": "open"
+    },
+    "tests": {
+      "easy": "Tests",
+      "full": "Tests"
+    },
+    "ok": {
+      "easy": "right",
+      "full": "right"
+    },
+    "notyet": {
+      "easy": "not right",
+      "full": "not right"
+    },
+    "untested": {
+      "easy": "not tested yet",
+      "full": "not tested yet"
+    },
+    "middle": {
+      "easy": "Gear in the middle",
+      "full": "Gear in the middle"
+    },
+    "noGear": {
+      "easy": "No gear",
+      "full": "No gear"
+    },
+    "teeth": {
+      "easy": "{n} teeth",
+      "full": "{n} teeth"
+    },
+    "end": {
+      "easy": "Gear on the pump",
+      "full": "Gear on the pump"
+    },
+    "motor": {
+      "easy": "Motor",
+      "full": "Motor"
+    },
+    "pump": {
+      "easy": "Pump",
+      "full": "Pump"
+    },
+    "picD": {
+      "easy": "A motor turns a pump with gears. The pump turns {dir}, {n} times for each 100 turns of the motor.",
+      "full": "A motor turns a pump with gears. The pump turns {dir}, {n} times for each 100 turns of the motor."
+    },
+    "sameway": {
+      "easy": "the same way as the motor",
+      "full": "the same way as the motor"
+    },
+    "other": {
+      "easy": "the other way",
+      "full": "the other way"
+    },
+    "ratio": {
+      "easy": "Turns of the pump",
+      "full": "Turns of the pump"
+    },
+    "ratioV": {
+      "easy": "{n} for every 100 of the motor",
+      "full": "{n} for every 100 of the motor"
+    },
+    "way": {
+      "easy": "The pump turns",
+      "full": "The pump turns"
+    },
+    "want": {
+      "easy": "We need",
+      "full": "We need"
+    },
+    "wantV": {
+      "easy": "50 for every 100, the same way",
+      "full": "50 for every 100, the same way"
+    },
+    "seen": {
+      "easy": "Repairs done: {n} of {all}",
+      "full": "Repairs done: {n} of {all}"
+    }
+  },
+  "lead": {
+    "easy": "The submarine needs some small repairs. You can do them now, or later. It can always Dive.",
+    "full": "The submarine has a few small jobs waiting. Do them in any order, or leave them for another day. It is always safe and ready to Dive."
+  },
+  "puzzles": [
+    {
+      "id": "lamp",
+      "title": {
+        "easy": "Dark lamp",
+        "full": "The dark cabin lamp"
+      },
+      "ask": {
+        "easy": "The lamp is dark. Fill both gaps to make it bright.",
+        "full": "The cabin lamp is dark, because its loop is broken in two places. Fill both gaps, to make it shine brightly."
+      },
+      "hints": [
+        {
+          "easy": "Electricity needs a loop with no gaps.",
+          "full": "Electricity only flows around a complete loop. One gap is enough to stop it."
+        },
+        {
+          "easy": "Metal lets electricity through. Rubber and wood do not.",
+          "full": "Metal lets electricity through. Rubber and wood do not."
+        }
+      ],
+      "why": {
+        "easy": "Now the loop is complete. Metal lets electricity flow. Rubber and wood stop it.",
+        "full": "The loop is complete, so current can flow. Metals are conductors, which let it through. Rubber and dry wood are insulators, which do not."
+      },
+      "source": "a-w-conductor"
+    },
+    {
+      "id": "pair",
+      "title": {
+        "easy": "Two dim lamps",
+        "full": "The two dim lamps"
+      },
+      "ask": {
+        "easy": "Both lamps are dim. Join the wires another way to make both bright.",
+        "full": "The lamps are joined in one line, so both are dim. Move the two wire ends so that both lamps are bright."
+      },
+      "hints": [
+        {
+          "easy": "In one line, the lamps must share the push of the battery.",
+          "full": "In one line, the lamps share the battery’s 6 volts, so each gets only 3."
+        },
+        {
+          "easy": "Give each lamp its own loop: one side to +, the other side to −.",
+          "full": "Give each lamp its own loop: one side to +, the other side to −."
+        }
+      ],
+      "why": {
+        "easy": "Each lamp now has its own loop. Each gets the full push of the battery.",
+        "full": "Each lamp now has its own path, called a parallel circuit. Each gets the full 6 volts. In one line, called a series circuit, they had to share it."
+      },
+      "source": "a-w-circuits"
+    },
+    {
+      "id": "hatch",
+      "title": {
+        "easy": "Hatch light",
+        "full": "The hatch light"
+      },
+      "ask": {
+        "easy": "The light must come on only when both hatches are shut. Choose how to join the switches, then test it.",
+        "full": "The safety light must shine only when both hatches are shut. Choose how to join the switches. Then open and shut each hatch, to test all four cases."
+      },
+      "hints": [
+        {
+          "easy": "A shut hatch closes its switch. What if one is open?",
+          "full": "A shut hatch closes its switch. Work out what should happen when just one is open."
+        },
+        {
+          "easy": "If the electricity must pass both switches, both must be closed.",
+          "full": "If the electricity must pass both switches, both must be closed."
+        }
+      ],
+      "why": {
+        "easy": "The electricity must go through both switches. If one is open, there is a gap.",
+        "full": "With the switches one after the other, current must pass through both. If either hatch is open, there is a gap, and the light stays off. Side by side, one shut hatch would be enough, which would not be safe."
+      },
+      "source": "a-w-circuits"
+    },
+    {
+      "id": "pump",
+      "title": {
+        "easy": "Slow pump",
+        "full": "The pump that turns too fast"
+      },
+      "ask": {
+        "easy": "The pump must turn half as fast as the motor, and the same way. Choose the gears.",
+        "full": "The motor’s gear has 12 teeth. The pump must turn at half the speed of the motor, in the same direction. Choose the gears."
+      },
+      "hints": [
+        {
+          "easy": "Two gears that touch turn opposite ways. What does a third gear do?",
+          "full": "Two gears that touch turn in opposite directions. A gear between them turns the last one back again."
+        },
+        {
+          "easy": "A gear with twice as many teeth turns half as fast.",
+          "full": "A gear with twice as many teeth takes twice as long to go round. The gear in the middle does not change the speed."
+        }
+      ],
+      "why": {
+        "easy": "24 teeth is twice 12, so it turns half as fast. The gear in the middle keeps the direction the same.",
+        "full": "The pump’s gear has 24 teeth, twice as many as the motor’s 12, so it turns at half the speed. The gear in the middle changes the direction, but not the speed."
+      },
+      "source": "a-w-gears"
+    }
+  ],
+  "facts": []
+}

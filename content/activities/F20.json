@@ -1,0 +1,143 @@
+{
+  "first": {
+    "easy": "This is our idea of how it might feel. Nobody can see what a shark senses.",
+    "full": "This view is an interpretation. Smells and electric fields have no colour, so we have drawn them to help you to imagine them."
+  },
+  "courses": [
+    {
+      "id": "senses",
+      "name": {
+        "easy": "Follow your nose",
+        "full": "Follow your nose"
+      },
+      "about": {
+        "easy": "Find things the way a shark does.",
+        "full": "Borrow a shark’s senses, and find three things that your eyes would miss."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [-20, 2.5, 24],
+      "face": 150,
+      "sense": "shark",
+      "pads": [[14, 8, 7, -9]],
+      "visitors": [
+        {
+          "creature": "blacktip-reef-shark",
+          "at": [0, 6, 8],
+          "count": 2,
+          "radius": 20
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-2, 1.2, 20],
+          "text": {
+            "easy": "Follow the orange dots. They show a smell in the water.",
+            "full": "The drifting orange dots show a smell. Follow the trail to where it is strongest."
+          },
+          "mark": "smell",
+          "quiet": true,
+          "radius": 3.2,
+          "hint": {
+            "easy": "The dots are smaller and closer together near the start of the smell.",
+            "full": "The trail gets narrower and thicker close to its source."
+          },
+          "done": {
+            "text": {
+              "easy": "Some sharks can smell one drop of blood in a million drops of water.",
+              "full": "Some sharks can smell a single part of blood in a million parts of seawater."
+            },
+            "source": "d-shark",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [14, 0.8, 8],
+          "text": {
+            "easy": "Look for blue rings. An animal is hiding under the sand.",
+            "full": "The blue rings show a weak electric field. Something is buried in the sand there."
+          },
+          "mark": "electric",
+          "quiet": true,
+          "radius": 3.2,
+          "hint": {
+            "easy": "The rings grow and grow. Swim to the middle.",
+            "full": "The rings spread out from the animal. Swim to their centre."
+          },
+          "done": {
+            "text": {
+              "easy": "Every animal makes a tiny bit of electricity. Sharks can feel it, even under sand.",
+              "full": "Living animals make weak electric fields. A shark can feel them, and uses them to find prey hidden in the sand."
+            },
+            "source": "d-shark",
+            "fact": true
+          }
+        },
+        {
+          "kind": "ask",
+          "text": {
+            "easy": "A fish flaps far away. How does a shark notice?",
+            "full": "A fish is struggling out of sight. Which sense would a shark use to notice its movement?"
+          },
+          "options": [
+            {
+              "easy": "It feels the water move",
+              "full": "It feels the water move"
+            },
+            {
+              "easy": "It tastes the sand",
+              "full": "It tastes the sand"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "easy": "Think about ripples in a bath.",
+            "full": "Think about ripples in a bath."
+          },
+          "done": {
+            "text": {
+              "easy": "A line of tiny holes along its side feels the water move.",
+              "full": "The lateral line, a row of tiny pores along each side, detects vibration and changes of pressure in the water."
+            },
+            "source": "d-lateral",
+            "fact": true
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "You found them all. You can turn the view off at any time.",
+          "full": "You have used smell, electric fields and movement to find things that you could not see."
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Small jelly-filled holes on its nose feel electricity.",
+        "full": "The sensors for electric fields are called ampullae of Lorenzini. They are pores filled with jelly, mostly around the snout."
+      },
+      "source": "d-ampullae",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A great hammerhead sweeps its wide head over the sand to find stingrays.",
+        "full": "A great hammerhead swings its wide head over the sand like a metal detector, to pick up the electric signals of buried stingrays."
+      },
+      "source": "d-hammerhead",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Sharks are the best animals of all at feeling electricity.",
+        "full": "Sharks have the greatest electrical sensitivity of any animal known."
+      },
+      "source": "d-shark",
+      "fact": true
+    }
+  ]
+}

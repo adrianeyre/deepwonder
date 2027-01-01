@@ -1,0 +1,94 @@
+{
+  "id": "mariana",
+  "name": "Mariana Trench",
+  "place": "Challenger Deep, western Pacific Ocean",
+  "release": "1.0",
+  "position": [142.2, 11.35],
+  "ways": ["expedition"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "abyss",
+    "seed": 127,
+    "half": 90,
+    "shallow": 400,
+    "deep": 430,
+    "pads": [[28, -18, 20, -172]]
+  },
+  "depthScale": [
+    [60, 1000],
+    [200, 6000],
+    [430, 10935]
+  ],
+  "water": {
+    "colour": "#010b14",
+    "visibility": 26,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "nodule",
+      "count": 200,
+      "depth": [350, 430]
+    },
+    {
+      "kind": "rock",
+      "count": 40,
+      "depth": [350, 430]
+    }
+  ],
+  "props": ["marinesnow"],
+  "sound": "deep",
+  "about": {
+    "easy": "This is the deepest place in the sea. A special vessel takes us down.",
+    "full": "The deepest known place in the ocean, almost 11,000 metres down. Jacques Piccard and Don Walsh were the first people to reach it, in 1960."
+  },
+  "facts": [
+    {
+      "id": "first-dive",
+      "when": "arrive",
+      "text": {
+        "easy": "Two people came here first, in 1960. They were Jacques Piccard and Don Walsh. Their vessel was called Trieste.",
+        "full": "In 1960, Jacques Piccard and Don Walsh became the first people to come here, in a vessel called Trieste. The way down took them 4 hours and 47 minutes, and they stayed for 20 minutes."
+      },
+      "source": "wikipedia-bathyscaphe-trieste"
+    },
+    {
+      "id": "our-vessel",
+      "text": {
+        "easy": "Our vessel is shaped like Trieste. We sit in the strong ball underneath. The big part on top is a float.",
+        "full": "Our vessel is shaped like Trieste. The crew sat in a heavy ball that hung beneath a float. The float was filled with petrol, which is lighter than water, and iron weights helped it to sink."
+      },
+      "source": "wikipedia-bathyscaphe-trieste"
+    },
+    {
+      "id": "pressure",
+      "text": {
+        "easy": "Water is heavy. Every 10 metres down, it presses on us more. That is what the pressure dial shows.",
+        "full": "Every 10 metres or so that we go down, the pressure rises by as much as all the air above the sea presses on us. The pressure dial counts it for you."
+      },
+      "source": "d-noaa-pressure"
+    },
+    {
+      "id": "one-cell",
+      "text": {
+        "easy": "Look for pale, crinkly lumps on the seabed. Each one is a single living cell. It is not an animal!",
+        "full": "The pale, folded lumps on the seabed are xenophyophores. Each one is a single giant cell, and not an animal. Cameras have found them in this trench more than 10 kilometres down."
+      },
+      "source": "l-scripps-giant-amoebas"
+    },
+    {
+      "id": "how-deep",
+      "when": "landmark",
+      "text": {
+        "easy": "We are at the bottom of the deepest place in the sea. It is almost 11 kilometres down!",
+        "full": "We have reached the floor of the Challenger Deep. A study in 2021 measured it at 10,935 metres, give or take 6 metres."
+      },
+      "source": "wikipedia-challenger-deep"
+    }
+  ],
+  "source": "wikipedia-challenger-deep",
+  "whyNotScuba": {
+    "easy": "It is the deepest place of all. Only a very strong vessel can go.",
+    "full": "The pressure here is more than 1,000 times that at the surface, so only a special vessel can visit."
+  }
+}

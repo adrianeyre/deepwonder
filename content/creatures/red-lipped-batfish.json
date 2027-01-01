@@ -1,0 +1,180 @@
+{
+  "id": "red-lipped-batfish",
+  "name": "Red-lipped batfish",
+  "species": "Ogcocephalus darwini",
+  "site": "galapagos",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 20 cm long. That is as long as a pencil.",
+      "full": "The largest are about 20 centimetres long."
+    },
+    "source": "fishbase-ogcocephalus-darwini"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [10, 58],
+    "speed": 0.3,
+    "shy": 0.8,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is flat and brown. It has bright red lips.",
+    "full": "A flat, light brown and grey fish with a white underside and bright red lips."
+  },
+  "hint": {
+    "easy": "Look down at the sand. Someone there walks and wears a bright colour on its face.",
+    "full": "Search the sandy seabed for a flat fish that walks. One part of its face is very bright."
+  },
+  "facts": [
+    {
+      "id": "walk",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It is not a good swimmer. It walks on its fins.",
+        "full": "It is a poor swimmer. Instead it walks along the seabed on fins that work like legs."
+      },
+      "source": "wikipedia-red-lipped-batfish"
+    },
+    {
+      "id": "lips",
+      "text": {
+        "easy": "Its bright lips may help it to find a mate.",
+        "full": "Scientists think that the red lips may help these fish to recognise their own kind when they breed."
+      },
+      "source": "wikipedia-red-lipped-batfish"
+    },
+    {
+      "id": "lure",
+      "behaviour": "feed",
+      "text": {
+        "easy": "A small rod on its head brings food closer.",
+        "full": "A growth on top of its head works as a lure, drawing small animals close to its mouth."
+      },
+      "source": "wikipedia-red-lipped-batfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, shrimps and crabs.",
+      "full": "It eats small fish, and small seabed animals such as shrimps, crabs, worms and molluscs."
+    },
+    "source": "wikipedia-red-lipped-batfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives around the Galápagos Islands.",
+      "full": "It lives around the Galápagos Islands, mostly 3 to 76 metres down."
+    },
+    "source": "wikipedia-red-lipped-batfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is doing well.",
+      "full": "Least Concern. No direct threats to it are known."
+    },
+    "source": "wikipedia-red-lipped-batfish"
+  },
+  "quiz": [
+    {
+      "id": "move",
+      "ask": {
+        "easy": "How does it move along the sand?",
+        "full": "How does it usually travel along the seabed?"
+      },
+      "options": [
+        {
+          "easy": "It walks on its fins",
+          "full": "It walks on its fins"
+        },
+        {
+          "easy": "It rolls like a ball",
+          "full": "It rolls like a ball"
+        },
+        {
+          "easy": "It rides on a turtle",
+          "full": "It rides on a turtle"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its fins work like legs.",
+        "full": "Its fins do an unusual job."
+      },
+      "why": {
+        "easy": "Its fins act like legs.",
+        "full": "It is a poor swimmer, so it walks on its fins."
+      },
+      "source": "wikipedia-red-lipped-batfish"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour are its lips?",
+        "full": "Which part of this fish is bright red?"
+      },
+      "options": [
+        {
+          "easy": "Blue",
+          "full": "Its tail"
+        },
+        {
+          "easy": "Red",
+          "full": "Its lips"
+        },
+        {
+          "easy": "Green",
+          "full": "Its eyes"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Its name tells you.",
+        "full": "Its name gives you a clue."
+      },
+      "why": {
+        "easy": "They are bright red.",
+        "full": "Its lips are bright red."
+      },
+      "source": "wikipedia-red-lipped-batfish"
+    },
+    {
+      "id": "rod",
+      "ask": {
+        "easy": "What is on its head?",
+        "full": "What is the growth on its head used for?"
+      },
+      "options": [
+        {
+          "easy": "A hat",
+          "full": "Keeping warm"
+        },
+        {
+          "easy": "A light for reading",
+          "full": "Listening"
+        },
+        {
+          "easy": "A lure for food",
+          "full": "Drawing food closer"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It helps at dinner time.",
+        "full": "Think of a fishing rod."
+      },
+      "why": {
+        "easy": "It brings small animals near.",
+        "full": "It works as a lure for small animals."
+      },
+      "source": "wikipedia-red-lipped-batfish"
+    }
+  ],
+  "eats": ["small fish", "shrimps", "crabs"],
+  "traits": ["has fins", "walks on the seabed", "has red lips", "lives in warm water"]
+}

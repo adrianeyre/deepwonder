@@ -1,0 +1,188 @@
+{
+  "id": "cape-fur-seal",
+  "name": "Cape fur seal",
+  "species": "Arctocephalus pusillus",
+  "site": "sardinerun",
+  "group": "mammal",
+  "size": {
+    "metres": 2.0,
+    "measure": "long",
+    "text": {
+      "easy": "A male is more than 2 metres long.",
+      "full": "Males average 2.3 metres long, and females 1.8 metres."
+    },
+    "source": "wikipedia-arctocephalus-pusillus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [1, 45],
+    "speed": 2.2,
+    "shy": 1.5,
+    "breath": 45,
+    "special": ["hunt"],
+    "hunts": "sardine"
+  },
+  "look": {
+    "easy": "It is brown, with a pointed nose, long whiskers and tiny ears that stick out.",
+    "full": "A brown seal with thick fur, a pointed snout, long whiskers and small ear flaps."
+  },
+  "hint": {
+    "easy": "Look near the fish. A fast brown seal may come to chase them.",
+    "full": "Watch the edge of the shoal for a fast, brown, twisting swimmer."
+  },
+  "facts": [
+    {
+      "id": "ears",
+      "text": {
+        "easy": "You can see its ears. Most seals have only small holes.",
+        "full": "It has small ear flaps on the outside of its head, which true seals do not have."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It can dive 200 metres down and hold its breath for more than 7 minutes.",
+        "full": "It can dive to 204 metres and stay down for 7.5 minutes."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    },
+    {
+      "id": "play",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It likes to swim round divers.",
+        "full": "It often swims round divers for several minutes at a time."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    },
+    {
+      "id": "pup",
+      "text": {
+        "easy": "Its pup is black when it is born.",
+        "full": "Pups are born black, and turn grey after three to five months."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and crabs.",
+      "full": "Its food is about 70 per cent fish and 20 per cent squid, with some crab."
+    },
+    "source": "wikipedia-arctocephalus-pusillus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on the coasts of southern Africa and Australia.",
+      "full": "It lives on the south and south-west coasts of Africa. A close relative of the same species lives in Australia."
+    },
+    "source": "wikipedia-arctocephalus-pusillus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-arctocephalus-pusillus"
+  },
+  "quiz": [
+    {
+      "id": "ears",
+      "ask": {
+        "easy": "What can you see on its head?",
+        "full": "What can you see on its head?"
+      },
+      "options": [
+        {
+          "easy": "Ears",
+          "full": "Ears"
+        },
+        {
+          "easy": "Horns",
+          "full": "Horns"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "True seals do not have them.",
+        "full": "True seals do not have them."
+      },
+      "why": {
+        "easy": "It has little ears that stick out.",
+        "full": "It has little ears that stick out."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What does it eat most?"
+      },
+      "options": [
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Shells",
+          "full": "Shells"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They swim past here in millions.",
+        "full": "They swim past here in millions."
+      },
+      "why": {
+        "easy": "It eats mostly fish.",
+        "full": "It eats mostly fish."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    },
+    {
+      "id": "pup",
+      "ask": {
+        "easy": "What colour is a new pup?",
+        "full": "What colour is a new pup?"
+      },
+      "options": [
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very dark.",
+        "full": "It is very dark."
+      },
+      "why": {
+        "easy": "It is black, and later turns grey.",
+        "full": "It is black, and later turns grey."
+      },
+      "source": "wikipedia-arctocephalus-pusillus"
+    }
+  ],
+  "eats": ["sardine", "squid", "crab"],
+  "traits": ["has fur", "has flippers", "breathes air", "is a mammal", "has whiskers", "comes onto land"]
+}

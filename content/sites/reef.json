@@ -1,0 +1,96 @@
+{
+  "id": "reef",
+  "name": "Tropical reef",
+  "place": "Great Barrier Reef, Australia",
+  "release": "1.0",
+  "position": [146.5, -17.5],
+  "ways": ["scuba", "submarine", "snorkel"],
+  "cast": 24,
+  "castMB": 21,
+  "needsRating": 0,
+  "terrain": {
+    "kind": "reef",
+    "seed": 11,
+    "half": 110,
+    "shallow": 3,
+    "deep": 62
+  },
+  "depthScale": [
+    [30, 30],
+    [62, 200]
+  ],
+  "water": {
+    "colour": "#0b6fa4",
+    "visibility": 46,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "staghorn",
+      "count": 260,
+      "depth": [1, 18]
+    },
+    {
+      "kind": "staghorn2",
+      "count": 150,
+      "depth": [1, 16]
+    },
+    {
+      "kind": "brain",
+      "count": 90,
+      "depth": [2, 30]
+    },
+    {
+      "kind": "table",
+      "count": 90,
+      "depth": [2, 20]
+    },
+    {
+      "kind": "pavona",
+      "count": 120,
+      "depth": [2, 32]
+    },
+    {
+      "kind": "organpipe",
+      "count": 60,
+      "depth": [2, 22]
+    },
+    {
+      "kind": "soft",
+      "count": 160,
+      "depth": [3, 40]
+    },
+    {
+      "kind": "fan",
+      "count": 70,
+      "depth": [8, 45]
+    },
+    {
+      "kind": "anemone",
+      "count": 12,
+      "depth": [2, 14]
+    },
+    {
+      "kind": "sponge",
+      "count": 70,
+      "depth": [6, 50]
+    },
+    {
+      "kind": "seagrass",
+      "count": 500,
+      "depth": [1, 6]
+    },
+    {
+      "kind": "clamrock",
+      "count": 30,
+      "depth": [2, 20]
+    }
+  ],
+  "props": ["reefpass"],
+  "sound": "reef",
+  "about": {
+    "easy": "A warm, bright reef full of colour. It is part of the biggest reef on Earth.",
+    "full": "Warm, clear water over the largest coral reef system on Earth, off the coast of Queensland."
+  },
+  "source": "wikipedia-great-barrier-reef"
+}

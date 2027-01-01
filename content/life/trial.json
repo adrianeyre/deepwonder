@@ -1,0 +1,485 @@
+[
+  {
+    "kind": "animal",
+    "id": "great-white-shark",
+    "name": "Great white shark",
+    "species": "Carcharodon carcharias",
+    "site": "kelp",
+    "lives": {
+      "note": "In the US Pacific from Alaska to California. Larger ones gather near seal and sea lion colonies.",
+      "source": "noaa-white-shark"
+    },
+    "size": {
+      "metres": 4,
+      "measure": "long",
+      "source": "noaa-white-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/167018762",
+        "checked": "Conical snout, black eye, the edge between grey and white, and the fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/256139070",
+        "checked": "Triangular teeth, gums, nostril and pores of the snout"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/123062412",
+        "checked": "The whole body from the side, the gill slits, and the black tips under the pectoral fins"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [4, 40],
+      "speed": 1.6,
+      "shy": 4,
+      "rare": true,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "polar-bear",
+    "name": "Polar bear",
+    "species": "Ursus maritimus",
+    "site": "arctic",
+    "lives": {
+      "note": "Lancaster Sound has a polar bear subpopulation of its own, counted by the Polar Bear Specialist Group.",
+      "source": "pbsg-status-2024"
+    },
+    "size": {
+      "metres": 2.2,
+      "measure": "long",
+      "source": "adw-ursus-maritimus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/26057269",
+        "checked": "Walking, from the side: long neck, low shoulder, thick legs"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/179552115",
+        "checked": "The face from the front: ears, eyes, black nose and pale muzzle"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/184480822",
+        "checked": "The whole body standing: broad front paws and the colour of the coat"
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [0.4, 3],
+      "speed": 1.1,
+      "shy": 4,
+      "breath": 25,
+      "haulsOut": true
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "harbour-seal",
+    "name": "Harbour seal",
+    "species": "Phoca vitulina",
+    "site": "kelp",
+    "lives": {
+      "note": "All along the West Coast of North America, from Baja California to the Bering Sea. California seals are a stock of their own.",
+      "source": "noaa-harbour-seal"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "noaa-harbour-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/6009752",
+        "checked": "The whole body from the side: round, short flippers, dark spots on a pale coat"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/137352800",
+        "checked": "The face from the front: round head, large dark eyes, V of nostrils, no ear flaps"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/21647561",
+        "checked": "Swimming in kelp: pale underparts and how the back flippers trail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/4264323",
+        "checked": "The underside of the chin, and the whiskers"
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 20],
+      "speed": 1.3,
+      "shy": 2,
+      "breath": 25,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "hawksbill-turtle",
+    "name": "Hawksbill turtle",
+    "species": "Eretmochelys imbricata",
+    "site": "reef",
+    "lives": {
+      "note": "6,000 to 8,000 nest each year near the Great Barrier Reef, and they feed on healthy coral reefs.",
+      "source": "noaa-hawksbill"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "noaa-hawksbill"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/24641",
+        "checked": "The head and hooked beak close up: dark plates with pale lines, and the amber shell"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/98785508",
+        "checked": "From above: shape of the shell, its overlapping plates, saw-like rear edge and flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/134590177",
+        "checked": "Swimming from above: how the flippers are held, and the lines between the plates"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/1094777",
+        "checked": "From the side: height of the shell, yellow underside and streaks"
+      }
+    ],
+    "group": "reptile",
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 18],
+      "speed": 0.9,
+      "shy": 2,
+      "breath": 90,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "red-lionfish",
+    "name": "Red lionfish",
+    "species": "Pterois volitans",
+    "site": "reef",
+    "lives": {
+      "note": "Around the north of Australia, from Western Australia to southern New South Wales, and on Coral Sea reefs.",
+      "source": "foa-pterois-volitans"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "foa-pterois-volitans"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/8899736",
+        "checked": "The head close up: lines, flaps of skin over the eye and at the mouth, and the web of the front fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/145025078",
+        "checked": "From the side: height of the spines, and the bars on the front fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/380911870",
+        "checked": "Red and maroon form: banded spines, and the spotted back fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/2813899",
+        "checked": "From the front on white: how the rays of the front fins stand apart"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [4, 25],
+      "speed": 0.25,
+      "shy": 0.5,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "european-lobster",
+    "name": "European lobster",
+    "species": "Homarus gammarus",
+    "site": "scotland",
+    "lives": {
+      "note": "On all British and Irish coasts, in holes among rocks from the low shore to about 60 m.",
+      "source": "marlin-homarus-gammarus"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "marlin-homarus-gammarus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/326038160",
+        "checked": "From the side on the seabed: blue and purple shell, pale spots, blue legs and red feelers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/17125446",
+        "checked": "From above: the jointed tail and its fan, the legs, and where the claws bend"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/146057473",
+        "checked": "Both claws from the front: the heavy one with lumps and the slim one with teeth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/180824452",
+        "checked": "The tail fan, blue with a pale fringe, and the white-tipped spines of the claws"
+      }
+    ],
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [5, 22],
+      "speed": 0.15,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["hide"],
+      "night": {
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    },
+    "when": {
+      "note": "It lives in holes and crevices, and comes out at night to feed.",
+      "source": "wikipedia-homarus-gammarus"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sloanes-viperfish",
+    "name": "Sloane’s viperfish",
+    "species": "Chauliodus sloani",
+    "site": "deep",
+    "lives": {
+      "note": "Recorded many times round Bermuda and in the Sargasso Sea; tropical and temperate seas world-wide.",
+      "source": "gbif-chauliodus-bermuda"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "long",
+      "source": "am-chauliodus-sloani"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/192802616",
+        "checked": "The head from the side: fangs, ring of the eye, spot under it, and light organs of the belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/358841842",
+        "checked": "The open jaws from the front: which teeth are longest, and how they curve"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/142066518",
+        "checked": "The six-sided scales and two rows of light organs"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/253960343",
+        "checked": "The whole body: fins, long first ray and forked tail"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [500, 1500],
+      "speed": 0.35,
+      "shy": 0.6,
+      "special": ["glow", "hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7,
+      "shines": "#7ab8ff"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-footed-booby",
+    "name": "Blue-footed booby",
+    "species": "Sula nebouxii",
+    "site": "galapagos",
+    "lives": {
+      "note": "About half of all breeding pairs live in the Galápagos Islands, where the species is protected.",
+      "source": "adw-sula-nebouxii"
+    },
+    "size": {
+      "metres": 0.81,
+      "measure": "long",
+      "source": "gct-blue-footed-booby"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/110571221",
+        "checked": "The face from the front: yellow eyes that look forwards, the bill, and streaks of the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/42189976",
+        "checked": "The feet: toes, webs and colour, and the white belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/13791745",
+        "checked": "The wings open: shape of the arm and the long feathers of the hand"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/170746903",
+        "checked": "The side: brown back with pale feather edges, and the tail"
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [0, 60],
+      "speed": 7,
+      "shy": 2,
+      "air": [2, 10],
+      "special": ["plunge", "glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-pacific-octopus",
+    "name": "Giant Pacific octopus",
+    "species": "Enteroctopus dofleini",
+    "site": "kelp",
+    "lives": {
+      "note": "From Japan to Alaska and Baja California, on reefs and in kelp forest. It is on record round Monterey Bay.",
+      "source": "mba-giant-pacific-octopus"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "wide",
+      "source": "mba-giant-pacific-octopus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/65870151",
+        "checked": "An adult’s face: flat pupils, spikes over the eyes, and folds of the body"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/122973215",
+        "checked": "From below: two rows of suckers that get smaller along each arm, and the deep web"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/283665384",
+        "checked": "A whole adult on the seabed: folded, spiky body and thick arms"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/25365092",
+        "checked": "From above in the water: how far the web reaches, and the size of the body beside the arms"
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [10, 35],
+      "speed": 0.3,
+      "shy": 1,
+      "hugsBottom": true,
+      "special": ["hide", "feed", "camouflage"]
+    },
+    "look": {
+      "motion": "octopus",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "compass-jellyfish",
+    "name": "Compass jellyfish",
+    "species": "Chrysaora hysoscella",
+    "site": "scotland",
+    "lives": {
+      "note": "In coastal waters all round the British Isles.",
+      "source": "marlin-chrysaora-hysoscella"
+    },
+    "when": {
+      "note": "Large ones are common in the North Sea in summer and autumn.",
+      "source": "adw-chrysaora-hysoscella"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "tall",
+      "source": "marlin-chrysaora-hysoscella"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/199030975",
+        "checked": "The bell from above: ring in the middle and 16 V marks that open towards the edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/18649842",
+        "checked": "The edge of the bell: dark lobes, and where the brown lines end"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/364243126",
+        "checked": "Hanging in the water: the four frilled arms beside the thin tentacles"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/297108719",
+        "checked": "The frilled arms and dark lobes close up"
+      }
+    ],
+    "group": "cnidarian",
+    "behaviour": {
+      "style": "drift",
+      "count": 5,
+      "depth": [1, 20],
+      "speed": 0.15,
+      "shy": 0.2,
+      "seasons": ["summer", "autumn"],
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "pulse",
+      "beat": 0.5,
+      "clear": 0.14
+    }
+  }
+]

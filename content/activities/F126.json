@@ -1,0 +1,157 @@
+{
+  "ui": {
+    "act": {
+      "easy": "What is the whale doing?",
+      "full": "What is the whale doing?"
+    },
+    "surface": {
+      "easy": "Breathing at the top",
+      "full": "Breathing at the surface"
+    },
+    "down": {
+      "easy": "Diving down",
+      "full": "Diving down"
+    },
+    "feed": {
+      "easy": "Feeding deep down",
+      "full": "Feeding at depth"
+    },
+    "up": {
+      "easy": "Coming back up",
+      "full": "Coming back up"
+    },
+    "whale": {
+      "easy": "Blue whale",
+      "full": "Blue whale"
+    },
+    "human": {
+      "easy": "Person",
+      "full": "Person at rest"
+    },
+    "bpm": {
+      "easy": "{n} beats a minute",
+      "full": "{n} beats a minute"
+    },
+    "sound": {
+      "easy": "Heartbeat sound",
+      "full": "Heartbeat sound"
+    },
+    "soundNote": {
+      "easy": "This sound is made by the game.",
+      "full": "A soft sound made by the game. It is not a recording."
+    },
+    "person": {
+      "easy": "Show a person too",
+      "full": "Compare with a person"
+    },
+    "beats": {
+      "easy": "Beats counted",
+      "full": "Beats counted"
+    },
+    "depth": {
+      "easy": "Depth",
+      "full": "Depth"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "speed": {
+      "easy": "Speed of time",
+      "full": "Speed of time"
+    },
+    "quick": {
+      "easy": "The whale swims down and up faster here than a real one, so you do not wait long. Its heart keeps the right time.",
+      "full": "To save waiting, this whale dives and comes back faster than a real one. Its heartbeats still keep the time you choose here."
+    },
+    "x1": {
+      "easy": "Real time",
+      "full": "Real time"
+    },
+    "x5": {
+      "easy": "5 times faster",
+      "full": "5 times faster"
+    },
+    "pic": {
+      "easy": "A blue whale. {what}. Its heart beats {n} times a minute.",
+      "full": "A blue whale {d} metres down. {what}. Its heart beats {n} times a minute, and each beat is drawn as a peak on a line."
+    }
+  },
+  "lead": {
+    "easy": "Choose what the whale does. Watch its heart.",
+    "full": "Choose what the whale does next, and watch what happens to its heart."
+  },
+  "rates": {
+    "surface": 31,
+    "down": 8,
+    "feed": 4,
+    "up": 8,
+    "low": 2,
+    "human": 80
+  },
+  "goals": [
+    {
+      "id": "surface",
+      "text": {
+        "easy": "See the heart at the top",
+        "full": "See the heartbeat at the surface"
+      }
+    },
+    {
+      "id": "feed",
+      "text": {
+        "easy": "See the heart deep down",
+        "full": "See the heartbeat at depth"
+      }
+    },
+    {
+      "id": "again",
+      "text": {
+        "easy": "Come back up and see it speed up",
+        "full": "Return to the surface, and see it speed up"
+      }
+    }
+  ],
+  "done": {
+    "easy": "Done",
+    "full": "Done"
+  },
+  "win": {
+    "easy": "The heart is slow in a dive, to save air. At the top it beats fast to fill up again.",
+    "full": "A slow heart makes the whale’s oxygen last longer in a dive. At the surface it beats fast, to collect fresh oxygen for the next one."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Scientists put a tag on a blue whale. In a dive, its heart beat 4 to 8 times a minute, and once only 2.",
+        "full": "In 2019, scientists shared the first recording of a blue whale’s heart. In dives it was usually 4 to 8 beats a minute, and as low as 2."
+      },
+      "source": "a-stanford-heart",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Back at the top, it beat 25 to 37 times a minute.",
+        "full": "Between dives, at the surface, it beat 25 to 37 times a minute. That is about as fast as such a big heart can go."
+      },
+      "source": "a-stanford-heart",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A grown-up’s heart beats about 60 to 100 times a minute, sitting still.",
+        "full": "An adult’s heart usually beats 60 to 100 times a minute at rest. This page uses 80."
+      },
+      "source": "a-w-heart-rate",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Your heart also slows a little when your face is in cold water.",
+        "full": "People have a small version of this too. Holding your breath with your face in water slows the heart."
+      },
+      "source": "a-w-diving-reflex",
+      "fact": true
+    }
+  ]
+}

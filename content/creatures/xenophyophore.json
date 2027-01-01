@@ -1,0 +1,186 @@
+{
+  "id": "xenophyophore",
+  "name": "Xenophyophores",
+  "species": "Xenophyophoroidea",
+  "site": "mariana",
+  "group": "single cell",
+  "size": {
+    "metres": 0.12,
+    "measure": "wide",
+    "text": {
+      "easy": "It is about 10 cm wide. That is as wide as your hand.",
+      "full": "Single ones are often more than 10 centimetres across, and the largest kind reaches 20 centimetres."
+    },
+    "source": "wikipedia-xenophyophorea"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 20,
+    "depth": [10290, 10641],
+    "speed": 0,
+    "shy": 0
+  },
+  "look": {
+    "easy": "It looks like a lump of mud with lots of folds.",
+    "full": "A pale, mud-coloured lump with many folds and holes, a little like a sponge."
+  },
+  "hint": {
+    "easy": "Look at the mud. Some of the lumps are alive!",
+    "full": "Look on the mud of the deepest seabed for round, folded lumps."
+  },
+  "facts": [
+    {
+      "id": "cell",
+      "text": {
+        "easy": "It is not an animal and not a plant. It is one giant cell!",
+        "full": "It is not an animal. It is a single living cell, and it is one of the largest cells known."
+      },
+      "source": "wikipedia-xenophyophorea"
+    },
+    {
+      "id": "tiny",
+      "text": {
+        "easy": "You are made of very many tiny cells. This is made of just one.",
+        "full": "Animals are built from very many cells. This has one cell, with many control centres in it."
+      },
+      "source": "wikipedia-xenophyophorea"
+    },
+    {
+      "id": "home",
+      "behaviour": "hold",
+      "text": {
+        "easy": "Small animals live in its folds.",
+        "full": "Many other small living things make their home on it."
+      },
+      "source": "l-scripps-giant-amoebas"
+    },
+    {
+      "id": "house",
+      "text": {
+        "easy": "It builds its own house. It glues mud and sand together.",
+        "full": "It glues grains from the seabed together to make its shell."
+      },
+      "source": "wikipedia-xenophyophorea"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny bits of food that fall on the mud.",
+      "full": "It takes tiny bits of food from the mud, and traps others that drift by."
+    },
+    "source": "wikipedia-xenophyophorea"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on the deep seabed all round the world.",
+      "full": "It lives on the deep floor of all the oceans, from 500 to more than 10,000 metres down."
+    },
+    "source": "wikipedia-xenophyophorea"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated. There are many kinds of them."
+    },
+    "source": "l-scripps-giant-amoebas"
+  },
+  "quiz": [
+    {
+      "id": "what",
+      "ask": {
+        "easy": "What is it?",
+        "full": "What is it?"
+      },
+      "options": [
+        {
+          "easy": "One giant cell",
+          "full": "One giant cell"
+        },
+        {
+          "easy": "A fish",
+          "full": "A fish"
+        },
+        {
+          "easy": "A plant",
+          "full": "A plant"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is not an animal.",
+        "full": "It is not an animal."
+      },
+      "why": {
+        "easy": "It is a single cell.",
+        "full": "It is a single cell."
+      },
+      "source": "wikipedia-xenophyophorea"
+    },
+    {
+      "id": "house",
+      "ask": {
+        "easy": "What does it build its house from?",
+        "full": "What does it build its house from?"
+      },
+      "options": [
+        {
+          "easy": "Mud and sand",
+          "full": "Mud and sand"
+        },
+        {
+          "easy": "Ice",
+          "full": "Ice"
+        },
+        {
+          "easy": "Wood",
+          "full": "Wood"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at what is on the seabed.",
+        "full": "Look at what is on the seabed."
+      },
+      "why": {
+        "easy": "It glues grains of the seabed together.",
+        "full": "It glues grains of the seabed together."
+      },
+      "source": "wikipedia-xenophyophorea"
+    },
+    {
+      "id": "lives",
+      "ask": {
+        "easy": "Who lives in its folds?",
+        "full": "Who lives in its folds?"
+      },
+      "options": [
+        {
+          "easy": "Small animals",
+          "full": "Small animals"
+        },
+        {
+          "easy": "Whales",
+          "full": "Whales"
+        },
+        {
+          "easy": "Birds",
+          "full": "Birds"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They must be very little.",
+        "full": "They must be very little."
+      },
+      "why": {
+        "easy": "Many small living things live on it.",
+        "full": "Many small living things live on it."
+      },
+      "source": "l-scripps-giant-amoebas"
+    }
+  ],
+  "eats": ["tiny bits of food"],
+  "traits": ["lives on the bottom", "lives deep", "stays in one place", "lives in cold water"],
+  "say": "ZEN-oh-FIE-oh-for"
+}

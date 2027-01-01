@@ -1,0 +1,158 @@
+{
+  "scene": {
+    "easy": "Somebody is hiding here",
+    "full": "Somebody is hiding here"
+  },
+  "ask": {
+    "easy": "Who is hiding? Press the picture, or use the buttons.",
+    "full": "Somebody is hiding in this scene. Press the place in the picture, or use the buttons below it."
+  },
+  "left": {
+    "easy": "On the left",
+    "full": "On the left"
+  },
+  "middle": {
+    "easy": "In the middle",
+    "full": "In the middle"
+  },
+  "right": {
+    "easy": "On the right",
+    "full": "On the right"
+  },
+  "no": {
+    "easy": "Not there. Keep looking. There is no hurry.",
+    "full": "Nobody is hiding there. Take as long as you like."
+  },
+  "found": {
+    "easy": "You found it!",
+    "full": "You found it!"
+  },
+  "hintleft": {
+    "easy": "Listen. The notes come from the left. Look on the left.",
+    "full": "Listen to the notes. They come from the left, where it is hiding."
+  },
+  "hintmiddle": {
+    "easy": "Listen. The notes come from the middle. Look in the middle.",
+    "full": "Listen to the notes. They come from the middle, where it is hiding."
+  },
+  "hintright": {
+    "easy": "Listen. The notes come from the right. Look on the right.",
+    "full": "Listen to the notes. They come from the right, where it is hiding."
+  },
+  "hintring": {
+    "easy": "Look inside the circle.",
+    "full": "It is somewhere inside the circle."
+  },
+  "list": [
+    {
+      "creature": "octopus",
+      "site": "reef",
+      "clue": {
+        "easy": "One rock has an eye.",
+        "full": "One of these lumps has eyes and eight arms."
+      },
+      "why": {
+        "text": {
+          "easy": "An octopus can match the colour of the rock.",
+          "full": "A day octopus changes the colour, pattern and texture of its skin to match the seabed."
+        },
+        "source": "w-octopus-cyanea",
+        "fact": true
+      }
+    },
+    {
+      "creature": "southern-stingray",
+      "site": "mangrove",
+      "clue": {
+        "easy": "Look for a flat shape in the sand.",
+        "full": "Look for a flat diamond shape with only the eyes showing."
+      },
+      "why": {
+        "text": {
+          "easy": "A stingray covers itself with sand.",
+          "full": "A southern stingray buries itself in sand to hide from hunters."
+        },
+        "source": "wikipedia-southern-stingray",
+        "fact": true
+      }
+    },
+    {
+      "creature": "sargassum-fish",
+      "site": "sargasso",
+      "clue": {
+        "easy": "One bit of weed has a mouth.",
+        "full": "One clump of weed has a mouth and little fins like hands."
+      },
+      "why": {
+        "text": {
+          "easy": "This fish looks just like seaweed.",
+          "full": "Its blotchy colours and flaps of skin make a sargassum fish very hard to see in the floating weed."
+        },
+        "source": "fishbase-histrio-histrio",
+        "fact": true
+      }
+    },
+    {
+      "creature": "sargassum-crab",
+      "site": "sargasso",
+      "clue": {
+        "easy": "Look for legs in the weed.",
+        "full": "Look for a rounded shell with legs folded at its sides."
+      },
+      "why": {
+        "text": {
+          "easy": "The crab is the same colour as the weed.",
+          "full": "Brown and white patches hide this crab among the weed, where it waits for small animals."
+        },
+        "source": "wikipedia-portunus-sayi",
+        "fact": true
+      }
+    },
+    {
+      "creature": "shore-crab",
+      "site": "rockpools",
+      "clue": {
+        "easy": "One bit of the weed has claws.",
+        "full": "Look under the seaweed for a shell with five points on each side."
+      },
+      "why": {
+        "text": {
+          "easy": "Its green shell looks like the seaweed.",
+          "full": "Green shore crabs are mostly found under seaweed, where their colour blends in."
+        },
+        "source": "marlin-shore-crab",
+        "fact": true
+      }
+    },
+    {
+      "creature": "cuttlefish",
+      "site": "kelp",
+      "place": {
+        "easy": "An invented scene",
+        "full": "An invented scene"
+      },
+      "clue": {
+        "easy": "Look for a wavy frill near the sand.",
+        "full": "Look for a long oval body with a fin rippling round it."
+      },
+      "why": {
+        "text": {
+          "easy": "A cuttlefish can turn the colour of the sand.",
+          "full": "A cuttlefish can match the brightness, colour and pattern of what is around it."
+        },
+        "source": "d-cuttlefish",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Hiding helps an animal stay safe. It can also help it to catch food.",
+        "full": "Camouflage helps an animal to avoid hunters. It also helps a hunter to wait unseen."
+      },
+      "source": "d-camouflage",
+      "fact": true
+    }
+  ]
+}

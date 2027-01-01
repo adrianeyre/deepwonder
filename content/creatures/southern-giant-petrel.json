@@ -1,0 +1,196 @@
+{
+  "id": "southern-giant-petrel",
+  "name": "Southern giant petrel",
+  "species": "Macronectes giganteus",
+  "site": "antarctic",
+  "group": "bird",
+  "size": {
+    "metres": 0.9,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 90 cm long. Its open wings are as wide as a tall man is high.",
+      "full": "It is 86 to 99 centimetres long, and its wings stretch to about 2 metres."
+    },
+    "source": "m-wikipedia-southern-giant-petrel"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [0, 1],
+    "air": [3, 8],
+    "speed": 6,
+    "shy": 3,
+    "special": ["glide", "feed"]
+  },
+  "look": {
+    "easy": "It is a very big grey-brown bird with a pale head. Its beak is thick, with a tube on top.",
+    "full": "A very large grey-brown seabird with a pale head and neck, long narrow wings and a heavy bill with nostril tubes on top."
+  },
+  "hint": {
+    "easy": "Look up for very long wings that hardly move.",
+    "full": "Look up for a huge bird with long, stiff wings and a very thick bill."
+  },
+  "facts": [
+    {
+      "id": "glide",
+      "behaviour": "glide",
+      "text": {
+        "easy": "It lets the wind carry it. That saves energy.",
+        "full": "It uses the wind to stay in the air, so it can travel far over the sea with little effort."
+      },
+      "source": "m-usap-giant-petrels"
+    },
+    {
+      "id": "tubes",
+      "text": {
+        "easy": "Its nose holes are in a tube on top of its beak.",
+        "full": "Its nostrils are in tubes on top of its bill. Salt that it takes in with seawater comes out of them as very salty water."
+      },
+      "source": "m-wikipedia-southern-giant-petrel"
+    },
+    {
+      "id": "clean",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats dead animals. That helps to tidy up.",
+        "full": "It eats krill, squid and fish, and also animals that have already died. Most other petrels do not do that."
+      },
+      "source": "m-wikipedia-southern-giant-petrel"
+    },
+    {
+      "id": "snow",
+      "text": {
+        "easy": "It sits on its egg even when snow covers it.",
+        "full": "Parents often stay on the nest even when snow covers it, to keep the egg or chick warm."
+      },
+      "source": "m-aad-southern-giant-petrel"
+    },
+    {
+      "id": "oil",
+      "text": {
+        "easy": "If something scares it, it spits out smelly oil.",
+        "full": "If it is disturbed, it can spit food and oil a metre or more."
+      },
+      "source": "m-aad-southern-giant-petrel"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill, squid, fish and dead animals.",
+      "full": "It eats krill, squid, fish, other seabirds and the bodies of dead seals and whales."
+    },
+    "source": "m-aad-southern-giant-petrel"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives round the cold seas of the far south.",
+      "full": "It ranges from Antarctica north to the seas of South America, Africa and Australia."
+    },
+    "source": "m-wikipedia-southern-giant-petrel"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are many of them, but some groups are getting smaller.",
+      "full": "Least Concern, although the Australian Antarctic Program says that its populations are falling."
+    },
+    "source": "m-aad-southern-giant-petrel"
+  },
+  "quiz": [
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "Where are its nose holes?",
+        "full": "Where are the nostrils of a giant petrel?"
+      },
+      "options": [
+        {
+          "easy": "Under its wings",
+          "full": "Hidden under its wings"
+        },
+        {
+          "easy": "On top of its beak",
+          "full": "In tubes on top of its bill"
+        },
+        {
+          "easy": "On its feet",
+          "full": "Between its toes"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look at the top of its beak.",
+        "full": "Its beak looks as if it had a pipe on it."
+      },
+      "why": {
+        "easy": "They are in a tube on top of its beak.",
+        "full": "They are in tubes that lie along the top of its bill."
+      },
+      "source": "m-wikipedia-southern-giant-petrel"
+    },
+    {
+      "id": "snow",
+      "ask": {
+        "easy": "Snow falls on the nest. What does the parent do?",
+        "full": "What does a parent often do when snow covers its nest?"
+      },
+      "options": [
+        {
+          "easy": "It flies away",
+          "full": "It leaves and makes a new nest"
+        },
+        {
+          "easy": "It eats the snow",
+          "full": "It eats the snow until it is gone"
+        },
+        {
+          "easy": "It stays and keeps the egg warm",
+          "full": "It stays, to keep the egg or chick warm"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a good parent.",
+        "full": "Cold is dangerous for an egg."
+      },
+      "why": {
+        "easy": "It sits still and keeps the egg warm.",
+        "full": "It often goes on sitting there, because cold could kill the egg or chick."
+      },
+      "source": "m-aad-southern-giant-petrel"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat that most petrels do not?",
+        "full": "Which food does it eat that most other petrels do not?"
+      },
+      "options": [
+        {
+          "easy": "Dead animals",
+          "full": "Animals that have already died"
+        },
+        {
+          "easy": "Grass",
+          "full": "Grass and moss"
+        },
+        {
+          "easy": "Stones",
+          "full": "Small stones from the beach"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It helps to tidy up.",
+        "full": "It works like a cleaner."
+      },
+      "why": {
+        "easy": "It eats dead animals, and that helps to tidy up.",
+        "full": "It eats animals that have died, and most other petrels do not."
+      },
+      "source": "m-wikipedia-southern-giant-petrel"
+    }
+  ],
+  "eats": ["krill", "squid", "fish", "dead animals"],
+  "traits": ["has feathers", "has wings", "breathes air", "lays eggs", "has webbed feet"]
+}

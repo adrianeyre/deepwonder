@@ -1,0 +1,194 @@
+{
+  "id": "compass-jellyfish",
+  "name": "Compass jellyfish",
+  "species": "Chrysaora hysoscella",
+  "site": "scotland",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.7,
+    "measure": "tall",
+    "text": {
+      "easy": "Its bell can be 30 cm wide. That is as wide as a school ruler is long.",
+      "full": "Its bell is usually up to 30 centimetres across, with arms that trail much further."
+    },
+    "source": "marlin-chrysaora-hysoscella"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 5,
+    "depth": [1, 20],
+    "speed": 0.15,
+    "shy": 0.2,
+    "seasons": ["summer", "autumn"],
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is yellow-white, with brown lines like the letter V.",
+    "full": "A yellow-white bell with 16 brown marks shaped like a V, and four long, frilly arms."
+  },
+  "hint": {
+    "easy": "Look up at the light. Can you see brown lines like the points of a compass?",
+    "full": "Look towards the surface for a pale bell with brown rays like the points of a compass."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "The brown lines look like the points of a compass.",
+        "full": "Its name comes from its brown markings, which look like the points of a compass."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "It starts as a male and turns into a female later.",
+        "full": "It begins life as a male, and later becomes a female."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    },
+    {
+      "id": "sting",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Its tentacles sting tiny animals. Its long arms then carry them to its mouth.",
+        "full": "Its tentacles stun prey with stinging cells, and its four long arms carry the prey to its mouth."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    },
+    {
+      "id": "tentacles",
+      "text": {
+        "easy": "It has 24 thin tentacles, in groups of three.",
+        "full": "It has 24 tentacles, in eight groups of three."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny sea animals.",
+      "full": "It eats plankton, such as copepods, fish eggs and young fish."
+    },
+    "source": "wikipedia-chrysaora-hysoscella"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near the coast, from Britain to the Mediterranean Sea.",
+      "full": "It lives in the north-east Atlantic, the North Sea and the Mediterranean Sea."
+    },
+    "source": "wikipedia-chrysaora-hysoscella"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "adw-chrysaora-hysoscella"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why is it called a compass jellyfish?",
+        "full": "Why is it called a compass jellyfish?"
+      },
+      "options": [
+        {
+          "easy": "Its lines look like a compass",
+          "full": "Its lines look like a compass"
+        },
+        {
+          "easy": "It always swims north",
+          "full": "It always swims north"
+        },
+        {
+          "easy": "It has a needle",
+          "full": "It has a needle"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its bell.",
+        "full": "Look at its bell."
+      },
+      "why": {
+        "easy": "Its brown lines look like the points of a compass.",
+        "full": "Its brown lines look like the points of a compass."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    },
+    {
+      "id": "letter",
+      "ask": {
+        "easy": "Which letter do its lines make?",
+        "full": "Which letter do its lines make?"
+      },
+      "options": [
+        {
+          "easy": "V",
+          "full": "V"
+        },
+        {
+          "easy": "O",
+          "full": "O"
+        },
+        {
+          "easy": "S",
+          "full": "S"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is near the end of the alphabet.",
+        "full": "It is near the end of the alphabet."
+      },
+      "why": {
+        "easy": "They look like a V.",
+        "full": "They look like a V."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    },
+    {
+      "id": "arms",
+      "ask": {
+        "easy": "What do its four long arms do?",
+        "full": "What do its four long arms do?"
+      },
+      "options": [
+        {
+          "easy": "Carry food to its mouth",
+          "full": "Carry food to its mouth"
+        },
+        {
+          "easy": "Wave to ships",
+          "full": "Wave to ships"
+        },
+        {
+          "easy": "Dig in the sand",
+          "full": "Dig in the sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is hungry.",
+        "full": "It is hungry."
+      },
+      "why": {
+        "easy": "They carry its food to its mouth.",
+        "full": "They carry its food to its mouth."
+      },
+      "source": "wikipedia-chrysaora-hysoscella"
+    }
+  ],
+  "eats": ["plankton", "young fish"],
+  "traits": ["can sting", "has tentacles", "drifts with the sea", "has a soft body", "lives in cool water"],
+  "season": {
+    "text": {
+      "easy": "It comes in summer and autumn.",
+      "full": "It is seen off Britain mostly in summer and autumn."
+    },
+    "source": "marlin-chrysaora-hysoscella"
+  }
+}

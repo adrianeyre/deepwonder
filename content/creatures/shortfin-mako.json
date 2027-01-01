@@ -1,0 +1,186 @@
+{
+  "id": "shortfin-mako",
+  "name": "Shortfin mako",
+  "species": "Isurus oxyrinchus",
+  "site": "bluewater",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.8,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 metres long.",
+      "full": "A typical adult is 2.5 to 3.2 metres long."
+    },
+    "source": "b-mako"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [2, 140],
+    "speed": 2.6,
+    "shy": 3
+  },
+  "look": {
+    "easy": "It is bright blue on top and white below, with a very pointed nose.",
+    "full": "A sleek shark, brilliant metallic blue above and white below, with a sharply pointed snout."
+  },
+  "hint": {
+    "easy": "Look into the blue for a fast shark with a pointed nose.",
+    "full": "Look far out in open water for a slim, blue, very fast shark."
+  },
+  "facts": [
+    {
+      "id": "fast",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It is the fastest shark in the world. It is as fast as a car.",
+        "full": "It is the fastest shark known, with bursts of up to 74 kilometres an hour."
+      },
+      "source": "b-mako"
+    },
+    {
+      "id": "leap",
+      "text": {
+        "easy": "It can leap high out of the water.",
+        "full": "It can leap high into the air, and is known to do so when it is caught on a line."
+      },
+      "source": "b-mako"
+    },
+    {
+      "id": "hide",
+      "text": {
+        "easy": "It is blue on top and white below, so it is hard to see.",
+        "full": "It is blue above and white below, which makes it hard to see from above and from underneath."
+      },
+      "source": "b-mako"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "The mother carries her pups for more than a year.",
+        "full": "She carries her pups for 15 to 18 months. They are born about 70 centimetres long."
+      },
+      "source": "adw-isurus-oxyrinchus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fast fish and squid.",
+      "full": "It eats squid and fast fish such as mackerel, tuna and bonito."
+    },
+    "source": "b-mako"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives far from land in most of the world’s seas.",
+      "full": "It lives in open water in warm and mild seas all round the world."
+    },
+    "source": "b-mako"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "It is in danger. People catch too many.",
+      "full": "Endangered since 2019. It is caught in large numbers."
+    },
+    "source": "b-mako"
+  },
+  "quiz": [
+    {
+      "id": "fast",
+      "ask": {
+        "easy": "What is it best at?",
+        "full": "What is it best at?"
+      },
+      "options": [
+        {
+          "easy": "Swimming fast",
+          "full": "Swimming fast"
+        },
+        {
+          "easy": "Digging",
+          "full": "Digging"
+        },
+        {
+          "easy": "Hiding in sand",
+          "full": "Hiding in sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "No shark can beat it.",
+        "full": "No shark can beat it."
+      },
+      "why": {
+        "easy": "It is the fastest shark in the world.",
+        "full": "It is the fastest shark in the world."
+      },
+      "source": "b-mako"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is its back?",
+        "full": "What colour is its back?"
+      },
+      "options": [
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        },
+        {
+          "easy": "Pink",
+          "full": "Pink"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Like the open sea.",
+        "full": "Like the open sea."
+      },
+      "why": {
+        "easy": "It is bright blue on top.",
+        "full": "It is bright blue on top."
+      },
+      "source": "b-mako"
+    },
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "What shape is its nose?",
+        "full": "What shape is its nose?"
+      },
+      "options": [
+        {
+          "easy": "Pointed",
+          "full": "Pointed"
+        },
+        {
+          "easy": "Round",
+          "full": "Round"
+        },
+        {
+          "easy": "Square",
+          "full": "Square"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It cuts through the water.",
+        "full": "It cuts through the water."
+      },
+      "why": {
+        "easy": "It has a sharply pointed snout.",
+        "full": "It has a sharply pointed snout."
+      },
+      "source": "b-mako"
+    }
+  ],
+  "eats": ["tuna", "mackerel", "squid"],
+  "traits": ["has fins", "has live young", "is blue", "longer than a grown-up"],
+  "say": "MAH-koh"
+}

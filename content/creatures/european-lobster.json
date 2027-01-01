@@ -1,0 +1,197 @@
+{
+  "id": "european-lobster",
+  "name": "European lobster",
+  "species": "Homarus gammarus",
+  "site": "scotland",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.5,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 60 cm long. That is as long as two rulers.",
+      "full": "It may grow to 60 centimetres long, and weigh 6 kilograms."
+    },
+    "source": "wikipedia-homarus-gammarus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [5, 22],
+    "speed": 0.15,
+    "shy": 0.8,
+    "hugsBottom": true,
+    "special": ["hide"],
+    "night": {
+      "special": ["feed"]
+    }
+  },
+  "look": {
+    "easy": "It is dark blue, with two big claws and long red feelers.",
+    "full": "A dark blue animal with pale spots, two heavy claws that do not match, and long red feelers."
+  },
+  "hint": {
+    "easy": "Look for two long red feelers that stick out of a hole.",
+    "full": "Look into cracks between the rocks for long red feelers and a big blue claw."
+  },
+  "facts": [
+    {
+      "id": "blue",
+      "text": {
+        "easy": "A live lobster is blue. It turns red only when it is cooked.",
+        "full": "A living lobster is blue. It turns red only when it is cooked."
+      },
+      "source": "wikipedia-homarus-gammarus"
+    },
+    {
+      "id": "claws",
+      "text": {
+        "easy": "One claw is a crusher, for breaking shells. The other is a cutter.",
+        "full": "Its two claws are different. One crushes, and the other cuts."
+      },
+      "source": "wikipedia-homarus-gammarus",
+      "behaviour": "crawl"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "The mother carries her eggs under her tail for up to a year.",
+        "full": "A female carries her eggs under her tail for up to 12 months."
+      },
+      "source": "wikipedia-homarus-gammarus"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "One lobster lived for 72 years.",
+        "full": "The oldest on record was 72 years old."
+      },
+      "source": "sealifebase-homarus-gammarus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, snails, mussels and sea urchins.",
+      "full": "It eats invertebrates of the seabed, such as crabs, molluscs, sea urchins and starfish."
+    },
+    "source": "wikipedia-homarus-gammarus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast, from Norway to Morocco.",
+      "full": "It lives in the north-east Atlantic, from northern Norway to Morocco."
+    },
+    "source": "wikipedia-homarus-gammarus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-homarus-gammarus"
+  },
+  "quiz": [
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is a live lobster?",
+        "full": "What colour is a live lobster?"
+      },
+      "options": [
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        },
+        {
+          "easy": "Red",
+          "full": "Red"
+        },
+        {
+          "easy": "White",
+          "full": "White"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You may be surprised.",
+        "full": "You may be surprised."
+      },
+      "why": {
+        "easy": "It is blue. It goes red only when it is cooked.",
+        "full": "It is blue. It goes red only when it is cooked."
+      },
+      "source": "wikipedia-homarus-gammarus"
+    },
+    {
+      "id": "claws",
+      "ask": {
+        "easy": "What is special about its two claws?",
+        "full": "What is special about its two claws?"
+      },
+      "options": [
+        {
+          "easy": "They do different jobs",
+          "full": "They do different jobs"
+        },
+        {
+          "easy": "They are made of stone",
+          "full": "They are made of stone"
+        },
+        {
+          "easy": "They glow",
+          "full": "They glow"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Crush and cut!",
+        "full": "Crush and cut!"
+      },
+      "why": {
+        "easy": "One crushes and the other cuts.",
+        "full": "One crushes and the other cuts."
+      },
+      "source": "wikipedia-homarus-gammarus"
+    },
+    {
+      "id": "age",
+      "ask": {
+        "easy": "How old was the oldest one?",
+        "full": "How old was the oldest one?"
+      },
+      "options": [
+        {
+          "easy": "72 years",
+          "full": "72 years"
+        },
+        {
+          "easy": "2 years",
+          "full": "2 years"
+        },
+        {
+          "easy": "1,000 years",
+          "full": "1,000 years"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "As old as a grandparent.",
+        "full": "As old as a grandparent."
+      },
+      "why": {
+        "easy": "It was 72 years old.",
+        "full": "It was 72 years old."
+      },
+      "source": "sealifebase-homarus-gammarus"
+    }
+  ],
+  "eats": ["crab", "snail", "mussel", "sea urchin"],
+  "traits": ["has ten legs", "has claws", "is blue", "lives on the bottom", "lives in cool water"],
+  "night": {
+    "text": {
+      "easy": "It hides in a hole by day. At night it comes out to eat.",
+      "full": "It lives in holes and crevices, and comes out at night to feed."
+    },
+    "source": "wikipedia-homarus-gammarus"
+  }
+}

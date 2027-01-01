@@ -1,0 +1,185 @@
+{
+  "id": "baikal-amphipod",
+  "name": "Baikal giant amphipod",
+  "species": "Acanthogammarus victorii",
+  "site": "baikal",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.06,
+    "measure": "long",
+    "text": {
+      "easy": "It can be almost 7 cm long. That is as long as your finger.",
+      "full": "It can reach 6.7 centimetres long, which is a giant among its relatives."
+    },
+    "source": "chapelle-2002-amphipods"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 8,
+    "depth": [5, 100],
+    "speed": 0.25,
+    "shy": 0.5,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has a curved body with spines on its back.",
+    "full": "A curved crustacean with many legs and sharp spines along its back and sides."
+  },
+  "hint": {
+    "easy": "Look on the rocks for a small animal covered in spines.",
+    "full": "Search the rocks and sponges for a small, spiky animal with a curved body."
+  },
+  "facts": [
+    {
+      "id": "giant",
+      "text": {
+        "easy": "It is a giant in its family. Many of its cousins are much smaller.",
+        "full": "Baikal is home to several giant amphipods. The large amount of oxygen in the lake may help them to grow big."
+      },
+      "source": "wikipedia-lake-baikal"
+    },
+    {
+      "id": "spines",
+      "text": {
+        "easy": "Its spines help to keep it safe from fish.",
+        "full": "Fish seem to prefer smooth amphipods. Spiny ones like this were rarely found in their stomachs."
+      },
+      "source": "chapelle-2002-amphipods"
+    },
+    {
+      "id": "cousins",
+      "text": {
+        "easy": "This lake has hundreds of kinds of amphipod.",
+        "full": "More than 350 kinds of amphipod live in Lake Baikal and nowhere else."
+      },
+      "source": "wikipedia-lake-baikal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small animals and scraps.",
+      "full": "Baikal's spiny giant amphipods mainly eat other animals, but will also take scraps."
+    },
+    "source": "wikipedia-lake-baikal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Lake Baikal.",
+      "full": "It belongs to a group of giant amphipods found in Lake Baikal, in both shallow and deep water."
+    },
+    "source": "wikipedia-lake-baikal"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "We could not find a count of them. We need to keep its lake clean.",
+      "full": "We found no official rating for this species. Pollution is a threat to the lake where it lives."
+    },
+    "source": "wikipedia-lake-baikal"
+  },
+  "quiz": [
+    {
+      "id": "spines",
+      "ask": {
+        "easy": "What are its spines good for?",
+        "full": "How do its spines seem to help it?"
+      },
+      "options": [
+        {
+          "easy": "Keeping safe",
+          "full": "Fish seem to avoid spiny ones"
+        },
+        {
+          "easy": "Sewing",
+          "full": "Digging tunnels"
+        },
+        {
+          "easy": "Tickling",
+          "full": "Catching sunlight"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Would you like to eat a prickly thing?",
+        "full": "Would you like to eat a prickly thing?"
+      },
+      "why": {
+        "easy": "Fish like smooth ones better.",
+        "full": "Spiny amphipods were rarely found in the stomachs of fish."
+      },
+      "source": "chapelle-2002-amphipods"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "Why do we call it a giant?",
+        "full": "What is unusual about its size?"
+      },
+      "options": [
+        {
+          "easy": "It is as big as a house",
+          "full": "It is bigger than a seal"
+        },
+        {
+          "easy": "It is big for its family",
+          "full": "It is far bigger than most of its relatives"
+        },
+        {
+          "easy": "It can stretch",
+          "full": "It grows and shrinks each day"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think about its cousins.",
+        "full": "Think about its cousins."
+      },
+      "why": {
+        "easy": "Most of its cousins are tiny.",
+        "full": "It can reach 6.7 centimetres, which is huge for an amphipod."
+      },
+      "source": "chapelle-2002-amphipods"
+    },
+    {
+      "id": "many",
+      "ask": {
+        "easy": "How many kinds of amphipod does the lake have?",
+        "full": "How many kinds of amphipod live only in Lake Baikal?"
+      },
+      "options": [
+        {
+          "easy": "One",
+          "full": "Only one"
+        },
+        {
+          "easy": "None",
+          "full": "None"
+        },
+        {
+          "easy": "Hundreds",
+          "full": "More than 350"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a big number.",
+        "full": "It is a big number."
+      },
+      "why": {
+        "easy": "There are more than 350.",
+        "full": "More than 350 kinds live there and nowhere else."
+      },
+      "source": "wikipedia-lake-baikal"
+    }
+  ],
+  "eats": ["small animals", "scraps"],
+  "traits": [
+    "has a hard shell",
+    "has lots of legs",
+    "has spines",
+    "lives in fresh water",
+    "lives in cold water",
+    "smaller than your hand"
+  ]
+}

@@ -1,0 +1,278 @@
+[
+  {
+    "id": "F24",
+    "group": "encounters",
+    "title": {
+      "easy": "Camouflage",
+      "full": "Camouflage"
+    },
+    "about": {
+      "easy": "Find animals that are hiding.",
+      "full": "Spot five animals that hide in plain sight."
+    }
+  },
+  {
+    "id": "F48",
+    "group": "encounters",
+    "title": {
+      "easy": "Coral nursery",
+      "full": "Coral nursery"
+    },
+    "about": {
+      "easy": "Help broken coral to grow.",
+      "full": "Hang broken pieces of coral on a frame, and watch them grow between Dives."
+    }
+  },
+  {
+    "id": "F67",
+    "group": "encounters",
+    "title": {
+      "easy": "Cleaning stations",
+      "full": "Cleaning stations"
+    },
+    "about": {
+      "easy": "See small fish clean big visitors.",
+      "full": "Watch manta rays and turtles being cleaned by small fish."
+    }
+  },
+  {
+    "id": "F68",
+    "group": "encounters",
+    "title": {
+      "easy": "Whale fall",
+      "full": "Whale fall"
+    },
+    "about": {
+      "easy": "See life move in around old bones.",
+      "full": "Return to a whale skeleton over a hundred years."
+    }
+  },
+  {
+    "id": "F71",
+    "group": "encounters",
+    "title": {
+      "easy": "Penguin colony",
+      "full": "Penguin colony"
+    },
+    "about": {
+      "easy": "Find a chick by its call.",
+      "full": "Match the calls of a parent and its chick."
+    }
+  },
+  {
+    "id": "F73",
+    "group": "encounters",
+    "title": {
+      "easy": "Bait ball",
+      "full": "Bait ball"
+    },
+    "about": {
+      "easy": "See dolphins, birds and sharks feed. In Calm Mode, meet a quiet shoal and a turtle.",
+      "full": "Watch dolphins, gannets and sharks gather round a ball of sardines. In Calm Mode, meet a quiet shoal and a turtle instead."
+    }
+  },
+  {
+    "id": "F74",
+    "group": "encounters",
+    "title": {
+      "easy": "Coral spawning",
+      "full": "Coral spawning"
+    },
+    "about": {
+      "easy": "See coral eggs float up at night.",
+      "full": "Visit the reef on the night the corals release their eggs."
+    }
+  },
+  {
+    "id": "F111",
+    "group": "encounters",
+    "title": {
+      "easy": "Pufferfish artist",
+      "full": "Pufferfish artist"
+    },
+    "about": {
+      "easy": "See a fish draw in the sand.",
+      "full": "Watch a pufferfish shape a giant circle in the sand."
+    }
+  },
+  {
+    "id": "F112",
+    "group": "encounters",
+    "title": {
+      "easy": "Snapping shrimp",
+      "full": "Snapping shrimp"
+    },
+    "about": {
+      "easy": "See a bubble snap, very slowly.",
+      "full": "Watch a snapping shrimp make its bubble, in slow motion."
+    }
+  },
+  {
+    "id": "F113",
+    "group": "encounters",
+    "title": {
+      "easy": "Shell swap",
+      "full": "Shell swap"
+    },
+    "about": {
+      "easy": "Who gets which shell?",
+      "full": "Predict how hermit crabs will swap shells, then watch them do it."
+    }
+  },
+  {
+    "id": "F114",
+    "group": "encounters",
+    "title": {
+      "easy": "Archerfish",
+      "full": "Archerfish"
+    },
+    "about": {
+      "easy": "Aim a squirt of water.",
+      "full": "Allow for bending light and aim an archerfish’s jet."
+    }
+  },
+  {
+    "id": "F115",
+    "group": "encounters",
+    "title": {
+      "easy": "Cuttlefish patterns",
+      "full": "Cuttlefish patterns"
+    },
+    "about": {
+      "easy": "What is its skin saying?",
+      "full": "Read the patterns on a cuttlefish’s skin."
+    }
+  },
+  {
+    "id": "F116",
+    "group": "encounters",
+    "title": {
+      "easy": "Mantis shrimp",
+      "full": "Mantis shrimp"
+    },
+    "about": {
+      "easy": "See a super fast punch, slowly.",
+      "full": "Watch one of the fastest punches in nature in slow motion."
+    }
+  },
+  {
+    "id": "F117",
+    "group": "encounters",
+    "title": {
+      "easy": "Garden eels",
+      "full": "Garden eels"
+    },
+    "about": {
+      "easy": "Get close, slowly.",
+      "full": "Drift towards a colony of garden eels without alarming them."
+    }
+  },
+  {
+    "id": "F118",
+    "group": "encounters",
+    "title": {
+      "easy": "Jellyfish bloom",
+      "full": "Jellyfish bloom"
+    },
+    "about": {
+      "easy": "Drift through lots of jellyfish.",
+      "full": "Drift through a jellyfish bloom, safe inside the Submarine."
+    }
+  },
+  {
+    "id": "F119",
+    "group": "encounters",
+    "title": {
+      "easy": "Flying fish",
+      "full": "Flying fish"
+    },
+    "about": {
+      "easy": "Follow a fish into the air.",
+      "full": "Follow a glide from below the waves and above them."
+    }
+  },
+  {
+    "id": "F120",
+    "group": "encounters",
+    "title": {
+      "easy": "Remora ride",
+      "full": "Remora ride"
+    },
+    "about": {
+      "easy": "Ride with a shark, as a remora.",
+      "full": "See the sea from the side of a shark, as a remora does."
+    }
+  },
+  {
+    "id": "F141",
+    "group": "encounters",
+    "title": {
+      "easy": "Whale count",
+      "full": "Whale count"
+    },
+    "about": {
+      "easy": "Count whales from the sky.",
+      "full": "Count belugas from a drone that stays high above them."
+    }
+  },
+  {
+    "id": "F143",
+    "group": "encounters",
+    "title": {
+      "easy": "Time-lapse camera",
+      "full": "Time-lapse camera"
+    },
+    "about": {
+      "easy": "See a day on the reef go by fast.",
+      "full": "Leave a camera on the reef, and watch a whole day in 40 seconds."
+    }
+  },
+  {
+    "id": "F144",
+    "group": "encounters",
+    "title": {
+      "easy": "Baited camera",
+      "full": "Baited camera"
+    },
+    "about": {
+      "easy": "See who comes to a deep camera.",
+      "full": "Watch film from a camera that scientists lowered to the deep seabed."
+    }
+  },
+  {
+    "id": "F149",
+    "group": "encounters",
+    "title": {
+      "easy": "Periscope",
+      "full": "Periscope"
+    },
+    "about": {
+      "easy": "Look over the waves.",
+      "full": "Look above the waves from the Submarine, and learn how mirrors help."
+    }
+  },
+  {
+    "id": "F195",
+    "group": "encounters",
+    "title": {
+      "easy": "Look around in VR",
+      "full": "Look around in VR"
+    },
+    "about": {
+      "easy": "Look around under the sea with a headset.",
+      "full": "Look around a Dive Site with a VR headset, or by dragging the picture."
+    }
+  },
+  {
+    "id": "F159",
+    "group": "encounters",
+    "title": {
+      "easy": "Lead a shoal",
+      "full": "Lead a shoal"
+    },
+    "about": {
+      "easy": "Swim as one fish in a shoal.",
+      "full": "Steer one fish, and change the rules that hold a shoal together."
+    }
+  }
+]

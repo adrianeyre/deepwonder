@@ -1,0 +1,192 @@
+{
+  "l-gbif-antarctic-crabeater-seal": {
+    "title": "Records of Lobodon carcinophaga from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Lobodon%20carcinophaga&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-gbif-antarctic-southern-elephant-seal": {
+    "title": "Records of Mirounga leonina from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Mirounga%20leonina&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-marguerite-bay-mammals": {
+    "title": "A 26-year record of marine mammal sightings from northern Marguerite Bay, Antarctica",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13093755/"
+  },
+  "l-gbif-antarctic-antarctic-fur-seal": {
+    "title": "Records of Arctocephalus gazella from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Arctocephalus%20gazella&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-fur-seal": {
+    "title": "Antarctic fur seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_fur_seal"
+  },
+  "l-gbif-antarctic-antarctic-minke-whale": {
+    "title": "Records of Balaenoptera bonaerensis from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Balaenoptera%20bonaerensis&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-minke-whale": {
+    "title": "Antarctic minke whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_minke_whale"
+  },
+  "l-gbif-antarctic-fin-whale": {
+    "title": "Records of Balaenoptera physalus from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Balaenoptera%20physalus&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-imma-western-antarctic-peninsula": {
+    "title": "Western Antarctic Peninsula and Islands",
+    "publisher": "Marine Mammal Protected Areas Task Force",
+    "url": "https://www.marinemammalhabitat.org/factsheets/western-antarctic-peninsula-islands/"
+  },
+  "l-gbif-antarctic-arnouxs-beaked-whale": {
+    "title": "Records of Berardius arnuxii from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Berardius%20arnuxii&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-arnouxs-beaked-whale": {
+    "title": "Arnoux's beaked whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arnoux's_beaked_whale"
+  },
+  "l-gbif-antarctic-chinstrap-penguin": {
+    "title": "Records of Pygoscelis antarcticus from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Pygoscelis%20antarcticus&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-gbif-antarctic-gentoo-penguin": {
+    "title": "Records of Pygoscelis papua from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Pygoscelis%20papua&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-gbif-antarctic-snow-petrel": {
+    "title": "Records of Pagodroma nivea from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Pagodroma%20nivea&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-snow-petrel": {
+    "title": "Snow petrel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Snow_petrel"
+  },
+  "l-gbif-antarctic-antarctic-shag": {
+    "title": "Records of Leucocarbo bransfieldensis from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Leucocarbo%20bransfieldensis&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-shag": {
+    "title": "Antarctic shag",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_shag"
+  },
+  "l-gbif-antarctic-brown-skua": {
+    "title": "Records of Stercorarius antarcticus from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Stercorarius%20antarcticus&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-brown-skua": {
+    "title": "Brown skua",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brown_skua"
+  },
+  "l-gbif-antarctic-antarctic-toothfish": {
+    "title": "Records of Dissostichus mawsoni from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Dissostichus%20mawsoni&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-toothfish": {
+    "title": "Antarctic toothfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_toothfish"
+  },
+  "l-gbif-antarctic-emerald-rockcod": {
+    "title": "Records of Trematomus bernacchii from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Trematomus%20bernacchii&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-emerald-rockcod": {
+    "title": "Emerald rockcod",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Emerald_rockcod"
+  },
+  "l-gbif-antarctic-colossal-squid": {
+    "title": "Records of Mesonychoteuthis hamiltoni from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Mesonychoteuthis%20hamiltoni&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-gbif-antarctic-giant-sea-spider": {
+    "title": "Records of Colossendeis from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Colossendeis&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-mbari-giant-sea-spider": {
+    "title": "Giant sea spider",
+    "publisher": "MBARI",
+    "url": "https://www.mbari.org/animal/giant-sea-spider/"
+  },
+  "l-gbif-antarctic-antarctic-sun-star": {
+    "title": "Records of Labidiaster annulatus from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Labidiaster%20annulatus&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-sun-star": {
+    "title": "Labidiaster annulatus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Labidiaster_annulatus"
+  },
+  "l-gbif-antarctic-antarctic-giant-isopod": {
+    "title": "Records of Glyptonotus antarcticus from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Glyptonotus%20antarcticus&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-giant-isopod": {
+    "title": "Glyptonotus antarcticus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glyptonotus_antarcticus"
+  },
+  "l-gbif-antarctic-antarctic-scallop": {
+    "title": "Records of Adamussium colbecki from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Adamussium%20colbecki&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-wikipedia-antarctic-scallop": {
+    "title": "Antarctic scallop",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_scallop"
+  },
+  "l-gbif-antarctic-volcano-sponge": {
+    "title": "Records of Anoxycalyx joubini from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Anoxycalyx%20joubini&decimalLatitude=-70,-60&decimalLongitude=-75,-50"
+  },
+  "l-volcano-sponge-growth": {
+    "title": "Recruitment, Growth and Mortality of an Antarctic Hexactinellid Sponge, Anoxycalyx joubini",
+    "publisher": "PLoS ONE",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3584113/"
+  },
+  "l-brinicle-growth": {
+    "title": "Experimental modelling of the growth of tubular ice brinicles from brine flows under sea ice",
+    "publisher": "The Cryosphere",
+    "url": "https://tc.copernicus.org/articles/18/2195/2024/"
+  },
+  "l-pleneau-icebergs": {
+    "title": "Wilhelm Archipelago",
+    "publisher": "MV Dirona",
+    "url": "https://mvdirona.com/2023/02/wilhelm-archipelago/"
+  },
+  "l-antarctic-icebergs": {
+    "title": "Shape and size of Antarctic icebergs derived from ship observation data",
+    "publisher": "Antarctic Science",
+    "url": "https://www.cambridge.org/core/journals/antarctic-science/article/abs/shape-and-size-of-antarctic-icebergs-derived-from-ship-observation-data/BB771CDC423EF427298AF980725C76A7"
+  },
+  "l-neko-harbour": {
+    "title": "Danco Island and Neko Harbour",
+    "publisher": "Bark Europa",
+    "url": "https://www.barkeuropa.com/en/logbook/danco-island-and-neko-harbour"
+  }
+}

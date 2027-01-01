@@ -1,0 +1,195 @@
+{
+  "id": "arapaima",
+  "name": "Arapaima",
+  "species": "Arapaima gigas",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 2.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 metres long. That is as long as a bed.",
+      "full": "It is often about 2 metres long, and is one of the largest freshwater fish."
+    },
+    "source": "wikipedia-arapaima-gigas"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [1, 8],
+    "speed": 0.8,
+    "shy": 2.5,
+    "breath": 90,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is long and grey-green, with red near its tail.",
+    "full": "A long, grey-green fish with very large scales, a small flat head and red marks towards its tail."
+  },
+  "hint": {
+    "easy": "Look up. It must come to the top for air.",
+    "full": "Watch the surface, where a huge fish comes up and gulps air."
+  },
+  "facts": [
+    {
+      "id": "air",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It is a fish, but it must breathe air. It takes a loud gulp.",
+        "full": "It has to come up every 5 to 15 minutes for a loud gulp of air."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    },
+    {
+      "id": "armour",
+      "text": {
+        "easy": "Its scales are like armour. A piranha cannot bite through them.",
+        "full": "Its scales are hard outside and bend inside, which protects it from piranhas."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The father looks after the babies for months.",
+        "full": "The male stays and protects the young for three to six months."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    },
+    {
+      "id": "forest",
+      "text": {
+        "easy": "When the river floods, it swims into the forest to eat.",
+        "full": "In the wet season it swims into the flooded forest to feed."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mostly fish.",
+      "full": "It eats mainly fish, and also birds, fruit and seeds at the surface."
+    },
+    "source": "wikipedia-arapaima-gigas"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Amazon River.",
+      "full": "It lives in the basin of the Amazon River."
+    },
+    "source": "wikipedia-arapaima-gigas"
+  },
+  "status": {
+    "code": "DD",
+    "text": {
+      "easy": "Nobody knows how many there are. People have caught very many.",
+      "full": "Data Deficient. It has been heavily overfished in the past."
+    },
+    "source": "wikipedia-arapaima-gigas"
+  },
+  "quiz": [
+    {
+      "id": "air",
+      "ask": {
+        "easy": "What does it do at the top of the water?",
+        "full": "What does it do at the top of the water?"
+      },
+      "options": [
+        {
+          "easy": "It gulps air",
+          "full": "It gulps air"
+        },
+        {
+          "easy": "It sleeps",
+          "full": "It sleeps"
+        },
+        {
+          "easy": "It waves",
+          "full": "It waves"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It does it every few minutes.",
+        "full": "It does it every few minutes."
+      },
+      "why": {
+        "easy": "It has to breathe air.",
+        "full": "It has to breathe air."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    },
+    {
+      "id": "scales",
+      "ask": {
+        "easy": "What are its scales like?",
+        "full": "What are its scales like?"
+      },
+      "options": [
+        {
+          "easy": "Armour",
+          "full": "Armour"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        },
+        {
+          "easy": "Wet paper",
+          "full": "Wet paper"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They keep piranhas out.",
+        "full": "They keep piranhas out."
+      },
+      "why": {
+        "easy": "They are like hard, bendy armour.",
+        "full": "They are like hard, bendy armour."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    },
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who looks after the babies?",
+        "full": "Who looks after the babies?"
+      },
+      "options": [
+        {
+          "easy": "The father",
+          "full": "The father"
+        },
+        {
+          "easy": "A turtle",
+          "full": "A turtle"
+        },
+        {
+          "easy": "Nobody",
+          "full": "Nobody"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "He stays for months.",
+        "full": "He stays for months."
+      },
+      "why": {
+        "easy": "The male protects them.",
+        "full": "The male protects them."
+      },
+      "source": "wikipedia-arapaima-gigas"
+    }
+  ],
+  "eats": ["fish", "fruit"],
+  "traits": [
+    "has fins",
+    "has scales",
+    "breathes air",
+    "longer than a grown-up",
+    "lives in rivers",
+    "father cares for the eggs"
+  ],
+  "say": "a-ra-PIE-ma"
+}

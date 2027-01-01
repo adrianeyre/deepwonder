@@ -1,0 +1,186 @@
+{
+  "id": "blind-cave-prawn",
+  "name": "Blind cave prawn",
+  "species": "Creaseria morleyi",
+  "site": "cenote",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.075,
+    "measure": "long",
+    "text": {
+      "easy": "With its claws, it is about 7 cm long. That is as long as your finger.",
+      "full": "Its body is 3 to 5 centimetres long, and its thin claws reach out in front."
+    },
+    "source": "l-creaseria-growth"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 7,
+    "depth": [9, 20],
+    "speed": 0.06,
+    "shy": 0.6,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is white or clear like glass. It has long thin claws.",
+    "full": "A white or see-through prawn with long, thin claws and very long feelers."
+  },
+  "hint": {
+    "easy": "Shine your light on the bottom, where it is dark. Look for something white with long feelers.",
+    "full": "In the dark part of the cave, look along the bottom for a small, pale animal with long feelers."
+  },
+  "facts": [
+    {
+      "id": "blind",
+      "text": {
+        "easy": "It cannot see. It is always dark in its cave.",
+        "full": "It is blind. Its eyes are small and have no colour."
+      },
+      "source": "zenodo-creaseria-hunter"
+    },
+    {
+      "id": "hunter",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It is the biggest hunter with a shell in these caves.",
+        "full": "It is the largest crustacean in these caves, and it hunts."
+      },
+      "source": "zenodo-creaseria-hunter"
+    },
+    {
+      "id": "feel",
+      "text": {
+        "easy": "It finds its food with its feelers.",
+        "full": "It probably finds its prey with its feelers."
+      },
+      "source": "zenodo-creaseria-hunter"
+    },
+    {
+      "id": "walk",
+      "text": {
+        "easy": "It walks on the bottom.",
+        "full": "It walks on the bottom among rocks and bat droppings."
+      },
+      "source": "l-mexican-cave-animals"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats smaller cave shrimps and dead things.",
+      "full": "It hunts smaller cave shrimps and other animals, and it also eats dead ones."
+    },
+    "source": "zenodo-creaseria-hunter"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in caves in one part of Mexico.",
+      "full": "It is known from more than 30 cenotes and caves of the Yucatán Peninsula."
+    },
+    "source": "l-mexican-cave-animals"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "l-mexican-cave-animals"
+  },
+  "quiz": [
+    {
+      "id": "see",
+      "ask": {
+        "easy": "What can it not do?",
+        "full": "What can it not do?"
+      },
+      "options": [
+        {
+          "easy": "See",
+          "full": "See"
+        },
+        {
+          "easy": "Walk",
+          "full": "Walk"
+        },
+        {
+          "easy": "Eat",
+          "full": "Eat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is always dark in its home.",
+        "full": "It is always dark in its home."
+      },
+      "why": {
+        "easy": "It is blind.",
+        "full": "It is blind."
+      },
+      "source": "zenodo-creaseria-hunter"
+    },
+    {
+      "id": "find",
+      "ask": {
+        "easy": "How does it find its food?",
+        "full": "How does it find its food?"
+      },
+      "options": [
+        {
+          "easy": "With its feelers",
+          "full": "With its feelers"
+        },
+        {
+          "easy": "With a torch",
+          "full": "With a torch"
+        },
+        {
+          "easy": "It asks a bat",
+          "full": "It asks a bat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are very long.",
+        "full": "They are very long."
+      },
+      "why": {
+        "easy": "It feels for it with its long feelers.",
+        "full": "It feels for it with its long feelers."
+      },
+      "source": "zenodo-creaseria-hunter"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "Where does it live?"
+      },
+      "options": [
+        {
+          "easy": "In dark caves",
+          "full": "In dark caves"
+        },
+        {
+          "easy": "On a beach",
+          "full": "On a beach"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "There is no sun.",
+        "full": "There is no sun."
+      },
+      "why": {
+        "easy": "It lives in flooded caves in Mexico.",
+        "full": "It lives in flooded caves in Mexico."
+      },
+      "source": "l-mexican-cave-animals"
+    }
+  ],
+  "eats": ["cave shrimp"],
+  "traits": ["has ten legs", "has claws", "can be see-through", "lives on the bottom", "lives in fresh water"]
+}

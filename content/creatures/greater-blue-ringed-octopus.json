@@ -1,0 +1,193 @@
+{
+  "id": "greater-blue-ringed-octopus",
+  "name": "Greater blue-ringed octopus",
+  "species": "Hapalochlaena lunulata",
+  "site": "reef",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.1,
+    "measure": "long",
+    "text": {
+      "easy": "With its arms, it is no longer than 10 cm. It would fit in your hand, but never touch one!",
+      "full": "It is no more than 10 centimetres long, arms included, and weighs about 80 grams."
+    },
+    "source": "wikipedia-greater-blue-ringed-octopus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [1, 20],
+    "speed": 0.12,
+    "shy": 0.6,
+    "hugsBottom": true,
+    "special": ["hide", "feed", "camouflage"]
+  },
+  "look": {
+    "easy": "It is small and yellow-brown, with bright blue rings.",
+    "full": "A small, yellow-brown octopus covered in round, bright blue rings."
+  },
+  "hint": {
+    "easy": "Look in holes and shells for something tiny with blue rings. Look, but do not touch.",
+    "full": "Search small holes in the reef for bright blue rings on a very small animal."
+  },
+  "facts": [
+    {
+      "id": "rings",
+      "text": {
+        "easy": "The blue rings are a warning. They say: I am poisonous!",
+        "full": "Its blue rings warn other animals that it is highly venomous."
+      },
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    },
+    {
+      "id": "bite",
+      "text": {
+        "easy": "Its bite is very dangerous, even to people. There is no cure for the poison.",
+        "full": "Its venom can stop a person’s muscles from working, including those used for breathing. There is no antivenom."
+      },
+      "source": "adw-hapalochlaena-lunulata"
+    },
+    {
+      "id": "pounce",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It jumps on a crab and holds it with its arms. Then it bites through the shell.",
+        "full": "It pounces on its prey, pulls it in with its arms and bites through the shell with its beak."
+      },
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "The mother carries her eggs under her arms.",
+        "full": "A female lays 60 to 100 eggs and carries them under her arms until they hatch."
+      },
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs and shrimps.",
+      "full": "It hunts crabs and shrimps."
+    },
+    "source": "wikipedia-greater-blue-ringed-octopus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm, shallow sea from the Indian Ocean to the western Pacific.",
+      "full": "It lives in the Indian Ocean and the western Pacific."
+    },
+    "source": "adw-hapalochlaena-lunulata"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-greater-blue-ringed-octopus"
+  },
+  "quiz": [
+    {
+      "id": "rings",
+      "ask": {
+        "easy": "What do its blue rings say?",
+        "full": "What are its blue rings for?"
+      },
+      "options": [
+        {
+          "easy": "Keep away!",
+          "full": "Keep away!"
+        },
+        {
+          "easy": "Come and play",
+          "full": "Come and play"
+        },
+        {
+          "easy": "I am asleep",
+          "full": "I am asleep"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a warning.",
+        "full": "It is a warning."
+      },
+      "why": {
+        "easy": "The rings warn that it is poisonous.",
+        "full": "The bright rings warn other animals that it is venomous."
+      },
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    },
+    {
+      "id": "touch",
+      "ask": {
+        "easy": "What should you do if you see one?",
+        "full": "What should you do if you see one?"
+      },
+      "options": [
+        {
+          "easy": "Never touch it",
+          "full": "Never touch it"
+        },
+        {
+          "easy": "Pick it up",
+          "full": "Pick it up"
+        },
+        {
+          "easy": "Tickle it",
+          "full": "Tickle it"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its bite is very dangerous.",
+        "full": "Its bite is very dangerous."
+      },
+      "why": {
+        "easy": "Its bite can hurt people very badly.",
+        "full": "Its venom can stop a person breathing, and there is no antivenom."
+      },
+      "source": "adw-hapalochlaena-lunulata"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where does the mother keep her eggs?",
+        "full": "Where does the mother keep her eggs?"
+      },
+      "options": [
+        {
+          "easy": "Under her arms",
+          "full": "Under her arms"
+        },
+        {
+          "easy": "On a beach",
+          "full": "On a beach"
+        },
+        {
+          "easy": "In a nest of weed",
+          "full": "In a nest of weed"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She takes them with her.",
+        "full": "She takes them with her."
+      },
+      "why": {
+        "easy": "She carries them under her arms until they hatch.",
+        "full": "She carries them under her arms until they hatch."
+      },
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    }
+  ],
+  "eats": ["crab", "shrimp"],
+  "traits": [
+    "has eight arms",
+    "has no bones",
+    "smaller than your hand",
+    "lives in warm water",
+    "is poisonous"
+  ]
+}

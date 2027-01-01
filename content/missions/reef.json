@@ -1,0 +1,217 @@
+[
+  {
+    "id": "reef-first-dive",
+    "site": "reef",
+    "title": {
+      "easy": "First dive",
+      "full": "First dive"
+    },
+    "brief": {
+      "easy": "Let us say hello to the reef. Go slowly and look all around.",
+      "full": "Your first dive on the reef. Take your time, stay near your Buddy, and see who lives among the corals."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "clownfish",
+        "way": "scuba",
+        "text": {
+          "easy": "Scan a clownfish in its anemone.",
+          "full": "Scan a clownfish. Look for a waving anemone in the shallows."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "parrotfish",
+        "way": "scuba",
+        "text": {
+          "easy": "Scan a fish with a beak.",
+          "full": "Scan a parrotfish. Listen for the crunching."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Lovely! You have met two reef fish.",
+      "full": "Well done. You have met two of the reef's busiest residents."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "reef-shell-friends",
+    "site": "reef",
+    "title": {
+      "easy": "Two big shells",
+      "full": "Two remarkable shells"
+    },
+    "brief": {
+      "easy": "Two animals here have very big shells. One swims, and one stays still.",
+      "full": "Two of the animals here have remarkable shells. One travels the reef, and the other never moves."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "green-turtle",
+        "text": {
+          "easy": "Scan a green turtle.",
+          "full": "Scan a green turtle near the seagrass."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "green-turtle",
+        "behaviour": "surface",
+        "text": {
+          "easy": "Watch a turtle go up for air.",
+          "full": "Watch a green turtle come up for a breath."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "giant-clam",
+        "text": {
+          "easy": "Scan a giant clam.",
+          "full": "Scan a giant clam on the sand."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You were calm and kind. The turtle did not mind you at all.",
+      "full": "Beautifully done. You kept your distance, and the turtle carried on with its day."
+    },
+    "reward": 2,
+    "after": ["reef-first-dive"]
+  },
+  {
+    "id": "reef-hide-and-seek",
+    "site": "reef",
+    "title": {
+      "easy": "Hide and seek",
+      "full": "Hide and seek"
+    },
+    "brief": {
+      "easy": "Some animals here are very good at hiding. Can you find them?",
+      "full": "Two experts in hiding live on this reef. Move slowly and look twice at everything."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "octopus",
+        "way": "scuba",
+        "text": {
+          "easy": "Scan an octopus.",
+          "full": "Scan a day octopus."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "octopus",
+        "behaviour": "camouflage",
+        "text": {
+          "easy": "Watch the octopus change colour.",
+          "full": "Watch the octopus match its surroundings."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "seahorse",
+        "way": "scuba",
+        "text": {
+          "easy": "Scan a seahorse.",
+          "full": "Scan a seahorse in the shallows."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What sharp eyes you have!",
+      "full": "Sharp eyes! Many divers would have swum straight past them."
+    },
+    "reward": 2,
+    "after": ["reef-first-dive"]
+  },
+  {
+    "id": "reef-tidy-up",
+    "site": "reef",
+    "title": {
+      "easy": "Tidy the reef",
+      "full": "A cleaner reef"
+    },
+    "brief": {
+      "easy": "Some litter is on the reef. Please help me to tidy it up.",
+      "full": "Some litter has drifted onto the reef. Collect it by Scuba and leave everything living where it is."
+    },
+    "goals": [
+      {
+        "kind": "litter",
+        "count": 5,
+        "way": "scuba",
+        "text": {
+          "easy": "Pick up 5 bits of litter.",
+          "full": "Collect 5 pieces of litter."
+        }
+      },
+      {
+        "kind": "signal",
+        "count": 2,
+        "way": "scuba",
+        "text": {
+          "easy": "Show your Buddy 2 hand signals.",
+          "full": "Use 2 hand signals with your Buddy."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Thank you. The reef looks much better now.",
+      "full": "Thank you. The reef is a safer place for its animals now."
+    },
+    "reward": 1,
+    "after": ["reef-first-dive"]
+  },
+  {
+    "id": "reef-edge",
+    "site": "reef",
+    "title": {
+      "easy": "The edge of the reef",
+      "full": "Over the edge"
+    },
+    "brief": {
+      "easy": "The reef has a deep edge. Use Scuba first, then the Submarine.",
+      "full": "The reef drops away into deep water. Explore the top of the drop by Scuba, then take the Submarine down past the reach of any Scuba diver here."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "blacktip-reef-shark",
+        "way": "scuba",
+        "text": {
+          "easy": "Scan a shark with black tips on its fins.",
+          "full": "Scan a blacktip reef shark by Scuba."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "manta-ray",
+        "way": "scuba",
+        "text": {
+          "easy": "Scan a manta ray.",
+          "full": "Scan a reef manta ray by Scuba."
+        }
+      },
+      {
+        "kind": "depth",
+        "count": 100,
+        "way": "submarine",
+        "text": {
+          "easy": "Take the Submarine to 100 metres.",
+          "full": "Take the Submarine down to 100 metres."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You used Scuba and the Submarine. Great work!",
+      "full": "Excellent. You chose the right way to explore each part of the reef."
+    },
+    "reward": 2,
+    "after": ["reef-shell-friends"]
+  }
+]

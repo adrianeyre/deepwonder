@@ -1,0 +1,187 @@
+{
+  "id": "sunflower-star",
+  "name": "Sunflower star",
+  "species": "Pycnopodia helianthoides",
+  "site": "kelp",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.65,
+    "measure": "wide",
+    "text": {
+      "easy": "It can be 1 metre wide. That is as wide as a door!",
+      "full": "Its arms can span 1 metre, and it weighs about 5 kilograms."
+    },
+    "source": "wikipedia-sunflower-sea-star"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [5, 60],
+    "speed": 0.06,
+    "shy": 0.5,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has lots of soft arms, like the petals of a sunflower.",
+    "full": "A huge, soft starfish with 16 to 24 arms, in orange, yellow, brown or purple."
+  },
+  "hint": {
+    "easy": "Look on the seabed for a giant star with too many arms to count.",
+    "full": "Look on the seabed below the kelp for a very large star with about 20 arms."
+  },
+  "facts": [
+    {
+      "id": "arms",
+      "text": {
+        "easy": "Most starfish have five arms. This one can have 24!",
+        "full": "Adults usually have 16 to 24 arms."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    },
+    {
+      "id": "feet",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It has 15,000 tiny feet under its arms. For a starfish, it is very fast.",
+        "full": "It hunts at up to 1 metre a minute, on about 15,000 tube feet."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    },
+    {
+      "id": "heavy",
+      "text": {
+        "easy": "It is the heaviest starfish that we know.",
+        "full": "It is the heaviest known starfish."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    },
+    {
+      "id": "ill",
+      "text": {
+        "easy": "Since 2013, an illness has killed most of them.",
+        "full": "Most of them have died since 2013 of a disease that makes starfish waste away."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats sea urchins, clams and snails.",
+      "full": "It eats sea urchins, clams, snails and other invertebrates."
+    },
+    "source": "wikipedia-sunflower-sea-star"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast from Alaska to California.",
+      "full": "It lives in the north-east Pacific, from Alaska to southern California."
+    },
+    "source": "wikipedia-sunflower-sea-star"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "It is in very great danger, because so many got ill.",
+      "full": "Critically Endangered, because of the wasting disease."
+    },
+    "source": "wikipedia-sunflower-sea-star"
+  },
+  "quiz": [
+    {
+      "id": "arms",
+      "ask": {
+        "easy": "How many arms can it have?",
+        "full": "How many arms can it have?"
+      },
+      "options": [
+        {
+          "easy": "24",
+          "full": "24"
+        },
+        {
+          "easy": "5",
+          "full": "5"
+        },
+        {
+          "easy": "100",
+          "full": "100"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has far more than most starfish.",
+        "full": "It has far more than most starfish."
+      },
+      "why": {
+        "easy": "It can have up to 24 arms.",
+        "full": "It can have up to 24 arms."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    },
+    {
+      "id": "move",
+      "ask": {
+        "easy": "How does it walk?",
+        "full": "How does it walk?"
+      },
+      "options": [
+        {
+          "easy": "On thousands of tiny feet",
+          "full": "On thousands of tiny feet"
+        },
+        {
+          "easy": "On two legs",
+          "full": "On two legs"
+        },
+        {
+          "easy": "It rolls",
+          "full": "It rolls"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are under its arms.",
+        "full": "They are under its arms."
+      },
+      "why": {
+        "easy": "It has about 15,000 tube feet.",
+        "full": "It has about 15,000 tube feet."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    },
+    {
+      "id": "ill",
+      "ask": {
+        "easy": "Why are there so few now?",
+        "full": "Why are there so few now?"
+      },
+      "options": [
+        {
+          "easy": "Many of them got ill",
+          "full": "Many of them got ill"
+        },
+        {
+          "easy": "They moved to the Moon",
+          "full": "They moved to the Moon"
+        },
+        {
+          "easy": "They turned into fish",
+          "full": "They turned into fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It happened after 2013.",
+        "full": "It happened after 2013."
+      },
+      "why": {
+        "easy": "A disease has killed most of them.",
+        "full": "A disease has killed most of them."
+      },
+      "source": "wikipedia-sunflower-sea-star"
+    }
+  ],
+  "eats": ["purple-sea-urchin", "clam", "snail"],
+  "traits": ["has tube feet", "is orange", "lives on the bottom", "lives in cool water"]
+}

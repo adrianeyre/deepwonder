@@ -1,0 +1,850 @@
+{
+  "choose": {
+    "easy": "Who is sleepy tonight?",
+    "full": "Choose a story for tonight"
+  },
+  "dim": {
+    "easy": "Read in the dark",
+    "full": "Dim the screen"
+  },
+  "bright": {
+    "easy": "Lights on",
+    "full": "Brighten the screen"
+  },
+  "true": {
+    "easy": "True things in this story",
+    "full": "What is true in this story"
+  },
+  "night": {
+    "easy": "Good night.",
+    "full": "Good night."
+  },
+  "offline": {
+    "easy": "These stories work without the internet once the game is on your device.",
+    "full": "Once the game is installed, these stories work without the internet."
+  },
+  "places": {
+    "reef": {
+      "easy": "The warm reef",
+      "full": "The warm reef"
+    },
+    "antarctic": {
+      "easy": "The quiet ice",
+      "full": "The quiet ice"
+    },
+    "deep": {
+      "easy": "The deep, dark sea",
+      "full": "The deep, dark sea"
+    }
+  },
+  "tales": [
+    {
+      "id": "green-turtle",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The old turtle has eaten her sea grass. She is full.",
+          "full": "The old turtle has eaten all the seagrass that she wants, and the light is turning gold."
+        },
+        {
+          "easy": "She goes up for one breath. Then she sinks down, slowly.",
+          "full": "She rises for one long breath, then lets herself sink, as slowly as a leaf."
+        },
+        {
+          "easy": "There is her place, under the ledge. It is just the right size.",
+          "full": "Under the ledge is her place. It fits her shell exactly, as it did last night."
+        },
+        {
+          "easy": "She shuts her eyes. The sea rocks her. Good night, turtle.",
+          "full": "She closes her eyes. The sea breathes in and out above her, and she sleeps."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A turtle can sleep under water for hours.",
+            "full": "Turtles can rest or sleep underwater for several hours at a time."
+          },
+          "fact": true,
+          "source": "w-green-turtle"
+        }
+      ]
+    },
+    {
+      "id": "clownfish",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The little clownfish swims round his home, one more time.",
+          "full": "The clownfish makes his last round of the anemone, as he does each evening."
+        },
+        {
+          "easy": "One arm, two arms, three. All soft. All safe.",
+          "full": "He brushes past the tentacles one by one. All of them are here. All is well."
+        },
+        {
+          "easy": "The big fish outside swim away to their own beds.",
+          "full": "Beyond them the reef grows dim, and the day fish go home."
+        },
+        {
+          "easy": "He tucks himself in. The soft arms fold round him. Good night, clownfish.",
+          "full": "He settles into the middle, and the anemone sways around him like curtains."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Clownfish live safely in an anemone.",
+            "full": "A layer of mucus protects a clownfish from the stings of its anemone."
+          },
+          "fact": true,
+          "source": "fishbase-amphiprion-percula"
+        }
+      ]
+    },
+    {
+      "id": "blacktip-reef-shark",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The young shark swims along the edge of the reef, and back again.",
+          "full": "The young blacktip swims along the edge of the reef, turns, and swims back again."
+        },
+        {
+          "easy": "The tide comes in. The water is warm on her back.",
+          "full": "The tide slides in over the sand. The water is still warm from the sun."
+        },
+        {
+          "easy": "Along and back. Along and back. Slower now.",
+          "full": "Along, and back. Along, and back. Each turn is a little slower than the last."
+        },
+        {
+          "easy": "The moon draws a silver line. She follows it. Good night, shark.",
+          "full": "The moon lays a silver path on the shallows, and she follows it quietly out of sight."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Blacktip sharks swim to and fro along the reef.",
+            "full": "Blacktips spend most of their time swimming back and forth along reef ledges."
+          },
+          "fact": true,
+          "source": "w-blacktip"
+        }
+      ]
+    },
+    {
+      "id": "manta-ray",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The manta comes to the cleaning place. She stops, and floats.",
+          "full": "The manta glides in to the cleaning station, and hangs there, almost still."
+        },
+        {
+          "easy": "Little fish come out. Nibble, nibble. It tickles.",
+          "full": "Out come the little cleaner fish. They nibble along her wings, softly, softly."
+        },
+        {
+          "easy": "Now she is clean all over. She lifts her wings.",
+          "full": "When the last one has finished, she lifts her great wings once, to say thank you."
+        },
+        {
+          "easy": "Off she flies, into the blue. Good night, manta.",
+          "full": "Then she flies away through the evening water, slow as a cloud."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Mantas let small fish clean them.",
+            "full": "Mantas stay almost still at cleaning stations while small fish pick them clean."
+          },
+          "fact": true,
+          "source": "w-manta"
+        }
+      ]
+    },
+    {
+      "id": "octopus",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The octopus has been brown and blue and spotty today. What a day!",
+          "full": "The octopus has been sand today, and rock, and coral, and once, by accident, a cloud."
+        },
+        {
+          "easy": "Now she is going home to her den.",
+          "full": "Now she walks home, arm over arm, to her den among the corals."
+        },
+        {
+          "easy": "She moves one shell. That is better. She pulls in her arms. One, two, three, four, five, six, seven, eight.",
+          "full": "She tidies one shell by the door. Then she draws in her arms: five, six, seven, eight."
+        },
+        {
+          "easy": "Now she can be any colour that she likes. Good night, octopus.",
+          "full": "Nobody is looking. She lets every colour go, and rests."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "An octopus has a den, with shells outside.",
+            "full": "The day octopus returns to a den, with a heap of empty shells outside."
+          },
+          "fact": true,
+          "source": "w-octopus-cyanea"
+        }
+      ]
+    },
+    {
+      "id": "parrotfish",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "All day the parrotfish went crunch, crunch, crunch.",
+          "full": "All day the reef has heard the parrotfish: crunch, crunch, crunch."
+        },
+        {
+          "easy": "Now it is quiet. He finds a gap in the coral.",
+          "full": "Now the crunching has stopped. He backs into a gap between the corals."
+        },
+        {
+          "easy": "He makes a big, soft bubble, all around him.",
+          "full": "Little by little he spins a clear blanket around himself, from nose to tail."
+        },
+        {
+          "easy": "Nobody can find him in there. Good night, parrotfish.",
+          "full": "Inside it, the sea is far away. He sleeps, and the sand that he made shines in the moonlight."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Some parrotfish sleep in a bubble of slime.",
+            "full": "At night, some kinds of parrotfish wrap themselves in a cocoon of mucus."
+          },
+          "fact": true,
+          "source": "w-parrotfish"
+        }
+      ]
+    },
+    {
+      "id": "giant-clam",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The giant clam does not go to bed. She is already there.",
+          "full": "The giant clam never has to go home to bed. She has been there for a hundred years."
+        },
+        {
+          "easy": "All day she sat in the sun. A shadow goes by. She closes, just a little.",
+          "full": "All day she has sat in the sunshine. Now a shadow passes, and she draws in, just a little."
+        },
+        {
+          "easy": "It is only the night. She has met it before.",
+          "full": "It is only the night. She has met it many, many times."
+        },
+        {
+          "easy": "It is a good place to be. Good night, clam.",
+          "full": "The stars come out over the reef, and she keeps her place beneath them."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A giant clam can live for 100 years, and never moves.",
+            "full": "In the wild, a giant clam lives for more than 100 years on average. Once settled, adults never move to a new place."
+          },
+          "fact": true,
+          "source": "w-giant-clam"
+        }
+      ]
+    },
+    {
+      "id": "seahorse",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The seahorse is tired of swimming. He was never very good at it.",
+          "full": "The seahorse has swum the whole length of the meadow, which is far enough for anyone."
+        },
+        {
+          "easy": "He finds a blade of grass. He winds his tail round it. Once, twice.",
+          "full": "He finds a stem of seagrass and winds his tail around it, once, twice."
+        },
+        {
+          "easy": "The water goes this way. The water goes that way. He holds on.",
+          "full": "The water leans one way, then the other. He leans with it."
+        },
+        {
+          "easy": "One eye shuts. Then the other. Good night, seahorse.",
+          "full": "One eye looks left and one looks right. All is quiet on both sides. He rests."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Seahorses hold on with their tails.",
+            "full": "Seahorses are poor swimmers, and often rest with the tail wound around something."
+          },
+          "fact": true,
+          "source": "w-seahorse"
+        }
+      ]
+    },
+    {
+      "id": "bottlenose-dolphin",
+      "art": "reef",
+      "lines": [
+        {
+          "easy": "The dolphins have jumped and raced all day. Now they swim slowly.",
+          "full": "The dolphins have raced the boats and leapt the waves. Now they swim side by side, and nobody is racing."
+        },
+        {
+          "easy": "Up for a breath. Pfff. Down again.",
+          "full": "Up they come for a breath, all together, and down again."
+        },
+        {
+          "easy": "The little one swims close to her mum. She does not have to do much.",
+          "full": "The smallest one keeps close beside her mother, where the water carries her along."
+        },
+        {
+          "easy": "Pfff. Down again. Good night, dolphins.",
+          "full": "Up for a breath. Down again. The sea is dark and smooth, and they are all here."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Dolphins breathe air through a hole on top of the head.",
+            "full": "Dolphins must come up for air, and breathe through a blowhole on top of the head."
+          },
+          "fact": true,
+          "source": "w-bottlenose"
+        }
+      ]
+    },
+    {
+      "id": "emperor-penguin",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "It is dark, and it is cold. But look at the penguins.",
+          "full": "It is the middle of winter, and the wind has a great deal to say."
+        },
+        {
+          "easy": "They stand close, close together. Each one leans on a friend.",
+          "full": "The penguins take no notice. They stand close together, each leaning on a neighbour."
+        },
+        {
+          "easy": "On his feet, a father has an egg. It is as warm as toast.",
+          "full": "On his feet, under a fold of soft feathers, one father holds an egg. Inside it, something small is dreaming."
+        },
+        {
+          "easy": "Snow falls. Nobody minds. Good night, penguins.",
+          "full": "The snow comes down. The huddle breathes. In the middle, it is warm."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Emperor penguins huddle to keep warm, and the father holds the egg.",
+            "full": "Emperor penguins huddle to keep out the cold. The father keeps the egg warm for just over two months."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        }
+      ]
+    },
+    {
+      "id": "adelie-penguin",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "The little penguin has one more stone to find.",
+          "full": "The Adélie penguin needs one more pebble. The nest is nearly right."
+        },
+        {
+          "easy": "Not that one. Not that one. This one! It is round.",
+          "full": "Not that one: too flat. Not that one: too far. Ah. This one."
+        },
+        {
+          "easy": "She carries it home. She puts it down. She looks at it.",
+          "full": "She carries it home and puts it down. She looks at it from both sides."
+        },
+        {
+          "easy": "Yes. Now it is a good nest. Good night, penguin.",
+          "full": "It is a very good nest. She settles on top of it, tucks in her beak, and closes her eyes."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Adélie penguins make nests from pebbles.",
+            "full": "In spring, Adélies build their nests from pebbles that they find on dry land."
+          },
+          "fact": true,
+          "source": "aad-adelie-penguin"
+        }
+      ]
+    },
+    {
+      "id": "weddell-seal",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "Under the ice it is blue and still. The seal swims up to her hole.",
+          "full": "Beneath the ice, everything is blue. The seal swims up towards a round window of light."
+        },
+        {
+          "easy": "Out comes her nose. Out comes the rest. Flop!",
+          "full": "Out comes her nose. Then, with a wriggle, out comes all the rest of her."
+        },
+        {
+          "easy": "The snow is soft. Her tummy is full.",
+          "full": "The snow is soft. She stretches from whiskers to tail, and yawns the widest yawn in Antarctica."
+        },
+        {
+          "easy": "She rolls over. Good night, seal.",
+          "full": "She rolls onto her side, close to her window, and sleeps under the pale sky."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Weddell seals sleep on the ice near their holes.",
+            "full": "Weddell seals leave the water to rest on the ice, close to their breathing holes."
+          },
+          "fact": true,
+          "source": "aad-weddell-seal"
+        }
+      ]
+    },
+    {
+      "id": "leopard-seal",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "A leopard seal sings under the water. Ooooh.",
+          "full": "Somewhere under the ice, a leopard seal is singing."
+        },
+        {
+          "easy": "She hangs upside down. She rocks from side to side.",
+          "full": "She hangs upside down, and rocks: this way, that way, this way."
+        },
+        {
+          "easy": "Her song goes a long way. Everybody listens.",
+          "full": "Long, low trills roll out through the water. The icebergs seem to hum along."
+        },
+        {
+          "easy": "The song gets softer, and softer. Good night, leopard seal.",
+          "full": "The song grows softer. Then there is only the sea, still rocking, this way and that."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Leopard seals sing under water, upside down.",
+            "full": "When singing, leopard seals hang upside down and rock from side to side."
+          },
+          "fact": true,
+          "source": "w-leopard-seal"
+        }
+      ]
+    },
+    {
+      "id": "humpback-whale",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "The whale is as big as a bus, and he is singing to himself.",
+          "full": "The humpback has a song, and he is in no hurry to finish it."
+        },
+        {
+          "easy": "It is a long, long song. It goes up. It goes down.",
+          "full": "It climbs, and dips, and climbs again. Far away, another whale stops to listen."
+        },
+        {
+          "easy": "He sings it again from the start.",
+          "full": "When he comes to the end, he takes a breath and begins again, a little more quietly."
+        },
+        {
+          "easy": "You do not have to hear it all. Good night, whale.",
+          "full": "There is no need to stay awake for the last part. It will still be there in the morning."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A humpback’s song can last for half an hour.",
+            "full": "Male humpbacks sing complicated songs, and can repeat each one many times."
+          },
+          "fact": true,
+          "source": "w-humpback"
+        }
+      ]
+    },
+    {
+      "id": "orca",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "The orca family is going home. Granny goes first.",
+          "full": "The orca family swims in a row, grandmother at the front, as always."
+        },
+        {
+          "easy": "She calls. They all call back. Everybody is here.",
+          "full": "She calls once. One by one they answer. It is a call that only this family knows."
+        },
+        {
+          "easy": "The smallest one calls last. It is a very little call.",
+          "full": "The smallest one answers last, with rather a small squeak."
+        },
+        {
+          "easy": "Everybody is here. Good night, orcas.",
+          "full": "Everyone is here. They slow down, breathing together, under the long blue evening."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Orca families have their own calls.",
+            "full": "Many orcas live in close family groups. Each has its own calls, passed down through the generations."
+          },
+          "fact": true,
+          "source": "w-orca"
+        }
+      ]
+    },
+    {
+      "id": "krill",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "One krill is very small. But he is not alone.",
+          "full": "One krill is about as long as your finger, and weighs less than a grape."
+        },
+        {
+          "easy": "There are more krill than stars in the sky that you can see.",
+          "full": "But one krill is never just one krill. There are hundreds beside him, and thousands beside them."
+        },
+        {
+          "easy": "One turns on his little light. Then the next. Then the next.",
+          "full": "One of them lights a tiny lamp. The next one answers. Yellow, green, yellow, green."
+        },
+        {
+          "easy": "Then, one by one, the lights go out. Good night, krill.",
+          "full": "Then, one by one, the lamps go out, until the sea is dark and full of friends."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Krill can make their own light.",
+            "full": "Krill have special organs that give out light."
+          },
+          "fact": true,
+          "source": "w-krill"
+        }
+      ]
+    },
+    {
+      "id": "icefish",
+      "art": "antarctic",
+      "lines": [
+        {
+          "easy": "It is very cold down here. The icefish likes it.",
+          "full": "The icefish lives where the water is colder than ice cubes, and he thinks that it is just right."
+        },
+        {
+          "easy": "His eggs are here. He looks at them. He looks again.",
+          "full": "Beside him, on the seabed, are the eggs. He counts them, loses count, and starts again."
+        },
+        {
+          "easy": "He will stay all night. He will stay tomorrow too.",
+          "full": "He will stay here tonight. He will stay tomorrow as well. He is in no hurry at all."
+        },
+        {
+          "easy": "Sleep well, little eggs. Good night, icefish.",
+          "full": "Somewhere above, the ice creaks like an old bed. The father settles down beside the eggs."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "An icefish father looks after the eggs.",
+            "full": "The male icefish guards the eggs on the seabed for months, until they hatch."
+          },
+          "fact": true,
+          "source": "w-blackfin-icefish"
+        }
+      ]
+    },
+    {
+      "id": "lanternfish",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "The little lanternfish has been up all night. Now it is morning, and time for bed.",
+          "full": "Lanternfish go to bed in the morning. All night they have been up near the stars."
+        },
+        {
+          "easy": "Down he swims, with all of his friends. Down, and down.",
+          "full": "Now the sky is turning grey, and down they go, thousands together, down and down."
+        },
+        {
+          "easy": "It gets darker. It gets quieter.",
+          "full": "Blue turns to dark blue, and dark blue to black. The noise of the waves is left behind."
+        },
+        {
+          "easy": "His lights are very low. Good night, lanternfish. Good morning!",
+          "full": "He turns his little lights down low. Up above, the world is waking. Down here, it is night."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Lanternfish go up at night and down in the morning.",
+            "full": "At dusk, lanternfish swim up towards the surface. By daybreak they are back in the deep."
+          },
+          "fact": true,
+          "source": "w-lanternfish"
+        }
+      ]
+    },
+    {
+      "id": "anglerfish",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "It is dark here, all the time. But the anglerfish has a night light.",
+          "full": "In the deep there is no evening, because there is no day. But there is one small light."
+        },
+        {
+          "easy": "It is on her head. It glows, very softly.",
+          "full": "It belongs to the anglerfish. It hangs above her nose, and glows like a window in the dark."
+        },
+        {
+          "easy": "She does not swim about. She just waits, and glows.",
+          "full": "She is not going anywhere. She floats, and the light floats with her."
+        },
+        {
+          "easy": "It is nice to have a night light. Good night, anglerfish.",
+          "full": "If you woke in the deep tonight, you would see it: one small light, quite calm, keeping the dark company."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Tiny bacteria make the anglerfish’s light.",
+            "full": "The light is made by bacteria that live inside the anglerfish’s lure."
+          },
+          "fact": true,
+          "source": "w-humpback-anglerfish"
+        }
+      ]
+    },
+    {
+      "id": "dumbo-octopus",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "Flap, flap. Here comes the dumbo octopus.",
+          "full": "Down where hardly anything moves, something is flapping two small ears."
+        },
+        {
+          "easy": "Her fins look like ears. They go up and down, slowly.",
+          "full": "They are not ears, but fins. Up they go, and down, as if she had all the time in the world."
+        },
+        {
+          "easy": "She is tired. She lands on the soft mud.",
+          "full": "She lets herself drift down to the seabed, and lands without a sound."
+        },
+        {
+          "easy": "She spreads out her skirt, and rests. Good night, dumbo.",
+          "full": "She spreads her arms like a parachute, tucks in her fins, and is still."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A dumbo octopus rests with its arms spread out.",
+            "full": "A dumbo octopus often rests on the seabed with its arms and web spread out."
+          },
+          "fact": true,
+          "source": "w-dumbo-octopus"
+        }
+      ]
+    },
+    {
+      "id": "giant-isopod",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "The giant isopod had a big dinner. It was a long time ago. He is still full.",
+          "full": "The giant isopod had an excellent dinner, some time last year, and he is still thinking about it."
+        },
+        {
+          "easy": "He walks a little way. That is enough.",
+          "full": "He takes a short walk across the mud. That is quite enough for one day."
+        },
+        {
+          "easy": "He tucks in his feet. All fourteen of them.",
+          "full": "He tucks in his legs, two by two, all fourteen."
+        },
+        {
+          "easy": "He curls up, like a ball. Good night, isopod.",
+          "full": "Then he curls into a ball, with his shell on the outside and his dreams on the inside."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A giant isopod can curl up, and can wait years between meals.",
+            "full": "A giant isopod can curl into a ball. In an aquarium, some have lived for more than five years without a meal."
+          },
+          "fact": true,
+          "source": "w-giant-isopod"
+        }
+      ]
+    },
+    {
+      "id": "giant-squid",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "Nobody knows where the giant squid sleeps. It is a secret.",
+          "full": "Nobody knows where the giant squid sleeps. She has never said."
+        },
+        {
+          "easy": "She has the biggest eyes. She can see a tiny light, far away.",
+          "full": "Her eyes are as big as dinner plates, and they notice the smallest glimmer."
+        },
+        {
+          "easy": "Tonight there is no light at all. Just soft, dark water.",
+          "full": "Tonight there is nothing to notice. Only the dark, going on softly in every direction."
+        },
+        {
+          "easy": "She floats in it. We will not look for her. Good night, squid.",
+          "full": "She lets it hold her. We shall not go looking. Everybody needs one good secret."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Giant squid are hardly ever seen, and have huge eyes.",
+            "full": "Giant squid are rarely seen alive, so much about them is unknown. Their eyes can be at least 27 centimetres across."
+          },
+          "fact": true,
+          "source": "w-giant-squid"
+        }
+      ]
+    },
+    {
+      "id": "gulper-eel",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "The gulper eel has a very big mouth. She opens it wide. It is a yawn!",
+          "full": "The gulper eel opens her mouth. It opens, and opens, and goes on opening."
+        },
+        {
+          "easy": "Down here, a yawn can take a long time.",
+          "full": "It is only a yawn, but it is a yawn the size of an umbrella."
+        },
+        {
+          "easy": "She folds it up again, neatly.",
+          "full": "Then she folds it all away again, neatly, corner by corner."
+        },
+        {
+          "easy": "The tip of her tail glows pink. Good night, gulper eel.",
+          "full": "At the far end of her, the tip of her tail glows a little pink, and dims."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A gulper eel has a mouth that unfolds, and a tail that glows.",
+            "full": "A gulper eel’s loose jaws unfold, and an organ at the tip of its tail glows pink."
+          },
+          "fact": true,
+          "source": "w-pelican-eel"
+        }
+      ]
+    },
+    {
+      "id": "sperm-whale",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "The sperm whale comes up from the deep. She has been down for a long time.",
+          "full": "The sperm whale comes up from the deep, where she has been for most of an hour."
+        },
+        {
+          "easy": "She breathes. In, and out. In, and out.",
+          "full": "She lies at the surface and breathes. In, and out. You can breathe with her, if you like."
+        },
+        {
+          "easy": "In, and out. The waves are small tonight.",
+          "full": "In, and out. The waves are small tonight. In, and out."
+        },
+        {
+          "easy": "There is no hurry. Good night, whale.",
+          "full": "There is nowhere that she needs to be. In, and out, under all the stars."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "A sperm whale can stay down for 45 minutes.",
+            "full": "Sperm whales’ dives can last for 45 minutes."
+          },
+          "fact": true,
+          "source": "noaa-sperm-whale"
+        },
+        {
+          "text": {
+            "easy": "Then she breathes at the top for eight minutes.",
+            "full": "Between dives, a sperm whale breathes at the surface for about eight minutes."
+          },
+          "fact": true,
+          "source": "w-sperm-whale"
+        }
+      ]
+    },
+    {
+      "id": "vampire-squid",
+      "art": "deep",
+      "lines": [
+        {
+          "easy": "It is snowing in the deep sea. It always is.",
+          "full": "In the deep sea it is always snowing, very gently, and it never settles in drifts."
+        },
+        {
+          "easy": "The vampire squid puts out a long thread, and catches a flake.",
+          "full": "The vampire squid lets out one long thread, and waits. A flake lands on it. Then another."
+        },
+        {
+          "easy": "Yum. She is not scary at all.",
+          "full": "That is supper. It is quiet work, and she likes it."
+        },
+        {
+          "easy": "She pulls her cloak around her. Good night, vampire squid.",
+          "full": "When she has had enough, she draws in the thread and gathers her cloak about her, and the snow goes on falling."
+        }
+      ],
+      "facts": [
+        {
+          "text": {
+            "easy": "Vampire squid eat bits that fall like snow.",
+            "full": "The vampire squid eats marine snow, which it collects with two long, sticky filaments."
+          },
+          "fact": true,
+          "source": "mbari-vampire-squid"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "giant-isopod",
+  "name": "Giant isopod",
+  "species": "Bathynomus giganteus",
+  "site": "deep",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.28,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a school ruler.",
+      "full": "It is typically between 19 and 36 centimetres long."
+    },
+    "source": "aop-giant-isopod"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 5,
+    "depth": [365, 2140],
+    "speed": 0.4,
+    "shy": 1.5,
+    "special": ["feed", "rest"],
+    "hugsBottom": true,
+    "scavenges": true
+  },
+  "look": {
+    "easy": "It looks like a giant woodlouse. It has a hard shell and lots of legs.",
+    "full": "A pale lilac or pinkish animal with a tough, plated shell, seven pairs of legs and large eyes set far apart."
+  },
+  "hint": {
+    "easy": "Look on the seabed. Someone looks like a bug from your garden, but much bigger!",
+    "full": "Search the deep seabed for something that looks like an enormous woodlouse."
+  },
+  "facts": [
+    {
+      "id": "woodlouse",
+      "text": {
+        "easy": "It is a cousin of the little woodlouse in your garden.",
+        "full": "It is related to the woodlice that live under logs and stones, but it is far bigger."
+      },
+      "source": "nhm-giant-isopods"
+    },
+    {
+      "id": "feed",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats animals that have died and sunk down. It helps to tidy the seabed.",
+        "full": "It is a scavenger. It eats dead animals that sink to the seabed, and when it finds a big meal it eats until it can hardly move."
+      },
+      "source": "aop-giant-isopod"
+    },
+    {
+      "id": "hungry",
+      "text": {
+        "easy": "It can go for years without eating.",
+        "full": "Food is scarce in the deep. One giant isopod in Japan is said to have lived for five years without eating."
+      },
+      "source": "nhm-giant-isopods"
+    },
+    {
+      "id": "ball",
+      "text": {
+        "easy": "It can curl up in a ball to stay safe.",
+        "full": "Like some woodlice, it can curl into a ball so that only its tough shell is showing."
+      },
+      "source": "aop-giant-isopod"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats dead animals on the seabed.",
+      "full": "Mostly dead whales, fish and squid that have sunk to the seabed."
+    },
+    "source": "w-giant-isopod"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on the cold, deep seabed in the western Atlantic Ocean.",
+      "full": "The western Atlantic, from the state of Georgia in the USA to Brazil. Most live between 365 and 730 metres deep, and some as deep as 2,140 metres."
+    },
+    "source": "w-giant-isopod"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Scientists have not yet worked out how many there are.",
+      "full": "Not Evaluated. Its status has not been assessed."
+    },
+    "source": "gbif-giant-isopod"
+  },
+  "quiz": [
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which small animal is its cousin?",
+        "full": "Which garden animal is it related to?"
+      },
+      "options": [
+        {
+          "easy": "A bee",
+          "full": "A bee"
+        },
+        {
+          "easy": "A snail",
+          "full": "A snail"
+        },
+        {
+          "easy": "A woodlouse",
+          "full": "A woodlouse"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It hides under logs and stones.",
+        "full": "Some of them curl into a ball."
+      },
+      "why": {
+        "easy": "Woodlice are its little cousins.",
+        "full": "Both belong to the group called isopods."
+      },
+      "source": "nhm-giant-isopods"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "How does it get most of its food?"
+      },
+      "options": [
+        {
+          "easy": "Dead animals",
+          "full": "It eats dead animals that sink"
+        },
+        {
+          "easy": "Cakes",
+          "full": "It catches birds"
+        },
+        {
+          "easy": "Flowers",
+          "full": "It grows its own algae"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The food sinks down to it.",
+        "full": "Its food falls from the water above."
+      },
+      "why": {
+        "easy": "It helps to tidy the seabed.",
+        "full": "It is a scavenger, so it clears up what sinks to the seabed."
+      },
+      "source": "nhm-giant-isopods"
+    },
+    {
+      "id": "safe",
+      "ask": {
+        "easy": "What can it do to stay safe?",
+        "full": "How can it protect itself?"
+      },
+      "options": [
+        {
+          "easy": "Fly away",
+          "full": "It can fly away"
+        },
+        {
+          "easy": "Curl up in a ball",
+          "full": "It can curl into a ball"
+        },
+        {
+          "easy": "Turn into a rock",
+          "full": "It can squirt ink"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Some woodlice do it too.",
+        "full": "Its garden cousins do the same."
+      },
+      "why": {
+        "easy": "Its hard shell is on the outside.",
+        "full": "Only its tough shell is left showing."
+      },
+      "source": "aop-giant-isopod"
+    }
+  ],
+  "eats": ["dead animals"],
+  "traits": [
+    "has a hard outer skin",
+    "has lots of legs",
+    "lives on the seabed",
+    "lives in the deep",
+    "can curl into a ball"
+  ]
+}

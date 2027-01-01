@@ -1,0 +1,187 @@
+{
+  "id": "lined-seahorse",
+  "name": "Lined seahorse",
+  "species": "Hippocampus erectus",
+  "site": "mangrove",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.15,
+    "measure": "tall",
+    "text": {
+      "easy": "It is about 15 cm tall. That is as tall as a pencil is long.",
+      "full": "It is usually 12 to 17 centimetres tall."
+    },
+    "source": "wikipedia-lined-seahorse"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 3,
+    "depth": [1, 6],
+    "speed": 0.1,
+    "shy": 1,
+    "side": 0.6,
+    "holds": "seagrass"
+  },
+  "look": {
+    "easy": "It has a head like a horse and a curly tail. It has thin lines on its neck.",
+    "full": "An upright fish with a head like a horse’s, a ringed body, fine lines on its neck and a gripping tail."
+  },
+  "hint": {
+    "easy": "Look on the seagrass. Is one blade holding on with a tail?",
+    "full": "Look closely at the seagrass for a small, upright shape with its tail wrapped round a stem."
+  },
+  "facts": [
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The father carries the eggs in a pouch on his tummy.",
+        "full": "The mother puts her eggs in the father’s pouch, where they grow for about 20 days."
+      },
+      "source": "wikipedia-lined-seahorse"
+    },
+    {
+      "id": "dance",
+      "text": {
+        "easy": "Two partners dance together each morning.",
+        "full": "Each morning a pair does a dance together, which keeps their bond strong."
+      },
+      "source": "wikipedia-lined-seahorse"
+    },
+    {
+      "id": "eyes",
+      "behaviour": "hold",
+      "text": {
+        "easy": "It can look two ways at once.",
+        "full": "Its eyes can move separately, so it can look around without moving its body."
+      },
+      "source": "wikipedia-lined-seahorse"
+    },
+    {
+      "id": "suck",
+      "text": {
+        "easy": "It sucks up food with its long nose.",
+        "full": "It sucks tiny prey straight into its tube-shaped snout."
+      },
+      "source": "wikipedia-lined-seahorse"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny shrimps.",
+      "full": "It eats tiny crustaceans."
+    },
+    "source": "wikipedia-lined-seahorse"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the east coast of America.",
+      "full": "It lives in the western Atlantic, from Canada to Venezuela."
+    },
+    "source": "wikipedia-lined-seahorse"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. People catch them to sell.",
+      "full": "Vulnerable. Many are caught for medicine and for aquariums."
+    },
+    "source": "wikipedia-lined-seahorse"
+  },
+  "quiz": [
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who carries the eggs?",
+        "full": "Who carries the eggs?"
+      },
+      "options": [
+        {
+          "easy": "The father",
+          "full": "The father"
+        },
+        {
+          "easy": "The mother",
+          "full": "The mother"
+        },
+        {
+          "easy": "A crab",
+          "full": "A crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "He has a pouch.",
+        "full": "He has a pouch."
+      },
+      "why": {
+        "easy": "The father carries them in his pouch.",
+        "full": "The father carries them in his pouch."
+      },
+      "source": "wikipedia-lined-seahorse"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "What can its eyes do?",
+        "full": "What can its eyes do?"
+      },
+      "options": [
+        {
+          "easy": "Look two ways at once",
+          "full": "Look two ways at once"
+        },
+        {
+          "easy": "Glow",
+          "full": "Glow"
+        },
+        {
+          "easy": "Fall out",
+          "full": "Fall out"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Left and right!",
+        "full": "Left and right!"
+      },
+      "why": {
+        "easy": "Each eye can move by itself.",
+        "full": "Each eye can move by itself."
+      },
+      "source": "wikipedia-lined-seahorse"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it eat?",
+        "full": "How does it eat?"
+      },
+      "options": [
+        {
+          "easy": "It sucks up food",
+          "full": "It sucks up food"
+        },
+        {
+          "easy": "With a fork",
+          "full": "With a fork"
+        },
+        {
+          "easy": "It bites big lumps",
+          "full": "It bites big lumps"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its nose is like a straw.",
+        "full": "Its nose is like a straw."
+      },
+      "why": {
+        "easy": "It sucks tiny animals into its snout.",
+        "full": "It sucks tiny animals into its snout."
+      },
+      "source": "wikipedia-lined-seahorse"
+    }
+  ],
+  "eats": ["tiny crustaceans"],
+  "traits": ["has fins", "father cares for the eggs", "lives in warm water"]
+}

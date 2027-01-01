@@ -1,0 +1,177 @@
+{
+  "m-gbif-common-remora": {
+    "title": "Remora remora: records round the Azores",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Remora%20remora&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-american-eel": {
+    "title": "Records of Anguilla rostrata near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Anguilla%20rostrata&decimalLatitude=22,33&decimalLongitude=-70,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-atlantic-flyingfish": {
+    "title": "Records of Cheilopogon melanurus near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Cheilopogon%20melanurus&decimalLatitude=22,33&decimalLongitude=-70,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-bermuda-petrel": {
+    "title": "Records of Pterodroma cahow near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Pterodroma%20cahow&decimalLatitude=22,33&decimalLongitude=-70,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-white-tailed-tropicbird": {
+    "title": "Records of Phaethon lepturus near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Phaethon%20lepturus&decimalLatitude=22,33&decimalLongitude=-70,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-skipjack-tuna": {
+    "title": "Records of Katsuwonus pelamis near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Katsuwonus%20pelamis&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-common-remora": {
+    "title": "Records of Remora remora near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Remora%20remora&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "m-gbif-northern-bottlenose-whale": {
+    "title": "Records of Hyperoodon ampullatus near the Dive Site",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Hyperoodon%20ampullatus&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "m-asmfc-american-eel": {
+    "title": "Interstate Fishery Management Plan for American Eel, report number 36",
+    "publisher": "Atlantic States Marine Fisheries Commission",
+    "url": "http://cybrary.fomb.org/AmericanEel/eelFMP.pdf"
+  },
+  "m-cms-sargasso-eels": {
+    "title": "The Sargasso Sea Subtropical Gyre: The Spawning and Larval Development Area of Both Freshwater and Marine Eels",
+    "publisher": "Sargasso Sea Alliance, on the site of the Convention on Migratory Species",
+    "url": "https://www.cms.int/sites/default/files/document/cms_eels-ws1_doc-4_the-sargasso-sea-subtropical-gyre_miller-hanel_e.pdf"
+  },
+  "m-fishbase-american-eel": {
+    "title": "Anguilla rostrata, American eel",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Anguilla-rostrata.html"
+  },
+  "m-adw-american-eel": {
+    "title": "Anguilla rostrata, American eel",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Anguilla_rostrata/"
+  },
+  "m-fishbase-atlantic-flyingfish": {
+    "title": "Cheilopogon melanurus, Atlantic flyingfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Cheilopogon-melanurus.html"
+  },
+  "m-nwf-flying-fish": {
+    "title": "Flying Fish",
+    "publisher": "National Wildlife Federation",
+    "url": "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Fish/Flying-Fish"
+  },
+  "m-natgeo-flying-fish": {
+    "title": "Flying fish",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/animals/fish/facts/flying-fish"
+  },
+  "m-bermuda-cahow": {
+    "title": "The Bermuda Petrel (Pterodroma cahow)",
+    "publisher": "Department of Environment and Natural Resources, Bermuda",
+    "url": "https://environment.bm/bermuda-petrel-cahow"
+  },
+  "m-bermuda-cahow-plan": {
+    "title": "Recovery Plan for the Bermuda Petrel, 2005",
+    "publisher": "Department of Conservation Services, Bermuda",
+    "url": "https://environment.bm/s/Recovery-Plan-for-the-Bermuda-Petrel-2005-includes-appendises.pdf"
+  },
+  "m-bermuda-cahow-2019": {
+    "title": "2018 to 2019 Report on the Cahow Recovery Program",
+    "publisher": "Department of Environment and Natural Resources, Bermuda",
+    "url": "https://environment.bm/s/2019-REPORT-ON-CAHOW-RECOVERY-PROGRAM.pdf"
+  },
+  "m-wikipedia-bermuda-petrel": {
+    "title": "Bermuda petrel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bermuda_petrel"
+  },
+  "m-audubon-tropicbird": {
+    "title": "White-tailed Tropicbird",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/white-tailed-tropicbird"
+  },
+  "m-bnt-tropicbird": {
+    "title": "White-tailed Tropicbird",
+    "publisher": "Bahamas National Trust",
+    "url": "https://bnt.bs/wp-content/uploads/2019/06/tropicbird.pdf"
+  },
+  "m-wikipedia-tropicbird": {
+    "title": "White-tailed tropicbird",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White-tailed_tropicbird"
+  },
+  "m-flmnh-bigeye-thresher": {
+    "title": "Bigeye Thresher, Alopias superciliosus",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/alopias-superciliosus/"
+  },
+  "m-iccat-bigeye-thresher": {
+    "title": "ICCAT Manual: Description of Bigeye Thresher",
+    "publisher": "International Commission for the Conservation of Atlantic Tunas",
+    "url": "https://www.iccat.int/Documents/SCRS/Manual/CH2/2_2_1_5_BTH_ENG.pdf"
+  },
+  "m-fishbase-bigeye-thresher": {
+    "title": "Alopias superciliosus, Bigeye thresher",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Alopias-superciliosus.html"
+  },
+  "m-noaa-skipjack": {
+    "title": "Atlantic Skipjack Tuna",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/atlantic-skipjack-tuna"
+  },
+  "m-flmnh-skipjack": {
+    "title": "Skipjack Tuna, Katsuwonus pelamis",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/katsuwonus-pelamis/"
+  },
+  "m-fishbase-skipjack": {
+    "title": "Katsuwonus pelamis, Skipjack tuna",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Katsuwonus-pelamis.html"
+  },
+  "m-azores-remora": {
+    "title": "Common remora fact sheet",
+    "publisher": "Futurismo Azores Adventures",
+    "url": "https://whalewatchingazores.com/blog/common-remora-fact-shee/"
+  },
+  "m-adw-remora": {
+    "title": "Remora remora, Brown sucker",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Remora_remora/"
+  },
+  "m-fishbase-remora": {
+    "title": "Remora remora, Shark sucker",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Remora-remora.html"
+  },
+  "m-wikipedia-common-remora": {
+    "title": "Common remora",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_remora"
+  },
+  "m-nammco-bottlenose-whale": {
+    "title": "Northern bottlenose whale",
+    "publisher": "North Atlantic Marine Mammal Commission",
+    "url": "https://nammco.no/northern-bottlenose-whale/"
+  },
+  "m-silva-azores-whales": {
+    "title": "Spatial and temporal distribution of cetaceans in the mid-Atlantic waters around the Azores (Silva and others, 2014)",
+    "publisher": "Woods Hole Oceanographic Institution",
+    "url": "https://www.whoi.edu/fileserver.do?id=172205&pt=2&p=9906"
+  },
+  "m-wikipedia-bottlenose-whale": {
+    "title": "Northern bottlenose whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Northern_bottlenose_whale"
+  }
+}

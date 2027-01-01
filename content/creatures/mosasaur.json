@@ -1,0 +1,201 @@
+{
+  "id": "mosasaur",
+  "name": "Mosasaur",
+  "species": "Tylosaurus proriger",
+  "say": "MOH-za-sor",
+  "site": "cretaceous",
+  "group": "reptile",
+  "size": {
+    "metres": 8,
+    "measure": "long",
+    "text": {
+      "easy": "This one is about 8 m long. That is nearly as long as a bus.",
+      "full": "This kind is estimated to have been about 4 to 9.5 metres long. The one here is shown at 8 metres."
+    },
+    "source": "wikipedia-tylosaurus"
+  },
+  "lived": { "ago": [86, 80], "source": "wikipedia-tylosaurus" },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 150],
+    "speed": 2,
+    "shy": 3,
+    "breath": 110,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It had a long body, four flippers and a tail for swimming.",
+    "full": "A long, streamlined reptile with four flippers and a tail fin. Scientists think that it was dark in colour."
+  },
+  "hint": {
+    "easy": "Look for a very long swimmer with four flippers.",
+    "full": "Search the open water for a very long shape with four flippers, driven by its tail."
+  },
+  "facts": [
+    {
+      "id": "not",
+      "text": {
+        "easy": "It was not a dinosaur. It was a cousin of lizards and snakes.",
+        "full": "Mosasaurs were not dinosaurs. They were marine reptiles from the same group as lizards and snakes."
+      },
+      "source": "wikipedia-mosasaur"
+    },
+    {
+      "id": "tail",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It swam by beating its strong tail.",
+        "full": "Its tail probably pushed it through the water, while the body stayed fairly stiff."
+      },
+      "source": "wikipedia-mosasaur",
+      "interpretation": true
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It had to come up to breathe air.",
+        "full": "Mosasaurs breathed air, so they had to return to the surface."
+      },
+      "source": "wikipedia-mosasaur",
+      "interpretation": true
+    },
+    {
+      "id": "babies",
+      "text": {
+        "easy": "The babies were probably born in the sea.",
+        "full": "Mosasaurs most likely gave birth to live young in the sea, instead of laying eggs on a beach."
+      },
+      "source": "wikipedia-mosasaur",
+      "interpretation": true
+    },
+    {
+      "id": "fossils",
+      "text": {
+        "easy": "People found its fossils in Kansas, far from the sea today.",
+        "full": "Tylosaurus fossils have been found in the rocks of Kansas, which was once under the sea."
+      },
+      "source": "wikipedia-tylosaurus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It ate fish, birds, turtles and other sea reptiles.",
+      "full": "Fossils show that Tylosaurus ate fish, seabirds, turtles, plesiosaurs and other mosasaurs."
+    },
+    "source": "wikipedia-tylosaurus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in a sea that covered part of North America.",
+      "full": "Its fossils come from places that were once under the sea, including Kansas in North America."
+    },
+    "source": "wikipedia-tylosaurus"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "They all died out about 66 million years ago.",
+      "full": "Extinct. Mosasaurs died out about 66 million years ago."
+    },
+    "source": "wikipedia-mosasaur"
+  },
+  "quiz": [
+    {
+      "id": "dino",
+      "ask": {
+        "easy": "Was a mosasaur a dinosaur?",
+        "full": "What kind of animal was a mosasaur?"
+      },
+      "options": [
+        {
+          "easy": "No, a sea reptile",
+          "full": "A marine reptile"
+        },
+        {
+          "easy": "Yes, a dinosaur",
+          "full": "A dinosaur"
+        },
+        {
+          "easy": "No, a fish",
+          "full": "A fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It was a cousin of lizards.",
+        "full": "It was related to lizards and snakes."
+      },
+      "why": {
+        "easy": "It was a sea reptile, not a dinosaur.",
+        "full": "Mosasaurs belonged to the same group as lizards and snakes."
+      },
+      "source": "wikipedia-mosasaur"
+    },
+    {
+      "id": "air",
+      "ask": {
+        "easy": "Why did it come to the top?",
+        "full": "Why did a mosasaur need to come to the surface?"
+      },
+      "options": [
+        {
+          "easy": "To dance",
+          "full": "To sleep in a nest"
+        },
+        {
+          "easy": "To breathe",
+          "full": "To breathe air"
+        },
+        {
+          "easy": "To dry off",
+          "full": "To lay its eggs"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You do it all the time.",
+        "full": "Whales do this too."
+      },
+      "why": {
+        "easy": "It breathed air, like you.",
+        "full": "It breathed air, just as whales do."
+      },
+      "source": "wikipedia-mosasaur"
+    },
+    {
+      "id": "swim",
+      "ask": {
+        "easy": "What pushed it along?",
+        "full": "Which part of a mosasaur drove it through the water?"
+      },
+      "options": [
+        {
+          "easy": "Its ears",
+          "full": "Its ears"
+        },
+        {
+          "easy": "Its teeth",
+          "full": "Its teeth"
+        },
+        {
+          "easy": "Its tail",
+          "full": "Its tail"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It was at the back.",
+        "full": "It was at the end of its body."
+      },
+      "why": {
+        "easy": "It beat its strong tail.",
+        "full": "Scientists think that its powerful tail pushed it along."
+      },
+      "source": "wikipedia-mosasaur"
+    }
+  ],
+  "eats": ["fish", "archelon", "elasmosaur", "seabird"],
+  "traits": ["is extinct", "breathes air", "has flippers", "was not a dinosaur", "longer than a car"]
+}

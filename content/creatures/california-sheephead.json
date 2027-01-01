@@ -1,0 +1,198 @@
+{
+  "id": "california-sheephead",
+  "name": "California sheephead",
+  "species": "Semicossyphus pulcher",
+  "site": "kelp",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.6,
+    "measure": "long",
+    "text": {
+      "easy": "A very big one can be 90 cm long.",
+      "full": "The largest reach about 91 centimetres. The ones here are shown at 60 centimetres."
+    },
+    "source": "wikipedia-california-sheephead"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 5,
+    "depth": [4, 30],
+    "speed": 0.9,
+    "shy": 1.8,
+    "special": ["feed", "hide"],
+    "night": {
+      "asleep": "hide",
+      "hugsBottom": true
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "At night it sleeps in a gap in the rocks.",
+      "full": "At night it shelters in a crevice, wrapped in a cocoon of mucus."
+    },
+    "source": "mba-california-sheephead"
+  },
+  "look": {
+    "easy": "Dads are black and red. Mums are pink. Both have a white chin.",
+    "full": "Males have a black head and tail with a reddish-orange middle. Females are dull pink. Both have a white chin."
+  },
+  "hint": {
+    "easy": "Look by the rocks for a fish with a white chin and big front teeth.",
+    "full": "Look around the rocks for a sturdy fish with a white chin and strong teeth."
+  },
+  "facts": [
+    {
+      "id": "change",
+      "text": {
+        "easy": "They all start life as girls. Some turn into boys later.",
+        "full": "Every sheephead hatches as a female. Some of the larger ones later change into males."
+      },
+      "source": "wikipedia-california-sheephead"
+    },
+    {
+      "id": "teeth",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It has strong teeth and jaws. They crunch hard shells.",
+        "full": "Large front teeth pull hard-shelled animals off the rocks, and powerful jaws crush them."
+      },
+      "source": "mba-california-sheephead"
+    },
+    {
+      "id": "sleep",
+      "behaviour": "hide",
+      "text": {
+        "easy": "At night it hides in a gap and makes a slimy blanket.",
+        "full": "At night it shelters in a crevice and wraps itself in a cocoon of mucus, which hides its scent from hunters."
+      },
+      "source": "mba-california-sheephead"
+    },
+    {
+      "id": "age",
+      "text": {
+        "easy": "It can live for more than 50 years.",
+        "full": "A California sheephead can live for over 50 years."
+      },
+      "source": "wikipedia-california-sheephead"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats urchins, crabs, lobsters and shellfish.",
+      "full": "Sheephead eat sea urchins, molluscs, lobsters and crabs."
+    },
+    "source": "wikipedia-california-sheephead"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near California and Mexico.",
+      "full": "This fish lives from Monterey Bay in California to the Gulf of California in Mexico."
+    },
+    "source": "wikipedia-california-sheephead"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "People have caught too many, so it needs care.",
+      "full": "Vulnerable, because of heavy fishing. California has rules on the size that can be caught, and where."
+    },
+    "source": "mba-california-sheephead"
+  },
+  "quiz": [
+    {
+      "id": "start",
+      "ask": {
+        "easy": "What are all baby sheephead?",
+        "full": "How does every California sheephead begin life?"
+      },
+      "options": [
+        {
+          "easy": "Female",
+          "full": "As a female"
+        },
+        {
+          "easy": "Asleep",
+          "full": "Fast asleep"
+        },
+        {
+          "easy": "Black",
+          "full": "Black all over"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Some change into males later.",
+        "full": "Only some of them change into males."
+      },
+      "why": {
+        "easy": "They all start as girls.",
+        "full": "They all hatch as females, and some become males later."
+      },
+      "source": "wikipedia-california-sheephead"
+    },
+    {
+      "id": "blanket",
+      "ask": {
+        "easy": "What does it make at bedtime?",
+        "full": "What does a sheephead wrap itself in at night?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Sand",
+          "full": "Sand"
+        },
+        {
+          "easy": "Slime",
+          "full": "A cocoon of mucus"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It feels slippery.",
+        "full": "It is something slippery that the fish makes itself."
+      },
+      "why": {
+        "easy": "The slime hides its smell.",
+        "full": "The mucus stops hunters from smelling the fish."
+      },
+      "source": "mba-california-sheephead"
+    },
+    {
+      "id": "crunch",
+      "ask": {
+        "easy": "What helps it to eat hard shells?",
+        "full": "How does a sheephead eat animals with hard shells?"
+      },
+      "options": [
+        {
+          "easy": "A long tongue",
+          "full": "A long tongue"
+        },
+        {
+          "easy": "Strong teeth",
+          "full": "Strong teeth and jaws"
+        },
+        {
+          "easy": "Hot water",
+          "full": "Hot water"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are in its mouth.",
+        "full": "You use yours to chew."
+      },
+      "why": {
+        "easy": "Its strong teeth crunch the shells.",
+        "full": "Its teeth and jaws crush the shells."
+      },
+      "source": "mba-california-sheephead"
+    }
+  ],
+  "eats": ["purple-sea-urchin", "crab", "lobster", "mollusc"],
+  "traits": ["has fins", "has scales", "has strong teeth", "changes sex", "sleeps in slime"]
+}

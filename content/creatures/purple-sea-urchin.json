@@ -1,0 +1,195 @@
+{
+  "id": "purple-sea-urchin",
+  "name": "Purple sea urchin",
+  "species": "Strongylocentrotus purpuratus",
+  "site": "kelp",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.1,
+    "measure": "wide",
+    "text": {
+      "easy": "It grows to about 10 cm wide.",
+      "full": "A purple sea urchin normally grows to about 10 centimetres across."
+    },
+    "source": "wikipedia-strongylocentrotus-purpuratus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 14,
+    "depth": [2, 30],
+    "speed": 0.02,
+    "shy": 0.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a purple ball covered in spines.",
+    "full": "A round, purple body covered in moving spines. Young ones have green spines."
+  },
+  "hint": {
+    "easy": "Look on the rocks for something round and spiky.",
+    "full": "Check the rocks and cracks near the bottom of the kelp for something round and spiky."
+  },
+  "facts": [
+    {
+      "id": "feet",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It walks on lots of tiny tube feet.",
+        "full": "An urchin moves over the rocks on many small tube feet."
+      },
+      "source": "mba-purple-sea-urchin"
+    },
+    {
+      "id": "teeth",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Its mouth is underneath. It has five teeth.",
+        "full": "Its mouth is on the underside and has five tooth-like plates, known as Aristotle's lantern."
+      },
+      "source": "mba-purple-sea-urchin"
+    },
+    {
+      "id": "spines",
+      "text": {
+        "easy": "Its spines help to keep it safe.",
+        "full": "The spines move on ball-and-socket joints. They spear food and protect the urchin."
+      },
+      "source": "mba-purple-sea-urchin"
+    },
+    {
+      "id": "barren",
+      "text": {
+        "easy": "Too many urchins can eat a whole kelp forest.",
+        "full": "When there are too many urchins, they can clear away the kelp and leave a bare area called an urchin barren."
+      },
+      "source": "wikipedia-strongylocentrotus-purpuratus"
+    },
+    {
+      "id": "age",
+      "text": {
+        "easy": "It may live for as long as 70 years.",
+        "full": "Purple sea urchins may live for as long as 70 years."
+      },
+      "source": "wikipedia-strongylocentrotus-purpuratus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats kelp.",
+      "full": "Purple sea urchins eat kelp, including pieces that drift past."
+    },
+    "source": "mba-purple-sea-urchin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives along the west coast of North America.",
+      "full": "This urchin lives from British Columbia in Canada to Ensenada in Mexico."
+    },
+    "source": "wikipedia-strongylocentrotus-purpuratus"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-strongylocentrotus-purpuratus"
+  },
+  "quiz": [
+    {
+      "id": "move",
+      "ask": {
+        "easy": "How does an urchin move?",
+        "full": "What does a sea urchin use to move along?"
+      },
+      "options": [
+        {
+          "easy": "Wings",
+          "full": "Wings"
+        },
+        {
+          "easy": "Tube feet",
+          "full": "Its many tube feet"
+        },
+        {
+          "easy": "A tail",
+          "full": "A tail"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has lots of tiny ones.",
+        "full": "They are tiny, and it has a great many."
+      },
+      "why": {
+        "easy": "It walks on tiny tube feet.",
+        "full": "Its tube feet carry it over rocks and sand."
+      },
+      "source": "mba-purple-sea-urchin"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "How many teeth does an urchin have?",
+        "full": "How many tooth-like plates are around its mouth?"
+      },
+      "options": [
+        {
+          "easy": "Five",
+          "full": "Five"
+        },
+        {
+          "easy": "One",
+          "full": "One"
+        },
+        {
+          "easy": "One hundred",
+          "full": "One hundred"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Count the fingers on one hand.",
+        "full": "It is the same as the fingers on one hand."
+      },
+      "why": {
+        "easy": "It has five teeth.",
+        "full": "Five tooth-like plates surround its mouth."
+      },
+      "source": "mba-purple-sea-urchin"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What do urchins eat?",
+        "full": "What can a large group of urchins clear away?"
+      },
+      "options": [
+        {
+          "easy": "Sand",
+          "full": "The sand"
+        },
+        {
+          "easy": "Rocks",
+          "full": "All the rocks"
+        },
+        {
+          "easy": "Kelp",
+          "full": "The kelp"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is tall and grows in the sea.",
+        "full": "It grows up from the seabed like a forest."
+      },
+      "why": {
+        "easy": "Urchins eat lots of kelp.",
+        "full": "Too many urchins can eat a whole kelp forest."
+      },
+      "source": "wikipedia-strongylocentrotus-purpuratus"
+    }
+  ],
+  "eats": ["kelp"],
+  "traits": ["has spines", "is purple", "has tube feet", "lives on the bottom", "has no fins"]
+}

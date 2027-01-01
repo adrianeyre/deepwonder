@@ -1,0 +1,200 @@
+{
+  "id": "walrus",
+  "name": "Walrus",
+  "species": "Odobenus rosmarus",
+  "site": "arctic",
+  "group": "mammal",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 m long.",
+      "full": "Walruses are usually 2.2 to 3.5 metres long."
+    },
+    "source": "wikipedia-walrus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 60],
+    "speed": 1.2,
+    "shy": 3,
+    "breath": 100,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"],
+    "grazes": true,
+    "side": 0.45
+  },
+  "look": {
+    "easy": "It is big and brown with two long tusks and lots of whiskers.",
+    "full": "A huge brown body, two long tusks and a thick moustache of whiskers."
+  },
+  "hint": {
+    "easy": "Look on the ice and near the bottom for someone with a big moustache.",
+    "full": "Look on the floating ice, or near the seabed, for whiskers and two long tusks."
+  },
+  "facts": [
+    {
+      "id": "tusks",
+      "text": {
+        "easy": "Its two tusks are long teeth. Mums and dads both have them.",
+        "full": "Its tusks are long teeth. Both males and females have them, and they can reach 1 metre."
+      },
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "climb",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It uses its tusks to help it climb onto the ice.",
+        "full": "A walrus uses its tusks to help it to climb out of the water onto the ice."
+      },
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "suck",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It sucks its food out of the shell.",
+        "full": "It seals its lips around a clam and pulls back its tongue, which sucks the soft body out of the shell."
+      },
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "blubber",
+      "text": {
+        "easy": "Thick fat called blubber keeps it warm.",
+        "full": "A layer of fat called blubber lies beneath its skin. It keeps the walrus warm and stores energy."
+      },
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "shallow",
+      "text": {
+        "easy": "It likes shallow water, where clams live.",
+        "full": "It can dive deep, but mostly feeds in shallow water, where there are clams on the seabed."
+      },
+      "source": "wikipedia-walrus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats clams and other small animals from the seabed.",
+      "full": "It mainly eats clams and other shellfish from the seabed."
+    },
+    "source": "wikipedia-walrus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the icy far north.",
+      "full": "It lives in the Arctic. Atlantic walruses live from the Canadian Arctic to western Russia."
+    },
+    "source": "wikipedia-walrus"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It rests on sea ice, and the ice is melting.",
+      "full": "Vulnerable. It relies on sea ice for resting, and that ice is shrinking."
+    },
+    "source": "wikipedia-walrus"
+  },
+  "quiz": [
+    {
+      "id": "tusk",
+      "ask": {
+        "easy": "What are a walrus's tusks?",
+        "full": "What are the tusks of a walrus made from?"
+      },
+      "options": [
+        {
+          "easy": "Long teeth",
+          "full": "They are long teeth"
+        },
+        {
+          "easy": "Horns of ice",
+          "full": "They are pieces of ice"
+        },
+        {
+          "easy": "Bony legs",
+          "full": "They are leg bones"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They grow from its mouth.",
+        "full": "Look at where they grow."
+      },
+      "why": {
+        "easy": "Tusks are very long teeth.",
+        "full": "Its tusks are extra long teeth."
+      },
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "warm",
+      "ask": {
+        "easy": "What keeps a walrus warm?",
+        "full": "What lies beneath its skin and keeps a walrus warm?"
+      },
+      "options": [
+        {
+          "easy": "A scarf",
+          "full": "Feathers"
+        },
+        {
+          "easy": "Blubber",
+          "full": "Blubber"
+        },
+        {
+          "easy": "Sand",
+          "full": "A shell"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a thick layer of fat.",
+        "full": "The word sounds a bit like \"rubber\"."
+      },
+      "why": {
+        "easy": "Blubber is thick fat that keeps it warm.",
+        "full": "Blubber keeps out the cold and stores energy."
+      },
+      "source": "wikipedia-walrus"
+    },
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "How does it get a clam out of its shell?",
+        "full": "How does a walrus eat a clam?"
+      },
+      "options": [
+        {
+          "easy": "With a spoon",
+          "full": "It cracks it with a rock"
+        },
+        {
+          "easy": "It asks nicely",
+          "full": "It waits for it to open"
+        },
+        {
+          "easy": "It sucks it out",
+          "full": "It sucks out the soft body"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You do this with a straw.",
+        "full": "Think about how you use a straw."
+      },
+      "why": {
+        "easy": "It sucks very hard.",
+        "full": "Its tongue pulls back to make strong suction."
+      },
+      "source": "wikipedia-walrus"
+    }
+  ],
+  "eats": ["clam", "mollusc"],
+  "traits": ["breathes air", "has flippers", "has tusks", "comes onto land", "lives in cold water"]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "queen-angelfish",
+  "name": "Queen angelfish",
+  "species": "Holacanthus ciliaris",
+  "site": "mangrove",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a ruler.",
+      "full": "It is usually about 30 centimetres long, and can reach 45."
+    },
+    "source": "m-fishbase-angelfish"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 2,
+    "depth": [2, 8],
+    "speed": 0.6,
+    "shy": 1.3,
+    "grazes": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is blue and green with a bright yellow tail. It has a dark blue spot like a crown.",
+    "full": "Shining blue-green with gold edges to its scales, a yellow tail, and a dark spot on its head with a bright blue ring."
+  },
+  "hint": {
+    "easy": "Look for a bright blue and yellow fish near the sponges. There may be two.",
+    "full": "Search near the sponges and sea fans. Two bright blue and yellow fish may be swimming together."
+  },
+  "facts": [
+    {
+      "id": "crown",
+      "text": {
+        "easy": "The spot on its head looks like a crown. That is how the queen got her name.",
+        "full": "On its forehead is a dark spot with a ring round it and blue dots inside. It looks like a crown, which gives the fish its name."
+      },
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "pair",
+      "behaviour": "school",
+      "text": {
+        "easy": "You often see two together, all through the year.",
+        "full": "Adults are found in pairs all year round. A pair may stay together for a long time."
+      },
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "sponge",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats sponges. Not the ones in your bath! These grow on the seabed.",
+        "full": "Most of its food is sponges, which are simple animals that grow on the seabed."
+      },
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "young",
+      "text": {
+        "easy": "Young ones are dark blue with bright stripes. They clean bigger fish.",
+        "full": "Young ones look quite different: dark blue with bright blue bars. They eat parasites that they pick off larger fish."
+      },
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mum can lay thousands of eggs in one evening.",
+        "full": "A female can release from 25,000 to 75,000 eggs in one evening. They float, and hatch in less than a day."
+      },
+      "source": "m-flmnh-angelfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mostly sponges, and some seaweed and jellyfish.",
+      "full": "It eats mostly sponges, with some sea squirts, jellyfish, corals, plankton and algae."
+    },
+    "source": "m-flmnh-angelfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas from Florida to Brazil.",
+      "full": "It lives in the western Atlantic, from Florida and the Gulf of Mexico to Brazil."
+    },
+    "source": "m-fishbase-angelfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern. It is not in danger at the moment."
+    },
+    "source": "m-fishbase-angelfish"
+  },
+  "quiz": [
+    {
+      "id": "crown",
+      "ask": {
+        "easy": "What is the spot on its head like?",
+        "full": "How did the queen angelfish get its name?"
+      },
+      "options": [
+        {
+          "easy": "A crown",
+          "full": "From a spot like a crown on its head"
+        },
+        {
+          "easy": "A star",
+          "full": "From a queen who kept one"
+        },
+        {
+          "easy": "A shoe",
+          "full": "From the noise that it makes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "A queen wears one.",
+        "full": "Look at the top of its head."
+      },
+      "why": {
+        "easy": "The spot looks like a crown.",
+        "full": "The dark spot with a ring on its forehead looks like a crown."
+      },
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What makes up most of its food?"
+      },
+      "options": [
+        {
+          "easy": "Seabirds",
+          "full": "Floating seeds"
+        },
+        {
+          "easy": "Big sharks",
+          "full": "Other angelfish"
+        },
+        {
+          "easy": "Sponges",
+          "full": "Sponges"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They grow on the seabed.",
+        "full": "They are simple animals that grow on the seabed."
+      },
+      "why": {
+        "easy": "It eats mostly sponges.",
+        "full": "Most of its food is sponges that grow on the seabed."
+      },
+      "source": "m-flmnh-angelfish"
+    },
+    {
+      "id": "young",
+      "ask": {
+        "easy": "How do young ones help bigger fish?",
+        "full": "What do young queen angelfish do for larger fish?"
+      },
+      "options": [
+        {
+          "easy": "They bring them food",
+          "full": "They bring them food"
+        },
+        {
+          "easy": "They clean them",
+          "full": "They pick parasites off them"
+        },
+        {
+          "easy": "They sing to them",
+          "full": "They warn them of danger"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a bit like a wash.",
+        "full": "It gives the young fish a meal as well."
+      },
+      "why": {
+        "easy": "Young ones clean bigger fish.",
+        "full": "They eat parasites that they pick off larger fish."
+      },
+      "source": "m-flmnh-angelfish"
+    }
+  ],
+  "eats": ["sponges", "algae", "jellyfish"],
+  "traits": ["has fins", "is colourful", "has scales", "lives in warm water", "is flat"]
+}

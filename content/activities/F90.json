@@ -1,0 +1,288 @@
+{
+  "ui": {
+    "region": {
+      "easy": "A picture of the whole depth of the sea. Scroll down, or use the arrow keys.",
+      "full": "The full depth of the ocean, to scale. Scroll down, or use the arrow keys, Page Down and End."
+    },
+    "gauge": {
+      "easy": "{n} m down",
+      "full": "{n} m down"
+    },
+    "zone": {
+      "easy": "{z} zone",
+      "full": "{z} zone"
+    },
+    "next": {
+      "easy": "Next stop",
+      "full": "Next stop"
+    },
+    "prev": {
+      "easy": "Stop before",
+      "full": "Stop before"
+    },
+    "top": {
+      "easy": "Back to the top",
+      "full": "Back to the top"
+    },
+    "scale": {
+      "easy": "Here, one dot on your screen is one metre of sea.",
+      "full": "On this page, one pixel is one metre. That is why it is so long."
+    },
+    "sunlight": {
+      "easy": "Sunlight",
+      "full": "Sunlight"
+    },
+    "twilight": {
+      "easy": "Twilight",
+      "full": "Twilight"
+    },
+    "midnight": {
+      "easy": "Midnight",
+      "full": "Midnight"
+    },
+    "abyssal": {
+      "easy": "Abyssal",
+      "full": "Abyssal"
+    },
+    "hadal": {
+      "easy": "Hadal",
+      "full": "Hadal"
+    },
+    "stop": {
+      "easy": "{n} metres",
+      "full": "{n} metres"
+    },
+    "upside": {
+      "easy": "Turned upside down, and hung from the surface",
+      "full": "Upside down, hung from the surface"
+    }
+  },
+  "lead": {
+    "easy": "Go all the way down. How deep does the sea go?",
+    "full": "Travel from the surface to the deepest known point. The landmarks hang upside down from the surface, to scale."
+  },
+  "landmarks": [
+    {
+      "id": "eiffel",
+      "m": 330,
+      "name": {
+        "easy": "Eiffel Tower: 330 m",
+        "full": "Eiffel Tower: 330 m"
+      },
+      "source": "a-w-eiffel"
+    },
+    {
+      "id": "burj",
+      "m": 828,
+      "name": {
+        "easy": "Burj Khalifa, the tallest building: 828 m",
+        "full": "Burj Khalifa, the tallest building: 828 m"
+      },
+      "source": "a-w-burj"
+    },
+    {
+      "id": "nevis",
+      "m": 1345,
+      "name": {
+        "easy": "Ben Nevis: 1,345 m",
+        "full": "Ben Nevis: 1,345 m"
+      },
+      "source": "a-w-nevis"
+    },
+    {
+      "id": "everest",
+      "m": 8849,
+      "name": {
+        "easy": "Mount Everest: 8,849 m",
+        "full": "Mount Everest: 8,849 m"
+      },
+      "source": "a-w-everest"
+    }
+  ],
+  "stops": [
+    {
+      "m": 20,
+      "creature": "clownfish",
+      "text": {
+        "easy": "Clownfish live near the top, in the sunshine.",
+        "full": "Clownfish live in warm, sunlit, shallow water."
+      },
+      "source": "fishbase-amphiprion-percula"
+    },
+    {
+      "m": 200,
+      "text": {
+        "easy": "The sunlight zone ends here.",
+        "full": "The sunlight zone ends here. Little light goes any deeper."
+      },
+      "source": "a-noaa-light"
+    },
+    {
+      "m": 318,
+      "icon": "person",
+      "text": {
+        "easy": "A person with air tanks has been this deep. In this game you stop at 30 metres.",
+        "full": "A scuba diver reached this depth in 2005, with years of training and special gas. This game stops at 30 metres."
+      },
+      "source": "a-w-scuba"
+    },
+    {
+      "m": 500,
+      "creature": "emperor-penguin",
+      "text": {
+        "easy": "An emperor penguin can dive this deep.",
+        "full": "Emperor penguins can dive to more than 500 metres."
+      },
+      "source": "w-emperor-penguin"
+    },
+    {
+      "m": 600,
+      "creature": "weddell-seal",
+      "text": {
+        "easy": "A Weddell seal can dive this deep.",
+        "full": "Weddell seals can dive deeper than 600 metres."
+      },
+      "source": "w-weddell-seal",
+      "side": "left"
+    },
+    {
+      "m": 760,
+      "creature": "vampire-squid",
+      "text": {
+        "easy": "The vampire squid lives here.",
+        "full": "The vampire squid lives between about 600 and 900 metres."
+      },
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "m": 1000,
+      "text": {
+        "easy": "The last sunlight ends here. Below this, it is always dark.",
+        "full": "The twilight zone ends here. No sunlight reaches the water below."
+      },
+      "source": "a-noaa-light"
+    },
+    {
+      "m": 2140,
+      "creature": "giant-isopod",
+      "text": {
+        "easy": "A giant isopod can live this deep. It looks like a huge woodlouse.",
+        "full": "Giant isopods have been found as deep as 2,140 metres."
+      },
+      "source": "w-giant-isopod"
+    },
+    {
+      "m": 2300,
+      "creature": "narwhal",
+      "text": {
+        "easy": "A narwhal can dive this deep on one breath.",
+        "full": "Narwhals can dive to more than 2,300 metres on one breath."
+      },
+      "source": "wikipedia-narwhal",
+      "side": "left"
+    },
+    {
+      "m": 2992,
+      "text": {
+        "easy": "The deepest dive by any mammal: a Cuvier’s beaked whale.",
+        "full": "The deepest dive recorded for any mammal, by a Cuvier’s beaked whale."
+      },
+      "source": "a-w-cuvier"
+    },
+    {
+      "m": 3500,
+      "creature": "dumbo-octopus",
+      "text": {
+        "easy": "Dumbo octopuses live down here.",
+        "full": "Most dumbo octopuses live between 3,000 and 4,000 metres."
+      },
+      "source": "aop-dumbo-octopus"
+    },
+    {
+      "m": 3682,
+      "text": {
+        "easy": "The sea is about this deep, on average.",
+        "full": "The average depth of the ocean is about 3,682 metres."
+      },
+      "source": "a-noaa-depth",
+      "side": "left"
+    },
+    {
+      "m": 3800,
+      "text": {
+        "easy": "The wreck of the ship Titanic lies here.",
+        "full": "The wreck of the Titanic lies at about 3,800 metres."
+      },
+      "source": "a-w-titanic"
+    },
+    {
+      "m": 4000,
+      "text": {
+        "easy": "The abyssal zone starts here.",
+        "full": "The abyssal zone starts here."
+      },
+      "source": "a-noaa-light",
+      "side": "left"
+    },
+    {
+      "m": 6000,
+      "text": {
+        "easy": "The hadal zone starts here. It is found only in deep trenches.",
+        "full": "The hadal zone starts here. Only deep trenches reach it."
+      },
+      "source": "a-noaa-light"
+    },
+    {
+      "m": 7716,
+      "creature": "hadal-prawn",
+      "text": {
+        "easy": "A red prawn was filmed here.",
+        "full": "Prawns were filmed here, 7,716 metres down in the Mariana Trench."
+      },
+      "source": "swan-2021-hadal-decapods"
+    },
+    {
+      "m": 8000,
+      "creature": "mariana-snailfish",
+      "text": {
+        "easy": "This fish lives deeper than nearly all others.",
+        "full": "The Mariana snailfish lives down to about 8,000 metres, deeper than nearly all other fish."
+      },
+      "source": "wikipedia-pseudoliparis-swirei",
+      "side": "left"
+    },
+    {
+      "m": 10500,
+      "creature": "hadal-amphipod",
+      "text": {
+        "easy": "Small animals like this gather at food on the bottom of the trench.",
+        "full": "Amphipods live even here, in the Challenger Deep."
+      },
+      "source": "plos-hirondellea-wood"
+    },
+    {
+      "m": 10900,
+      "creature": "hadal-sea-cucumber",
+      "text": {
+        "easy": "A sea cucumber was filmed here.",
+        "full": "A sea cucumber was filmed at about 10,900 metres."
+      },
+      "source": "echinoblog-challenger-deep",
+      "side": "left"
+    }
+  ],
+  "bottom": {
+    "m": 10935,
+    "text": {
+      "easy": "This is the deepest place we know: the Challenger Deep. It is nearly 11 kilometres down.",
+      "full": "The Challenger Deep, in the Mariana Trench, is the deepest known point: about 10,935 metres. People first reached it in 1960, in the Trieste."
+    },
+    "source": "a-noaa-depth",
+    "fact": true
+  },
+  "end": {
+    "easy": "You made it to the bottom. Mount Everest would fit, with 2 kilometres of water above it.",
+    "full": "You have reached the bottom. Mount Everest would fit here, with about 2 kilometres of water above its top."
+  },
+  "facts": []
+}

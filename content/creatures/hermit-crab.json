@@ -1,0 +1,201 @@
+{
+  "id": "hermit-crab",
+  "name": "Common hermit crab",
+  "species": "Pagurus bernhardus",
+  "site": "rockpools",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.035,
+    "measure": "long",
+    "text": {
+      "easy": "The hard part of its body is up to 3 or 4 cm long. Small ones live in rockpools.",
+      "full": "The hard shield over the front of its body reaches about 3.5 centimetres. Smaller ones are usually found in rockpools."
+    },
+    "source": "wikipedia-pagurus-bernhardus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 7,
+    "depth": [0.2, 4],
+    "speed": 0.12,
+    "shy": 0.8,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is reddish, and it lives in a borrowed shell. One claw is much bigger.",
+    "full": "A reddish crab living in an empty sea snail shell. Its right claw is much larger than its left."
+  },
+  "hint": {
+    "easy": "Look for a snail shell that walks too fast.",
+    "full": "Watch the seashells in the pool. One of them may have legs."
+  },
+  "facts": [
+    {
+      "id": "shell",
+      "text": {
+        "easy": "It lives in an empty snail shell.",
+        "full": "A hermit crab lives in the empty shell of a sea snail, such as a periwinkle or a whelk."
+      },
+      "source": "adw-pagurus-bernhardus"
+    },
+    {
+      "id": "soft",
+      "behaviour": "hide",
+      "text": {
+        "easy": "Its tail end is soft. The shell keeps it safe.",
+        "full": "The back part of its body is soft and coiled, so it needs a shell for protection."
+      },
+      "source": "adw-pagurus-bernhardus"
+    },
+    {
+      "id": "move",
+      "text": {
+        "easy": "When it grows, it needs a bigger shell.",
+        "full": "A shell that is too small limits its growth, so a hermit crab has to find larger shells."
+      },
+      "source": "adw-pagurus-bernhardus"
+    },
+    {
+      "id": "claw",
+      "text": {
+        "easy": "Its right claw is very big.",
+        "full": "Its right claw is much bigger than its left."
+      },
+      "source": "marlin-hermit-crab"
+    },
+    {
+      "id": "fight",
+      "text": {
+        "easy": "Hermit crabs may fight over a good shell.",
+        "full": "Hermit crabs sometimes fight one another for a shell."
+      },
+      "source": "wikipedia-pagurus-bernhardus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats scraps that it finds.",
+      "full": "It scavenges for scraps and dead animals, and can also filter food from the water."
+    },
+    "source": "wikipedia-pagurus-bernhardus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives around the coasts of Europe.",
+      "full": "It lives on the Atlantic coasts of Europe, from Iceland and Svalbard to Portugal, and in the Mediterranean."
+    },
+    "source": "wikipedia-pagurus-bernhardus"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-pagurus-bernhardus"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "What does a hermit crab live in?",
+        "full": "Where does a hermit crab make its home?"
+      },
+      "options": [
+        {
+          "easy": "A bird nest",
+          "full": "A nest of seaweed"
+        },
+        {
+          "easy": "An empty shell",
+          "full": "An empty sea snail shell"
+        },
+        {
+          "easy": "A bottle",
+          "full": "A hole in the ice"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "A sea snail used to live there.",
+        "full": "Another animal grew it first."
+      },
+      "why": {
+        "easy": "It borrows an old snail shell.",
+        "full": "It lives in a shell left behind by a sea snail."
+      },
+      "source": "adw-pagurus-bernhardus"
+    },
+    {
+      "id": "why",
+      "ask": {
+        "easy": "Why does it need a shell?",
+        "full": "Why does a hermit crab need a shell?"
+      },
+      "options": [
+        {
+          "easy": "To float",
+          "full": "To help it float"
+        },
+        {
+          "easy": "To look smart",
+          "full": "To attract fish"
+        },
+        {
+          "easy": "Its body is soft",
+          "full": "Part of its body is soft"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its tail end is not hard.",
+        "full": "Other crabs are hard all over."
+      },
+      "why": {
+        "easy": "The shell keeps its soft body safe.",
+        "full": "The shell protects its soft, coiled body."
+      },
+      "source": "adw-pagurus-bernhardus"
+    },
+    {
+      "id": "grow",
+      "ask": {
+        "easy": "What does it need when it grows?",
+        "full": "What must a hermit crab find as it grows?"
+      },
+      "options": [
+        {
+          "easy": "A bigger shell",
+          "full": "A larger shell"
+        },
+        {
+          "easy": "A new claw",
+          "full": "A second tail"
+        },
+        {
+          "easy": "A hat",
+          "full": "A warmer sea"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You need new shoes when your feet grow.",
+        "full": "It is like needing bigger shoes."
+      },
+      "why": {
+        "easy": "Its old shell gets too tight.",
+        "full": "A shell that is too small limits its growth."
+      },
+      "source": "adw-pagurus-bernhardus"
+    }
+  ],
+  "eats": ["scraps", "dead animals"],
+  "traits": [
+    "has claws",
+    "lives in a borrowed shell",
+    "has a soft tail end",
+    "lives on the shore",
+    "smaller than your hand"
+  ],
+  "hides": true
+}

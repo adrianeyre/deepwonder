@@ -1,0 +1,234 @@
+{
+  "how": {
+    "easy": "You are very close to an animal. The view moves back slowly. Who is it?",
+    "full": "You are very close to a Creature. The view moves back slowly, and you can stop it whenever you like. Guess when you are ready."
+  },
+  "stop": {
+    "easy": "Stop moving",
+    "full": "Stop moving"
+  },
+  "move": {
+    "easy": "Move back slowly",
+    "full": "Move back slowly"
+  },
+  "step": {
+    "easy": "One step back",
+    "full": "One step back"
+  },
+  "near": {
+    "easy": "Go close again",
+    "full": "Go close again"
+  },
+  "dist": {
+    "easy": "How close",
+    "full": "How close"
+  },
+  "no": {
+    "easy": "Not that one. Move back a little, and look again.",
+    "full": "It is not that one. Move back a little and look again."
+  },
+  "next": {
+    "easy": "Next one",
+    "full": "Next one"
+  },
+  "touch": {
+    "easy": "What you were looking at",
+    "full": "What you were looking at"
+  },
+  "view": {
+    "easy": "A very close view of a Creature’s skin",
+    "full": "A very close view of a Creature’s surface."
+  },
+  "words": {
+    "easy": "In words",
+    "full": "In words"
+  },
+  "waiting": {
+    "easy": "The picture is getting ready.",
+    "full": "The picture is getting ready."
+  },
+  "list": {
+    "green-turtle": {
+      "yaw": 0.5,
+      "pitch": 0.5,
+      "why": {
+        "easy": "Hard plates cover its shell. They are called scutes.",
+        "full": "Its shell is covered with smooth plates called scutes, which fit together like tiles."
+      },
+      "source": "w-green-turtle",
+      "look": {
+        "easy": "Smooth, brown, patchy plates.",
+        "full": "Smooth, brown, patchy plates."
+      }
+    },
+    "common-starfish": {
+      "yaw": 0.3,
+      "pitch": 0.9,
+      "why": {
+        "easy": "It has short white spines and soft bumps.",
+        "full": "Its skin has lines of short white spines, with soft little mounds between them."
+      },
+      "source": "wikipedia-common-starfish",
+      "look": {
+        "easy": "Rough, orange and bumpy.",
+        "full": "Rough, orange and bumpy."
+      }
+    },
+    "emperor-penguin": {
+      "yaw": 0.4,
+      "pitch": 0.2,
+      "why": {
+        "easy": "These are feathers. They keep out the cold.",
+        "full": "Short, stiff feathers overlap to keep out wind and water. They do most of the work of keeping it warm."
+      },
+      "source": "w-emperor-penguin",
+      "look": {
+        "easy": "Dark and close-packed, like a thick coat.",
+        "full": "Dark and close-packed, like a thick coat."
+      }
+    },
+    "sea-otter": {
+      "yaw": 0.4,
+      "pitch": 0.2,
+      "why": {
+        "easy": "This is fur. It is the thickest fur in the world.",
+        "full": "This is the densest fur of any animal. It traps air to keep out the cold."
+      },
+      "source": "wikipedia-sea-otter",
+      "look": {
+        "easy": "Brown, thick and soft.",
+        "full": "Brown, thick and soft."
+      }
+    },
+    "octopus": {
+      "yaw": 0.4,
+      "pitch": 0.3,
+      "why": {
+        "easy": "Its skin can change colour. Tiny bags of colour open and close.",
+        "full": "Its skin holds thousands of tiny sacs of colour. Muscles open and close them, so it can change in a moment."
+      },
+      "source": "w-octopus-cyanea",
+      "look": {
+        "easy": "Blotchy, reddish brown and soft.",
+        "full": "Blotchy, reddish brown and soft."
+      }
+    },
+    "clownfish": {
+      "yaw": 0.4,
+      "pitch": 0.1,
+      "why": {
+        "easy": "Fish have thin scales, like tiles on a roof.",
+        "full": "Thin, overlapping scales cover most bony fish, with a layer of slime on top."
+      },
+      "source": "b-fish-scale",
+      "look": {
+        "easy": "Bright, with bold bands.",
+        "full": "Bright, with bold bands."
+      }
+    },
+    "blacktip-reef-shark": {
+      "yaw": 0.4,
+      "pitch": 0.3,
+      "why": {
+        "easy": "Shark skin is made of tiny teeth. It feels like sandpaper.",
+        "full": "Shark skin is covered with tiny, hard, tooth-like scales called denticles."
+      },
+      "source": "b-fish-scale",
+      "look": {
+        "easy": "Smooth grey from here, but rough to touch.",
+        "full": "Smooth grey from here, but rough to touch."
+      }
+    },
+    "humpback-whale": {
+      "yaw": 0.4,
+      "pitch": 0.1,
+      "why": {
+        "easy": "Whale skin is smooth. Bumps on its head may help it to feel.",
+        "full": "Smooth skin with no scales. The bumps on its head and flippers are rich in nerves, and may help it to feel."
+      },
+      "source": "w-humpback",
+      "look": {
+        "easy": "Dark and smooth, with pale marks.",
+        "full": "Dark and smooth, with pale marks."
+      }
+    },
+    "seahorse": {
+      "yaw": 0.3,
+      "pitch": 0.1,
+      "why": {
+        "easy": "It has no scales. Hard rings make these ridges.",
+        "full": "It has thin skin, not scales, stretched over rings of bony plates."
+      },
+      "source": "w-seahorse",
+      "look": {
+        "easy": "Sandy ridges in rows.",
+        "full": "Sandy ridges in rows."
+      }
+    },
+    "purple-sea-urchin": {
+      "yaw": 0.4,
+      "pitch": 0.4,
+      "why": {
+        "easy": "These are spines. They can move!",
+        "full": "These are spines. Each one moves on a joint like a ball in a socket."
+      },
+      "source": "mba-purple-sea-urchin",
+      "look": {
+        "easy": "Purple spikes, close together.",
+        "full": "Purple spikes, close together."
+      }
+    },
+    "walrus": {
+      "yaw": 0.4,
+      "pitch": 0.2,
+      "why": {
+        "easy": "Its skin is thick and wrinkly. There is lots of fat below.",
+        "full": "Thick, wrinkled skin with very little hair, over a deep layer of blubber."
+      },
+      "source": "wikipedia-walrus",
+      "look": {
+        "easy": "Pinkish brown, with folds.",
+        "full": "Pinkish brown, with folds."
+      }
+    },
+    "marine-iguana": {
+      "yaw": 0.4,
+      "pitch": 0.4,
+      "why": {
+        "easy": "It is a reptile, so it has scales. It is dark, to soak up the sun.",
+        "full": "It has the dry, scaly skin of a reptile. Its dark colour helps it to warm up quickly in the sun."
+      },
+      "source": "wikipedia-marine-iguana",
+      "look": {
+        "easy": "Dark, rough and scaly.",
+        "full": "Dark, rough and scaly."
+      }
+    },
+    "whale-shark": {
+      "yaw": 0.4,
+      "pitch": 0.6,
+      "why": {
+        "easy": "It has pale spots. Every whale shark has its own pattern.",
+        "full": "Pale spots and stripes on dark skin. Every whale shark has its own pattern, so scientists can tell them apart."
+      },
+      "source": "wikipedia-whale-shark",
+      "look": {
+        "easy": "Dark, with rows of pale spots.",
+        "full": "Dark, with rows of pale spots."
+      }
+    },
+    "giant-clam": {
+      "yaw": 0.4,
+      "pitch": 0.7,
+      "why": {
+        "easy": "Its soft lips are bright. Tiny algae live inside them.",
+        "full": "The colourful, soft part is called the mantle. Tiny algae live in it and make food from sunlight."
+      },
+      "source": "w-giant-clam",
+      "look": {
+        "easy": "Pale shell, with something bright at the edge.",
+        "full": "Pale shell, with something bright at the edge."
+      }
+    }
+  }
+}

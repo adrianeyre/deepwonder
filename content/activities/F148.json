@@ -1,0 +1,112 @@
+{
+  "ui": {
+    "none": {
+      "easy": "You have not been on a Dive yet. Here is an example.",
+      "full": "There is no Dive to replay yet, so here is an example route. Your own Dive will appear here after you come back to the Boat."
+    },
+    "title": {
+      "easy": "Your Dive at {site}",
+      "full": "Your Dive at {site}"
+    },
+    "example": {
+      "easy": "An example Dive at {site}",
+      "full": "An example Dive at {site}"
+    },
+    "map": {
+      "easy": "A 3D map of the seabed at {site}. {when} into the Dive, {d} m deep. Use the left and right arrow keys to move through the Dive, and up and down to turn the map.",
+      "full": "A 3D map of the seabed at {site}. {when} into the Dive, {d} m deep. Use the left and right arrow keys to move through the Dive, and up and down to turn the map."
+    },
+    "play": {
+      "easy": "Play",
+      "full": "Play"
+    },
+    "pause": {
+      "easy": "Pause",
+      "full": "Pause"
+    },
+    "time": {
+      "easy": "Moment of the Dive",
+      "full": "Moment of the Dive"
+    },
+    "at": {
+      "easy": "{m} min {s} s",
+      "full": "{m} min {s} s"
+    },
+    "depth": {
+      "easy": "Depth: {d} m",
+      "full": "Depth: {d} m"
+    },
+    "left": {
+      "easy": "Turn the map left",
+      "full": "Turn the map left"
+    },
+    "right": {
+      "easy": "Turn the map right",
+      "full": "Turn the map right"
+    },
+    "tiltUp": {
+      "easy": "Look from higher up",
+      "full": "Look from higher up"
+    },
+    "tiltDown": {
+      "easy": "Look from lower down",
+      "full": "Look from lower down"
+    },
+    "back": {
+      "easy": "Back 10 seconds",
+      "full": "Back 10 seconds"
+    },
+    "on": {
+      "easy": "On 10 seconds",
+      "full": "On 10 seconds"
+    },
+    "found": {
+      "easy": "What happened, and where",
+      "full": "What happened, and where"
+    },
+    "scan": {
+      "easy": "Scanned: {name}",
+      "full": "Scanned: {name}"
+    },
+    "photo": {
+      "easy": "Photo: {name}",
+      "full": "Photo: {name}"
+    },
+    "photoAny": {
+      "easy": "Photo of the view",
+      "full": "Photo of the view"
+    },
+    "goTo": {
+      "easy": "Go to this moment",
+      "full": "Go to this moment"
+    },
+    "nothing": {
+      "easy": "Nothing was Scanned or photographed on this Dive.",
+      "full": "Nothing was Scanned or photographed on this Dive."
+    },
+    "unplaced": {
+      "easy": "Also Scanned: {names}. This Dive did not record where.",
+      "full": "Also Scanned: {names}. This Dive did not record where."
+    },
+    "stay": {
+      "easy": "Your route stays on this device, and only the last Dive is kept.",
+      "full": "Your route stays on this device, and only the last Dive is kept."
+    },
+    "start": {
+      "easy": "Start",
+      "full": "Start"
+    },
+    "end": {
+      "easy": "End",
+      "full": "End"
+    },
+    "key": {
+      "easy": "Round markers are Scans. Square markers are photos.",
+      "full": "Round markers are Scans. Square markers are photos."
+    },
+    "flat": {
+      "easy": "Heights are drawn taller than they are, so that they are easy to see.",
+      "full": "Heights are drawn taller than they are, so that they are easy to see."
+    }
+  }
+}

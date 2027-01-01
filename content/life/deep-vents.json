@@ -1,0 +1,749 @@
+[
+  {
+    "kind": "animal",
+    "id": "pale-ghost-shark",
+    "name": "Pale ghost shark",
+    "species": "Hydrolagus pallidus",
+    "site": "vents",
+    "group": "shark or ray",
+    "lives": {
+      "note": "OBIS has it at the TAG vent field, 26.1 north and 44.8 west, at 3,650 m. The Handbook of vent fauna says that it swims gently above the seabed, away from the hot water.",
+      "source": "l-obis-tag-ghost-shark"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "long",
+      "source": "l-vent-fauna-handbook"
+    },
+    "references": [
+      {
+        "url": "https://media.leibniz-lib.de/eaurls/image/216639/full/full/0/ZMH-ICH-0025394%20S.jpg",
+        "checked": "Outline, eye, spine, and the place and length of every fin on a museum specimen"
+      },
+      {
+        "url": "https://www.ncei.noaa.gov/waf/dsc-data/images/001202/1202183.jpg",
+        "checked": "Pale colour of a living one, seen from far off"
+      },
+      {
+        "url": "https://zenodo.org/records/13322540",
+        "checked": "Colour, snout and fins in the written description"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [3480, 3650],
+      "speed": 0.45,
+      "shy": 3
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.55
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cutthroat-eel",
+    "name": "Cutthroat eel",
+    "species": "Synaphobranchus kaupii",
+    "site": "vents",
+    "group": "bony fish",
+    "lives": {
+      "note": "OBIS has it at the TAG vent field at 3,650 m. We chose this species because Ilyophis saldanhai is only recorded at another vent field, Broken Spur, and shallower.",
+      "source": "l-obis-tag-cutthroat-eel"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "l-fishbase-synaphobranchus-kaupii"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/470521520",
+        "checked": "Outline and pale look of a living one over the seabed"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/186821982",
+        "checked": "Head, long mouth, bluish belly and side fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/615765347",
+        "checked": "Brown-grey colour, and fins that meet round the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [3520, 3660],
+      "speed": 0.4,
+      "shy": 1.6,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "vent-squat-lobster",
+    "name": "Vent squat lobster",
+    "species": "Munidopsis exuta",
+    "site": "vents",
+    "group": "crustacean",
+    "lives": {
+      "note": "The paper lists females from TAG, 26 degrees 8 minutes north, at 3,650 m.",
+      "source": "l-munidopsis-exuta"
+    },
+    "size": {
+      "metres": 0.075,
+      "measure": "long",
+      "source": "l-munidopsis-exuta"
+    },
+    "references": [
+      {
+        "url": "https://www.vliz.be/imisdocs/publications/385770.pdf",
+        "checked": "Outline, beak, spines, claws, legs and ridges in Figures 3 and 4. The length with claws was measured on Figure 3"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/1107398",
+        "checked": "How a living Munidopsis stands, and its pale colour"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Munidopsis_tridentata.jpg",
+        "checked": "Claws, legs and tucked tail of a relative"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 12,
+      "depth": [3500, 3700],
+      "vent": [1, 8],
+      "speed": 0.04,
+      "shy": 0.8,
+      "special": ["crawl", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "vent-brittle-star",
+    "name": "Vent brittle star",
+    "species": "Ophioctenella acies",
+    "site": "vents",
+    "group": "echinoderm",
+    "lives": {
+      "note": "OBIS has it at TAG at 3,650 m, and the Handbook of vent fauna names all vent fields of the ridge except Menez Gwen.",
+      "source": "l-obis-tag-brittle-star"
+    },
+    "size": {
+      "metres": 0.036,
+      "measure": "wide",
+      "source": "l-ophioctenella-thesis"
+    },
+    "references": [
+      {
+        "url": "https://matheo.uliege.be/bitstream/2268.2/23915/4/Master's%20Thesis%20Oceane%20Rosenberg.pdf",
+        "checked": "Disc, plates, arm spines and colour in Figure 7, and arm length against disc in Figure 14"
+      },
+      {
+        "url": "https://collections.nmnh.si.edu/media/?i=17214052&h=2000",
+        "checked": "Thin arms and pale brown colour of a fresh one"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 30,
+      "depth": [3500, 3700],
+      "vent": [0.3, 5],
+      "speed": 0.01,
+      "shy": 0.3
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "vent-limpet",
+    "name": "Vent limpet",
+    "species": "Pseudorimula midatlantica",
+    "site": "vents",
+    "group": "mollusc",
+    "lives": {
+      "note": "It lives on the Mid-Atlantic Ridge, where this Dive Site is. It was first described from the Snake Pit vents there, at 3,478 m. We found no record from TAG, another vent field on the ridge.",
+      "source": "l-mclean-pseudorimula"
+    },
+    "size": {
+      "metres": 0.008,
+      "measure": "long",
+      "source": "l-mclean-pseudorimula"
+    },
+    "references": [
+      {
+        "url": "https://decapoda.nhm.org/pdfs/32465/32465.pdf",
+        "checked": "Outline, height, top, slit and ribs in Figures 1 to 3, and measurements"
+      },
+      {
+        "url": "https://zenodo.org/records/13322540",
+        "checked": "Shape, slit and ribs in the written description of the genus"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 36,
+      "depth": [3500, 3700],
+      "vent": [0.1, 1.5],
+      "speed": 0.004,
+      "shy": 0.2
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "vent-scale-worm",
+    "name": "Vent scale worm",
+    "species": "Branchipolynoe seepensis",
+    "site": "vents",
+    "group": "worm",
+    "lives": {
+      "note": "It lives inside vent mussels on the Mid-Atlantic Ridge, where this Dive Site is. The records are from the Snake Pit vents, at 3,420 to 3,500 m. TAG, another vent field on the ridge, has no mussels, so it comes with the mussels that the game already has here.",
+      "source": "l-obis-tag-scale-worm"
+    },
+    "size": {
+      "metres": 0.03,
+      "measure": "long",
+      "source": "l-vent-fauna-handbook"
+    },
+    "references": [
+      {
+        "url": "https://www.mdpi.com/1424-2818/11/9/153",
+        "checked": "Outline, scales, gills, feet and red colour of close relatives in the figures"
+      },
+      {
+        "url": "https://zenodo.org/records/13322540",
+        "checked": "Number of segments and scales, and the bare back, in the written description"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 8,
+      "depth": [3500, 3700],
+      "vent": [0.5, 3.5],
+      "speed": 0.02,
+      "shy": 0.4
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "mirocaris-shrimp",
+    "name": "Mirocaris shrimp",
+    "species": "Mirocaris fortunata",
+    "site": "vents",
+    "group": "crustacean",
+    "lives": {
+      "note": "OBIS has it at TAG at 3,650 m.",
+      "source": "l-obis-tag-mirocaris"
+    },
+    "size": {
+      "metres": 0.03,
+      "measure": "long",
+      "source": "l-wikipedia-mirocaris"
+    },
+    "references": [
+      {
+        "url": "https://www.vliz.be/imisdocs/publications/289277.pdf",
+        "checked": "Body, blunt head, legs and tail in the drawings"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/12467522",
+        "checked": "Pale colour and size beside other vent animals"
+      }
+    ],
+    "behaviour": {
+      "style": "swarm",
+      "count": 40,
+      "depth": [3500, 3700],
+      "vent": [0, 0.4],
+      "speed": 0.25,
+      "shy": 0.6,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "vent-whelk",
+    "name": "Vent whelk",
+    "species": "Phymorhynchus moskalevi",
+    "site": "vents",
+    "group": "mollusc",
+    "lives": {
+      "note": "OBIS has it at TAG at 3,650 m.",
+      "source": "l-obis-tag-whelk"
+    },
+    "size": {
+      "metres": 0.045,
+      "measure": "long",
+      "source": "l-wikipedia-phymorhynchus-moskalevi"
+    },
+    "references": [
+      {
+        "url": "https://collections.nmnh.si.edu/media/?i=17169499&h=1840",
+        "checked": "Spire, last whorl, white colour and fine ridges of a Phymorhynchus"
+      },
+      {
+        "url": "https://zenodo.org/records/13322540",
+        "checked": "Number of ridges, share of the last whorl, opening and head in the written description"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 14,
+      "depth": [3500, 3700],
+      "vent": [1, 7],
+      "speed": 0.008,
+      "shy": 0.3
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "white-smoker",
+    "name": "White smokers",
+    "species": "Zinc-rich white smoker chimneys",
+    "site": "vents",
+    "lives": {
+      "note": "The Kremlin area of the TAG mound, at about 3,650 m, has white smokers up to 2 m tall. The cloudy water that rises from them is not part of the model.",
+      "source": "l-odp-158-chimneys"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "tall",
+      "source": "l-odp-158-chimneys"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Champagne_vent_white_smokers.jpg",
+        "checked": "Short pale chimneys in groups on broken ground, at another vent field"
+      },
+      {
+        "url": "https://tos.org/oceanography/assets/docs/20-1_tivey.pdf",
+        "checked": "Rough skin, blunt tops, and pale crust on rust in Figure 5"
+      }
+    ],
+    "count": 7,
+    "depth": [3500, 3700],
+    "grows": [0.9, 2],
+    "sink": 0.03,
+    "solid": {
+      "radius": 0.2,
+      "height": 0.9
+    },
+    "tint": ["#ffffff", "#efe8da", "#dcd8cf"],
+    "place": "vents"
+  },
+  {
+    "kind": "thing",
+    "id": "beehive-chimney",
+    "name": "Beehive chimneys",
+    "species": "Beehive-shaped diffuser chimneys",
+    "site": "vents",
+    "lives": {
+      "note": "A field of beehive-shaped chimneys rich in zinc stands on the lower terrace of the TAG mound, about 70 m from the black smokers. The game sets them closer.",
+      "source": "l-tag-kremlin-chimneys"
+    },
+    "size": {
+      "metres": 1.1,
+      "measure": "tall",
+      "source": "l-tag-kremlin-chimneys"
+    },
+    "references": [
+      {
+        "url": "https://www.nature.com/articles/s43247-022-00518-2",
+        "checked": "The beehive shape in the text"
+      },
+      {
+        "url": "https://tos.org/oceanography/assets/docs/20-1_tivey.pdf",
+        "checked": "Round top, solid middle and lumpy skin of a diffuser chimney in Figure 5b"
+      }
+    ],
+    "count": 6,
+    "depth": [3500, 3700],
+    "grows": [0.7, 1.4],
+    "sink": 0.03,
+    "solid": {
+      "radius": 0.28,
+      "height": 0.85
+    },
+    "tint": ["#ffffff", "#e9e0d0", "#d5d0c8"],
+    "place": "vents"
+  },
+  {
+    "kind": "thing",
+    "id": "bacterial-mat",
+    "name": "Bacterial mats",
+    "species": "Iron mats made by Zetaproteobacteria",
+    "site": "vents",
+    "lives": {
+      "note": "The study took samples of rust-coloured mats at TAG, at about 3,600 m, where warm water seeps out beside the black smokers.",
+      "source": "l-plos-iron-mats"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "wide",
+      "source": "l-plos-iron-mats"
+    },
+    "references": [
+      {
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119284",
+        "checked": "Colour, curdled lumps and ragged edges of two mats at TAG in Figure 1b. The width was judged from that figure"
+      },
+      {
+        "url": "https://tos.org/oceanography/assets/docs/20-1_tivey.pdf",
+        "checked": "Rust and yellow crust on the TAG mound itself in Figure 5d"
+      }
+    ],
+    "count": 16,
+    "depth": [3500, 3700],
+    "grows": [0.7, 2.1],
+    "sink": 0,
+    "tint": ["#ffffff", "#f3dcb4", "#e7c79c", "#fff0d0"],
+    "place": "vents"
+  },
+  {
+    "kind": "thing",
+    "id": "pillow-lava",
+    "name": "Pillow lava",
+    "species": "Basalt pillow lava",
+    "site": "vents",
+    "lives": {
+      "note": "Pillow lavas covered by sediment lie round the TAG mound.",
+      "source": "l-odp-158-introduction"
+    },
+    "size": {
+      "metres": 2.6,
+      "measure": "wide",
+      "source": "l-wikipedia-pillow-lava"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Nur05018-Pillow_lavas_off_Hawaii.jpg",
+        "checked": "Round lumps, fine ridges, cracks and mud on top"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pillow_lava",
+        "checked": "Size of single pillows, and other pictures"
+      }
+    ],
+    "count": 34,
+    "depth": [3480, 3700],
+    "grows": [1.6, 3.6],
+    "sink": 0.03,
+    "solid": {
+      "radius": 0.26,
+      "height": 0.26
+    },
+    "tint": ["#ffffff", "#d9d6d0", "#c9c9cc"]
+  },
+  {
+    "kind": "animal",
+    "id": "supergiant-amphipod",
+    "name": "Supergiant amphipod",
+    "species": "Alicella gigantea",
+    "site": "mariana",
+    "group": "crustacean",
+    "lives": {
+      "note": "Landers of the 2014 cruise filmed it in the Mariana Trench at 6,008 and 6,196 m. World records run from 3,890 to 8,931 m.",
+      "source": "l-falkor-mariana-2014"
+    },
+    "size": {
+      "metres": 0.28,
+      "measure": "long",
+      "source": "l-alicella-distribution"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/1435265",
+        "checked": "Whole animal from the side: plates, legs, prongs and feelers"
+      },
+      {
+        "url": "https://datadocs.bco-dmo.org/d3/data_docs/Mariana_Perspectives/FK141109_Cruise_Report_JDC_2015-01-12.pdf",
+        "checked": "White colour, slim outline from above and spread prongs in Figure 13"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [6000, 6800],
+      "speed": 0.35,
+      "shy": 1.2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "hadal-cusk-eel",
+    "name": "Hadal cusk eel",
+    "species": "Bassozetus",
+    "site": "mariana",
+    "group": "bony fish",
+    "lives": {
+      "note": "Cameras saw Bassozetus in the Mariana Trench from 4,506 to 6,198 m. The kinds are hard to tell apart on film, so only the genus is named.",
+      "source": "l-linley-hadal-fish-2017"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "l-fishbase-bassozetus-levistomatus"
+    },
+    "references": [
+      {
+        "url": "https://ndownloader.figshare.com/files/69817716",
+        "checked": "Head, colour, fins and pointed tail in Figure 5"
+      },
+      {
+        "url": "https://binary.pensoft.net/fig/1668700",
+        "checked": "Outline of living cusk eels from several sides"
+      },
+      {
+        "url": "https://datadocs.bco-dmo.org/d3/data_docs/Mariana_Perspectives/FK141109_Cruise_Report_JDC_2015-01-12.pdf",
+        "checked": "Bassozetus in the Mariana Trench in Figure 13"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [5500, 6190],
+      "speed": 0.35,
+      "shy": 1.6
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "abyssal-grenadier",
+    "name": "Abyssal grenadier",
+    "species": "Coryphaenoides yaquinae",
+    "site": "mariana",
+    "group": "bony fish",
+    "lives": {
+      "note": "Cameras saw it in the Mariana Trench down to 7,012 m.",
+      "source": "l-linley-hadal-fish-2016"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "l-fishbase-coryphaenoides-yaquinae"
+    },
+    "references": [
+      {
+        "url": "https://datadocs.bco-dmo.org/d3/data_docs/Mariana_Perspectives/FK141109_Cruise_Report_JDC_2015-01-12.pdf",
+        "checked": "Living ones in the Mariana Trench from above and from the side in Figure 13"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/195476113",
+        "checked": "Colour, head and fins of a living relative"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/195476122",
+        "checked": "Fins, scales and barbel of a relative in a drawing"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 5,
+      "depth": [5300, 7000],
+      "speed": 0.4,
+      "shy": 1.8,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "hadal-scale-worm",
+    "name": "Hadal scale worm",
+    "species": "Macellicephalinae",
+    "site": "mariana",
+    "group": "worm",
+    "lives": {
+      "note": "It takes the place of the acorn worm, which is not recorded near the Challenger Deep. Cameras have photographed scale worms of this kind in the Mariana Trench from about 7,000 m down to 10,925 m. Nobody can name the species from a photograph.",
+      "source": "l-hadal-scale-worms"
+    },
+    "size": {
+      "metres": 0.065,
+      "measure": "long",
+      "source": "l-hadal-trench-life"
+    },
+    "references": [
+      {
+        "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0967063725000494-gr5.jpg",
+        "checked": "Sixteen photographs in trenches: two rows of blue-white scales, gold bristles, and long feelers at the head and tail"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12651276/",
+        "checked": "Number of segments, and the outline and feet of a close relative from above and below"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 8,
+      "depth": [10600, 10925],
+      "speed": 0.02,
+      "shy": 0.4
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "hadal-anemone",
+    "name": "Hadal anemone",
+    "species": "Galatheanthemum",
+    "site": "mariana",
+    "group": "cnidarian",
+    "lives": {
+      "note": "OBIS has Galatheanthemum profundale beside the Challenger Deep at 10,630 m. Another one was collected at 9,462 m at 11 degrees 19 minutes north.",
+      "source": "l-obis-galatheanthemum"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "tall",
+      "source": "l-galatheanthemum-mt-2020"
+    },
+    "references": [
+      {
+        "url": "https://binary.pensoft.net/fig/1674478",
+        "checked": "Dark thin column with a white crown, and the shape of the tentacles"
+      },
+      {
+        "url": "https://collections.nmnh.si.edu/media/?i=94537&h=2000",
+        "checked": "Brown wrinkled tube of a museum specimen"
+      }
+    ],
+    "behaviour": {
+      "style": "fixed",
+      "count": 14,
+      "depth": [10290, 10630],
+      "speed": 0,
+      "shy": 0.5
+    },
+    "look": {
+      "motion": "sway",
+      "beat": 0.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "xenophyophore",
+    "name": "Xenophyophores",
+    "species": "Xenophyophoroidea",
+    "site": "mariana",
+    "group": "single cell",
+    "lives": {
+      "note": "Drop cameras saw them in the Sirena Deep of the Mariana Trench down to 10,641 m. Each one is a single cell and not an animal.",
+      "source": "l-scripps-giant-amoebas"
+    },
+    "size": {
+      "metres": 0.12,
+      "measure": "wide",
+      "source": "l-scripps-giant-amoebas"
+    },
+    "references": [
+      {
+        "url": "https://binary.pensoft.net/fig/1667035",
+        "checked": "Ball of folded walls with deep holes, and the colour of the mud"
+      },
+      {
+        "url": "https://binary.pensoft.net/fig/1667036",
+        "checked": "Other shapes and sizes of the folds"
+      }
+    ],
+    "behaviour": {
+      "style": "fixed",
+      "count": 20,
+      "depth": [10290, 10641],
+      "speed": 0,
+      "shy": 0
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "venus-flower-basket",
+    "name": "Venus' flower basket",
+    "species": "Euplectella crassistellata",
+    "site": "mariana",
+    "lives": {
+      "note": "The World Register of Marine Species has a record about 750 km from here at 5,029 m. It stands on a rock wall beside the way down. The wall is closer to the Challenger Deep than any real one at that depth.",
+      "source": "l-worms-euplectella-crassistellata"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "tall",
+      "source": "l-wikipedia-venus-flower-basket"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/239134047",
+        "checked": "White tube with rows of holes, ridges and threads of a living glass sponge"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/239134075",
+        "checked": "Net across the open top"
+      },
+      {
+        "url": "https://binary.pensoft.net/fig/1674480",
+        "checked": "Outline of deep glass sponges on rock"
+      }
+    ],
+    "count": 8,
+    "depth": [4900, 5100],
+    "grows": [0.15, 0.3],
+    "sink": 0.04,
+    "tilt": 0.12,
+    "at": [
+      [14.7, -5.2, 0.4],
+      [14.6, -6.7, 2.1],
+      [15.9, -4.4, 1.2],
+      [16.3, -6.2, 3.3],
+      [13.6, -8.1, 5.1],
+      [12, -8.7, 4.4],
+      [18.6, -4.5, 0.9],
+      [18.4, -2.3, 2.8]
+    ]
+  }
+]

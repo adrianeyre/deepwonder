@@ -1,0 +1,197 @@
+{
+  "id": "cookiecutter-shark",
+  "name": "Cookiecutter shark",
+  "species": "Isistius brasiliensis",
+  "site": "deep",
+  "group": "shark or ray",
+  "size": {
+    "metres": 0.45,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as your arm.",
+      "full": "Males grow to 42 centimetres, and females to 56 centimetres."
+    },
+    "source": "life-w-cookiecutter-shark"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1000, 2000],
+    "speed": 0.7,
+    "shy": 2,
+    "special": ["glow", "feed"],
+    "night": {
+      "depth": [100, 500]
+    }
+  },
+  "look": {
+    "easy": "It is small and brown, like a fat cigar, with big round lips and green eyes.",
+    "full": "A small, brown shark shaped like a cigar, with big eyes, thick lips and a dark collar."
+  },
+  "hint": {
+    "easy": "Look for a soft green glow with a dark collar.",
+    "full": "At night, look for a small green glow with a dark band behind it."
+  },
+  "facts": [
+    {
+      "id": "bite",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It bites out a round piece of a bigger animal, like a cutter in biscuit dough.",
+        "full": "It holds on with its lips, and then twists to cut out a round plug of flesh."
+      },
+      "source": "life-w-cookiecutter-shark"
+    },
+    {
+      "id": "glow",
+      "behaviour": "glow",
+      "text": {
+        "easy": "Its tummy glows green.",
+        "full": "The underside of its body glows green, except for a dark collar round its throat."
+      },
+      "source": "life-w-cookiecutter-shark"
+    },
+    {
+      "id": "victims",
+      "text": {
+        "easy": "It bites whales, tuna and even big sharks. The bite gets better.",
+        "full": "It bites whales, dolphins, large fish and even great white sharks. Most of them heal."
+      },
+      "source": "life-w-cookiecutter-shark"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its bottom teeth fall out all together, and it swallows them.",
+        "full": "It sheds its lower teeth as a whole set, and swallows them."
+      },
+      "source": "life-w-cookiecutter-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It bites bits out of big animals. It eats squid whole.",
+      "full": "It takes bites out of large animals, and eats squid and other small prey whole."
+    },
+    "source": "life-w-cookiecutter-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm oceans all around the world.",
+      "full": "It lives in warm oceans all around the world, often near islands."
+    },
+    "source": "life-w-cookiecutter-shark"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "life-w-cookiecutter-shark"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "How did it get its name?",
+        "full": "How did it get its name?"
+      },
+      "options": [
+        {
+          "easy": "It bites out round pieces",
+          "full": "It bites out round pieces"
+        },
+        {
+          "easy": "It eats cookies",
+          "full": "It eats cookies"
+        },
+        {
+          "easy": "It bakes",
+          "full": "It bakes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of biscuit dough.",
+        "full": "Think of biscuit dough."
+      },
+      "why": {
+        "easy": "Its bite is round, like a cookie cutter makes.",
+        "full": "Its bite is round, as if made with a cookie cutter."
+      },
+      "source": "life-w-cookiecutter-shark"
+    },
+    {
+      "id": "glow",
+      "ask": {
+        "easy": "What colour does it glow?",
+        "full": "What colour does it glow?"
+      },
+      "options": [
+        {
+          "easy": "Green",
+          "full": "Green"
+        },
+        {
+          "easy": "Red",
+          "full": "Red"
+        },
+        {
+          "easy": "Purple",
+          "full": "Purple"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Like grass.",
+        "full": "Like grass."
+      },
+      "why": {
+        "easy": "Its tummy glows green.",
+        "full": "Its tummy glows green."
+      },
+      "source": "life-w-cookiecutter-shark"
+    },
+    {
+      "id": "day",
+      "ask": {
+        "easy": "Where does it go in the day?",
+        "full": "Where does it go in the day?"
+      },
+      "options": [
+        {
+          "easy": "Down into the deep",
+          "full": "Down into the deep"
+        },
+        {
+          "easy": "On to the beach",
+          "full": "On to the beach"
+        },
+        {
+          "easy": "Into a river",
+          "full": "Into a river"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is dark there.",
+        "full": "It is dark there."
+      },
+      "why": {
+        "easy": "It dives 1 kilometre down or more.",
+        "full": "It dives 1 kilometre down or more."
+      },
+      "source": "life-w-cookiecutter-shark"
+    }
+  ],
+  "eats": ["fish", "squid", "whale"],
+  "traits": ["has fins", "glows", "has live young", "lives in the deep"],
+  "night": {
+    "text": {
+      "easy": "By day it is very deep. At night it swims up to feed.",
+      "full": "It spends the day 1 kilometre or more down, and rises towards the surface at dusk."
+    },
+    "source": "life-w-cookiecutter-shark"
+  }
+}

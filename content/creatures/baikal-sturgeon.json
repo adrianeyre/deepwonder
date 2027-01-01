@@ -1,0 +1,179 @@
+{
+  "id": "baikal-sturgeon",
+  "name": "Baikal sturgeon",
+  "species": "Acipenser baerii baicalensis",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.4,
+    "measure": "long",
+    "text": {
+      "easy": "It can be as long as a grown-up is tall. Some grow longer.",
+      "full": "Siberian sturgeon, the species it belongs to, can reach 2 metres long."
+    },
+    "source": "fishbase-acipenser-baerii"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [5, 150],
+    "speed": 0.6,
+    "shy": 2,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has a long nose. Bony plates run along its body.",
+    "full": "A long, grey-brown fish with a long snout, five rows of bony plates and four feelers in front of its mouth."
+  },
+  "hint": {
+    "easy": "Look near the lake bed for a big fish with a pointed nose.",
+    "full": "Search close to the lake bed for a large fish with rows of bony plates."
+  },
+  "facts": [
+    {
+      "id": "age",
+      "text": {
+        "easy": "It can live for about 60 years.",
+        "full": "It can live for up to 60 years, and is not ready to breed until it is more than 10 years old."
+      },
+      "source": "wikipedia-siberian-sturgeon"
+    },
+    {
+      "id": "plates",
+      "text": {
+        "easy": "It has bony plates to protect its body.",
+        "full": "Instead of ordinary scales it has five rows of bony plates, called scutes."
+      },
+      "source": "fishbase-acipenser-baerii"
+    },
+    {
+      "id": "feelers",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It finds its food on the lake bed.",
+        "full": "It feeds on small animals that live on the bottom, such as crustaceans and insect larvae."
+      },
+      "source": "wikipedia-siberian-sturgeon"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small animals on the bottom.",
+      "full": "It eats animals that live on the bottom, such as crustaceans and the larvae of midges."
+    },
+    "source": "wikipedia-siberian-sturgeon"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Lake Baikal, and swims up a river to lay eggs.",
+      "full": "It lives in Lake Baikal, and swims up the Selenga River to breed."
+    },
+    "source": "wikipedia-siberian-sturgeon"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "There are very few left. They need to be left alone.",
+      "full": "Critically Endangered. Illegal fishing and damage to its rivers have caused a steep fall in numbers."
+    },
+    "source": "wikipedia-siberian-sturgeon"
+  },
+  "quiz": [
+    {
+      "id": "age",
+      "ask": {
+        "easy": "How long can it live?",
+        "full": "How long can a Siberian sturgeon live?"
+      },
+      "options": [
+        {
+          "easy": "About 60 years",
+          "full": "Up to 60 years"
+        },
+        {
+          "easy": "About 1 year",
+          "full": "Up to 1 year"
+        },
+        {
+          "easy": "About 5 years",
+          "full": "Up to 5 years"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a very long time.",
+        "full": "It is a very long time."
+      },
+      "why": {
+        "easy": "Some are as old as a grandparent.",
+        "full": "It can live for up to 60 years."
+      },
+      "source": "wikipedia-siberian-sturgeon"
+    },
+    {
+      "id": "body",
+      "ask": {
+        "easy": "What covers its body in rows?",
+        "full": "What are the rows along its body made of?"
+      },
+      "options": [
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        },
+        {
+          "easy": "Bony plates",
+          "full": "Bony plates"
+        },
+        {
+          "easy": "Fur",
+          "full": "Fur"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are hard.",
+        "full": "They are hard."
+      },
+      "why": {
+        "easy": "They protect the fish.",
+        "full": "It has five rows of bony plates."
+      },
+      "source": "fishbase-acipenser-baerii"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Where does it find food?",
+        "full": "Where does it look for food?"
+      },
+      "options": [
+        {
+          "easy": "In the trees",
+          "full": "In overhanging trees"
+        },
+        {
+          "easy": "At the top",
+          "full": "At the surface"
+        },
+        {
+          "easy": "On the bottom",
+          "full": "On the lake bed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its mouth is under its nose.",
+        "full": "Its mouth is under its nose."
+      },
+      "why": {
+        "easy": "It eats small animals there.",
+        "full": "It eats small animals that live on the bottom."
+      },
+      "source": "wikipedia-siberian-sturgeon"
+    }
+  ],
+  "eats": ["crustaceans", "insect larvae"],
+  "traits": ["has fins", "has bony plates", "has feelers", "lives in fresh water", "lives in cold water"]
+}

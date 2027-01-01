@@ -1,0 +1,191 @@
+{
+  "id": "weddell-seal",
+  "name": "Weddell seal",
+  "species": "Leptonychotes weddellii",
+  "say": "WED-ull seal",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 metres long.",
+      "full": "Both males and females are about 3 metres long and weigh about 400 to 500 kilograms."
+    },
+    "source": "aad-weddell-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [2, 160],
+    "speed": 1.4,
+    "shy": 3,
+    "breath": 110,
+    "special": ["rest"],
+    "haulsOut": true,
+    "ashore": 1
+  },
+  "look": {
+    "easy": "It has a round body, a small head and a mouth that seems to smile.",
+    "full": "A bulky body with short front flippers, a small head and an upturned mouth."
+  },
+  "hint": {
+    "easy": "Look for a hole in the ice. Someone uses it to breathe.",
+    "full": "Wait near a breathing hole in the ice. Someone with whiskers may come up."
+  },
+  "facts": [
+    {
+      "id": "hole",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe at a hole in the ice.",
+        "full": "Weddell seals live beneath the ice and keep breathing holes open in it. They come up to the holes for air."
+      },
+      "source": "aad-weddell-seal"
+    },
+    {
+      "id": "haulout",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It climbs onto the ice to rest.",
+        "full": "Weddell seals leave the water to rest on the ice, staying close to their holes."
+      },
+      "source": "aad-weddell-seal"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It can dive for up to an hour.",
+        "full": "They can dive deeper than 600 metres, and have been known to stay down for up to an hour."
+      },
+      "source": "w-weddell-seal"
+    },
+    {
+      "id": "whiskers",
+      "text": {
+        "easy": "It is dark under the ice in winter. Its whiskers help it to find fish.",
+        "full": "In the dark Antarctic winter, it uses its very sensitive whiskers to feel the trail that a swimming fish leaves in the water."
+      },
+      "source": "w-weddell-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and prawns.",
+      "full": "Mostly fish, such as Antarctic cod and silverfish, with squid, prawns and other crustaceans."
+    },
+    "source": "w-weddell-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives all around Antarctica.",
+      "full": "The coasts all around Antarctica, close to ice that is joined to the land."
+    },
+    "source": "aad-weddell-seal"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them now.",
+      "full": "Least Concern. Numbers recovered after seal hunting ended."
+    },
+    "source": "w-weddell-seal"
+  },
+  "quiz": [
+    {
+      "id": "hole",
+      "ask": {
+        "easy": "Where does it breathe when the sea is frozen?",
+        "full": "How does a Weddell seal breathe when ice covers the sea?"
+      },
+      "options": [
+        {
+          "easy": "At a hole in the ice",
+          "full": "At a breathing hole in the ice"
+        },
+        {
+          "easy": "Inside a shell",
+          "full": "From bubbles in a shell"
+        },
+        {
+          "easy": "It does not breathe",
+          "full": "It breathes water"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a gap in the ice.",
+        "full": "It keeps a gap open."
+      },
+      "why": {
+        "easy": "It pops up at a hole to breathe.",
+        "full": "It keeps holes open and returns to them for air."
+      },
+      "source": "aad-weddell-seal"
+    },
+    {
+      "id": "whiskers",
+      "ask": {
+        "easy": "What helps it to find fish in the dark?",
+        "full": "What helps it to find fish in the dark of winter?"
+      },
+      "options": [
+        {
+          "easy": "Its tail",
+          "full": "Its tail"
+        },
+        {
+          "easy": "A lamp",
+          "full": "Glowing skin"
+        },
+        {
+          "easy": "Its whiskers",
+          "full": "Its whiskers"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Cats have them too.",
+        "full": "They are on its face, and very sensitive."
+      },
+      "why": {
+        "easy": "Its whiskers can feel a fish swim past.",
+        "full": "Its whiskers feel the moving water that a fish leaves behind."
+      },
+      "source": "w-weddell-seal"
+    },
+    {
+      "id": "long",
+      "ask": {
+        "easy": "How long can it stay under water?",
+        "full": "For how long can a Weddell seal dive?"
+      },
+      "options": [
+        {
+          "easy": "One second",
+          "full": "About ten seconds"
+        },
+        {
+          "easy": "Up to an hour",
+          "full": "Up to an hour"
+        },
+        {
+          "easy": "A whole year",
+          "full": "A whole week"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a long time, but not a whole day.",
+        "full": "It is about as long as a lesson at school."
+      },
+      "why": {
+        "easy": "It can stay down for up to an hour.",
+        "full": "Dives of up to an hour have been recorded."
+      },
+      "source": "w-weddell-seal"
+    }
+  ],
+  "eats": ["large fish", "small fish", "squid", "shrimp"],
+  "traits": ["breathes air", "is a mammal", "has flippers", "has whiskers", "lives in cold water"]
+}

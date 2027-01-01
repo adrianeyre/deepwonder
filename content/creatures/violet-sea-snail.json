@@ -1,0 +1,185 @@
+{
+  "id": "violet-sea-snail",
+  "name": "Violet sea snail",
+  "species": "Janthina janthina",
+  "site": "sargasso",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.06,
+    "measure": "long",
+    "text": {
+      "easy": "Its shell is 4 cm wide. That is as wide as a big coin.",
+      "full": "Its shell is up to 4 centimetres wide."
+    },
+    "source": "l-wikipedia-janthina-janthina"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 7,
+    "depth": [0.02, 0.08],
+    "speed": 0.05,
+    "shy": 0.2
+  },
+  "look": {
+    "easy": "It is a purple snail that hangs under bubbles.",
+    "full": "A violet, paper-thin, rounded shell that hangs upside down from a raft of bubbles."
+  },
+  "hint": {
+    "easy": "Look at the top of the water for white bubbles with a purple snail below.",
+    "full": "Look at the surface for a small raft of bubbles with a violet shell under it."
+  },
+  "facts": [
+    {
+      "id": "raft",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It makes a boat from bubbles!",
+        "full": "It makes a raft of air bubbles covered with slime, and hangs from it."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    {
+      "id": "swim",
+      "text": {
+        "easy": "It cannot swim. Without its bubbles it sinks.",
+        "full": "Adults cannot swim, so they depend on their raft to stay up."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    {
+      "id": "colour",
+      "text": {
+        "easy": "Its shell is dark purple on one side and light on the other. That makes it hard to see.",
+        "full": "Because it hangs upside down, the dark side of its shell is at the top and the pale side is below, which hides it."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "It starts as a male and turns into a female later.",
+        "full": "It begins life as a male, and later changes into a female."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small animals that float, like the Portuguese man o’ war.",
+      "full": "It eats the by-the-wind sailor and the Portuguese man o’ war."
+    },
+    "source": "l-wikipedia-janthina-janthina"
+  },
+  "range": {
+    "text": {
+      "easy": "It floats on warm seas all round the world.",
+      "full": "It floats on warm and mild seas all round the world."
+    },
+    "source": "l-wikipedia-janthina-janthina"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-janthina-janthina"
+  },
+  "quiz": [
+    {
+      "id": "raft",
+      "ask": {
+        "easy": "What is its boat made of?",
+        "full": "What is its boat made of?"
+      },
+      "options": [
+        {
+          "easy": "Bubbles",
+          "full": "Bubbles"
+        },
+        {
+          "easy": "Wood",
+          "full": "Wood"
+        },
+        {
+          "easy": "Ice",
+          "full": "Ice"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Pop!",
+        "full": "Pop!"
+      },
+      "why": {
+        "easy": "It makes a raft of bubbles.",
+        "full": "It makes a raft of bubbles."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    {
+      "id": "swim",
+      "ask": {
+        "easy": "What happens if it loses its bubbles?",
+        "full": "What happens if it loses its bubbles?"
+      },
+      "options": [
+        {
+          "easy": "It sinks",
+          "full": "It sinks"
+        },
+        {
+          "easy": "It flies",
+          "full": "It flies"
+        },
+        {
+          "easy": "It sings",
+          "full": "It sings"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It cannot swim.",
+        "full": "It cannot swim."
+      },
+      "why": {
+        "easy": "It would sink, because it cannot swim.",
+        "full": "It would sink, because it cannot swim."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is its shell?",
+        "full": "What colour is its shell?"
+      },
+      "options": [
+        {
+          "easy": "Purple",
+          "full": "Purple"
+        },
+        {
+          "easy": "Yellow",
+          "full": "Yellow"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Violet is another word for it.",
+        "full": "Violet is another word for it."
+      },
+      "why": {
+        "easy": "It is purple.",
+        "full": "It is purple."
+      },
+      "source": "l-wikipedia-janthina-janthina"
+    }
+  ],
+  "eats": ["by-the-wind sailor", "portuguese-man-o-war"],
+  "traits": ["has a hard shell", "has a soft body", "drifts with the sea", "lives in warm water"]
+}

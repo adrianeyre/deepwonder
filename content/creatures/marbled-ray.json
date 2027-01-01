@@ -1,0 +1,196 @@
+{
+  "id": "marbled-ray",
+  "name": "Marbled ray",
+  "species": "Taeniurops meyeni",
+  "site": "seamount",
+  "group": "shark or ray",
+  "size": {
+    "metres": 1.4,
+    "measure": "wide",
+    "text": {
+      "easy": "It can grow to almost 2 m wide. That is as wide as a bed is long.",
+      "full": "It can grow to 1.8 metres wide and 3.3 metres long, including its tail."
+    },
+    "source": "wikipedia-round-ribbontail-ray"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 5,
+    "depth": [24, 60],
+    "speed": 0.8,
+    "shy": 2.2,
+    "hugsBottom": true,
+    "special": ["rest"],
+    "night": {
+      "style": "patrol",
+      "special": ["feed"]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "In the day it rests. At night it swims about to find food.",
+      "full": "It rests still for much of the day. At night it becomes active, and hunts on the seabed."
+    },
+    "source": "wikipedia-round-ribbontail-ray"
+  },
+  "look": {
+    "easy": "It is round and flat, with a black and white pattern and a black tail.",
+    "full": "A large, round, flat ray with a mottled black and white back and a black tail."
+  },
+  "hint": {
+    "easy": "Look at the rocks and sand for a big, round, flat shape.",
+    "full": "Search ledges and patches of sand for a large, round shape with a marbled pattern."
+  },
+  "facts": [
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It rests for much of the day.",
+        "full": "It rests still for much of the day, often beside a rock wall, in a cave or under a ledge."
+      },
+      "source": "wikipedia-round-ribbontail-ray"
+    },
+    {
+      "id": "guest",
+      "text": {
+        "easy": "Smaller fish swim close to it. They look for scraps.",
+        "full": "Smaller fish such as jacks often follow it, perhaps to catch the food that it stirs up."
+      },
+      "source": "wikipedia-round-ribbontail-ray"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "A mum has a few babies at a time.",
+        "full": "A mother gives birth to up to seven live pups, each already about 34 centimetres wide."
+      },
+      "source": "wikipedia-round-ribbontail-ray"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, crabs, shrimps and shellfish.",
+      "full": "It eats bottom-living fish, crabs, shrimps and shellfish."
+    },
+    "source": "fishbase-taeniurops-meyeni"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas. It lives around Cocos Island too.",
+      "full": "It lives in the warm Indian and Pacific oceans, as far east as Cocos Island and the Galápagos."
+    },
+    "source": "wikipedia-round-ribbontail-ray"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "Too many are caught by people. It needs our care.",
+      "full": "Vulnerable, mainly because of fishing. At Cocos Island, though, submarine crews saw it more often between 2010 and 2019."
+    },
+    "source": "cocos-submersible-decade"
+  },
+  "quiz": [
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What shape is a marbled ray?",
+        "full": "What shape is its body, seen from above?"
+      },
+      "options": [
+        {
+          "easy": "Round",
+          "full": "Round and flat"
+        },
+        {
+          "easy": "Square",
+          "full": "Square and thick"
+        },
+        {
+          "easy": "Like a star",
+          "full": "Long and tube-shaped"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a plate.",
+        "full": "Think of a plate."
+      },
+      "why": {
+        "easy": "It is round and flat.",
+        "full": "Its body is a thick, round disc."
+      },
+      "source": "wikipedia-round-ribbontail-ray"
+    },
+    {
+      "id": "day",
+      "ask": {
+        "easy": "What does it do for much of the day?",
+        "full": "How does it spend much of the day?"
+      },
+      "options": [
+        {
+          "easy": "It jumps",
+          "full": "Leaping from the water"
+        },
+        {
+          "easy": "It rests",
+          "full": "Resting still"
+        },
+        {
+          "easy": "It sings",
+          "full": "Digging tunnels"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is more awake at night.",
+        "full": "It is more awake at night."
+      },
+      "why": {
+        "easy": "It rests by rocks or in caves.",
+        "full": "It rests, and is more active at night."
+      },
+      "source": "wikipedia-round-ribbontail-ray"
+    },
+    {
+      "id": "friends",
+      "ask": {
+        "easy": "Why do small fish swim with it?",
+        "full": "Why might smaller fish follow it?"
+      },
+      "options": [
+        {
+          "easy": "To race it",
+          "full": "To be cleaned"
+        },
+        {
+          "easy": "To hear music",
+          "full": "To lay eggs on it"
+        },
+        {
+          "easy": "To find scraps",
+          "full": "To catch food that it stirs up"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are hungry.",
+        "full": "They are hungry."
+      },
+      "why": {
+        "easy": "It stirs up food from the sand.",
+        "full": "They may feed on what it stirs up."
+      },
+      "source": "wikipedia-round-ribbontail-ray"
+    }
+  ],
+  "eats": ["fish", "crabs", "shrimps", "shellfish"],
+  "traits": [
+    "is round and flat",
+    "has a long tail",
+    "has spots",
+    "lives in warm water",
+    "lives on the seabed"
+  ]
+}

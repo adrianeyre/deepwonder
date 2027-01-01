@@ -1,0 +1,177 @@
+{
+  "l-gbif-reef-tiger-shark": {
+    "title": "Records of Galeocerdo cuvier from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Galeocerdo%20cuvier&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-whitetip-reef-shark": {
+    "title": "Records of Triaenodon obesus from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Triaenodon%20obesus&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-whitetip-reef-shark": {
+    "title": "Whitetip reef shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whitetip_reef_shark"
+  },
+  "l-gbif-reef-grey-reef-shark": {
+    "title": "Records of Carcharhinus amblyrhynchos from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Carcharhinus%20amblyrhynchos&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-grey-reef-shark": {
+    "title": "Grey reef shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grey_reef_shark"
+  },
+  "l-gbif-reef-epaulette-shark": {
+    "title": "Records of Hemiscyllium ocellatum from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Hemiscyllium%20ocellatum&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-tasselled-wobbegong": {
+    "title": "Records of Eucrossorhinus dasypogon from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Eucrossorhinus%20dasypogon&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-zebra-shark": {
+    "title": "Records of Stegostoma fasciatum from the northern and central Great Barrier Reef",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Stegostoma%20fasciatum&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-zebra-shark": {
+    "title": "Zebra shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zebra_shark"
+  },
+  "l-gbif-reef-ribbontail-ray": {
+    "title": "Records of Taeniura lymma from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Taeniura%20lymma&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-fishbase-ribbontail-ray": {
+    "title": "Taeniura lymma",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Taeniura-lymma.html"
+  },
+  "l-wikipedia-ribbontail-ray": {
+    "title": "Bluespotted ribbontail ray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bluespotted_ribbontail_ray"
+  },
+  "l-gbif-reef-spotted-eagle-ray": {
+    "title": "Records of Aetobatus ocellatus from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Aetobatus%20ocellatus&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-fishbase-spotted-eagle-ray": {
+    "title": "Aetobatus ocellatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Aetobatus-ocellatus.html"
+  },
+  "l-gbif-reef-dugong": {
+    "title": "Records of Dugong dugon from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Dugong%20dugon&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-olive-sea-snake": {
+    "title": "Records of Aipysurus laevis from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Aipysurus%20laevis&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-reefguide-aipysurus-laevis": {
+    "title": "Olive sea snake",
+    "publisher": "Florent’s Guide to the Tropical Reefs",
+    "url": "https://reefguide.org/aipysuruslaevis.html"
+  },
+  "l-gbif-reef-humphead-wrasse": {
+    "title": "Records of Cheilinus undulatus from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Cheilinus%20undulatus&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-potato-grouper": {
+    "title": "Records of Epinephelus tukula from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Epinephelus%20tukula&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-potato-grouper": {
+    "title": "Potato grouper",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Potato_grouper"
+  },
+  "l-gbif-reef-giant-trevally": {
+    "title": "Records of Caranx ignobilis from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Caranx%20ignobilis&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-giant-trevally": {
+    "title": "Giant trevally",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_trevally"
+  },
+  "l-gbif-reef-coral-trout": {
+    "title": "Records of Plectropomus leopardus from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Plectropomus%20leopardus&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-coral-trout": {
+    "title": "Leopard coral grouper",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopard_coral_grouper"
+  },
+  "l-wam-hapalochlaena-lunulata": {
+    "title": "Hapalochlaena cf. lunulata",
+    "publisher": "Western Australian Museum",
+    "url": "https://museum.wa.gov.au/online-collections/names/Hapalochlaena-cf.-lunulata/"
+  },
+  "l-gbif-reef-chambered-nautilus": {
+    "title": "Records of Nautilus pompilius from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Nautilus%20pompilius&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-bigfin-reef-squid": {
+    "title": "Records of Sepioteuthis lessoniana from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Sepioteuthis%20lessoniana&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-bigfin-reef-squid": {
+    "title": "Bigfin reef squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bigfin_reef_squid"
+  },
+  "l-gbif-reef-spanish-dancer": {
+    "title": "Records of Hexabranchus sanguineus from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Hexabranchus%20sanguineus&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-spanish-dancer": {
+    "title": "Spanish dancer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spanish_dancer"
+  },
+  "l-gbif-reef-painted-spiny-lobster": {
+    "title": "Records of Panulirus versicolor from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Panulirus%20versicolor&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-painted-spiny-lobster": {
+    "title": "Panulirus versicolor",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Panulirus_versicolor"
+  },
+  "l-gbif-reef-crown-of-thorns-starfish": {
+    "title": "Records of Acanthaster from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Acanthaster&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-gbif-reef-blue-sea-star": {
+    "title": "Records of Linckia laevigata from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Linckia%20laevigata&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-blue-sea-star": {
+    "title": "Linckia laevigata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Linckia_laevigata"
+  }
+}

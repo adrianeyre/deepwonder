@@ -1,0 +1,64 @@
+{
+  "id": "sardinerun",
+  "name": "Sardine run",
+  "place": "Wild Coast, South Africa",
+  "release": "1.0",
+  "position": [29.6, -31.6],
+  "ways": ["scuba", "submarine"],
+  "needsRating": 0,
+  "season": "winter",
+  "terrain": {
+    "kind": "shelf",
+    "seed": 97,
+    "half": 130,
+    "shallow": 18,
+    "deep": 60
+  },
+  "depthScale": [
+    [30, 30],
+    [60, 120]
+  ],
+  "water": {
+    "colour": "#1b6479",
+    "visibility": 26,
+    "sky": "grey"
+  },
+  "flora": [
+    {
+      "kind": "rock",
+      "count": 140,
+      "depth": [15, 60]
+    },
+    {
+      "kind": "soft",
+      "count": 60,
+      "depth": [15, 50]
+    }
+  ],
+  "props": ["baitball"],
+  "sound": "open",
+  "about": {
+    "easy": "Millions of small fish swim along the coast in winter. Many animals follow them.",
+    "full": "Most winters, vast shoals of sardines move along the coast of South Africa, followed by dolphins, sharks, whales and birds."
+  },
+  "source": "wikipedia-sardine-run",
+  "facts": [
+    {
+      "id": "route",
+      "when": "arrive",
+      "text": {
+        "easy": "Most winters, from May to July, the sardines swim north along this coast.",
+        "full": "Most years, between about May and July, the sardines leave the cool Agulhas Bank in the south and move north along this coast, towards KwaZulu-Natal."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "cool",
+      "text": {
+        "easy": "They come when the sea is cool. They like it below 21 degrees.",
+        "full": "They come in winter because they need cool water. Scientists think that the sea has to fall below about 21 degrees before the run begins."
+      },
+      "source": "wikipedia-sardine-run"
+    }
+  ]
+}

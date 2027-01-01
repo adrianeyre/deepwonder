@@ -1,0 +1,182 @@
+{
+  "l-helm-2021-neuston": {
+    "title": "Natural history of neustonic animals in the Sargasso Sea: reproduction, predation, and behavior of Glaucus atlanticus, Velella velella, and Janthina spp.",
+    "publisher": "Marine Biodiversity",
+    "url": "https://link.springer.com/article/10.1007/s12526-021-01233-5"
+  },
+  "l-fishbase-thunnus-thynnus": {
+    "title": "Thunnus thynnus, Atlantic bluefin tuna",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Thunnus-thynnus.html"
+  },
+  "l-sealifebase-latreutes": {
+    "title": "Latreutes fucorum",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Latreutes-fucorum.html"
+  },
+  "l-gbif-shortfin-mako": {
+    "title": "Records of Isurus oxyrinchus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Isurus%20oxyrinchus&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-oceanic-whitetip-shark": {
+    "title": "Oceanic whitetip shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oceanic_whitetip_shark"
+  },
+  "l-gbif-oceanic-whitetip-shark": {
+    "title": "Records of Carcharhinus longimanus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Carcharhinus%20longimanus&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-porbeagle": {
+    "title": "Porbeagle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Porbeagle"
+  },
+  "l-gbif-porbeagle": {
+    "title": "Records of Lamna nasus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Lamna%20nasus&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-gbif-leatherback-turtle": {
+    "title": "Records of Dermochelys coriacea near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Dermochelys%20coriacea&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-gbif-atlantic-bluefin-tuna": {
+    "title": "Records of Thunnus thynnus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Thunnus%20thynnus&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-swordfish": {
+    "title": "Swordfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Swordfish"
+  },
+  "l-gbif-swordfish": {
+    "title": "Records of Xiphias gladius near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Xiphias%20gladius&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-sei-whale": {
+    "title": "Sei whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sei_whale"
+  },
+  "l-gbif-sei-whale": {
+    "title": "Records of Balaenoptera borealis near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Balaenoptera%20borealis&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-short-finned-pilot-whale": {
+    "title": "Short-finned pilot whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Short-finned_pilot_whale"
+  },
+  "l-gbif-short-finned-pilot-whale": {
+    "title": "Records of Globicephala macrorhynchus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Globicephala%20macrorhynchus&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-striped-dolphin": {
+    "title": "Striped dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Striped_dolphin"
+  },
+  "l-gbif-striped-dolphin": {
+    "title": "Records of Stenella coeruleoalba near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Stenella%20coeruleoalba&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-false-killer-whale": {
+    "title": "False killer whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/False_killer_whale"
+  },
+  "l-gbif-false-killer-whale": {
+    "title": "Records of Pseudorca crassidens near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Pseudorca%20crassidens&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-velella": {
+    "title": "Velella",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Velella"
+  },
+  "l-gbif-by-the-wind-sailor": {
+    "title": "Records of Velella velella near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Velella%20velella&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-corys-shearwater": {
+    "title": "Cory's shearwater",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cory%27s_shearwater"
+  },
+  "l-gbif-corys-shearwater": {
+    "title": "Records of Calonectris borealis near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Calonectris%20borealis&decimalLatitude=34,41&decimalLongitude=-34,-25&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-planehead-filefish": {
+    "title": "Planehead filefish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Planehead_filefish"
+  },
+  "l-gbif-planehead-filefish": {
+    "title": "Records of Stephanolepis hispidus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Stephanolepis%20hispidus&decimalLatitude=20,34&decimalLongitude=-74,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-grey-triggerfish": {
+    "title": "Grey triggerfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grey_triggerfish"
+  },
+  "l-gbif-grey-triggerfish": {
+    "title": "Records of Balistes capriscus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Balistes%20capriscus&decimalLatitude=20,34&decimalLongitude=-74,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-scyllaea-pelagica": {
+    "title": "Scyllaea pelagica",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scyllaea_pelagica"
+  },
+  "l-gbif-sargassum-nudibranch": {
+    "title": "Records of Scyllaea pelagica near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Scyllaea%20pelagica&decimalLatitude=20,34&decimalLongitude=-74,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-latreutes-fucorum": {
+    "title": "Latreutes fucorum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Latreutes_fucorum"
+  },
+  "l-gbif-sargassum-shrimp": {
+    "title": "Records of Latreutes fucorum near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Latreutes%20fucorum&decimalLatitude=20,34&decimalLongitude=-74,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-glaucus-atlanticus": {
+    "title": "Glaucus atlanticus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glaucus_atlanticus"
+  },
+  "l-gbif-blue-dragon": {
+    "title": "Records of Glaucus atlanticus near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Glaucus%20atlanticus&decimalLatitude=20,34&decimalLongitude=-74,-50&limit=0&facet=month&facetLimit=12"
+  },
+  "l-wikipedia-janthina-janthina": {
+    "title": "Janthina janthina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Janthina_janthina"
+  },
+  "l-gbif-violet-sea-snail": {
+    "title": "Records of Janthina janthina near the Dive Site",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Janthina%20janthina&decimalLatitude=20,34&decimalLongitude=-74,-50&limit=0&facet=month&facetLimit=12"
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "sally-lightfoot-crab",
+  "name": "Sally Lightfoot crab",
+  "species": "Grapsus grapsus",
+  "site": "galapagos",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.25,
+    "measure": "wide",
+    "text": {
+      "easy": "Its shell is as wide as your hand. Its legs reach much further.",
+      "full": "Its shell is 5 to 8 centimetres wide, and its legs spread far wider."
+    },
+    "source": "adw-grapsus-grapsus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 6,
+    "depth": [0, 5],
+    "speed": 0.35,
+    "shy": 2
+  },
+  "look": {
+    "easy": "It is red with spots. It stands on the tips of its toes.",
+    "full": "A flat crab with long legs, often red, pink or yellow with spots. Young ones are black."
+  },
+  "hint": {
+    "easy": "Look on the black rocks by the waves for something bright red.",
+    "full": "Look at the dark rocks at the edge of the water for bright red crabs."
+  },
+  "facts": [
+    {
+      "id": "young",
+      "text": {
+        "easy": "Young crabs are black. They hide on the black rocks.",
+        "full": "Young crabs are black or dark brown, which hides them on dark lava rock."
+      },
+      "source": "wikipedia-grapsus-grapsus"
+    },
+    {
+      "id": "quick",
+      "text": {
+        "easy": "It is very quick, and it can run in any direction.",
+        "full": "It is very quick to react, and seems able to run in any of four directions."
+      },
+      "source": "wikipedia-grapsus-grapsus",
+      "behaviour": "crawl"
+    },
+    {
+      "id": "tick",
+      "text": {
+        "easy": "It picks ticks off marine iguanas.",
+        "full": "It has been seen to take ticks from marine iguanas, which cleans them."
+      },
+      "source": "wikipedia-grapsus-grapsus"
+    },
+    {
+      "id": "shore",
+      "text": {
+        "easy": "It lives on the rocks, just above the splash of the waves.",
+        "full": "It lives among rocks on windy shores, just above the reach of the spray."
+      },
+      "source": "wikipedia-grapsus-grapsus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats algae most of all.",
+      "full": "It eats mostly algae, and also small animals and dead animals."
+    },
+    "source": "wikipedia-grapsus-grapsus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the warm coasts of America and on the Galápagos.",
+      "full": "It lives along the warm coasts of Central and South America, and on the Galápagos Islands."
+    },
+    "source": "wikipedia-grapsus-grapsus"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "There are lots of them.",
+      "full": "Not Evaluated, but it is one of the most common crabs of its coast."
+    },
+    "source": "wikipedia-grapsus-grapsus"
+  },
+  "quiz": [
+    {
+      "id": "young",
+      "ask": {
+        "easy": "What colour are young ones?",
+        "full": "What colour are young ones?"
+      },
+      "options": [
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Yellow",
+          "full": "Yellow"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They hide on dark rocks.",
+        "full": "They hide on dark rocks."
+      },
+      "why": {
+        "easy": "They are black, like the rocks.",
+        "full": "They are black, like the rocks."
+      },
+      "source": "wikipedia-grapsus-grapsus"
+    },
+    {
+      "id": "tick",
+      "ask": {
+        "easy": "Who does it help to keep clean?",
+        "full": "Who does it help to keep clean?"
+      },
+      "options": [
+        {
+          "easy": "The marine iguana",
+          "full": "The marine iguana"
+        },
+        {
+          "easy": "The whale",
+          "full": "The whale"
+        },
+        {
+          "easy": "The tern",
+          "full": "The tern"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a lizard that swims.",
+        "full": "It is a lizard that swims."
+      },
+      "why": {
+        "easy": "It takes ticks off marine iguanas.",
+        "full": "It takes ticks off marine iguanas."
+      },
+      "source": "wikipedia-grapsus-grapsus"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What does it eat most?"
+      },
+      "options": [
+        {
+          "easy": "Algae",
+          "full": "Algae"
+        },
+        {
+          "easy": "Cake",
+          "full": "Cake"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is green and grows on rocks.",
+        "full": "It is green and grows on rocks."
+      },
+      "why": {
+        "easy": "It eats mostly algae.",
+        "full": "It eats mostly algae."
+      },
+      "source": "wikipedia-grapsus-grapsus"
+    }
+  ],
+  "eats": ["algae", "clam", "crab"],
+  "traits": ["has ten legs", "has claws", "has a hard shell", "comes onto land", "lives in warm water"]
+}

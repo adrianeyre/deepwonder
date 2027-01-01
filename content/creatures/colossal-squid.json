@@ -1,0 +1,187 @@
+{
+  "id": "colossal-squid",
+  "name": "Colossal squid",
+  "species": "Mesonychoteuthis hamiltoni",
+  "site": "antarctic",
+  "group": "mollusc",
+  "size": {
+    "metres": 6,
+    "measure": "long",
+    "text": {
+      "easy": "Nobody is sure how long it gets. The heaviest one was as heavy as a cow!",
+      "full": "The heaviest known weighed 495 kilograms. It may reach about 10 metres with its tentacles stretched out."
+    },
+    "source": "wikipedia-colossal-squid"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 1,
+    "depth": [190, 200],
+    "speed": 0.6,
+    "shy": 2.5,
+    "rare": true,
+    "special": ["jet", "hunt"]
+  },
+  "look": {
+    "easy": "It is huge and red, with giant eyes and hooks on its arms.",
+    "full": "An enormous, heavy, red squid with the largest eyes of any animal, and hooks as well as suckers on its arms."
+  },
+  "hint": {
+    "easy": "You will need a lot of luck. Look in the dark water for an eye as big as a plate.",
+    "full": "Almost nobody has seen one alive. Watch the darkest water for a huge red shape."
+  },
+  "facts": [
+    {
+      "id": "heavy",
+      "text": {
+        "easy": "It is the heaviest animal without a backbone.",
+        "full": "It is the heaviest known squid, and the largest known invertebrate."
+      },
+      "source": "adw-mesonychoteuthis-hamiltoni"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Its eyes are the biggest in the world. They are as big as a dinner plate!",
+        "full": "Its eyes are the largest known, about 27 centimetres across or more."
+      },
+      "source": "wikipedia-colossal-squid",
+      "behaviour": "hunt"
+    },
+    {
+      "id": "slow",
+      "text": {
+        "easy": "It may not need much food. One big fish could last it for months.",
+        "full": "Scientists worked out that one 5-kilogram fish could feed a 500-kilogram squid for up to 200 days."
+      },
+      "source": "adw-mesonychoteuthis-hamiltoni"
+    },
+    {
+      "id": "whale",
+      "text": {
+        "easy": "Sperm whales dive deep to eat it.",
+        "full": "Its beaks have been found in the stomachs of sperm whales."
+      },
+      "source": "adw-mesonychoteuthis-hamiltoni"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats fish such as the toothfish."
+    },
+    "source": "wikipedia-colossal-squid"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold, deep sea round Antarctica.",
+      "full": "It lives in the deep water of the Southern Ocean."
+    },
+    "source": "wikipedia-colossal-squid"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe, but they hardly ever see one.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-colossal-squid"
+  },
+  "quiz": [
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "How big are its eyes?",
+        "full": "How big are its eyes?"
+      },
+      "options": [
+        {
+          "easy": "As big as a dinner plate",
+          "full": "As big as a dinner plate"
+        },
+        {
+          "easy": "As big as a pea",
+          "full": "As big as a pea"
+        },
+        {
+          "easy": "As big as a car",
+          "full": "As big as a car"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are the biggest in the world.",
+        "full": "They are the biggest in the world."
+      },
+      "why": {
+        "easy": "Its eyes are about 27 cm wide.",
+        "full": "Its eyes are about 27 cm wide."
+      },
+      "source": "wikipedia-colossal-squid"
+    },
+    {
+      "id": "eater",
+      "ask": {
+        "easy": "Which animal eats it?",
+        "full": "Which animal eats it?"
+      },
+      "options": [
+        {
+          "easy": "The sperm whale",
+          "full": "The sperm whale"
+        },
+        {
+          "easy": "The penguin",
+          "full": "The penguin"
+        },
+        {
+          "easy": "The crab",
+          "full": "The crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a whale that dives very deep.",
+        "full": "It is a whale that dives very deep."
+      },
+      "why": {
+        "easy": "Sperm whales dive deep to hunt it.",
+        "full": "Sperm whales dive deep to hunt it."
+      },
+      "source": "adw-mesonychoteuthis-hamiltoni"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "Where does it live?"
+      },
+      "options": [
+        {
+          "easy": "Round Antarctica",
+          "full": "Round Antarctica"
+        },
+        {
+          "easy": "In a river",
+          "full": "In a river"
+        },
+        {
+          "easy": "On warm reefs",
+          "full": "On warm reefs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very cold there.",
+        "full": "It is very cold there."
+      },
+      "why": {
+        "easy": "It lives in the deep sea round Antarctica.",
+        "full": "It lives in the deep sea round Antarctica."
+      },
+      "source": "wikipedia-colossal-squid"
+    }
+  ],
+  "eats": ["large fish"],
+  "traits": ["has tentacles", "has no bones", "is very big", "lives in cold water", "lives in the deep"]
+}

@@ -1,0 +1,267 @@
+{
+  "w-green-turtle": {
+    "title": "Green sea turtle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Green_sea_turtle"
+  },
+  "w-manta": {
+    "title": "Reef manta ray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Reef_manta_ray"
+  },
+  "w-blacktip": {
+    "title": "Blacktip reef shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blacktip_reef_shark"
+  },
+  "w-octopus-cyanea": {
+    "title": "Octopus cyanea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Octopus_cyanea"
+  },
+  "w-octopus": {
+    "title": "Octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Octopus"
+  },
+  "w-parrotfish": {
+    "title": "Parrotfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parrotfish"
+  },
+  "w-seahorse": {
+    "title": "Seahorse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Seahorse"
+  },
+  "w-hippocampus-kuda": {
+    "title": "Hippocampus kuda",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hippocampus_kuda"
+  },
+  "w-giant-clam": {
+    "title": "Tridacna gigas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tridacna_gigas"
+  },
+  "w-dolphin": {
+    "title": "Indo-Pacific bottlenose dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indo-Pacific_bottlenose_dolphin"
+  },
+  "w-bottlenose": {
+    "title": "Bottlenose dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bottlenose_dolphin"
+  },
+  "w-emperor-penguin": {
+    "title": "Emperor penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+  },
+  "w-adelie-penguin": {
+    "title": "Adélie penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ad%C3%A9lie_penguin"
+  },
+  "w-weddell-seal": {
+    "title": "Weddell seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Weddell_seal"
+  },
+  "w-leopard-seal": {
+    "title": "Leopard seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopard_seal"
+  },
+  "w-orca": {
+    "title": "Orca",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Orca"
+  },
+  "w-cetacea": {
+    "title": "Cetacea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cetacea"
+  },
+  "w-humpback": {
+    "title": "Humpback whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Humpback_whale"
+  },
+  "w-krill": {
+    "title": "Antarctic krill",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_krill"
+  },
+  "w-icefish": {
+    "title": "Channichthyidae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Channichthyidae"
+  },
+  "w-blackfin-icefish": {
+    "title": "Chaenocephalus aceratus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chaenocephalus_aceratus"
+  },
+  "w-sperm-whale": {
+    "title": "Sperm whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sperm_whale"
+  },
+  "w-giant-squid": {
+    "title": "Giant squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_squid"
+  },
+  "w-humpback-anglerfish": {
+    "title": "Humpback anglerfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Humpback_anglerfish"
+  },
+  "w-vampire-squid": {
+    "title": "Vampire squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vampire_squid"
+  },
+  "w-lanternfish": {
+    "title": "Lanternfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lanternfish"
+  },
+  "w-spotted-lanternfish": {
+    "title": "Myctophum punctatum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Myctophum_punctatum"
+  },
+  "w-pelican-eel": {
+    "title": "Pelican eel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pelican_eel"
+  },
+  "w-dumbo-octopus": {
+    "title": "Grimpoteuthis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grimpoteuthis"
+  },
+  "w-giant-isopod": {
+    "title": "Giant isopod",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_isopod"
+  },
+  "w-diving-signals": {
+    "title": "Diver communications",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diving_signal"
+  },
+  "w-ghost-net": {
+    "title": "Ghost net",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ghost_net"
+  },
+  "w-aluminium-recycling": {
+    "title": "Aluminium recycling",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aluminum_recycling"
+  },
+  "fishbase-steephead": {
+    "title": "Chlorurus microrhinos, Pacific steephead parrotfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Chlorurus-microrhinos.html"
+  },
+  "fishbase-blackfin-icefish": {
+    "title": "Chaenocephalus aceratus, blackfin icefish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Chaenocephalus-aceratus.html"
+  },
+  "fishbase-humpback-anglerfish": {
+    "title": "Melanocetus johnsonii, humpback anglerfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Melanocetus-johnsonii.html"
+  },
+  "fishbase-spotted-lanternfish": {
+    "title": "Myctophum punctatum, spotted lanternfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Myctophum-punctatum.html"
+  },
+  "fishbase-gulper-eel": {
+    "title": "Eurypharynx pelecanoides, pelican eel",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Eurypharynx-pelecanoides.html"
+  },
+  "noaa-green-turtle": {
+    "title": "Green Turtle",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/green-turtle"
+  },
+  "noaa-humpback": {
+    "title": "Humpback Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/humpback-whale"
+  },
+  "noaa-sperm-whale": {
+    "title": "Sperm Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/sperm-whale"
+  },
+  "aad-adelie-penguin": {
+    "title": "Adélie penguin",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/adelie-penguin/"
+  },
+  "aad-weddell-seal": {
+    "title": "Weddell seals",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/weddell-seals/"
+  },
+  "aad-leopard-seal": {
+    "title": "Leopard seals",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/seals/leopard-seals/"
+  },
+  "mbari-vampire-squid": {
+    "title": "Vampire squid",
+    "publisher": "Monterey Bay Aquarium Research Institute",
+    "url": "https://www.mbari.org/animal/vampire-squid/"
+  },
+  "aop-dumbo-octopus": {
+    "title": "Dumbo Octopus",
+    "publisher": "Aquarium of the Pacific",
+    "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/dumbo_octopus"
+  },
+  "gbif-vampire-squid": {
+    "title": "Vampyroteuthis infernalis, IUCN Red List category",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2290924/iucnRedListCategory"
+  },
+  "gbif-dumbo-octopus": {
+    "title": "Grimpoteuthis, IUCN Red List category",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2289261/iucnRedListCategory"
+  },
+  "gbif-giant-isopod": {
+    "title": "Bathynomus giganteus, IUCN Red List category",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/5177166/iucnRedListCategory"
+  },
+  "noaa-microplastics": {
+    "title": "What are microplastics?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/microplastics.html"
+  },
+  "noaa-plastic": {
+    "title": "Plastic",
+    "publisher": "NOAA Marine Debris Program",
+    "url": "https://marinedebris.noaa.gov/what-marine-debris/plastic"
+  },
+  "noaa-ingestion": {
+    "title": "Ingestion",
+    "publisher": "NOAA Marine Debris Program",
+    "url": "https://marinedebris.noaa.gov/why-marine-debris-problem/ingestion"
+  },
+  "noaa-derelict-gear": {
+    "title": "Derelict fishing gear",
+    "publisher": "NOAA Marine Debris Program",
+    "url": "https://marinedebris.noaa.gov/what-marine-debris/derelict-fishing-gear"
+  }
+}

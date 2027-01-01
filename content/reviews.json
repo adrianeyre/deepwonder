@@ -1,0 +1,608 @@
+{
+  "chain-catshark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "75a09daca03d"
+  },
+  "arapaima": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "7d03a3e208c1"
+  },
+  "arctic-tern": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "845e19ba1860"
+  },
+  "bat-ray": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "d7dd9228c0da"
+  },
+  "black-caiman": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "21f9d9c77a16"
+  },
+  "black-swallower": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "5efde63f7b92"
+  },
+  "blind-cave-prawn": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "79345094ce8e"
+  },
+  "blue-dragon": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "5344dbfdadeb"
+  },
+  "blue-footed-booby": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "242e40faa050"
+  },
+  "blue-tang": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "8079a8a77265"
+  },
+  "brown-pelican": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "6eafeaa54afe"
+  },
+  "bull-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "8d9ba2230e78"
+  },
+  "cape-fur-seal": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "5c32c44aaa7d"
+  },
+  "chambered-nautilus": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "d0e48f9ed04b"
+  },
+  "chinstrap-penguin": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "52809fe079d4"
+  },
+  "colossal-squid": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "63651298651b"
+  },
+  "compass-jellyfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "bf87adb19ed3"
+  },
+  "cookiecutter-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "8c98aa7a57be"
+  },
+  "crabeater-seal": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "92f490525328"
+  },
+  "cretoxyrhina": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "e72168b4f897"
+  },
+  "crown-of-thorns-starfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "36b6ba3711e7"
+  },
+  "cushion-star": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "68208415c261"
+  },
+  "dog-whelk": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "b8daba6a4e58"
+  },
+  "dugong": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "3880dac311c2"
+  },
+  "electric-eel": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "cf5c4241c1b0"
+  },
+  "epaulette-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "10e500951562"
+  },
+  "eurasian-otter": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "806c99bfd4b6"
+  },
+  "european-lobster": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "4ccfc3970712"
+  },
+  "fangtooth": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "2d2299d413ab"
+  },
+  "fin-whale": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "ec91bb4b38d2"
+  },
+  "flapper-skate": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "d6ec8d8ffed2"
+  },
+  "flightless-cormorant": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "710c7db44c66"
+  },
+  "freshwater-angelfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "0fbdfa42abc8"
+  },
+  "frilled-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "cad8e471cfdd"
+  },
+  "gentoo-penguin": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "50b310d6d162"
+  },
+  "giant-moray": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "c55075246ee3"
+  },
+  "giant-oceanic-manta": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "b93ad8ea54f3"
+  },
+  "giant-pacific-octopus": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "54993555289b"
+  },
+  "giant-sea-spider": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "ceb7a0b8ef9e"
+  },
+  "glass-octopus": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "8f70a066d87c"
+  },
+  "goblin-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "19415d00db2b"
+  },
+  "great-barracuda": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "27c1cbd32531"
+  },
+  "great-hammerhead": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "15e239977789"
+  },
+  "great-white-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "0d217faf9daa"
+  },
+  "greater-blue-ringed-octopus": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "6df860316f37"
+  },
+  "green-anaconda": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "992068a9460c"
+  },
+  "greenland-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "dd6cf6a3660c"
+  },
+  "harbour-porpoise": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "070757731c78"
+  },
+  "harbour-seal": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "64731bfc4aeb"
+  },
+  "harp-seal": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "f912fcd8b5c7"
+  },
+  "hawksbill-turtle": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "99ee529a809d"
+  },
+  "hesperornis": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "8c81dfb03552"
+  },
+  "hooded-seal": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "309cdd006b45"
+  },
+  "horn-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "9db8dac735f8"
+  },
+  "humphead-wrasse": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "5309f9564167"
+  },
+  "leatherback-turtle": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "c0af56fc03bd"
+  },
+  "lined-seahorse": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "ac2f69402534"
+  },
+  "lumpsucker": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "e13d9c3e0802"
+  },
+  "magnificent-frigatebird": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "31c08c3d8c8b"
+  },
+  "mandarinfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "c647eecae209"
+  },
+  "matamata-turtle": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "48d03096a8b5"
+  },
+  "megamouth-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "a5a4410cc17c"
+  },
+  "minke-whale": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "eb8d43237d78"
+  },
+  "morelets-crocodile": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "91b070dec0e1"
+  },
+  "northern-pike": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "407a9fa92568"
+  },
+  "oarfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "a6a248e6170b"
+  },
+  "oceanic-whitetip-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "960634fed2c4"
+  },
+  "pale-ghost-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "7c7f08730aaa"
+  },
+  "polar-bear": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "c85657efc988"
+  },
+  "pteranodon": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "2a661b8ce15d"
+  },
+  "ragged-tooth-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "c53e561322d1"
+  },
+  "red-lionfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "dfcb35c0e0e8"
+  },
+  "reef-stonefish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "463d36ff04b7"
+  },
+  "rissos-dolphin": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "a046fb72bcda"
+  },
+  "sally-lightfoot-crab": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "5393bfe92aba"
+  },
+  "sea-angel": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "a9706f48bb17"
+  },
+  "shortfin-mako": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "9ed44c76995c"
+  },
+  "shy-albatross": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "9cd59531bceb"
+  },
+  "silvertip-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "f583797a37af"
+  },
+  "sloanes-viperfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "00ae59ee9376"
+  },
+  "smalltooth-sawfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "6c187c5c253f"
+  },
+  "snakelocks-anemone": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "09d18f989755"
+  },
+  "southern-elephant-seal": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "8ee8a2f066da"
+  },
+  "southern-right-whale": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "6b4bb4286708"
+  },
+  "spotted-sea-hare": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "c0a2e1d7cb3e"
+  },
+  "sunflower-star": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "1c954f8c510f"
+  },
+  "supergiant-amphipod": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "42920d447cb3"
+  },
+  "swimming-sea-cucumber": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "7eeada8f5c10"
+  },
+  "swordfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "5a831c129526"
+  },
+  "taimen": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "fc2ad4addd29"
+  },
+  "tasselled-wobbegong": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "9c21d4616da4"
+  },
+  "tiger-shark": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "d03f8a689bfc"
+  },
+  "tripodfish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "80545cbb5ffa"
+  },
+  "velvet-swimming-crab": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "f8f58efa9cbd"
+  },
+  "vent-squat-lobster": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "728a513fa563"
+  },
+  "violet-sea-snail": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "0e3ac03a02ac"
+  },
+  "waved-albatross": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "61c67d922dad"
+  },
+  "wolf-eel": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "014fbbb012f2"
+  },
+  "worm-pipefish": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "a81c586eed9d"
+  },
+  "xenophyophore": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "47f23e5913d7"
+  },
+  "xiphactinus": {
+    "by": "Owner",
+    "role": "Owner of the game",
+    "date": "2027-01-01",
+    "hash": "56ddc2dc8ce7"
+  }
+}

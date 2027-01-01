@@ -1,0 +1,203 @@
+{
+  "id": "fin-whale",
+  "name": "Fin whale",
+  "species": "Balaenoptera physalus",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 21.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 21 metres long. That is as long as two buses.",
+      "full": "Males average 21 metres long and females 22 metres. Only the blue whale is longer."
+    },
+    "source": "wikipedia-fin-whale"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [4, 120],
+    "speed": 2.4,
+    "shy": 5,
+    "breath": 115,
+    "rare": true,
+    "seasons": ["summer", "autumn"],
+    "special": ["lunge"]
+  },
+  "look": {
+    "easy": "It is long, slim and grey, with a white tummy. Its right jaw is white.",
+    "full": "A very long, slender, brownish-grey whale with a pale belly. Its lower jaw is white on the right and dark on the left."
+  },
+  "hint": {
+    "easy": "Look far away for a tall puff of breath and a very long back.",
+    "full": "Look into the distance for a tall blow, and then a long grey back with a small fin."
+  },
+  "facts": [
+    {
+      "id": "second",
+      "text": {
+        "easy": "Only the blue whale is longer.",
+        "full": "It is the second-longest animal in the whale family, after the blue whale."
+      },
+      "source": "wikipedia-fin-whale"
+    },
+    {
+      "id": "fast",
+      "text": {
+        "easy": "It is one of the fastest whales. It can swim as fast as a car in town.",
+        "full": "It is one of the fastest whales. It can keep up a speed of about 40 kilometres an hour."
+      },
+      "source": "wikipedia-fin-whale"
+    },
+    {
+      "id": "jaw",
+      "text": {
+        "easy": "One side of its jaw is white and the other side is dark.",
+        "full": "The right side of its lower jaw is white, and the left side is dark."
+      },
+      "source": "wikipedia-fin-whale"
+    },
+    {
+      "id": "lunge",
+      "behaviour": "lunge",
+      "text": {
+        "easy": "It dives down, rushes at the krill and takes a giant gulp.",
+        "full": "On a deep dive it lunges about four times at swarms of krill."
+      },
+      "source": "wikipedia-fin-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill and small fish.",
+      "full": "It eats krill and other small crustaceans, small fish and small squid."
+    },
+    "source": "wikipedia-fin-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in all the big oceans.",
+      "full": "It is found in all the major oceans, but not close to the pack ice."
+    },
+    "source": "wikipedia-fin-whale"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "People hunted very many of them. Now there are more again.",
+      "full": "Vulnerable. It was hunted very heavily, and it is slow to recover."
+    },
+    "source": "wikipedia-fin-whale"
+  },
+  "quiz": [
+    {
+      "id": "jaw",
+      "ask": {
+        "easy": "What is odd about its jaw?",
+        "full": "What is odd about its jaw?"
+      },
+      "options": [
+        {
+          "easy": "One side is white",
+          "full": "One side is white"
+        },
+        {
+          "easy": "It has a beard",
+          "full": "It has a beard"
+        },
+        {
+          "easy": "It is square",
+          "full": "It is square"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at both sides.",
+        "full": "Look at both sides."
+      },
+      "why": {
+        "easy": "The right side is white, and the left side is dark.",
+        "full": "The right side is white, and the left side is dark."
+      },
+      "source": "wikipedia-fin-whale"
+    },
+    {
+      "id": "big",
+      "ask": {
+        "easy": "Which whale is longer than a fin whale?",
+        "full": "Which whale is longer than a fin whale?"
+      },
+      "options": [
+        {
+          "easy": "The blue whale",
+          "full": "The blue whale"
+        },
+        {
+          "easy": "The beluga",
+          "full": "The beluga"
+        },
+        {
+          "easy": "The minke whale",
+          "full": "The minke whale"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is the biggest animal of all.",
+        "full": "It is the biggest animal of all."
+      },
+      "why": {
+        "easy": "Only the blue whale is longer.",
+        "full": "Only the blue whale is longer."
+      },
+      "source": "wikipedia-fin-whale"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it gulp down?",
+        "full": "What does it gulp down?"
+      },
+      "options": [
+        {
+          "easy": "Krill",
+          "full": "Krill"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are tiny and pink.",
+        "full": "They are tiny and pink."
+      },
+      "why": {
+        "easy": "It lunges at swarms of krill.",
+        "full": "It lunges at swarms of krill."
+      },
+      "source": "wikipedia-fin-whale"
+    }
+  ],
+  "eats": ["krill", "small fish", "small squid"],
+  "traits": [
+    "breathes air",
+    "is a mammal",
+    "has a blowhole",
+    "filters its food",
+    "is very big",
+    "longer than a bus"
+  ],
+  "season": {
+    "text": {
+      "easy": "They come here from January to June, to eat krill.",
+      "full": "They are seen round the Peninsula from January to June, when they feed on krill."
+    },
+    "source": "l-imma-western-antarctic-peninsula"
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "dumbo-octopus",
+  "name": "Dumbo octopus",
+  "species": "Grimpoteuthis species",
+  "site": "deep",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 25 cm long. That is a little shorter than a school ruler.",
+      "full": "Most species are 20 to 30 centimetres long."
+    },
+    "source": "aop-dumbo-octopus"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 3,
+    "depth": [2800, 3950],
+    "speed": 0.5,
+    "shy": 2,
+    "special": ["rest"],
+    "hugsBottom": true
+  },
+  "look": {
+    "easy": "It has two fins that look like big ears.",
+    "full": "A soft octopus with webbed arms and a pair of fins that look like large ears."
+  },
+  "hint": {
+    "easy": "Go down very deep. Look for someone who swims with their ears!",
+    "full": "Go close to the bottom of the deepest Zone here, and look for something that flaps a pair of 'ears'."
+  },
+  "facts": [
+    {
+      "id": "fins",
+      "text": {
+        "easy": "It flaps two fins that look like ears. That is how it swims.",
+        "full": "It swims by flapping its two ear-like fins. They reminded people of Dumbo, the flying elephant in a film."
+      },
+      "source": "aop-dumbo-octopus"
+    },
+    {
+      "id": "deepest",
+      "text": {
+        "easy": "No other octopus lives as deep.",
+        "full": "Dumbo octopuses are the deepest-living octopuses known. Some live as deep as 7,000 metres."
+      },
+      "source": "aop-dumbo-octopus"
+    },
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It rests on the seabed with its arms spread out.",
+        "full": "It often rests on the seabed with its arms and web spread out, and can use its arms to crawl along slowly."
+      },
+      "source": "w-dumbo-octopus"
+    },
+    {
+      "id": "no-ink",
+      "text": {
+        "easy": "Many octopuses squirt ink. This one has no ink.",
+        "full": "Unlike most octopuses in shallow water, it has no ink sac."
+      },
+      "source": "noaa-oe-cephalopods"
+    },
+    {
+      "id": "whole",
+      "text": {
+        "easy": "It eats its dinner in one gulp.",
+        "full": "It drops onto its prey and swallows it whole."
+      },
+      "source": "aop-dumbo-octopus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats worms and tiny animals from the seabed.",
+      "full": "Worms, copepods and other small crustaceans."
+    },
+    "source": "w-dumbo-octopus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep sea all around the world.",
+      "full": "The deep sea around the world, mostly close to the seabed between 3,000 and 4,000 metres."
+    },
+    "source": "aop-dumbo-octopus"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "It lives so deep that nobody knows how many there are.",
+      "full": "Not Evaluated as a group. Little is known about how many there are."
+    },
+    "source": "aop-dumbo-octopus"
+  },
+  "quiz": [
+    {
+      "id": "swim",
+      "ask": {
+        "easy": "What does it flap to swim?",
+        "full": "How does a dumbo octopus swim?"
+      },
+      "options": [
+        {
+          "easy": "Its fins",
+          "full": "By flapping its ear-like fins"
+        },
+        {
+          "easy": "Its wings",
+          "full": "By flapping its wings"
+        },
+        {
+          "easy": "Its feet",
+          "full": "By kicking its feet"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They look like ears.",
+        "full": "They look like an elephant's ears."
+      },
+      "why": {
+        "easy": "Its ear-like fins push it along.",
+        "full": "Its fins move it gently through the water."
+      },
+      "source": "aop-dumbo-octopus"
+    },
+    {
+      "id": "deep",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "Where do dumbo octopuses usually live?"
+      },
+      "options": [
+        {
+          "easy": "On the beach",
+          "full": "In rock pools"
+        },
+        {
+          "easy": "Very deep down",
+          "full": "Close to the deep seabed"
+        },
+        {
+          "easy": "In a river",
+          "full": "In rivers"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is dark there.",
+        "full": "No other octopus lives as deep."
+      },
+      "why": {
+        "easy": "It lives in the very deep sea.",
+        "full": "They are the deepest-living octopuses known."
+      },
+      "source": "aop-dumbo-octopus"
+    },
+    {
+      "id": "ink",
+      "ask": {
+        "easy": "What does this octopus not have?",
+        "full": "What does it lack that many octopuses have?"
+      },
+      "options": [
+        {
+          "easy": "Arms",
+          "full": "Arms"
+        },
+        {
+          "easy": "A mouth",
+          "full": "A mouth"
+        },
+        {
+          "easy": "Ink",
+          "full": "An ink sac"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Other octopuses can squirt it.",
+        "full": "Other octopuses use it to make a dark cloud."
+      },
+      "why": {
+        "easy": "It cannot squirt ink.",
+        "full": "It has no ink sac."
+      },
+      "source": "noaa-oe-cephalopods"
+    }
+  ],
+  "eats": ["worms", "small crustaceans"],
+  "traits": ["has eight arms", "has fins like ears", "has a soft body", "lives in the deep", "has no ink"]
+}

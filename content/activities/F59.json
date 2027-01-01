@@ -1,0 +1,304 @@
+{
+  "ui": {
+    "scene": {
+      "easy": "The Submarine’s arm above the seabed. The tool is {where}.",
+      "full": "The Submarine’s arm above the seabed. The tool is {where}."
+    },
+    "tool": {
+      "easy": "Tool on the arm",
+      "full": "Tool on the arm"
+    },
+    "bottle": {
+      "easy": "Water bottle",
+      "full": "Water bottle"
+    },
+    "core": {
+      "easy": "Mud tube",
+      "full": "Mud tube"
+    },
+    "move": {
+      "easy": "Move the arm",
+      "full": "Move the arm"
+    },
+    "up": {
+      "easy": "Arm up",
+      "full": "Arm up"
+    },
+    "down": {
+      "easy": "Arm down",
+      "full": "Arm down"
+    },
+    "left": {
+      "easy": "Arm back",
+      "full": "Arm back"
+    },
+    "right": {
+      "easy": "Arm forward",
+      "full": "Arm forward"
+    },
+    "use": {
+      "easy": "Take a sample here",
+      "full": "Take a sample here"
+    },
+    "got": {
+      "easy": "Samples collected",
+      "full": "Samples collected"
+    },
+    "need": {
+      "easy": "Collect three water samples and two mud samples. Try different places.",
+      "full": "Collect three water samples and two mud samples. Try different places."
+    },
+    "upper": {
+      "easy": "in clear water, high up",
+      "full": "in clear water, high up"
+    },
+    "mid": {
+      "easy": "in the middle of the water",
+      "full": "in the middle of the water"
+    },
+    "near": {
+      "easy": "in the water just above the seabed",
+      "full": "in the water just above the seabed"
+    },
+    "mud": {
+      "easy": "touching soft mud",
+      "full": "touching soft mud"
+    },
+    "coral": {
+      "easy": "beside living coral",
+      "full": "beside living coral"
+    },
+    "crab": {
+      "easy": "close to a crab",
+      "full": "close to a crab"
+    },
+    "rock": {
+      "easy": "against hard rock",
+      "full": "against hard rock"
+    },
+    "plume": {
+      "easy": "in cloudy water above a warm spring",
+      "full": "in cloudy water above a warm spring"
+    },
+    "coralNo": {
+      "easy": "That is coral. It is alive, so the arm stops. Try the mud.",
+      "full": "The arm stops by itself: coral is alive, and even a small piece takes years to grow back. Look for bare mud."
+    },
+    "crabNo": {
+      "easy": "A crab lives here. Give it some room, and choose another place.",
+      "full": "The arm stops, because a crab is close by. Animals are watched and never collected. Choose another place."
+    },
+    "rockNo": {
+      "easy": "The tube cannot go into hard rock. Look for soft mud.",
+      "full": "A mud tube cannot be pushed into rock. Find a patch of soft sediment."
+    },
+    "waterNo": {
+      "easy": "The mud tube needs to touch the mud. Move the arm down.",
+      "full": "The mud tube has to be pushed into the seabed. Move lower, over soft mud."
+    },
+    "mudNo": {
+      "easy": "The bottle is for water. Lift it out of the mud.",
+      "full": "The bottle collects water, so lift it clear of the seabed."
+    },
+    "same": {
+      "easy": "You have one from here. Try a different place.",
+      "full": "You already have a sample from here. Scientists compare different places, so try another."
+    },
+    "took": {
+      "easy": "Collected: {name}",
+      "full": "Collected: {name}"
+    },
+    "lab": {
+      "easy": "Take the samples to the Boat Lab",
+      "full": "Take the samples to the Boat Lab"
+    },
+    "study": {
+      "easy": "Study: {name}",
+      "full": "Study: {name}"
+    },
+    "tests": {
+      "easy": "Choose a test",
+      "full": "Choose a test"
+    },
+    "back": {
+      "easy": "Collect more samples",
+      "full": "Collect more samples"
+    },
+    "result": {
+      "easy": "Result",
+      "full": "Result"
+    },
+    "compare": {
+      "easy": "Look at all five. What is different?",
+      "full": "Now compare them. How does the water change from the top to the seabed?"
+    },
+    "finished": {
+      "easy": "Every sample has been studied. The numbers here are examples made for the game.",
+      "full": "Every sample has been studied. The numbers here are examples made for the game."
+    },
+    "depth": {
+      "easy": "Tap the water to move the arm there.",
+      "full": "Tap the water to move the arm there."
+    }
+  },
+  "samples": {
+    "upper": {
+      "easy": "Clear water",
+      "full": "Clear water"
+    },
+    "mid": {
+      "easy": "Middle water",
+      "full": "Middle water"
+    },
+    "near": {
+      "easy": "Water by the seabed",
+      "full": "Water by the seabed"
+    },
+    "plume": {
+      "easy": "Cloudy spring water",
+      "full": "Cloudy spring water"
+    },
+    "mudA": {
+      "easy": "Mud from the flat seabed",
+      "full": "Mud from the flat seabed"
+    },
+    "mudB": {
+      "easy": "Mud from beside the spring",
+      "full": "Mud from beside the spring"
+    }
+  },
+  "tests": {
+    "temp": {
+      "easy": "Thermometer",
+      "full": "Thermometer"
+    },
+    "salt": {
+      "easy": "Saltiness",
+      "full": "Saltiness"
+    },
+    "dna": {
+      "easy": "Traces of life",
+      "full": "Traces of life"
+    },
+    "layers": {
+      "easy": "Look at the layers",
+      "full": "Look at the layers"
+    },
+    "scope": {
+      "easy": "Microscope",
+      "full": "Microscope"
+    }
+  },
+  "results": {
+    "upper": {
+      "temp": {
+        "easy": "14 °C. It is the warmest water sample.",
+        "full": "14 °C. It is the warmest water sample."
+      },
+      "salt": {
+        "easy": "35 grams of salt in each kilogram. That is usual for the sea.",
+        "full": "35 grams of salt in each kilogram. That is usual for the sea."
+      },
+      "dna": {
+        "easy": "Tiny traces from fish and plankton. Nobody had to be caught.",
+        "full": "Traces of DNA from fish and plankton, which passed by without being caught."
+      }
+    },
+    "mid": {
+      "temp": {
+        "easy": "9 °C. It is cooler than the top.",
+        "full": "9 °C. It is cooler than the top."
+      },
+      "salt": {
+        "easy": "35 grams of salt in each kilogram.",
+        "full": "35 grams of salt in each kilogram."
+      },
+      "dna": {
+        "easy": "Traces from squid and lanternfish.",
+        "full": "Traces from squid and lanternfish."
+      }
+    },
+    "near": {
+      "temp": {
+        "easy": "4 °C. It is the coldest.",
+        "full": "4 °C. It is the coldest."
+      },
+      "salt": {
+        "easy": "A tiny bit saltier, at 35.1 grams in each kilogram.",
+        "full": "A tiny bit saltier, at 35.1 grams in each kilogram."
+      },
+      "dna": {
+        "easy": "Traces from crabs, starfish and coral.",
+        "full": "Traces from crabs, starfish and coral."
+      }
+    },
+    "plume": {
+      "temp": {
+        "easy": "11 °C. Something below is warming it.",
+        "full": "11 °C. Something below is warming it."
+      },
+      "salt": {
+        "easy": "34 grams of salt in each kilogram. Something is mixing in.",
+        "full": "34 grams of salt in each kilogram. Something is mixing in."
+      },
+      "dna": {
+        "easy": "Many traces of tiny living things called microbes.",
+        "full": "Many traces of tiny living things called microbes."
+      }
+    },
+    "mudA": {
+      "layers": {
+        "easy": "The bottom layer is the oldest. New mud landed on top.",
+        "full": "The layers show time. The lowest settled first, and the newest is on top."
+      },
+      "scope": {
+        "easy": "Tiny shells, no bigger than a grain of sand.",
+        "full": "Tiny shells from plankton that lived near the surface and sank."
+      }
+    },
+    "mudB": {
+      "layers": {
+        "easy": "Orange and black bands, coloured by minerals from the spring.",
+        "full": "Orange and black bands, coloured by minerals from the spring."
+      },
+      "scope": {
+        "easy": "Shiny mineral grains, and very few shells.",
+        "full": "Shiny mineral grains, and very few shells."
+      }
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "A mud tube pushed into the seabed keeps the layers in order. The tube is called a push core.",
+        "full": "A push core is a long, clear tube pressed into the seabed. It keeps the layers of sediment almost undisturbed."
+      },
+      "fact": true,
+      "source": "d-noaa-sediment"
+    },
+    {
+      "text": {
+        "easy": "Seabed mud piles up in layers. Old layers tell us about long ago.",
+        "full": "Seabed sediment forms in layers over time, so it can help scientists to learn about Earth’s past."
+      },
+      "fact": true,
+      "source": "d-noaa-sediment"
+    },
+    {
+      "text": {
+        "easy": "Sea animals leave tiny traces in the water. Scientists can tell who was there.",
+        "full": "Animals shed tiny traces called environmental DNA into the water, and scientists can use it to work out which species were there."
+      },
+      "fact": true,
+      "source": "d-noaa-edna"
+    },
+    {
+      "text": {
+        "easy": "Special bottles close at the right depth to catch water from there.",
+        "full": "Niskin bottles go down open and are closed at a chosen depth, so that the water inside comes from there."
+      },
+      "fact": true,
+      "source": "d-noaa-ctd"
+    }
+  ]
+}

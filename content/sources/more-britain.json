@@ -1,0 +1,162 @@
+{
+  "m-bto-gannet": {
+    "title": "Gannet",
+    "publisher": "British Trust for Ornithology",
+    "url": "https://www.bto.org/learn/about-birds/birdfacts/gannet"
+  },
+  "m-adw-gannet": {
+    "title": "Morus bassanus (northern gannet)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Morus_bassanus/"
+  },
+  "m-bute-gannet": {
+    "title": "Gannet",
+    "publisher": "Bute Museum",
+    "url": "https://www.butemuseum.org.uk/butebirdgroup/gannet/"
+  },
+  "m-gbif-hebrides-gannet": {
+    "title": "Northern gannet records round the Inner Hebrides",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Morus%20bassanus&decimalLatitude=56.3,57.2&decimalLongitude=-7.4,-5.7"
+  },
+  "m-gbif-status-gannet": {
+    "title": "IUCN Red List category of Morus bassanus",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2480964/iucnRedListCategory"
+  },
+  "m-bto-eagle": {
+    "title": "White-tailed Eagle",
+    "publisher": "British Trust for Ornithology",
+    "url": "https://www.bto.org/learn/about-birds/birdfacts/white-tailed-eagle"
+  },
+  "m-fls-eagle": {
+    "title": "White-tailed eagle",
+    "publisher": "Forestry and Land Scotland",
+    "url": "https://forestryandland.gov.scot/learn/wildlife/white-tailed-eagle"
+  },
+  "m-naturescot-eagle": {
+    "title": "White-tailed eagle action plan: questions and answers",
+    "publisher": "NatureScot",
+    "url": "https://www.nature.scot/doc/white-tailed-eagle-action-plan-questions-and-answers"
+  },
+  "m-w-eagle": {
+    "title": "White-tailed eagle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White-tailed_eagle"
+  },
+  "m-gbif-status-eagle": {
+    "title": "IUCN Red List category of Haliaeetus albicilla",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2480449/iucnRedListCategory"
+  },
+  "m-habitas-monkfish": {
+    "title": "Lophius piscatorius",
+    "publisher": "National Museums Northern Ireland",
+    "url": "https://www.habitas.org.uk/marinelife/species.asp?item=ZG1360"
+  },
+  "m-adw-monkfish": {
+    "title": "Lophius piscatorius",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Lophius_piscatorius/"
+  },
+  "m-w-monkfish": {
+    "title": "Lophius piscatorius",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lophius_piscatorius"
+  },
+  "m-gbif-hebrides-monkfish": {
+    "title": "Monkfish records round the Inner Hebrides",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Lophius%20piscatorius&decimalLatitude=56.3,57.2&decimalLongitude=-7.4,-5.7&depth=0,40"
+  },
+  "m-gbif-status-monkfish": {
+    "title": "IUCN Red List category of Lophius piscatorius",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2415075/iucnRedListCategory"
+  },
+  "m-marlin-moon-jelly": {
+    "title": "Moon jellyfish (Aurelia aurita)",
+    "publisher": "The Marine Life Information Network",
+    "url": "https://www.marlin.ac.uk/species/detail/2089"
+  },
+  "m-swt-moon-jelly": {
+    "title": "Moon jellyfish, common jellyfish",
+    "publisher": "Scottish Wildlife Trust",
+    "url": "https://scottishwildlifetrust.org.uk/species/moon-jellyfish-common-jellyfish/"
+  },
+  "m-gbif-hebrides-moon-jelly": {
+    "title": "Moon jellyfish records round the Inner Hebrides",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Aurelia%20aurita&decimalLatitude=56.3,57.2&decimalLongitude=-7.4,-5.7"
+  },
+  "m-gbif-status-moon-jelly": {
+    "title": "IUCN Red List category of Aurelia aurita",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2264442/iucnRedListCategory"
+  },
+  "m-marlin-stickleback": {
+    "title": "Fifteen-spined stickleback (Spinachia spinachia)",
+    "publisher": "The Marine Life Information Network",
+    "url": "https://www.marlin.ac.uk/species/detail/2081"
+  },
+  "m-bmlss-stickleback": {
+    "title": "Fifteen-spined stickleback",
+    "publisher": "British Marine Life Study Society",
+    "url": "https://www.glaucus.org.uk/Spinachi.htm"
+  },
+  "m-gbif-sw-stickleback": {
+    "title": "Fifteen-spined stickleback records in south-west England",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Spinachia%20spinachia&decimalLatitude=50,50.6&decimalLongitude=-5.6,-3.5"
+  },
+  "m-gbif-status-stickleback": {
+    "title": "IUCN Red List category of Spinachia spinachia",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/2356551/iucnRedListCategory"
+  },
+  "m-marlin-blue-rayed-limpet": {
+    "title": "Blue-rayed limpet (Patella pellucida)",
+    "publisher": "The Marine Life Information Network",
+    "url": "https://www.marlin.ac.uk/species/detail/1298"
+  },
+  "m-rock-tors-limpet": {
+    "title": "Fact file: blue-rayed limpet",
+    "publisher": "Cornish Rock Tors",
+    "url": "https://www.cornishrocktors.com/fact-file-blue-rayed-limpet/"
+  },
+  "m-nature-limpet": {
+    "title": "A highly conspicuous mineralized composite photonic architecture in the translucent shell of the blue-rayed limpet",
+    "publisher": "Nature Communications",
+    "url": "https://www.nature.com/articles/ncomms7322"
+  },
+  "m-gbif-sw-limpet": {
+    "title": "Blue-rayed limpet records in south-west England",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Patella%20pellucida&decimalLatitude=50,50.6&decimalLongitude=-5.6,-3.5"
+  },
+  "m-gbif-status-limpet": {
+    "title": "IUCN Red List category of Patella pellucida",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/5728509/iucnRedListCategory"
+  },
+  "m-bto-oystercatcher": {
+    "title": "Oystercatcher",
+    "publisher": "British Trust for Ornithology",
+    "url": "https://www.bto.org/learn/about-birds/birdfacts/oystercatcher"
+  },
+  "m-cwt-oystercatcher": {
+    "title": "Oystercatcher",
+    "publisher": "Cornwall Wildlife Trust",
+    "url": "https://www.cornwallwildlifetrust.org.uk/wildlife-explorer/birds/wading-birds/oystercatcher"
+  },
+  "m-w-oystercatcher": {
+    "title": "Eurasian oystercatcher",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eurasian_oystercatcher"
+  },
+  "m-gbif-sw-oystercatcher": {
+    "title": "Oystercatcher records in south-west England",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Haematopus%20ostralegus&decimalLatitude=50,50.6&decimalLongitude=-5.6,-3.5"
+  }
+}

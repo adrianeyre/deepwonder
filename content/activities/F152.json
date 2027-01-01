@@ -1,0 +1,436 @@
+{
+  "how": {
+    "easy": "Look at the size. Look for horns or curly strings.",
+    "full": "Look at the size, the shape and the corners. Horns belong to skates, and curly strings belong to catsharks."
+  },
+  "size": {
+    "easy": "Real size, without horns or strings",
+    "full": "Length without its horns or strings"
+  },
+  "sizes": {
+    "catshark": "5–7 cm",
+    "nursehound": "8–10 cm",
+    "thornback": "6–7 cm",
+    "blonde": "10–12 cm",
+    "cuckoo": "5–6 cm",
+    "undulate": "7–8 cm",
+    "flapper": "15–20 cm",
+    "whelk": "",
+    "moonsnail": ""
+  },
+  "ruler": {
+    "easy": "10 cm ruler",
+    "full": "Ruler: 10 cm"
+  },
+  "looks": {
+    "catshark": {
+      "easy": "A small, narrow case with thin, curly strings at the corners.",
+      "full": "A small, narrow case with thin, curly strings at the corners."
+    },
+    "nursehound": {
+      "easy": "A big, narrow case with thick walls and thick, curly strings.",
+      "full": "A big, narrow case with thick walls and thick, curly strings."
+    },
+    "thornback": {
+      "easy": "A square case with four horns, all nearly the same length.",
+      "full": "A square case with four horns, all nearly the same length."
+    },
+    "blonde": {
+      "easy": "A large, wide case with four horns, pinched in at the top.",
+      "full": "A large, wide case with four horns, pinched in at the top."
+    },
+    "cuckoo": {
+      "easy": "A small, round case. The top horns are very long and curve in.",
+      "full": "A small, round case. The top horns are very long and curve in."
+    },
+    "undulate": {
+      "easy": "A case with four even horns and thin fibres at the sides.",
+      "full": "A case with four even horns and thin fibres at the sides."
+    },
+    "flapper": {
+      "easy": "A huge, dark case with short horns, covered in peeling fibres.",
+      "full": "A huge, dark case with short horns, covered in peeling fibres."
+    },
+    "whelk": {
+      "easy": "A ball of papery bubbles stuck together, like bubble wrap.",
+      "full": "A ball of papery bubbles stuck together, like bubble wrap."
+    },
+    "moonsnail": {
+      "easy": "A smooth ring of sand, like a collar, with a gap in it.",
+      "full": "A smooth ring of sand, like a collar, with a gap in it."
+    }
+  },
+  "list": [
+    {
+      "id": "catshark",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Smallspotted catshark",
+          "full": "Smallspotted catshark"
+        },
+        {
+          "easy": "Flapper skate",
+          "full": "Flapper skate"
+        },
+        {
+          "easy": "Common whelk",
+          "full": "Common whelk"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "Look for curly strings. They tie it to seaweed.",
+          "full": "Curly strings hold it to seaweed."
+        },
+        {
+          "easy": "It is small, so its parent is a small shark.",
+          "full": "It is only 5 to 7 cm long. It is the smaller of two catsharks."
+        }
+      ],
+      "why": {
+        "easy": "A smallspotted catshark. It is a little shark that lives near the seabed.",
+        "full": "A smallspotted catshark. The curly tendrils tangle round seaweed and hold the case in place."
+      },
+      "source": "b-eggcase-key"
+    },
+    {
+      "id": "thornback",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        },
+        {
+          "easy": "Thornback ray",
+          "full": "Thornback ray"
+        },
+        {
+          "easy": "Nursehound",
+          "full": "Nursehound"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "It has horns, not strings.",
+          "full": "Horns, not strings, so this is a skate or a ray."
+        },
+        {
+          "easy": "Its horns are all about the same length.",
+          "full": "All four horns are about the same length."
+        }
+      ],
+      "why": {
+        "easy": "A thornback ray. Lots of these wash up on beaches in Britain.",
+        "full": "A thornback ray. This is one of the egg cases most often found around the British Isles."
+      },
+      "source": "b-eggcase-key"
+    },
+    {
+      "id": "whelk",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Common whelk",
+          "full": "Common whelk"
+        },
+        {
+          "easy": "Cuckoo ray",
+          "full": "Cuckoo ray"
+        },
+        {
+          "easy": "Smallspotted catshark",
+          "full": "Smallspotted catshark"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "This is not one egg case. It is lots and lots.",
+          "full": "It is not one case but hundreds, stuck together."
+        },
+        {
+          "easy": "A sea snail laid it.",
+          "full": "It was laid by a large sea snail."
+        }
+      ],
+      "why": {
+        "easy": "A whelk, which is a sea snail. People call this a sea wash ball.",
+        "full": "A common whelk. These clumps are nicknamed sea wash balls."
+      },
+      "source": "b-whelk"
+    },
+    {
+      "id": "nursehound",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Thornback ray",
+          "full": "Thornback ray"
+        },
+        {
+          "easy": "Common whelk",
+          "full": "Common whelk"
+        },
+        {
+          "easy": "Nursehound",
+          "full": "Nursehound"
+        }
+      ],
+      "answer": 2,
+      "hints": [
+        {
+          "easy": "It has curly strings. But it is big.",
+          "full": "It has curly tendrils, but it is much bigger than the first one."
+        },
+        {
+          "easy": "Its parent is a bigger kind of catshark.",
+          "full": "It comes from the larger of the two catsharks."
+        }
+      ],
+      "why": {
+        "easy": "A nursehound. It is a big cousin of the smallspotted catshark.",
+        "full": "A nursehound, also called a bull huss. Its case is larger and thicker than that of its small cousin."
+      },
+      "source": "b-eggcase-key"
+    },
+    {
+      "id": "moonsnail",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Undulate ray",
+          "full": "Undulate ray"
+        },
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        },
+        {
+          "easy": "Blonde ray",
+          "full": "Blonde ray"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "Feel it. It is made of sand.",
+          "full": "It is made of sand, glued together."
+        },
+        {
+          "easy": "Someone who slides under the sand made it.",
+          "full": "The animal that made it ploughs along under the sand."
+        }
+      ],
+      "why": {
+        "easy": "A moon snail. It mixes sand and slime, and its eggs are inside.",
+        "full": "A moon snail. It lays its eggs in a collar of sand and mucus. The size of the collar gives a clue to the size of the snail."
+      },
+      "source": "b-moon-snails"
+    },
+    {
+      "id": "cuckoo",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Flapper skate",
+          "full": "Flapper skate"
+        },
+        {
+          "easy": "Nursehound",
+          "full": "Nursehound"
+        },
+        {
+          "easy": "Cuckoo ray",
+          "full": "Cuckoo ray"
+        }
+      ],
+      "answer": 2,
+      "hints": [
+        {
+          "easy": "Look at the long horns at the top.",
+          "full": "The upper horns are about twice as long as the lower ones."
+        },
+        {
+          "easy": "It shares its name with a bird.",
+          "full": "Its parent shares its name with a bird."
+        }
+      ],
+      "why": {
+        "easy": "A cuckoo ray. The top horns are long and curve in.",
+        "full": "A cuckoo ray. The case is small and rounded, with long upper horns that curve inwards."
+      },
+      "source": "b-eggcase-key"
+    },
+    {
+      "id": "blonde",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Blonde ray",
+          "full": "Blonde ray"
+        },
+        {
+          "easy": "Cuckoo ray",
+          "full": "Cuckoo ray"
+        },
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It is like the thornback’s, but much bigger.",
+          "full": "It has the thornback’s shape, but it is much larger."
+        },
+        {
+          "easy": "Its parent is named after a hair colour.",
+          "full": "Its parent’s name is also a hair colour."
+        }
+      ],
+      "why": {
+        "easy": "A blonde ray. Its case is longer than your hand.",
+        "full": "A blonde ray. At 10 to 12 cm, it is much bigger than a thornback’s, and is often pinched below the upper horns."
+      },
+      "source": "b-eggcase-key"
+    },
+    {
+      "id": "undulate",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Common whelk",
+          "full": "Common whelk"
+        },
+        {
+          "easy": "Undulate ray",
+          "full": "Undulate ray"
+        },
+        {
+          "easy": "Smallspotted catshark",
+          "full": "Smallspotted catshark"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "Its horns are even, and it has no ridge down the sides.",
+          "full": "It has even horns, and no raised ridges along its sides."
+        },
+        {
+          "easy": "Its parent has a wavy pattern on its back.",
+          "full": "“Undulate” means wavy, like the pattern on its parent’s back."
+        }
+      ],
+      "why": {
+        "easy": "An undulate ray. It has wavy lines on its back.",
+        "full": "An undulate ray. The case has even horns and no ridges, and may have fine fibres along the edges."
+      },
+      "source": "b-eggcase-key"
+    },
+    {
+      "id": "flapper",
+      "ask": {
+        "easy": "Who laid this?",
+        "full": "Which animal laid this?"
+      },
+      "options": [
+        {
+          "easy": "Thornback ray",
+          "full": "Thornback ray"
+        },
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        },
+        {
+          "easy": "Flapper skate",
+          "full": "Flapper skate"
+        }
+      ],
+      "answer": 2,
+      "hints": [
+        {
+          "easy": "It is huge. Who is huge?",
+          "full": "At up to 20 cm, it must come from something very large."
+        },
+        {
+          "easy": "Its parent lives off Scotland and is as long as a bed.",
+          "full": "Its parent lives mostly off northern and western Scotland."
+        }
+      ],
+      "why": {
+        "easy": "A flapper skate. This is one of the biggest egg cases of all.",
+        "full": "A flapper skate, which used to be called the common skate. Its egg case is 15 to 20 cm long, with a layer of fibres that peels like bark."
+      },
+      "source": "b-eggcase-key"
+    }
+  ],
+  "beach": {
+    "easy": "If you find one on a beach",
+    "full": "If you find one on a beach"
+  },
+  "steps": [
+    {
+      "text": {
+        "easy": "Is it empty? Most of them are. The baby has swum away.",
+        "full": "Most egg cases on the beach are empty, because the young one hatched long ago."
+      },
+      "source": "b-eggcase-hunt",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Is it still in the sea, or fixed to seaweed? Leave it alone. A baby may be inside.",
+        "full": "Leave any that are under water or fixed in place. There may be a live shark or skate inside."
+      },
+      "source": "b-eggcase-hunt",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Soak an empty one in water. It goes back to its real shape.",
+        "full": "Soak an empty, dry case in fresh water for an hour or two, and it returns to its proper shape. Large ones need a day."
+      },
+      "source": "b-eggcase-id",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Take a photo with a ruler. Ask a grown-up to tell the Shark Trust.",
+        "full": "Photograph it beside a ruler. A Grown-up can report it to the Great Eggcase Hunt, which helps scientists to learn where sharks and skates live."
+      },
+      "source": "b-eggcase-key",
+      "fact": true
+    }
+  ]
+}

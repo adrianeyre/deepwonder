@@ -1,0 +1,195 @@
+{
+  "id": "shore-crab",
+  "name": "Shore crab",
+  "species": "Carcinus maenas",
+  "site": "rockpools",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.08,
+    "measure": "wide",
+    "text": {
+      "easy": "Its shell can be 8 cm wide.",
+      "full": "The shell grows up to about 8 centimetres wide."
+    },
+    "source": "marlin-shore-crab"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 6,
+    "depth": [0.3, 4],
+    "speed": 0.3,
+    "shy": 1.2,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is often green. It can also be brown, orange or red.",
+    "full": "Often dark green, but it can be brown, grey, orange or red. It has five points on each side of the front of its shell."
+  },
+  "hint": {
+    "easy": "Look under the seaweed. Someone is walking sideways.",
+    "full": "Look beneath the seaweed, where a green shell would be hard to see."
+  },
+  "facts": [
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "Green crabs hide under seaweed. It is hard to spot them.",
+        "full": "Green shore crabs are mostly found under seaweed, where their colour blends in."
+      },
+      "source": "marlin-shore-crab"
+    },
+    {
+      "id": "moult",
+      "text": {
+        "easy": "A crab grows by getting a new, bigger shell.",
+        "full": "A crab grows by moulting its shell. Its body becomes 20 to 33 per cent bigger each time."
+      },
+      "source": "marlin-shore-crab"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mum carries her eggs under her body.",
+        "full": "The female carries her eggs under her body to protect them."
+      },
+      "source": "cornwall-wildlife-trust-shore-crab"
+    },
+    {
+      "id": "points",
+      "text": {
+        "easy": "Count five points on each side of its shell.",
+        "full": "You can recognise a shore crab by the five points on each side of its shell, behind the eyes."
+      },
+      "source": "wikipedia-carcinus-maenas"
+    },
+    {
+      "id": "travel",
+      "text": {
+        "easy": "People have carried it to new places by mistake.",
+        "full": "It is native to Europe and North Africa, but has spread to places such as Australia and North America, where it can harm local shellfish."
+      },
+      "source": "wikipedia-carcinus-maenas"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats nearly anything, even seaweed and mussels.",
+      "full": "Shore crabs eat almost anything, including mussels, barnacles, seaweed and smaller crabs."
+    },
+    "source": "cornwall-wildlife-trust-shore-crab"
+  },
+  "range": {
+    "text": {
+      "easy": "It comes from the coasts of Europe and North Africa.",
+      "full": "It is native to the coasts of Europe and North Africa."
+    },
+    "source": "wikipedia-carcinus-maenas"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-carcinus-maenas"
+  },
+  "quiz": [
+    {
+      "id": "grow",
+      "ask": {
+        "easy": "How does a crab grow?",
+        "full": "What does a crab do in order to grow?"
+      },
+      "options": [
+        {
+          "easy": "It drinks milk",
+          "full": "It drinks milk"
+        },
+        {
+          "easy": "It gets a new shell",
+          "full": "It moults its shell"
+        },
+        {
+          "easy": "It sleeps all year",
+          "full": "It sleeps all year"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Its old coat gets too small.",
+        "full": "Its hard outer covering cannot stretch."
+      },
+      "why": {
+        "easy": "It needs a bigger shell as it grows.",
+        "full": "It moults, and its body becomes larger each time."
+      },
+      "source": "marlin-shore-crab"
+    },
+    {
+      "id": "hide",
+      "ask": {
+        "easy": "Where do green crabs like to hide?",
+        "full": "Where does a green shore crab blend in best?"
+      },
+      "options": [
+        {
+          "easy": "On snow",
+          "full": "On snow"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        },
+        {
+          "easy": "Under seaweed",
+          "full": "Under seaweed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is green too.",
+        "full": "Think of something green on the shore."
+      },
+      "why": {
+        "easy": "Green on green is hard to see.",
+        "full": "Its green colour matches the seaweed."
+      },
+      "source": "marlin-shore-crab"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where does a mum crab keep her eggs?",
+        "full": "How does a female shore crab protect her eggs?"
+      },
+      "options": [
+        {
+          "easy": "Under her body",
+          "full": "She carries them under her body"
+        },
+        {
+          "easy": "In a nest",
+          "full": "She builds a nest"
+        },
+        {
+          "easy": "On her claws",
+          "full": "She holds them in her claws"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She takes them with her.",
+        "full": "She takes them wherever she goes."
+      },
+      "why": {
+        "easy": "She carries them to keep them safe.",
+        "full": "She carries the eggs beneath her body."
+      },
+      "source": "cornwall-wildlife-trust-shore-crab"
+    }
+  ],
+  "eats": ["mussel", "barnacle", "seaweed", "worm"],
+  "traits": ["has a shell", "has claws", "has ten legs", "lives on the shore", "moults"],
+  "hides": true
+}

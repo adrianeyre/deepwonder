@@ -1,0 +1,118 @@
+{
+  "ui": {
+    "pilot": {
+      "easy": "Pilot",
+      "full": "Pilot"
+    },
+    "spotter": {
+      "easy": "Spotter",
+      "full": "Spotter"
+    },
+    "left": {
+      "easy": "Left-hand player",
+      "full": "Left-hand player"
+    },
+    "right": {
+      "easy": "Right-hand player",
+      "full": "Right-hand player"
+    },
+    "roles": {
+      "easy": "{left}: {a}. {right}: {b}.",
+      "full": "{left}: {a}. {right}: {b}."
+    },
+    "swap": {
+      "easy": "Swap jobs",
+      "full": "Swap jobs"
+    },
+    "how": {
+      "easy": "The Pilot steers close to an animal. The Spotter holds the ring on it. Both together make the Scan.",
+      "full": "The Pilot steers close to a Creature and holds the Submarine steady. The Spotter keeps the ring on it. The Scan only grows when both are doing their part."
+    },
+    "keysL": {
+      "easy": "Keys: W, A, S and D",
+      "full": "Keys: W, A, S and D"
+    },
+    "keysR": {
+      "easy": "Keys: arrow keys",
+      "full": "Keys: arrow keys"
+    },
+    "scene": {
+      "easy": "A side view of the sea. {what}",
+      "full": "A side view of the sea. {what}"
+    },
+    "near": {
+      "easy": "{name} is close. Scan: {n}%.",
+      "full": "{name} is close. Scan: {n}%."
+    },
+    "far": {
+      "easy": "Steer closer to the {name}, which is to the {dir}.",
+      "full": "Steer closer to the {name}, which is to the {dir}."
+    },
+    "onRing": {
+      "easy": "The ring needs to be on the {name}.",
+      "full": "The ring needs to be on the {name}."
+    },
+    "found": {
+      "easy": "Found together",
+      "full": "Found together"
+    },
+    "all": {
+      "easy": "You found every one, together. Neither of you could have done it alone.",
+      "full": "You found every one, together. Neither of you could have done it alone."
+    },
+    "got": {
+      "easy": "You both Scanned a {name}!",
+      "full": "You both Scanned a {name}!"
+    },
+    "again": {
+      "easy": "Explore again",
+      "full": "Explore again"
+    },
+    "dl": {
+      "easy": "left",
+      "full": "left"
+    },
+    "dr": {
+      "easy": "right",
+      "full": "right"
+    },
+    "up": {
+      "easy": "{who}: up",
+      "full": "{who}: up"
+    },
+    "down": {
+      "easy": "{who}: down",
+      "full": "{who}: down"
+    },
+    "lt": {
+      "easy": "{who}: left",
+      "full": "{who}: left"
+    },
+    "rt": {
+      "easy": "{who}: right",
+      "full": "{who}: right"
+    },
+    "touch": {
+      "easy": "Hold the arrows. Both players can press at the same time. The Spotter can also drag on the picture.",
+      "full": "Hold the arrows. Both players can press at the same time. The Spotter can also drag on the picture."
+    },
+    "easy": {
+      "easy": "Help from the ring",
+      "full": "Help from the ring"
+    },
+    "easyNote": {
+      "easy": "The ring drifts gently towards the nearest Creature.",
+      "full": "The ring drifts gently towards the nearest Creature."
+    }
+  },
+  "creatures": [
+    "clownfish",
+    "green-turtle",
+    "manta-ray",
+    "octopus",
+    "ocean-sunfish",
+    "seahorse",
+    "bottlenose-dolphin",
+    "king-angelfish"
+  ]
+}

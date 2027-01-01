@@ -1,0 +1,63 @@
+{
+  "scene": {
+    "easy": "A snapping shrimp closes its claw",
+    "full": "A snapping shrimp closes its claw"
+  },
+  "snap": {
+    "easy": "A soft tap stands for the snap. The rings show where the sound travels.",
+    "full": "A soft tap stands in for the snap, because the real one is very loud. The rings show how the sound spreads out."
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "This shrimp is as long as your finger. One claw is very big.",
+        "full": "A snapping shrimp is only 3 to 5 centimetres long. One of its claws is much bigger than the other."
+      },
+      "source": "d-alpheidae",
+      "fact": true
+    },
+    {
+      "from": 0.35,
+      "text": {
+        "easy": "Snap! The claw shuts. A jet of water shoots out and a bubble grows.",
+        "full": "The claw snaps shut. It shoots out water so fast that a bubble of vapour forms, moving at about 25 metres a second."
+      },
+      "source": "d-alpheidae",
+      "fact": true
+    },
+    {
+      "from": 0.6,
+      "text": {
+        "easy": "Now the bubble closes. That makes the loud sound.",
+        "full": "The snap comes from the bubble collapsing, not from the two halves of the claw hitting each other."
+      },
+      "source": "d-alpheidae",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "We made the shrimp big and the snap slow, so you can see.",
+        "full": "The shrimp is drawn much bigger than life, and the snap is slowed down hundreds of times."
+      }
+    },
+    {
+      "text": {
+        "easy": "The snap can stun a small animal. Then the shrimp eats.",
+        "full": "The pulse of sound can stun small prey. Colonies of snapping shrimps are one of the main sources of sound in the sea."
+      },
+      "source": "d-alpheidae",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The bubble makes a tiny light too. It is too faint for us to see.",
+        "full": "For an instant the bubble is hotter than 4,700 °C inside, and gives off a flash too faint and too short for our eyes. We have not drawn it."
+      },
+      "source": "d-alpheidae",
+      "fact": true
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "F9",
+    "group": "dives",
+    "title": {
+      "easy": "Shipwrecks",
+      "full": "Shipwrecks"
+    },
+    "about": {
+      "easy": "Explore two made-up wrecks full of fish.",
+      "full": "Explore two invented wrecks that have turned into reefs."
+    }
+  },
+  {
+    "id": "F19",
+    "group": "dives",
+    "title": {
+      "easy": "Swim-alongs",
+      "full": "Swim-alongs"
+    },
+    "about": {
+      "easy": "Glide beside a manta ray or a whale.",
+      "full": "Glide beside a manta ray or a humpback whale."
+    }
+  },
+  {
+    "id": "F20",
+    "group": "dives",
+    "title": {
+      "easy": "Shark senses",
+      "full": "Shark senses"
+    },
+    "about": {
+      "easy": "Find things the way a shark does.",
+      "full": "Follow smells and electric fields, as a shark can."
+    }
+  },
+  {
+    "id": "F21",
+    "group": "dives",
+    "title": {
+      "easy": "Echolocation",
+      "full": "Echolocation"
+    },
+    "about": {
+      "easy": "Click like a dolphin and see with sound.",
+      "full": "Find your way through cloudy water with clicks and echoes."
+    }
+  },
+  {
+    "id": "F22",
+    "group": "dives",
+    "title": {
+      "easy": "Be an animal",
+      "full": "Be an animal"
+    },
+    "about": {
+      "easy": "Swim as a penguin or a seal.",
+      "full": "Swim under the ice as an emperor penguin or a Weddell seal."
+    }
+  },
+  {
+    "id": "F23",
+    "group": "dives",
+    "title": {
+      "easy": "Living lights",
+      "full": "Living lights"
+    },
+    "about": {
+      "easy": "Turn off the lights and see who glows.",
+      "full": "Turn off the lights, and learn to read the glowing signals of the deep."
+    }
+  },
+  {
+    "id": "F44",
+    "group": "dives",
+    "title": {
+      "easy": "Treasure hunts",
+      "full": "Treasure hunts"
+    },
+    "about": {
+      "easy": "Follow clues and take photos of what you find.",
+      "full": "Follow clues with your compass, and photograph finds for a museum."
+    }
+  },
+  {
+    "id": "F54",
+    "group": "dives",
+    "title": {
+      "easy": "Hover challenge",
+      "full": "Hover challenge"
+    },
+    "about": {
+      "easy": "Float through hoops with your breath.",
+      "full": "Hover through a course of hoops, using only your breath."
+    }
+  },
+  {
+    "id": "F56",
+    "group": "dives",
+    "title": {
+      "easy": "Compass course",
+      "full": "Compass course"
+    },
+    "about": {
+      "easy": "Follow the compass from buoy to buoy.",
+      "full": "Learn how a compass works, then follow bearings between buoys."
+    }
+  },
+  {
+    "id": "F57",
+    "group": "dives",
+    "title": {
+      "easy": "Drift dive",
+      "full": "Drift dive"
+    },
+    "about": {
+      "easy": "Let the sea carry you.",
+      "full": "Ride a current along the reef wall."
+    }
+  },
+  {
+    "id": "F58",
+    "group": "dives",
+    "title": {
+      "easy": "Ice dive",
+      "full": "Ice dive"
+    },
+    "about": {
+      "easy": "Go under the ice and follow the line.",
+      "full": "Dive through a hole in the ice, and follow a line back to it."
+    }
+  },
+  {
+    "id": "F62",
+    "group": "dives",
+    "title": {
+      "easy": "Map the seabed",
+      "full": "Map the seabed"
+    },
+    "about": {
+      "easy": "Use Sonar to draw a map.",
+      "full": "Sweep the seabed with Sonar, and build a map of it in 3D."
+    }
+  },
+  {
+    "id": "F66",
+    "group": "dives",
+    "title": {
+      "easy": "Research station",
+      "full": "Research station"
+    },
+    "about": {
+      "easy": "Visit a house under the sea.",
+      "full": "Visit an underwater station, and find out how people live there."
+    }
+  },
+  {
+    "id": "F91",
+    "group": "dives",
+    "title": {
+      "easy": "Reef survey",
+      "full": "Reef survey"
+    },
+    "about": {
+      "easy": "Count animals like a scientist.",
+      "full": "Count the animals along a line, as reef scientists do."
+    }
+  },
+  {
+    "id": "F169",
+    "group": "dives",
+    "title": {
+      "easy": "Sunken harbour",
+      "full": "Sunken harbour"
+    },
+    "about": {
+      "easy": "Explore a made-up town under the sea.",
+      "full": "Explore an invented harbour, and read about the real ones."
+    }
+  }
+]

@@ -1,0 +1,192 @@
+{
+  "id": "pteranodon",
+  "name": "Pteranodon",
+  "species": "Pteranodon longiceps",
+  "site": "cretaceous",
+  "group": "reptile",
+  "size": {
+    "metres": 5.6,
+    "measure": "wide",
+    "text": {
+      "easy": "A male’s wings were 5.6 metres wide. That is wider than a car is long.",
+      "full": "The wings of an average male measured 5.6 metres across, and those of a female about 3.8 metres."
+    },
+    "source": "l-wikipedia-pteranodon"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [0, 70],
+    "speed": 7,
+    "shy": 3,
+    "air": [9, 24],
+    "special": ["glide"]
+  },
+  "look": {
+    "easy": "It was a flying reptile with huge wings. The male had a long crest on its head.",
+    "full": "A flying reptile with very long, narrow wings, a long toothless beak and a crest on its head."
+  },
+  "hint": {
+    "easy": "Look up for huge wings with a pointed head.",
+    "full": "Look up for very wide wings and a long crest at the back of the head."
+  },
+  "facts": [
+    {
+      "id": "nodino",
+      "text": {
+        "easy": "It was not a dinosaur. It was a flying reptile called a pterosaur.",
+        "full": "It was not a dinosaur but a pterosaur, from a group closely related to dinosaurs."
+      },
+      "source": "l-wikipedia-pteranodon",
+      "behaviour": "glide"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its name means “wing without teeth”.",
+        "full": "Its name is Greek for “wing without tooth”."
+      },
+      "source": "l-wikipedia-pteranodon"
+    },
+    {
+      "id": "crest",
+      "text": {
+        "easy": "The males had much bigger crests than the females.",
+        "full": "The crests of males were far larger than those of females."
+      },
+      "source": "l-wikipedia-pteranodon"
+    },
+    {
+      "id": "many",
+      "text": {
+        "easy": "People have found about 1,200 of them. That is more than of any other flying reptile.",
+        "full": "About 1,200 fossils are known, which is more than for any other pterosaur."
+      },
+      "source": "l-wikipedia-pteranodon"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It ate fish.",
+      "full": "It ate fish. Fish bones have been found with its fossils."
+    },
+    "source": "l-wikipedia-pteranodon"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived by the sea that covered the middle of North America.",
+      "full": "Its fossils come from Kansas, Nebraska, Wyoming, South Dakota and Alabama."
+    },
+    "source": "l-wikipedia-pteranodon"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It died out long ago.",
+      "full": "Extinct. It is known only from fossils."
+    },
+    "source": "l-wikipedia-pteranodon"
+  },
+  "quiz": [
+    {
+      "id": "dino",
+      "ask": {
+        "easy": "What was it?",
+        "full": "What was it?"
+      },
+      "options": [
+        {
+          "easy": "A flying reptile",
+          "full": "A flying reptile"
+        },
+        {
+          "easy": "A bird",
+          "full": "A bird"
+        },
+        {
+          "easy": "A dinosaur",
+          "full": "A dinosaur"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a cousin of the dinosaurs.",
+        "full": "It is a cousin of the dinosaurs."
+      },
+      "why": {
+        "easy": "It was a pterosaur, which is a flying reptile.",
+        "full": "It was a pterosaur, which is a flying reptile."
+      },
+      "source": "l-wikipedia-pteranodon"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What did it not have?",
+        "full": "What did it not have?"
+      },
+      "options": [
+        {
+          "easy": "Teeth",
+          "full": "Teeth"
+        },
+        {
+          "easy": "Wings",
+          "full": "Wings"
+        },
+        {
+          "easy": "A head",
+          "full": "A head"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name tells you.",
+        "full": "Its name tells you."
+      },
+      "why": {
+        "easy": "It had no teeth.",
+        "full": "It had no teeth."
+      },
+      "source": "l-wikipedia-pteranodon"
+    },
+    {
+      "id": "crest",
+      "ask": {
+        "easy": "Who had the bigger crest?",
+        "full": "Who had the bigger crest?"
+      },
+      "options": [
+        {
+          "easy": "The male",
+          "full": "The male"
+        },
+        {
+          "easy": "The female",
+          "full": "The female"
+        },
+        {
+          "easy": "The baby",
+          "full": "The baby"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Perhaps it was to show off.",
+        "full": "Perhaps it was to show off."
+      },
+      "why": {
+        "easy": "Males had much bigger crests.",
+        "full": "Males had much bigger crests."
+      },
+      "source": "l-wikipedia-pteranodon"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["lived long ago", "can fly", "breathes air", "is very big"],
+  "say": "teh-RAN-oh-don",
+  "lived": {
+    "ago": [86, 78.25],
+    "source": "l-wikipedia-pteranodon"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "id": "gentoo-penguin",
+  "name": "Gentoo penguin",
+  "species": "Pygoscelis papua",
+  "site": "antarctic",
+  "group": "bird",
+  "size": {
+    "metres": 0.75,
+    "measure": "tall",
+    "text": {
+      "easy": "It is about as tall as a three-year-old child’s chest.",
+      "full": "It stands about 75 centimetres tall, and is the third-largest kind of penguin."
+    },
+    "source": "adw-pygoscelis-papua"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 8,
+    "depth": [1, 80],
+    "speed": 2.8,
+    "shy": 1.8,
+    "breath": 60,
+    "haulsOut": true,
+    "ashore": 3,
+    "group": true
+  },
+  "look": {
+    "easy": "It has an orange beak and a white stripe over its head, like a hairband.",
+    "full": "A black and white penguin with a bright orange-red bill and a white stripe across the top of its head."
+  },
+  "hint": {
+    "easy": "Look for a white stripe over a black head.",
+    "full": "Watch for a fast swimmer with an orange bill and a white stripe over its head."
+  },
+  "facts": [
+    {
+      "id": "fast",
+      "text": {
+        "easy": "It is the fastest penguin under water.",
+        "full": "It is the fastest swimmer of all penguins, and can reach 36 kilometres an hour."
+      },
+      "source": "b-gentoo"
+    },
+    {
+      "id": "nest",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It makes its nest from a pile of small stones.",
+        "full": "It usually builds a round nest from a pile of stones."
+      },
+      "source": "b-gentoo"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "Its long tail swings from side to side as it walks.",
+        "full": "It has the most prominent tail of all penguins, which sweeps from side to side as it waddles."
+      },
+      "source": "b-gentoo"
+    },
+    {
+      "id": "call",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It throws its head back and makes a noise like a trumpet.",
+        "full": "Its most common call is a loud trumpeting, with its head thrown back."
+      },
+      "source": "b-gentoo"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, krill and squid.",
+      "full": "It eats fish, krill, squid and other small sea animals."
+    },
+    "source": "b-gentoo"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Antarctica and on cold islands near it.",
+      "full": "It lives on the Antarctic Peninsula and on many islands of the Southern Ocean."
+    },
+    "source": "b-gentoo"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "b-gentoo"
+  },
+  "quiz": [
+    {
+      "id": "fast",
+      "ask": {
+        "easy": "What is it best at?",
+        "full": "What is it best at?"
+      },
+      "options": [
+        {
+          "easy": "Fast swimming",
+          "full": "Fast swimming"
+        },
+        {
+          "easy": "Flying",
+          "full": "Flying"
+        },
+        {
+          "easy": "Climbing trees",
+          "full": "Climbing trees"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "No other penguin can keep up.",
+        "full": "No other penguin can keep up."
+      },
+      "why": {
+        "easy": "It is the fastest penguin under water.",
+        "full": "It is the fastest penguin under water."
+      },
+      "source": "b-gentoo"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What is its nest made of?",
+        "full": "What is its nest made of?"
+      },
+      "options": [
+        {
+          "easy": "Stones",
+          "full": "Stones"
+        },
+        {
+          "easy": "Snow",
+          "full": "Snow"
+        },
+        {
+          "easy": "Wool",
+          "full": "Wool"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "There are no trees in Antarctica.",
+        "full": "There are no trees in Antarctica."
+      },
+      "why": {
+        "easy": "It makes a pile of stones.",
+        "full": "It makes a pile of stones."
+      },
+      "source": "b-gentoo"
+    },
+    {
+      "id": "stripe",
+      "ask": {
+        "easy": "Where is its white stripe?",
+        "full": "Where is its white stripe?"
+      },
+      "options": [
+        {
+          "easy": "Over its head",
+          "full": "Over its head"
+        },
+        {
+          "easy": "On its foot",
+          "full": "On its foot"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It looks like a hairband.",
+        "full": "It looks like a hairband."
+      },
+      "why": {
+        "easy": "It goes over the top of its head.",
+        "full": "It goes over the top of its head."
+      },
+      "source": "b-gentoo"
+    }
+  ],
+  "eats": ["fish", "krill", "squid"],
+  "traits": [
+    "has feathers",
+    "breathes air",
+    "lays eggs",
+    "cannot fly",
+    "is black and white",
+    "comes onto land",
+    "lives in cold water"
+  ],
+  "say": "JEN-too penguin"
+}

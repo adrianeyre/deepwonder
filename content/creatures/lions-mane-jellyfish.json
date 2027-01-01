@@ -1,0 +1,186 @@
+{
+  "id": "lions-mane-jellyfish",
+  "name": "Lion's mane jellyfish",
+  "species": "Cyanea capillata",
+  "site": "scotland",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.5,
+    "measure": "wide",
+    "text": {
+      "easy": "Many are about 50 cm wide. Some grow much bigger.",
+      "full": "In warmer parts of its range the bell is about 50 centimetres wide. The biggest ones, in the far north, can pass 2 metres."
+    },
+    "source": "wikipedia-lion-s-mane-jellyfish"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 7,
+    "depth": [1, 20],
+    "speed": 0.2,
+    "shy": 0.3,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is red and orange. Its long tentacles look like a lion's hair.",
+    "full": "A reddish-orange bell with eight lobes, trailing hundreds of thin tentacles like a mane."
+  },
+  "hint": {
+    "easy": "Look for something red and floaty with lots of thin threads. Keep back!",
+    "full": "Look near the surface for a drifting red bell with long threads. Keep your distance."
+  },
+  "facts": [
+    {
+      "id": "mane",
+      "text": {
+        "easy": "It is named after a lion's fluffy mane.",
+        "full": "Its long, trailing tentacles look like the mane of a lion."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    },
+    {
+      "id": "sting",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It stings to catch its food. Never touch one.",
+        "full": "Stinging tentacles catch fish, plankton and smaller jellyfish. Never touch one, even on a beach."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    },
+    {
+      "id": "drift",
+      "text": {
+        "easy": "It lets the sea carry it along.",
+        "full": "It pulses slowly, but it is a weak swimmer. Ocean currents carry it over long distances."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    },
+    {
+      "id": "long",
+      "text": {
+        "easy": "Some have tentacles as long as three buses.",
+        "full": "The tentacles of large ones can trail for 30 metres or more."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and tiny sea animals.",
+      "full": "It eats fish, zooplankton and smaller jellyfish."
+    },
+    "source": "wikipedia-lion-s-mane-jellyfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in cold northern seas.",
+      "full": "It lives in the cold waters of the Arctic, the North Atlantic and the North Pacific."
+    },
+    "source": "wikipedia-lion-s-mane-jellyfish"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked how many there are.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-cyanea-capillata"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why is it called a lion's mane?",
+        "full": "How did it get its name?"
+      },
+      "options": [
+        {
+          "easy": "Its tentacles look like a mane",
+          "full": "Its tentacles look like a mane"
+        },
+        {
+          "easy": "It roars",
+          "full": "It roars"
+        },
+        {
+          "easy": "It lives with lions",
+          "full": "It lives with lions"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a lion's hair.",
+        "full": "Think of a lion's hair."
+      },
+      "why": {
+        "easy": "They look like fluffy hair.",
+        "full": "The trailing tentacles look like a lion's mane."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    },
+    {
+      "id": "travel",
+      "ask": {
+        "easy": "How does it travel far?",
+        "full": "How does it travel long distances?"
+      },
+      "options": [
+        {
+          "easy": "It walks",
+          "full": "It walks"
+        },
+        {
+          "easy": "The sea carries it",
+          "full": "Ocean currents carry it"
+        },
+        {
+          "easy": "It rides on boats",
+          "full": "It rides on boats"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is not a strong swimmer.",
+        "full": "It is not a strong swimmer."
+      },
+      "why": {
+        "easy": "The moving water takes it along.",
+        "full": "It swims weakly, so currents do most of the work."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    },
+    {
+      "id": "safe",
+      "ask": {
+        "easy": "What should you do if you see one?",
+        "full": "What is the safest thing to do near one?"
+      },
+      "options": [
+        {
+          "easy": "Pick it up",
+          "full": "Pick it up"
+        },
+        {
+          "easy": "Poke it",
+          "full": "Poke it"
+        },
+        {
+          "easy": "Keep away and look",
+          "full": "Keep your distance"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its tentacles sting.",
+        "full": "Its tentacles sting."
+      },
+      "why": {
+        "easy": "It can sting you.",
+        "full": "Its tentacles have a sting."
+      },
+      "source": "wikipedia-lion-s-mane-jellyfish"
+    }
+  ],
+  "eats": ["fish", "zooplankton", "jellyfish"],
+  "traits": ["has tentacles", "has a soft body", "can sting", "drifts with the sea", "lives in cool water"]
+}

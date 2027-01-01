@@ -1,0 +1,196 @@
+{
+  "id": "hooded-seal",
+  "name": "Hooded seal",
+  "species": "Cystophora cristata",
+  "site": "arctic",
+  "group": "mammal",
+  "size": {
+    "metres": 2.6,
+    "measure": "long",
+    "text": {
+      "easy": "A male is about 2.6 metres long. That is longer than a bed.",
+      "full": "Males are 2.6 metres long on average, and females about 2 metres."
+    },
+    "source": "arctic-w-hooded-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [2, 300],
+    "speed": 1.5,
+    "shy": 3,
+    "breath": 85,
+    "haulsOut": true,
+    "rare": true,
+    "seasons": ["summer", "autumn"]
+  },
+  "look": {
+    "easy": "It is silver-grey with black spots. The male has a floppy nose.",
+    "full": "A large, silver-grey seal with uneven black spots and a darker head. The male has a loose hood on its nose."
+  },
+  "hint": {
+    "easy": "Look for a silver seal with black spots.",
+    "full": "Look by the drifting ice for a big silver seal with dark patches."
+  },
+  "facts": [
+    {
+      "id": "balloon",
+      "behaviour": "surface",
+      "text": {
+        "easy": "The male can blow a big red balloon out of his nose!",
+        "full": "The male can blow up the lining of one nostril, which comes out like a large balloon."
+      },
+      "source": "arctic-w-hooded-seal"
+    },
+    {
+      "id": "milk",
+      "text": {
+        "easy": "A pup drinks milk for only four days. That is the shortest time of any mammal.",
+        "full": "A pup drinks its mother’s milk for only about four days, which is the shortest time of any mammal."
+      },
+      "source": "arctic-w-hooded-seal"
+    },
+    {
+      "id": "double",
+      "text": {
+        "easy": "In those four days the pup grows twice as heavy.",
+        "full": "In that time the pup doubles in size."
+      },
+      "source": "arctic-w-hooded-seal"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It can stay under water for 52 minutes.",
+        "full": "Some dives go deeper than 1,000 metres and last more than 52 minutes."
+      },
+      "source": "arctic-w-hooded-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats fish and squid. Pups begin with squid and crustaceans near the shore."
+    },
+    "source": "adw-cystophora-cristata"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold North Atlantic and the Arctic.",
+      "full": "It lives in the central and western North Atlantic and the Arctic Ocean, mostly on drifting ice."
+    },
+    "source": "arctic-w-hooded-seal"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "It is in danger. People hunted too many.",
+      "full": "Endangered. It was hunted heavily for a very long time."
+    },
+    "source": "adw-cystophora-cristata"
+  },
+  "quiz": [
+    {
+      "id": "balloon",
+      "ask": {
+        "easy": "Where does the male’s balloon come from?",
+        "full": "Where does the male’s balloon come from?"
+      },
+      "options": [
+        {
+          "easy": "His nose",
+          "full": "His nose"
+        },
+        {
+          "easy": "His ear",
+          "full": "His ear"
+        },
+        {
+          "easy": "A shop",
+          "full": "A shop"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "He blows it up.",
+        "full": "He blows it up."
+      },
+      "why": {
+        "easy": "It comes out of one nostril.",
+        "full": "It comes out of one nostril."
+      },
+      "source": "arctic-w-hooded-seal"
+    },
+    {
+      "id": "milk",
+      "ask": {
+        "easy": "How long does a pup drink milk?",
+        "full": "How long does a pup drink milk?"
+      },
+      "options": [
+        {
+          "easy": "Four days",
+          "full": "Four days"
+        },
+        {
+          "easy": "Four years",
+          "full": "Four years"
+        },
+        {
+          "easy": "Four months",
+          "full": "Four months"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It grows very fast.",
+        "full": "It grows very fast."
+      },
+      "why": {
+        "easy": "It is only about four days.",
+        "full": "It is only about four days."
+      },
+      "source": "arctic-w-hooded-seal"
+    },
+    {
+      "id": "live",
+      "ask": {
+        "easy": "Where does it rest?",
+        "full": "Where does it rest?"
+      },
+      "options": [
+        {
+          "easy": "On floating ice",
+          "full": "On floating ice"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        },
+        {
+          "easy": "In a cave",
+          "full": "In a cave"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is cold, and it drifts.",
+        "full": "It is cold, and it drifts."
+      },
+      "why": {
+        "easy": "It lives mostly on drifting ice.",
+        "full": "It lives mostly on drifting ice."
+      },
+      "source": "arctic-w-hooded-seal"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["has fur", "has flippers", "breathes air", "is a mammal", "has spots", "lives in cold water"],
+  "season": {
+    "text": {
+      "easy": "It comes here in summer and autumn.",
+      "full": "After it has changed its coat it spreads out to feed, in late summer and autumn."
+    },
+    "source": "arctic-w-hooded-seal"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "cocos-booby",
+  "name": "Cocos booby",
+  "species": "Sula brewsteri",
+  "site": "seamount",
+  "group": "bird",
+  "size": {
+    "metres": 0.71,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 71 cm long. Its open wings are twice as wide.",
+      "full": "It is about 71 centimetres long, and its wings stretch to about 145 centimetres."
+    },
+    "source": "m-audubon-cocos-booby"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [1, 2],
+    "air": [3, 8],
+    "speed": 5,
+    "shy": 2,
+    "special": ["plunge", "glide"]
+  },
+  "look": {
+    "easy": "It is brown with a white tummy. This one is a male, so his head is white too.",
+    "full": "A brown seabird with a white belly and a long pointed beak. This one is a male, with a frosty white head and blue skin on his face."
+  },
+  "hint": {
+    "easy": "Go up to the top of the sea and look at the sky.",
+    "full": "Rise to the surface and look up. It drops to the water like an arrow."
+  },
+  "facts": [
+    {
+      "id": "dive",
+      "behaviour": "plunge",
+      "text": {
+        "easy": "It dives into the sea to catch fish.",
+        "full": "It catches fish with steep dives from 1 to 15 metres above the sea."
+      },
+      "source": "m-bow-cocos-booby"
+    },
+    {
+      "id": "glide",
+      "behaviour": "glide",
+      "text": {
+        "easy": "It can glide. That means flying without flapping its wings.",
+        "full": "Like the brown booby, it is good at gliding. When a bird glides, it holds its wings still and does not flap."
+      },
+      "source": "m-adw-brown-booby"
+    },
+    {
+      "id": "new",
+      "text": {
+        "easy": "People used to call it a brown booby. Now it has a name of its own.",
+        "full": "It was once counted as a brown booby. In 2024 scientists agreed that it is a species of its own."
+      },
+      "source": "m-audubon-cocos-booby"
+    },
+    {
+      "id": "head",
+      "text": {
+        "easy": "Dads have a white head. Mums have a brown head.",
+        "full": "Males have a frosty white head and blue skin on the face. Females have a brown head and yellow skin on the face."
+      },
+      "source": "m-audubon-cocos-booby"
+    },
+    {
+      "id": "feet",
+      "text": {
+        "easy": "Mum and dad keep the eggs warm with their feet.",
+        "full": "It usually lays two eggs. Both parents keep them warm by placing the eggs on their feet."
+      },
+      "source": "m-audubon-cocos-booby"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish.",
+      "full": "It eats small fish that swim near the surface, such as anchovies, herrings and flying fish."
+    },
+    "source": "m-bow-cocos-booby"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on islands in the warm Pacific Ocean, from Mexico to Colombia.",
+      "full": "It nests on islands from the Gulf of California in Mexico to Colombia. Some now fly as far north as Washington in the United States."
+    },
+    "source": "m-audubon-cocos-booby"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Scientists have not counted this bird on its own yet.",
+      "full": "Not Evaluated as a species of its own. When it was counted with the brown booby, it was Least Concern."
+    },
+    "source": "m-audubon-cocos-booby"
+  },
+  "quiz": [
+    {
+      "id": "before",
+      "ask": {
+        "easy": "What did people call it before?",
+        "full": "What was it counted as before 2024?"
+      },
+      "options": [
+        {
+          "easy": "A penguin",
+          "full": "A kind of penguin"
+        },
+        {
+          "easy": "A seagull",
+          "full": "A kind of gull"
+        },
+        {
+          "easy": "A brown booby",
+          "full": "A brown booby"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Look at the colour of its back.",
+        "full": "The two birds look very much alike."
+      },
+      "why": {
+        "easy": "People used to call it a brown booby.",
+        "full": "It was counted as a brown booby until 2024."
+      },
+      "source": "m-audubon-cocos-booby"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "How do they keep their eggs warm?",
+        "full": "How do the parents keep their eggs warm?"
+      },
+      "options": [
+        {
+          "easy": "With their feet",
+          "full": "They place them on their feet"
+        },
+        {
+          "easy": "With a blanket",
+          "full": "They cover them with seaweed"
+        },
+        {
+          "easy": "With a fire",
+          "full": "They bury them in warm ash"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You wear socks on them.",
+        "full": "These birds have wide, warm webbed feet."
+      },
+      "why": {
+        "easy": "They use their feet.",
+        "full": "Both parents place the eggs on their feet."
+      },
+      "source": "m-audubon-cocos-booby"
+    },
+    {
+      "id": "male",
+      "ask": {
+        "easy": "How can you tell that this one is a male?",
+        "full": "How can you tell a male from a female?"
+      },
+      "options": [
+        {
+          "easy": "He has a hat",
+          "full": "He has a longer tail"
+        },
+        {
+          "easy": "He has a white head",
+          "full": "He has a white head"
+        },
+        {
+          "easy": "He has red feet",
+          "full": "He has bright red feet"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look at the top of him.",
+        "full": "Look above his beak."
+      },
+      "why": {
+        "easy": "Dads have a white head.",
+        "full": "Males have a frosty white head, and females have a brown head."
+      },
+      "source": "m-audubon-cocos-booby"
+    }
+  ],
+  "eats": ["anchovy", "flying fish", "fish"],
+  "traits": ["has feathers", "has wings", "dives from the air", "breathes air", "lays eggs"]
+}

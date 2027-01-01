@@ -1,0 +1,184 @@
+{
+  "kind": {
+    "easy": "Which puzzle?",
+    "full": "Choose a puzzle"
+  },
+  "kinds": [
+    {
+      "easy": "Word search",
+      "full": "Word search"
+    },
+    {
+      "easy": "Crossword",
+      "full": "Crossword"
+    }
+  ],
+  "fresh": {
+    "easy": "Make a new one",
+    "full": "Make a new puzzle"
+  },
+  "yours": {
+    "easy": "Made from words you have collected.",
+    "full": "Made from the words that you have collected."
+  },
+  "starter": {
+    "easy": "You need five words for your own puzzle. Here is one to practise with.",
+    "full": "Collect at least five words in the Logbook to get a puzzle of your own. This one uses practice words."
+  },
+  "searchHow": {
+    "easy": "Press the first letter of a word. Then press the last letter.",
+    "full": "Choose the first letter of a word, and then its last letter. Words run across, down or slantwise. The arrow keys move around the grid."
+  },
+  "crossHow": {
+    "easy": "Read a clue. Type the word in its box.",
+    "full": "Type each answer beside its clue. The letters appear in the grid. You can also type in the grid itself."
+  },
+  "grid": {
+    "easy": "Letter grid",
+    "full": "Letter grid"
+  },
+  "find": {
+    "easy": "Words to find",
+    "full": "Words to find"
+  },
+  "found": {
+    "easy": "found",
+    "full": "found"
+  },
+  "no": {
+    "easy": "Those letters do not make one of the words.",
+    "full": "That does not spell one of the words. Try again."
+  },
+  "startAt": {
+    "easy": "Start",
+    "full": "First letter chosen"
+  },
+  "show": {
+    "easy": "Show me one",
+    "full": "Show me a word"
+  },
+  "across": {
+    "easy": "Across",
+    "full": "Across"
+  },
+  "down": {
+    "easy": "Down",
+    "full": "Down"
+  },
+  "letters": {
+    "easy": "letters",
+    "full": "letters"
+  },
+  "right": {
+    "easy": "Right!",
+    "full": "Correct"
+  },
+  "hint": {
+    "easy": "Give me a letter",
+    "full": "Give me a letter"
+  },
+  "done": {
+    "easy": "You solved it!",
+    "full": "The puzzle is complete."
+  },
+  "sheet": {
+    "easy": "Word puzzle",
+    "full": "deepwonder word puzzle"
+  },
+  "nameLine": {
+    "easy": "Name",
+    "full": "Name"
+  },
+  "rowWord": {
+    "easy": "row",
+    "full": "row"
+  },
+  "colWord": {
+    "easy": "column",
+    "full": "column"
+  },
+  "listen": {
+    "easy": "Read as a list",
+    "full": "Find words by typing"
+  },
+  "typeHow": {
+    "easy": "Type a word that you have found.",
+    "full": "You can also type a word when you have worked it out from its clue."
+  },
+  "add": {
+    "easy": "Check",
+    "full": "Check"
+  },
+  "words": [
+    {
+      "word": "reef",
+      "clue": {
+        "easy": "A place in the sea with lots of coral.",
+        "full": "A ridge of coral or rock near the surface, full of life."
+      }
+    },
+    {
+      "word": "coral",
+      "clue": {
+        "easy": "Tiny animals that build a reef.",
+        "full": "Small animals, related to anemones, that build reefs."
+      }
+    },
+    {
+      "word": "krill",
+      "clue": {
+        "easy": "Tiny animals that whales eat.",
+        "full": "Small, shrimp-like animals that feed whales and penguins."
+      }
+    },
+    {
+      "word": "gills",
+      "clue": {
+        "easy": "A fish breathes with these.",
+        "full": "The parts that let a fish take oxygen from water."
+      }
+    },
+    {
+      "word": "blubber",
+      "clue": {
+        "easy": "Thick fat that keeps a whale warm.",
+        "full": "A thick layer of fat that keeps whales and seals warm."
+      }
+    },
+    {
+      "word": "plankton",
+      "clue": {
+        "easy": "Tiny living things that drift in the sea.",
+        "full": "Living things that drift with the currents."
+      }
+    },
+    {
+      "word": "tide",
+      "clue": {
+        "easy": "The sea goes up and down each day.",
+        "full": "The regular rise and fall of the sea."
+      }
+    },
+    {
+      "word": "baleen",
+      "clue": {
+        "easy": "A whale’s sieve for food.",
+        "full": "Plates in a whale’s mouth that strain food from water."
+      }
+    },
+    {
+      "word": "sonar",
+      "clue": {
+        "easy": "Finding things with sound.",
+        "full": "A way of finding things by listening for echoes."
+      }
+    },
+    {
+      "word": "kelp",
+      "clue": {
+        "easy": "Very tall seaweed.",
+        "full": "A large brown seaweed that grows in underwater forests."
+      }
+    }
+  ]
+}

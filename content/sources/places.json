@@ -1,0 +1,47 @@
+{
+  "bbc-penguins-arctic": {
+    "title": "Why are there no penguins in the Arctic?",
+    "publisher": "BBC Wildlife Magazine",
+    "url": "https://www.discoverwildlife.com/animal-facts/birds/no-penguins-in-arctic"
+  },
+  "scot-wildlife-guide": {
+    "title": "A Guide to Best Practice for Watching Marine Wildlife",
+    "publisher": "Scottish Natural Heritage (now NatureScot)",
+    "url": "https://s3-eu-west-1.amazonaws.com/wwhandbook/guideline-documents/United-Kingdom_Scottish-Guide-to-best-practice-for-marine-wildlife-watching.pdf"
+  },
+  "scot-seals": {
+    "title": "Responsible wildlife watching around seals",
+    "publisher": "Scottish Government",
+    "url": "https://blogs.gov.scot/marine-scotland/2023/09/19/responsible-wildlife-watching-around-seals/"
+  },
+  "nature-mangrove-fish": {
+    "title": "Mangroves enhance the biomass of coral reef fish communities in the Caribbean",
+    "publisher": "Mumby and others, Nature, 2004",
+    "url": "https://www.nature.com/articles/nature02286"
+  },
+  "wikipedia-cave-diving": {
+    "title": "Cave diving",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cave_diving"
+  },
+  "wikipedia-melt-pond": {
+    "title": "Melt pond",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Melt_pond"
+  },
+  "wikipedia-ice-algae": {
+    "title": "Ice algae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ice_algae"
+  },
+  "wikipedia-sea-ice": {
+    "title": "Sea ice",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_ice"
+  },
+  "wikipedia-bathyscaphe-trieste": {
+    "title": "Trieste (bathyscaphe)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bathyscaphe_Trieste"
+  }
+}

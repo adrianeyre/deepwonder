@@ -1,0 +1,403 @@
+[
+  {
+    "kind": "animal",
+    "id": "american-eel",
+    "name": "American eel",
+    "species": "Anguilla rostrata",
+    "site": "sargasso",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 1,191 records in a box in the Sargasso Sea (50 to 70 degrees west, 22 to 33 north), most of them larvae from eel surveys. Larvae live in the upper few hundred metres, and larger ones in the upper 100 m at night and deeper by day.",
+      "source": "m-gbif-american-eel"
+    },
+    "size": {
+      "metres": 0.05,
+      "measure": "long",
+      "source": "m-asmfc-american-eel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/83002484",
+        "checked": "Head of an eel larva of another species: the small pointed snout, dark eye and glassy body"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/56768506",
+        "checked": "Leaf shape of an eel larva of another species, with muscles in rows of chevrons"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/692519587",
+        "checked": "Whole larva of another species: how flat and clear the body is, and the thin gut"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 14,
+      "depth": [8, 140],
+      "speed": 0.3,
+      "shy": 1,
+      "special": ["feed"],
+      "night": {
+        "depth": [3, 60]
+      }
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.8,
+      "clear": 0.34
+    },
+    "when": {
+      "note": "Larger larvae are found in the upper 100 m at night and deeper by day.",
+      "source": "m-cms-sargasso-eels"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-flyingfish",
+    "name": "Atlantic flyingfish",
+    "species": "Cheilopogon melanurus",
+    "site": "sargasso",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 19 museum specimens in a box in the Sargasso Sea (50 to 70 degrees west, 22 to 33 north), some of them from the open sea far from land. FishBase gives a depth of 0 to 20 m.",
+      "source": "m-gbif-atlantic-flyingfish"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "long",
+      "source": "m-fishbase-atlantic-flyingfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/617283017",
+        "checked": "A flyingfish gliding, seen from above: shape of the open front fins, their rays, and the smaller pair behind"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/557160447",
+        "checked": "Spread front fin: dark rays and dusky brown-grey skin between them"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/38434945",
+        "checked": "Head and folded fin: large eye, small mouth, silver side"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/422496548",
+        "checked": "In the air from the side: place of the back pair of fins, and the long lower half of the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 14,
+      "depth": [0.6, 6],
+      "speed": 1.6,
+      "shy": 3,
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2,
+      "pose": "float bend = sin(ph - p.z * 5.5) * k * k * 0.13 * am; p.x -= bend; float ax = abs(p.x); float front = step(p.z, -0.05); vec2 c = mix(vec2(0.018, -0.008), vec2(0.03, -0.298), front); float lim = mix(0.037, 0.047, front); vec2 d = vec2(ax - c.x, p.z - c.y); float r = length(d); float t = atan(d.x, d.y); float away = smoothstep(lim, lim + 0.012, ax) * step(p.z, 0.24); float shut = (1.0 - po) * away; float f = t * mix(1.0, 0.07, shut); p.y += shut * ((t - 0.95) * 0.045 * smoothstep(0.0, 0.25, r) - (p.y - 0.02) * 0.75); p.x = sign(p.x) * mix(ax, c.x + sin(f) * r + shut * (lim - c.x + 0.003 - 0.045 * smoothstep(0.12, 0.38, r)), away); p.z = mix(p.z, c.y + cos(f) * r, away); p.x += bend;"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bermuda-petrel",
+    "name": "Bermuda petrel",
+    "species": "Pterodroma cahow",
+    "site": "sargasso",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has 1,642 records in a box round Bermuda and the Sargasso Sea (50 to 70 degrees west, 22 to 33 north), most of them near Bermuda. It is a seabird of the open ocean.",
+      "source": "m-gbif-bermuda-petrel"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "wide",
+      "source": "m-bermuda-cahow-plan"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/516132691",
+        "checked": "From the side and above in flight: dark brown-grey back and wings, cap down to the eye, white forehead, black bill"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/44577344",
+        "checked": "From below: white underwings with black edges and a dark bar, dark half collar, white belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/516144508",
+        "checked": "From below: shape of the wings and the grey outer feathers"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/453830935",
+        "checked": "Head: short, thick, hooked black bill with tubes, and the dark patch round the eye"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 1],
+      "speed": 5.5,
+      "shy": 1.5,
+      "air": [3, 8],
+      "special": ["glide", "feed"],
+      "seasons": ["autumn", "winter", "spring"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    },
+    "when": {
+      "note": "All but 4 of the dated GBIF records here are from October to June. The game shows it in autumn, winter and spring.",
+      "source": "m-gbif-bermuda-petrel"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "white-tailed-tropicbird",
+    "name": "White-tailed tropicbird",
+    "species": "Phaethon lepturus",
+    "site": "sargasso",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has 7,355 records in a box in the Sargasso Sea (50 to 70 degrees west, 22 to 33 north), in every month. 40 of them are from the open sea south of Bermuda.",
+      "source": "m-gbif-white-tailed-tropicbird"
+    },
+    "size": {
+      "metres": 0.75,
+      "measure": "long",
+      "source": "m-audubon-tropicbird"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/120778424",
+        "checked": "In flight: white body, black outer feathers, black bar on the inner wing, dark base of the tail feathers"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/267447766",
+        "checked": "Head: orange bill, thick black stripe through the eye, black patch on the wing"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/242808340",
+        "checked": "From the side: outline of the body and the curve of the long tail"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [1, 3],
+      "speed": 5,
+      "shy": 1.5,
+      "air": [3, 8],
+      "special": ["plunge", "glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bigeye-thresher-shark",
+    "name": "Bigeye thresher shark",
+    "species": "Alopias superciliosus",
+    "site": "bluewater",
+    "group": "shark or ray",
+    "lives": {
+      "note": "The ICCAT manual lists the Azores in its range, and says that tagged sharks in the Atlantic were 353 m deep on average by day and 72 m at night.",
+      "source": "m-iccat-bigeye-thresher"
+    },
+    "size": {
+      "metres": 3.5,
+      "measure": "long",
+      "source": "m-fishbase-bigeye-thresher"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/28759249",
+        "checked": "Head: huge eye set high and looking up, deep groove from the eye over the gills, long snout"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/170752090",
+        "checked": "Whole shark without the end of its tail: pale head, thick base of the tail, short lower half, large back pair of fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/28727705",
+        "checked": "Whole shark from the side: first fin far back, and the strap-like tail about as long as the body"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [150, 430],
+      "speed": 1.5,
+      "shy": 3,
+      "special": ["feed"],
+      "night": {
+        "depth": [12, 90]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7,
+      "pose": "float d = max(0.0, p.z - 0.02); float c = 0.02 + 3.2 * po * (0.5 + 0.5 * sin(ph * 2.0)); float h = p.y - 0.02 * step(0.0, d); if (d > 0.0) { float a = c * d; p.z = 0.02 + sin(a) / c - h * sin(a); p.y = 0.02 + (1.0 - cos(a)) / c + h * cos(a); }"
+    },
+    "when": {
+      "note": "Tagged sharks in the Atlantic were 353 m deep on average by day and 72 m at night.",
+      "source": "m-iccat-bigeye-thresher"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "skipjack-tuna",
+    "name": "Skipjack tuna",
+    "species": "Katsuwonus pelamis",
+    "site": "bluewater",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 14,483 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north). FishBase: it schools in surface waters, often with birds, drifting objects, sharks and whales.",
+      "source": "m-gbif-skipjack-tuna"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "long",
+      "source": "m-flmnh-skipjack"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/472686326",
+        "checked": "Whole fish from the side: outline, place and size of the fins, dark stripes on the lower half"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/472686286",
+        "checked": "Head: pointed snout, large eye, mouth and the edge of the gill cover"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/668386712",
+        "checked": "Leaping: tall front fin that falls away in a curve, small fins in front of the tail, curved tail"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 22,
+      "depth": [2, 70],
+      "speed": 2.8,
+      "shy": 2.5,
+      "special": ["feed"],
+      "seasons": ["summer", "autumn"]
+    },
+    "look": {
+      "motion": "tail",
+      "beat": 2.6
+    },
+    "when": {
+      "note": "More than 99 in 100 of the dated GBIF records round the Azores are from June to October. The game shows it in summer and autumn.",
+      "source": "m-gbif-skipjack-tuna"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "common-remora",
+    "name": "Common remora",
+    "species": "Remora remora",
+    "site": "bluewater",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 13 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north). A fact sheet by Futurismo Azores Adventures says that it is one of six remora species there. Museum and fishing records from the western Atlantic show it on blue sharks.",
+      "source": "m-gbif-common-remora"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "m-fishbase-remora"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/17204165",
+        "checked": "Whole fish: stout body, mottled dark grey-brown, soft back fin far behind, slightly forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/17204141",
+        "checked": "Head from the side: sucker from the snout to past the side fin, lower jaw that sticks out, teeth, round side fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/28727920",
+        "checked": "From the side: depth of the body, round side fin set high"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/549427131",
+        "checked": "Sucker from above: oval, with two rows of slats and a soft rim"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [1, 150],
+      "speed": 1.4,
+      "shy": 1,
+      "clings": {
+        "to": "blue-shark",
+        "at": [
+          [0.08, -0.0575],
+          [0.235, -0.0575]
+        ]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "northern-bottlenose-whale",
+    "name": "Northern bottlenose whale",
+    "species": "Hyperoodon ampullatus",
+    "site": "bluewater",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF has 1,401 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north). Silva and others (2014) call it a seasonal visitor to the Azores. It often dives below 1,000 m.",
+      "source": "m-gbif-northern-bottlenose-whale"
+    },
+    "size": {
+      "metres": 8,
+      "measure": "long",
+      "source": "m-nammco-bottlenose-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/213038441",
+        "checked": "Head of an older whale: pale, bulging forehead that stands over a short beak"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/329941326",
+        "checked": "Head from the side: brown skin, height of the forehead and length of the beak"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/13859088",
+        "checked": "Whole animal: long body, small flippers, and tail without a notch"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/440445976",
+        "checked": "Whole animal from above: outline and tail"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [2, 900],
+      "speed": 1.8,
+      "shy": 4,
+      "breath": 90,
+      "group": true,
+      "seasons": ["summer"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.3
+    },
+    "when": {
+      "note": "Seasonal visitors to the Azores, with a peak in July and August and no records after September.",
+      "source": "m-silva-azores-whales"
+    }
+  }
+]

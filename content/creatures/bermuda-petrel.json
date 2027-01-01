@@ -1,0 +1,204 @@
+{
+  "id": "bermuda-petrel",
+  "name": "Bermuda petrel",
+  "species": "Pterodroma cahow",
+  "site": "sargasso",
+  "group": "bird",
+  "size": {
+    "metres": 0.9,
+    "measure": "wide",
+    "text": {
+      "easy": "Its open wings are about 90 cm wide. That is as wide as a door.",
+      "full": "Its body is 38 centimetres long, and its wings stretch to about 90 centimetres."
+    },
+    "source": "m-bermuda-cahow-plan"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [0, 1],
+    "speed": 5.5,
+    "shy": 1.5,
+    "air": [3, 8],
+    "special": ["glide", "feed"],
+    "seasons": ["autumn", "winter", "spring"]
+  },
+  "season": {
+    "text": {
+      "easy": "It comes here from autumn to spring. In summer it is mostly somewhere else.",
+      "full": "It nests on Bermuda in the cooler months. Nearly all records here are from October to June, with only four from July to September."
+    },
+    "source": "m-gbif-bermuda-petrel"
+  },
+  "look": {
+    "easy": "It is dark on top and white below, with a dark cap and a black beak.",
+    "full": "A seabird with dark brown-grey wings, a dark cap and a white belly. Its white underwings have black edges."
+  },
+  "hint": {
+    "easy": "Go to the top and look up. Who is gliding over the waves?",
+    "full": "Come to the surface and look up for long, dark wings that hardly beat."
+  },
+  "facts": [
+    {
+      "id": "glide",
+      "behaviour": "glide",
+      "text": {
+        "easy": "It can fly a very long way over the sea.",
+        "full": "It soars for great distances over the sea. Its flight is fast, with sudden turns."
+      },
+      "source": "m-bermuda-cahow-plan"
+    },
+    {
+      "id": "skim",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It flies just above the waves to find food.",
+        "full": "It eats small squid, fish and animals like shrimps. It probably takes them as it skims over the waves, and in short dives."
+      },
+      "source": "m-bermuda-cahow-plan"
+    },
+    {
+      "id": "lost",
+      "text": {
+        "easy": "For nearly 300 years, people thought there were none left.",
+        "full": "People believed that it had died out nearly 300 years ago. Then several were found in 1951."
+      },
+      "source": "m-bermuda-cahow"
+    },
+    {
+      "id": "back",
+      "text": {
+        "easy": "Once there were only 18 pairs. Now there are many more.",
+        "full": "There were only 18 pairs in the early 1960s. With a lot of help, there were 131 pairs by 2019."
+      },
+      "source": "m-bermuda-cahow-2019"
+    },
+    {
+      "id": "sneeze",
+      "text": {
+        "easy": "It can drink sea water. It sneezes out the salt!",
+        "full": "Glands in its nose take the salt out of sea water. Then the bird sneezes the salt away."
+      },
+      "source": "m-wikipedia-bermuda-petrel"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small squid, fish and shrimps.",
+      "full": "It feeds on small squid, fish and shrimps from the open ocean."
+    },
+    "source": "m-bermuda-cahow"
+  },
+  "range": {
+    "text": {
+      "easy": "It nests only on Bermuda. It flies far over the Atlantic.",
+      "full": "Its only nests are on small islands at Bermuda. In between it flies as far as the sea near Canada and the Azores."
+    },
+    "source": "m-wikipedia-bermuda-petrel"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "Endangered. There are few of them, but the number is going up.",
+      "full": "Endangered. It is one of the rarest seabirds in the world, but people protect its nests and its number is growing."
+    },
+    "source": "m-wikipedia-bermuda-petrel"
+  },
+  "quiz": [
+    {
+      "id": "lost",
+      "ask": {
+        "easy": "What did people think about this bird?",
+        "full": "What did people believe for nearly 300 years?"
+      },
+      "options": [
+        {
+          "easy": "It was a fish",
+          "full": "That it lived in rivers"
+        },
+        {
+          "easy": "It could not fly",
+          "full": "That it could not fly"
+        },
+        {
+          "easy": "There were none left",
+          "full": "That it had died out"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Nobody saw one for a very long time.",
+        "full": "Several were found in 1951."
+      },
+      "why": {
+        "easy": "People thought that they were all gone.",
+        "full": "People believed that it had died out, until 1951."
+      },
+      "source": "m-bermuda-cahow"
+    },
+    {
+      "id": "salt",
+      "ask": {
+        "easy": "How does it get rid of salt?",
+        "full": "What does it do with the salt from sea water?"
+      },
+      "options": [
+        {
+          "easy": "It sneezes!",
+          "full": "It sneezes it out"
+        },
+        {
+          "easy": "It buries it",
+          "full": "It hides it in its nest"
+        },
+        {
+          "easy": "It wipes its feet",
+          "full": "It stores it in its wings"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Atishoo!",
+        "full": "Its nose does the work."
+      },
+      "why": {
+        "easy": "It sneezes out the salt.",
+        "full": "Glands in its nose take the salt out, and it sneezes the salt away."
+      },
+      "source": "m-wikipedia-bermuda-petrel"
+    },
+    {
+      "id": "number",
+      "ask": {
+        "easy": "Are there more now than before?",
+        "full": "How has its number changed since the 1960s?"
+      },
+      "options": [
+        {
+          "easy": "No, there are fewer",
+          "full": "It went down to 18 pairs"
+        },
+        {
+          "easy": "Yes, there are more",
+          "full": "It grew from 18 to 131 pairs"
+        },
+        {
+          "easy": "It is the same",
+          "full": "It has stayed the same"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "People have helped it a lot.",
+        "full": "A lot of help has made a difference."
+      },
+      "why": {
+        "easy": "Once there were 18 pairs. Now there are many more.",
+        "full": "There were 18 pairs in the early 1960s, and 131 by 2019."
+      },
+      "source": "m-bermuda-cahow-2019"
+    }
+  ],
+  "eats": ["squid", "small fish", "shrimps"],
+  "traits": ["has feathers", "has wings", "has a beak", "lays eggs", "travels very far"]
+}

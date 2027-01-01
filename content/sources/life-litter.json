@@ -1,0 +1,52 @@
+{
+  "l-osborne-reef": {
+    "title": "Osborne Reef",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Osborne_Reef"
+  },
+  "l-doi-debris": {
+    "title": "Marine Debris Impacts",
+    "publisher": "US Department of the Interior",
+    "url": "https://www.doi.gov/ocl/marine-debris-impacts"
+  },
+  "l-cnn-flip-flops": {
+    "title": "Why your flip flops are killing the oceans",
+    "publisher": "CNN",
+    "url": "https://www.cnn.com/2017/04/12/africa/flip-flops-pollution-ocean-sole/index.html"
+  },
+  "l-noaa-where": {
+    "title": "Where does marine debris come from?",
+    "publisher": "NOAA Marine Debris Program",
+    "url": "https://marinedebris.noaa.gov/discover-marine-debris/where-does-marine-debris-come"
+  },
+  "l-noaa-ocean-debris": {
+    "title": "Ocean-based marine debris",
+    "publisher": "NOAA Marine Debris Program",
+    "url": "https://marinedebris.noaa.gov/where-does-marine-debris-come/ocean-based-marine-debris"
+  },
+  "l-w-drum": {
+    "title": "Drum (container)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drum_(container)"
+  },
+  "l-w-polystyrene": {
+    "title": "Polystyrene",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Polystyrene"
+  },
+  "l-w-toothbrush": {
+    "title": "Toothbrush",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Toothbrush"
+  },
+  "l-w-glass-recycling": {
+    "title": "Glass recycling",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Glass_recycling"
+  },
+  "l-w-six-pack-rings": {
+    "title": "Six-pack rings",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Six-pack_rings"
+  }
+}

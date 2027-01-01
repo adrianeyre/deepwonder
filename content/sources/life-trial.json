@@ -1,0 +1,72 @@
+{
+  "noaa-white-shark": {
+    "title": "White Shark",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/white-shark"
+  },
+  "pbsg-status-2024": {
+    "title": "Status Report on the World's Polar Bear Subpopulations, 2024",
+    "publisher": "IUCN/SSC Polar Bear Specialist Group",
+    "url": "https://www.iucn-pbsg.org/wp-content/uploads/2024/11/PBSG-Status-Criteria-and-Report_Final_2024Oct7.pdf"
+  },
+  "adw-ursus-maritimus": {
+    "title": "Ursus maritimus, polar bear",
+    "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology",
+    "url": "https://animaldiversity.org/accounts/Ursus_maritimus/"
+  },
+  "noaa-harbour-seal": {
+    "title": "Harbor Seal",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/harbor-seal"
+  },
+  "noaa-hawksbill": {
+    "title": "Hawksbill Turtle",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/hawksbill-turtle"
+  },
+  "foa-pterois-volitans": {
+    "title": "Common Lionfish, Pterois volitans",
+    "publisher": "Fishes of Australia",
+    "url": "https://fishesofaustralia.net.au/home/species/2113"
+  },
+  "marlin-homarus-gammarus": {
+    "title": "Common lobster (Homarus gammarus)",
+    "publisher": "MarLIN, the Marine Life Information Network",
+    "url": "https://www.marlin.ac.uk/species/detail/1171"
+  },
+  "gbif-chauliodus-bermuda": {
+    "title": "Chauliodus sloani, records round Bermuda",
+    "publisher": "GBIF, the Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/occurrence/search?taxon_key=5203203&decimal_longitude=-77,-59&decimal_latitude=23,41"
+  },
+  "am-chauliodus-sloani": {
+    "title": "Sloane's Viperfish, Chauliodus sloani",
+    "publisher": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/fishes/sloanes-viperfish-chauliodus-sloani/"
+  },
+  "adw-sula-nebouxii": {
+    "title": "Sula nebouxii, blue-footed booby",
+    "publisher": "Animal Diversity Web, University of Michigan Museum of Zoology",
+    "url": "https://animaldiversity.org/accounts/Sula_nebouxii/"
+  },
+  "gct-blue-footed-booby": {
+    "title": "Blue-footed booby",
+    "publisher": "Galápagos Conservation Trust",
+    "url": "https://galapagosconservation.org.uk/species/blue-footed-booby/"
+  },
+  "mba-giant-pacific-octopus": {
+    "title": "Giant Pacific octopus",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/giant-pacific-octopus"
+  },
+  "marlin-chrysaora-hysoscella": {
+    "title": "Compass jellyfish (Chrysaora hysoscella)",
+    "publisher": "MarLIN, the Marine Life Information Network",
+    "url": "https://www.marlin.ac.uk/species/detail/2020"
+  },
+  "adw-chrysaora-hysoscella": {
+    "title": "Chrysaora hysoscella",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Chrysaora_hysoscella/"
+  }
+}

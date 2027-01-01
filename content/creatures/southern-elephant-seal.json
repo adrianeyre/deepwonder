@@ -1,0 +1,205 @@
+{
+  "id": "southern-elephant-seal",
+  "name": "Southern elephant seal",
+  "species": "Mirounga leonina",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 4.5,
+    "measure": "long",
+    "text": {
+      "easy": "A male can be nearly 6 metres long and as heavy as two cars.",
+      "full": "Males grow to 4.6 to 5.8 metres and can weigh 3,700 kilograms. Females are 2.6 to 3 metres long."
+    },
+    "source": "wikipedia-southern-elephant-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [2, 180],
+    "speed": 1.5,
+    "shy": 3,
+    "breath": 115,
+    "haulsOut": true,
+    "ashore": 1,
+    "special": ["rest"],
+    "seasons": ["summer", "autumn"]
+  },
+  "look": {
+    "easy": "It is huge and brown. The male has a big floppy nose.",
+    "full": "A huge, brown seal with large, dark eyes. Adult males have a big nose like a short trunk."
+  },
+  "hint": {
+    "easy": "Look on the shore for what seems to be a big brown rock. Does it snore?",
+    "full": "Look along the shore for huge, brown shapes lying together."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest seal in the world.",
+        "full": "It is the largest of all seals."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    {
+      "id": "roar",
+      "text": {
+        "easy": "The male roars through his big nose.",
+        "full": "The male’s large nose helps him to make very loud roars in the breeding season."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It can dive more than 2 kilometres down.",
+        "full": "The deepest dive on record was 2,388 metres. Only some whales dive deeper."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    {
+      "id": "fast",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "When he guards his part of the beach, a male may not eat for months.",
+        "full": "A male that defends his part of the beach may go for months without food, living on his blubber."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats squid and fish.",
+      "full": "It eats squid and fish, which it hunts in deep water."
+    },
+    "source": "wikipedia-southern-elephant-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold seas and islands round Antarctica.",
+      "full": "It lives round the Southern Ocean and breeds mostly on islands near Antarctica."
+    },
+    "source": "wikipedia-southern-elephant-seal"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. Bird flu killed many of them.",
+      "full": "Vulnerable. Bird flu has killed very many pups and mothers."
+    },
+    "source": "iucn-2026-antarctic"
+  },
+  "quiz": [
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "What is the male’s big nose for?",
+        "full": "What is the male’s big nose for?"
+      },
+      "options": [
+        {
+          "easy": "Roaring",
+          "full": "Roaring"
+        },
+        {
+          "easy": "Picking apples",
+          "full": "Picking apples"
+        },
+        {
+          "easy": "Painting",
+          "full": "Painting"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very loud.",
+        "full": "It is very loud."
+      },
+      "why": {
+        "easy": "It makes his roar louder.",
+        "full": "It makes his roar louder."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    {
+      "id": "dive",
+      "ask": {
+        "easy": "How deep can it dive?",
+        "full": "How deep can it dive?"
+      },
+      "options": [
+        {
+          "easy": "More than 2 kilometres",
+          "full": "More than 2 kilometres"
+        },
+        {
+          "easy": "As deep as a bath",
+          "full": "As deep as a bath"
+        },
+        {
+          "easy": "10 metres",
+          "full": "10 metres"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Only some whales go deeper.",
+        "full": "Only some whales go deeper."
+      },
+      "why": {
+        "easy": "It can dive more than 2 kilometres down.",
+        "full": "It can dive more than 2 kilometres down."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "Which seal is the biggest?",
+        "full": "Which seal is the biggest?"
+      },
+      "options": [
+        {
+          "easy": "The elephant seal",
+          "full": "The elephant seal"
+        },
+        {
+          "easy": "The ringed seal",
+          "full": "The ringed seal"
+        },
+        {
+          "easy": "The harbour seal",
+          "full": "The harbour seal"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has the name of a very big animal.",
+        "full": "It has the name of a very big animal."
+      },
+      "why": {
+        "easy": "The southern elephant seal is the biggest of all.",
+        "full": "The southern elephant seal is the biggest of all."
+      },
+      "source": "wikipedia-southern-elephant-seal"
+    }
+  ],
+  "eats": ["squid", "fish"],
+  "traits": [
+    "has flippers",
+    "has fur",
+    "breathes air",
+    "is a mammal",
+    "is very big",
+    "comes onto land",
+    "lives in cold water"
+  ],
+  "season": {
+    "text": {
+      "easy": "They come here from November to June. They rest on land while their old fur falls off.",
+      "full": "They come ashore along the Peninsula to moult from November to June."
+    },
+    "source": "l-marguerite-bay-mammals"
+  }
+}

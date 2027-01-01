@@ -1,0 +1,105 @@
+[
+  {
+    "id": "mariana-deepest-fish",
+    "site": "mariana",
+    "title": {
+      "easy": "A very deep fish",
+      "full": "One of the deepest fish"
+    },
+    "brief": {
+      "easy": "Look for a pale fish on the way down.",
+      "full": "Watch on the way down for one of the deepest-living fish ever found."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "mariana-snailfish",
+        "count": 1,
+        "text": {
+          "easy": "Scan a Mariana snailfish.",
+          "full": "Scan a Mariana snailfish."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You met one of the deepest fish!",
+      "full": "You have met one of the deepest-living fish on Earth."
+    },
+    "reward": 1
+  },
+  {
+    "id": "mariana-long-feelers",
+    "site": "mariana",
+    "title": {
+      "easy": "Long feelers",
+      "full": "Long feelers"
+    },
+    "brief": {
+      "easy": "A big prawn swims in the dark. Can you see its feelers?",
+      "full": "A large prawn lives above the trench floor. Find it and see what it is looking for."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "hadal-prawn",
+        "count": 1,
+        "text": {
+          "easy": "Scan a hadal prawn.",
+          "full": "Scan a hadal prawn."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "hadal-prawn",
+        "count": 1,
+        "text": {
+          "easy": "See the prawn eat.",
+          "full": "See the prawn feeding."
+        },
+        "behaviour": "feed"
+      }
+    ],
+    "done": {
+      "easy": "Well done! It was looking for tiny animals.",
+      "full": "Well done. It was hunting for tiny amphipods."
+    },
+    "reward": 1
+  },
+  {
+    "id": "mariana-trench-floor",
+    "site": "mariana",
+    "title": {
+      "easy": "Life at the very bottom",
+      "full": "Life at the very bottom"
+    },
+    "brief": {
+      "easy": "We are going to the very bottom. Who lives there?",
+      "full": "People once wondered if anything could live at the bottom of the trench. Let us find out."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "hadal-amphipod",
+        "count": 1,
+        "text": {
+          "easy": "Scan a hadal amphipod.",
+          "full": "Scan a hadal amphipod."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "hadal-sea-cucumber",
+        "count": 1,
+        "text": {
+          "easy": "Scan a hadal sea cucumber.",
+          "full": "Scan a hadal sea cucumber."
+        }
+      }
+    ],
+    "done": {
+      "easy": "There is life even here!",
+      "full": "Even in the deepest place in the sea, there is life."
+    },
+    "reward": 2
+  }
+]

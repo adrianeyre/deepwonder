@@ -1,0 +1,271 @@
+[
+  {
+    "kind": "animal",
+    "id": "caribbean-reef-shark",
+    "name": "Caribbean reef shark",
+    "species": "Carcharhinus perezi",
+    "site": "mangrove",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 30 records from the sea round Bimini, and the Shark Lab lists it as one of the sharks of Bimini, most often from 1 to 35 m deep.",
+      "source": "m-gbif-bimini-reef-shark"
+    },
+    "size": {
+      "metres": 2.1,
+      "measure": "long",
+      "source": "m-lab-sharks"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/276608842",
+        "checked": "Whole side: short blunt snout, where the fins sit, long narrow front fins, shape of the tail, bronze grey above and white below"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/81466412",
+        "checked": "Side in shallow water: pale band along the flank, small second fin, deep body"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/5958104",
+        "checked": "Head, round eye, gill slits and length of the front fins"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [1.5, 8],
+      "speed": 1.1,
+      "shy": 2.2,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "nassau-grouper",
+    "name": "Nassau grouper",
+    "species": "Epinephelus striatus",
+    "site": "mangrove",
+    "group": "bony fish",
+    "lives": {
+      "note": "The Shark Lab lists it in the fauna of Bimini, and GBIF holds museum specimens from there. Young ones live in shallow water near the shore, among seaweed and seagrass.",
+      "source": "mangrove-shark-lab"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "m-flmnh-grouper"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/45516113",
+        "checked": "Whole side: uneven brown bars, white spots on the cheek, black saddle before the tail, big mouth, size of the eye and fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/261671343",
+        "checked": "Head at night: dark band through the eye, pink lips, mark on the forehead"
+      },
+      {
+        "url": "https://www.fisheries.noaa.gov/species/nassau-grouper",
+        "checked": "Five bars, black spots round the eyes, tuning fork mark on the head"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 8],
+      "speed": 0.5,
+      "shy": 1.4,
+      "hugsBottom": true,
+      "special": ["camouflage", "rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.0
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "queen-angelfish",
+    "name": "Queen angelfish",
+    "species": "Holacanthus ciliaris",
+    "site": "mangrove",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 19 records from the sea round Bimini. It lives from the shallows near the shore down to 70 m.",
+      "source": "m-gbif-bimini-angelfish"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "m-fishbase-angelfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/342411454",
+        "checked": "Whole side of an adult: blue-green scales with gold edges, yellow tail and side fins, long points of the back and belly fins with an orange band and a blue rim"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/143097907",
+        "checked": "Face from the front: blue lips, yellow cheeks, dark crown with a blue ring and blue dots"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/6933107",
+        "checked": "Outline, colours and pale edge of the scales"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 2,
+      "depth": [2, 8],
+      "speed": 0.6,
+      "shy": 1.3,
+      "grazes": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "chain-catshark",
+    "name": "Chain catshark",
+    "species": "Scyliorhinus retifer",
+    "site": "deep",
+    "group": "shark or ray",
+    "lives": {
+      "note": "It lives on the outer shelf and upper slope of the western Atlantic, from New England to Florida and Nicaragua, from 36 to 750 m deep. The seabed of this Dive Site begins at about 600 m.",
+      "source": "m-fishbase-chain-catshark"
+    },
+    "size": {
+      "metres": 0.42,
+      "measure": "long",
+      "source": "m-adw-chain-catshark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/71704909",
+        "checked": "Whole side: slender shape, where the fins sit, net of dark lines with wide loops on the flank and knots of small links under each fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/413084475",
+        "checked": "From above: broad flat head, how the lines meet across the back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/410929",
+        "checked": "Side: pale belly, edges of the fins and low tail"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [600, 745],
+      "speed": 0.35,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "patrol",
+        "special": []
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.0
+    },
+    "when": {
+      "note": "In aquariums it rests on the bottom by day, and is very active at night.",
+      "source": "m-w-chain-catshark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "highfin-lizardfish",
+    "name": "Highfin lizardfish",
+    "species": "Bathysaurus mollis",
+    "site": "vents",
+    "group": "bony fish",
+    "lives": {
+      "note": "Caught on the Mid-Atlantic Ridge at 2,615 to 3,028 m, north of this site, and in the same ocean at 3,655 m, south of it. It lives from 1,550 to 4,903 m. There is no record from this vent field itself.",
+      "source": "m-gbif-ridge-lizardfish"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "m-fishbase-lizardfish"
+    },
+    "references": [
+      {
+        "url": "https://fishesofaustralia.net.au/home/species/5326",
+        "checked": "Living fish on the seabed: long pale body, flat head, long mouth with thin teeth, dark gill cover, fan-like fins, small fatty fin near the tail"
+      },
+      {
+        "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210107/",
+        "checked": "Whole living fish from the side: pale colour, yellow in the eye, how it lies on its fins, forked tail"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [3500, 3700],
+      "vent": [7, 22],
+      "speed": 0.3,
+      "shy": 1.3,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blind-deep-sea-lobster",
+    "name": "Blind deep-sea lobster",
+    "species": "Willemoesia leptodactyla",
+    "site": "vents",
+    "group": "crustacean",
+    "lives": {
+      "note": "HMS Challenger found the first one on the Mid-Atlantic Ridge itself in 1873, at 21.6 N, 44.7 W and about 3,475 m deep: the same ridge and depth as this site, about 500 km to the south.",
+      "source": "m-challenger-lobster"
+    },
+    "size": {
+      "metres": 0.13,
+      "measure": "long",
+      "source": "m-challenger-lobster"
+    },
+    "references": [
+      {
+        "url": "https://www.19thcenturyscience.org/HMSC/HMSC-Reports/Zool-52/plates-200/p018.jpg",
+        "checked": "Drawing from the expedition: outline from above, toothed edge of the shell, folded front legs, claws on the short legs, hooks on the tail, pointed end and fan"
+      },
+      {
+        "url": "https://www.gbif.org/occurrence/4452332192",
+        "checked": "Museum photograph of a fresh specimen: pale shell with a rosy patch, orange tail and legs, length of the feelers and of the front legs"
+      },
+      {
+        "url": "https://www.gbif.org/occurrence/4913664165",
+        "checked": "Museum photograph of a fresh specimen: colours and flat shape"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 5,
+      "depth": [3500, 3700],
+      "vent": [5, 18],
+      "speed": 0.12,
+      "shy": 1,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    }
+  }
+]

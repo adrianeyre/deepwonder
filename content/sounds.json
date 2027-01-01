@@ -1,0 +1,275 @@
+[
+  {
+    "file": "humpback-whale.mp3",
+    "creature": "humpback-whale",
+    "name": {
+      "easy": "Humpback whale",
+      "full": "Humpback whale"
+    },
+    "what": {
+      "easy": "Long moans that slide up and down. This is whale song.",
+      "full": "Part of a humpback song: long moans that slide up and down, with rough, rumbling notes between them."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "humpback-whale-2.mp3",
+    "creature": "humpback-whale",
+    "name": {
+      "easy": "Humpback whale, another part",
+      "full": "Humpback whale, another part of the song"
+    },
+    "what": {
+      "easy": "A deep, buzzing note, and then a higher one.",
+      "full": "A long, buzzing note, followed by a higher one."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "sperm-whale.mp3",
+    "creature": "sperm-whale",
+    "name": {
+      "easy": "Sperm whale",
+      "full": "Sperm whale"
+    },
+    "what": {
+      "easy": "Sharp clicks, like someone tapping.",
+      "full": "Quick runs of sharp clicks, like a stick on railings."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "orca.mp3",
+    "creature": "orca",
+    "name": {
+      "easy": "Orca",
+      "full": "Orca"
+    },
+    "what": {
+      "easy": "Loud, squeaky calls and clicks.",
+      "full": "Loud, harsh calls with a wobble in them, and clicks between."
+    },
+    "source": "b-nps-sounds"
+  },
+  {
+    "file": "bottlenose-dolphin.mp3",
+    "creature": "bottlenose-dolphin",
+    "name": {
+      "easy": "Bottlenose dolphin",
+      "full": "Bottlenose dolphin"
+    },
+    "what": {
+      "easy": "Short, high whistles.",
+      "full": "Short, high whistles, with faint clicks behind them."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "common-dolphin.mp3",
+    "creature": "common-dolphin",
+    "name": {
+      "easy": "Common dolphin",
+      "full": "Common dolphin"
+    },
+    "what": {
+      "easy": "Very high whistles that swoop up and down.",
+      "full": "Very high whistles that swoop down and up again."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "beluga.mp3",
+    "creature": "beluga",
+    "name": {
+      "easy": "Beluga",
+      "full": "Beluga"
+    },
+    "what": {
+      "easy": "Chirps, squeaks and buzzes, like a singing bird.",
+      "full": "A mixture of chirps, whistles and buzzes, one after another."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "minke-whale.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Minke whale",
+      "full": "Minke whale"
+    },
+    "what": {
+      "easy": "Deep, quick thumps, over and over.",
+      "full": "A long train of low thumps, like a slow engine."
+    },
+    "source": "b-noaa-mammal-sounds"
+  },
+  {
+    "file": "harbour-seal.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Harbour seal",
+      "full": "Harbour seal"
+    },
+    "what": {
+      "easy": "A long, deep, rolling roar.",
+      "full": "A long, rumbling roar, recorded under water in Alaska."
+    },
+    "source": "b-nps-sounds"
+  },
+  {
+    "file": "snapping-shrimp.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Snapping shrimps",
+      "full": "Snapping shrimps"
+    },
+    "what": {
+      "easy": "Crackles, like food frying in a pan.",
+      "full": "Hundreds of sharp crackles, like something frying."
+    },
+    "source": "b-noaa-fish-sounds"
+  },
+  {
+    "file": "toadfish.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Toadfish",
+      "full": "Toadfish"
+    },
+    "what": {
+      "easy": "A low hum, like a foghorn.",
+      "full": "A low hum, like a distant foghorn."
+    },
+    "source": "b-noaa-fish-sounds"
+  },
+  {
+    "file": "haddock.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Haddock",
+      "full": "Haddock"
+    },
+    "what": {
+      "easy": "Slow knocks, like knuckles on a door.",
+      "full": "Runs of low knocks, like knuckles on a door."
+    },
+    "source": "b-noaa-fish-sounds"
+  },
+  {
+    "file": "ice-calving.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Iceberg breaking",
+      "full": "Iceberg breaking"
+    },
+    "what": {
+      "easy": "A deep rumble. A big piece of ice is falling off. It is played three times faster, so that we can hear it.",
+      "full": "A deep rumble as a large piece breaks away from an iceberg. NOAA sped it up three times so that people can hear it."
+    },
+    "source": "b-pmel-icequakes"
+  },
+  {
+    "file": "rain-on-sea.mp3",
+    "creature": null,
+    "name": {
+      "easy": "Rain on the sea",
+      "full": "Rain on the sea"
+    },
+    "what": {
+      "easy": "A soft hiss. It is heavy rain, heard from under the water.",
+      "full": "A steady hiss: heavy rain on the surface, heard from below."
+    },
+    "source": "b-nps-sounds"
+  },
+  {
+    "file": "adelie-penguin.mp3",
+    "creature": "adelie-penguin",
+    "name": {
+      "easy": "Adélie penguin",
+      "full": "Adélie penguin"
+    },
+    "what": {
+      "easy": "Harsh, chattering calls from lots of penguins.",
+      "full": "Harsh, chattering calls from a busy group."
+    },
+    "source": "b-inat-adelie-penguin"
+  },
+  {
+    "file": "emperor-penguin.mp3",
+    "creature": "emperor-penguin",
+    "name": {
+      "easy": "Emperor penguin",
+      "full": "Emperor penguin"
+    },
+    "what": {
+      "easy": "Two loud, buzzing honks.",
+      "full": "Short, loud honks with a buzz in them."
+    },
+    "source": "b-inat-emperor-penguin"
+  },
+  {
+    "file": "african-penguin.mp3",
+    "creature": "african-penguin",
+    "name": {
+      "easy": "African penguin",
+      "full": "African penguin"
+    },
+    "what": {
+      "easy": "Short huffs and then one long bray, like a donkey.",
+      "full": "A row of short huffs, then one long bray, much like a donkey."
+    },
+    "source": "b-inat-african-penguin"
+  },
+  {
+    "file": "atlantic-puffin.mp3",
+    "creature": "atlantic-puffin",
+    "name": {
+      "easy": "Atlantic puffin",
+      "full": "Atlantic puffin"
+    },
+    "what": {
+      "easy": "A low, slow, growling moan.",
+      "full": "Two low, growling moans, a little like a creaking door."
+    },
+    "source": "b-inat-atlantic-puffin"
+  },
+  {
+    "file": "grey-seal.mp3",
+    "creature": "grey-seal",
+    "name": {
+      "easy": "Grey seal",
+      "full": "Grey seal"
+    },
+    "what": {
+      "easy": "A sad, singing howl.",
+      "full": "A low, singing howl that rises and falls."
+    },
+    "source": "b-inat-grey-seal"
+  },
+  {
+    "file": "california-sea-lion.mp3",
+    "creature": "california-sea-lion",
+    "name": {
+      "easy": "California sea lion",
+      "full": "California sea lion"
+    },
+    "what": {
+      "easy": "Quick barks, like a dog.",
+      "full": "Quick, regular barks, very like a dog."
+    },
+    "source": "b-inat-california-sea-lion"
+  },
+  {
+    "file": "giant-otter.mp3",
+    "creature": "giant-otter",
+    "name": {
+      "easy": "Giant otter",
+      "full": "Giant otter"
+    },
+    "what": {
+      "easy": "Long, wobbly wails.",
+      "full": "Long, wavering wails, with a snort or two between."
+    },
+    "source": "b-inat-giant-otter"
+  }
+]

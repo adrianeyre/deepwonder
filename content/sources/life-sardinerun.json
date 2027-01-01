@@ -1,0 +1,147 @@
+{
+  "l-wikipedia-indo-pacific-bottlenose-dolphin": {
+    "title": "Indo-Pacific bottlenose dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indo-Pacific_bottlenose_dolphin"
+  },
+  "l-wikipedia-southern-right-whale": {
+    "title": "Southern right whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Southern_right_whale"
+  },
+  "l-adw-arctocephalus-pusillus": {
+    "title": "Arctocephalus pusillus",
+    "publisher": "Animal Diversity Web",
+    "url": "https://animaldiversity.org/accounts/Arctocephalus_pusillus/"
+  },
+  "l-oiseaux-cape-cormorant": {
+    "title": "Cape Cormorant",
+    "publisher": "oiseaux.net",
+    "url": "https://www.oiseaux.net/birds/cape.cormorant.html"
+  },
+  "l-birdlife-sa-cape-cormorant": {
+    "title": "Cape Cormorant",
+    "publisher": "BirdLife South Africa",
+    "url": "https://www.birdlife.org.za/red-list/cape-cormorant/"
+  },
+  "l-wikipedia-white-chinned-petrel": {
+    "title": "White-chinned petrel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/White-chinned_petrel"
+  },
+  "l-wikipedia-shy-albatross": {
+    "title": "Shy albatross",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shy_albatross"
+  },
+  "l-ori-giant-guitarfish": {
+    "title": "ORI Fish Fact: Giant guitarfish",
+    "publisher": "Oceanographic Research Institute, Durban",
+    "url": "https://saambr.org.za/wp-content/uploads/2023/03/ORI-Fish-Fact-Giant-Guitarfish-ZC-LB.pdf"
+  },
+  "l-gbif-wild-coast-dusky-shark": {
+    "title": "Records of Carcharhinus obscurus off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2418005&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-carcharhinus-obscurus": {
+    "title": "Carcharhinus obscurus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-obscurus.html"
+  },
+  "l-gbif-wild-coast-spinner-shark": {
+    "title": "Records of Carcharhinus brevipinna off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2417983&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-carcharhinus-brevipinna": {
+    "title": "Carcharhinus brevipinna",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-brevipinna.html"
+  },
+  "l-gbif-wild-coast-ragged-tooth-shark": {
+    "title": "Records of Carcharias taurus off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2420766&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-carcharias-taurus": {
+    "title": "Carcharias taurus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharias-taurus.html"
+  },
+  "l-gbif-wild-coast-indo-pacific-bottlenose-dolphin": {
+    "title": "Records of Tursiops aduncus off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2440455&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-gbif-wild-coast-southern-right-whale": {
+    "title": "Records of Eubalaena australis off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2440332&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-gbif-wild-coast-cape-fur-seal": {
+    "title": "Records of Arctocephalus pusillus off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2433475&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-gbif-wild-coast-white-chinned-petrel": {
+    "title": "Records of Procellaria aequinoctialis off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2481495&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-gbif-wild-coast-shy-albatross": {
+    "title": "Records of Thalassarche cauta off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2481401&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-gbif-wild-coast-king-mackerel": {
+    "title": "Records of Scomberomorus commerson off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2374255&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-scomberomorus-commerson": {
+    "title": "Scomberomorus commerson",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Scomberomorus-commerson.html"
+  },
+  "l-gbif-wild-coast-garrick": {
+    "title": "Records of Lichia amia off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2391092&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-lichia-amia": {
+    "title": "Lichia amia",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lichia-amia.html"
+  },
+  "l-gbif-wild-coast-bluefish": {
+    "title": "Records of Pomatomus saltatrix off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5208090&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-pomatomus-saltatrix": {
+    "title": "Pomatomus saltatrix",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pomatomus-saltatrix.html"
+  },
+  "l-gbif-wild-coast-geelbek": {
+    "title": "Records of Atractoscion aequidens off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2400366&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-atractoscion-aequidens": {
+    "title": "Atractoscion aequidens",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Atractoscion-aequidens.html"
+  },
+  "l-gbif-wild-coast-giant-guitarfish": {
+    "title": "Records of Rhynchobatus djiddensis off the Wild Coast and its neighbours, 28.5 to 34.5 S and 26 to 33 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2418935&decimalLatitude=-34.5,-28.5&decimalLongitude=26,33&limit=5"
+  },
+  "l-fishbase-rhynchobatus-djiddensis": {
+    "title": "Rhynchobatus djiddensis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Rhynchobatus-djiddensis.html"
+  }
+}

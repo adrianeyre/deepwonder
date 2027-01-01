@@ -1,0 +1,344 @@
+{
+  "choose": {
+    "easy": "Which job will you try?",
+    "full": "Which job will you try?"
+  },
+  "pretend": {
+    "easy": "The people here are made up. The jobs are real.",
+    "full": "These people were made up for the game. Their jobs are real."
+  },
+  "path": {
+    "easy": "How to get this job",
+    "full": "The path into this job"
+  },
+  "next": {
+    "easy": "Next task",
+    "full": "Next task"
+  },
+  "done": {
+    "easy": "You have done a good day’s work.",
+    "full": "You have done a good day’s work."
+  },
+  "jobs": [
+    {
+      "id": "vet",
+      "person": {
+        "easy": "Dr Mei Lin",
+        "full": "Dr Mei Lin"
+      },
+      "name": {
+        "easy": "Vet",
+        "full": "Vet"
+      },
+      "skin": "#efc9a2",
+      "hair": "#1c1716",
+      "style": "short",
+      "top": "#1d6b5f",
+      "extra": "chair",
+      "who": {
+        "easy": "I look after turtles at a rescue centre. This one is nearly ready to go home.",
+        "full": "I treat turtles at a rescue centre. Help me to check whether this one is ready to go home."
+      },
+      "path": [
+        {
+          "text": {
+            "easy": "You study at university for 5 or 6 years.",
+            "full": "Study veterinary science at university, which usually takes 5 to 6 years."
+          },
+          "fact": true,
+          "source": "c-vet"
+        },
+        {
+          "text": {
+            "easy": "Being kind to animals, and to people, helps too.",
+            "full": "Vets carry out health checks and give vaccinations, so you will also need to work well with people."
+          },
+          "fact": true,
+          "source": "c-vet"
+        }
+      ]
+    },
+    {
+      "id": "engineer",
+      "person": {
+        "easy": "Kwame",
+        "full": "Kwame"
+      },
+      "name": {
+        "easy": "Engineer",
+        "full": "Engineer"
+      },
+      "skin": "#5b3620",
+      "hair": "#fff",
+      "style": "cap",
+      "top": "#c2571a",
+      "extra": "beard",
+      "who": {
+        "easy": "This robot must float in the middle of the water. Help me to balance it.",
+        "full": "This robot must neither sink nor rise. Help me to balance it before the dive."
+      },
+      "path": [
+        {
+          "text": {
+            "easy": "You can learn at university, or learn while you work.",
+            "full": "You can take a degree or foundation degree, or learn while working, as an apprentice."
+          },
+          "fact": true,
+          "source": "c-engineer"
+        },
+        {
+          "text": {
+            "easy": "Marine engineers build and mend boats and ships.",
+            "full": "Marine engineers build and repair boats, ships and submarines."
+          },
+          "fact": true,
+          "source": "c-engineer"
+        }
+      ]
+    },
+    {
+      "id": "ranger",
+      "person": {
+        "easy": "Farah",
+        "full": "Farah"
+      },
+      "name": {
+        "easy": "Ranger",
+        "full": "Ranger"
+      },
+      "skin": "#c98e63",
+      "hair": "#6d3d8f",
+      "style": "scarf",
+      "top": "#3f6b34",
+      "extra": "glasses",
+      "who": {
+        "easy": "I look after this stretch of coast. Today we count the seals.",
+        "full": "I look after this stretch of coast. Today we survey the seals, then meet some visitors."
+      },
+      "path": [
+        {
+          "text": {
+            "easy": "You can start by helping for free, as a volunteer.",
+            "full": "Many people start by volunteering. You can also take an apprenticeship or a foundation degree."
+          },
+          "fact": true,
+          "source": "c-ranger"
+        },
+        {
+          "text": {
+            "easy": "Rangers look after wild places and talk to visitors.",
+            "full": "Rangers plan and create habitats, survey wildlife, and work with volunteers and schools."
+          },
+          "fact": true,
+          "source": "c-ranger"
+        }
+      ]
+    }
+  ],
+  "vet": {
+    "look": {
+      "easy": "Look at the turtle. Tap each place.",
+      "full": "Give the turtle a check. Choose each part in turn."
+    },
+    "note": {
+      "easy": "This patient is made up.",
+      "full": "This patient was invented for the game."
+    },
+    "parts": [
+      {
+        "id": "eyes",
+        "name": {
+          "easy": "Eyes",
+          "full": "Eyes"
+        },
+        "say": {
+          "easy": "Bright and clear. Good.",
+          "full": "The eyes are bright and clear. That is a good sign."
+        }
+      },
+      {
+        "id": "flipper",
+        "name": {
+          "easy": "Flipper",
+          "full": "Flipper"
+        },
+        "say": {
+          "easy": "The cut has healed.",
+          "full": "The cut on this flipper has healed well."
+        }
+      },
+      {
+        "id": "shell",
+        "name": {
+          "easy": "Shell",
+          "full": "Shell"
+        },
+        "say": {
+          "easy": "Clean and hard. Good.",
+          "full": "The shell is clean and hard, with no new marks."
+        }
+      }
+    ],
+    "weigh": {
+      "easy": "Now weigh the turtle. Add weights until the bar is level.",
+      "full": "Now weigh the turtle. Change the weights until the beam is level."
+    },
+    "weights": {
+      "easy": "Weights",
+      "full": "Weights"
+    },
+    "heavy": {
+      "easy": "The turtle is heavier.",
+      "full": "The turtle’s side is lower, so add more."
+    },
+    "light": {
+      "easy": "That is too much.",
+      "full": "The weights are lower, so take some off."
+    },
+    "level": {
+      "easy": "Level! The turtle weighs 34 kilograms. It has grown.",
+      "full": "Level. The turtle weighs 34 kilograms, which is 6 more than when it arrived."
+    },
+    "plan": {
+      "ask": {
+        "easy": "What will you tell the team?",
+        "full": "What will you recommend?"
+      },
+      "options": [
+        {
+          "easy": "It can go home soon",
+          "full": "It can be released on the next warm, calm day"
+        },
+        {
+          "easy": "Let it eat for one more week",
+          "full": "Give it one more week of food and swimming"
+        }
+      ],
+      "replies": [
+        {
+          "easy": "Good idea. The team will pack its travel box.",
+          "full": "A sound decision. The team will plan the journey."
+        },
+        {
+          "easy": "Good idea. It will be even stronger.",
+          "full": "A sound decision. It will be stronger still, and then it can go."
+        }
+      ]
+    }
+  },
+  "engineer": {
+    "foam": {
+      "easy": "Foam blocks. They pull it up.",
+      "full": "Foam blocks, which add lift"
+    },
+    "lead": {
+      "easy": "Weights. They pull it down.",
+      "full": "Lead weights, which add weight"
+    },
+    "sinks": {
+      "easy": "It sinks slowly.",
+      "full": "It sinks slowly."
+    },
+    "rises": {
+      "easy": "It floats up.",
+      "full": "It rises."
+    },
+    "level": {
+      "easy": "It stays still! Well done.",
+      "full": "It hovers. The upward push and its weight are in balance."
+    },
+    "up": {
+      "easy": "Push up",
+      "full": "Upward push"
+    },
+    "down": {
+      "easy": "Pull down",
+      "full": "Weight"
+    },
+    "sampler": {
+      "easy": "Now add a water bottle to the robot. Can you balance it again?",
+      "full": "Now add a water sampler, which weighs 5 kilograms. Can you balance it again?"
+    },
+    "add": {
+      "easy": "Add it",
+      "full": "Fit the sampler"
+    },
+    "good": {
+      "easy": "Ready to dive.",
+      "full": "Balanced and ready to dive."
+    },
+    "sums": {
+      "easy": "The water pushes up. The robot pushes down. When they match, it hovers.",
+      "full": "The upward push equals the weight of the sea water that the robot moves aside. When it matches the robot’s own weight, the robot hovers."
+    },
+    "scene": {
+      "easy": "A small yellow robot under water, with foam on top and weights below",
+      "full": "A small yellow robot under water, with foam on top and weights below"
+    }
+  },
+  "ranger": {
+    "ask": {
+      "easy": "How many seals can you see?",
+      "full": "How many seals are on this beach?"
+    },
+    "scene": {
+      "easy": "Grey seals resting on a sandbank, seen from far away",
+      "full": "Grey seals resting on a sandbank, seen from far away"
+    },
+    "again": {
+      "easy": "Look again, slowly. Start at the left.",
+      "full": "Count again from left to right. It is easy to miss one."
+    },
+    "good": {
+      "easy": "Yes. I will write that down.",
+      "full": "I agree. I will add it to the survey."
+    },
+    "beach": {
+      "easy": "Beach",
+      "full": "Beach"
+    },
+    "total": {
+      "easy": "Seals counted",
+      "full": "Seals counted"
+    },
+    "visitor": {
+      "ask": {
+        "easy": "A family wants to get closer. What do you say?",
+        "full": "A family would like to walk up to the seals. What do you say?"
+      },
+      "options": [
+        {
+          "easy": "Come and see through my telescope",
+          "full": "Stay here, and share my telescope"
+        },
+        {
+          "easy": "Go on, but be quick",
+          "full": "Go on, but be quick"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Seals need space to rest.",
+        "full": "Seals that are disturbed lose rest and may rush into the sea."
+      },
+      "why": {
+        "easy": "Yes. Now everyone is happy.",
+        "full": "Yes. Seals need at least 100 metres. The family has a lovely view, and the seals can sleep."
+      },
+      "source": "c-bdmlr",
+      "fact": true
+    },
+    "left": {
+      "easy": "On the left",
+      "full": "On the left"
+    },
+    "middle": {
+      "easy": "In the middle",
+      "full": "In the middle"
+    },
+    "right": {
+      "easy": "On the right",
+      "full": "On the right"
+    }
+  }
+}

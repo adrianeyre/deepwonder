@@ -1,0 +1,931 @@
+{
+  "choose": {
+    "easy": "Whose life will you follow?",
+    "full": "Whose life will you follow?"
+  },
+  "ageLabel": {
+    "easy": "Age",
+    "full": "Age"
+  },
+  "sizeLabel": {
+    "easy": "Size",
+    "full": "Size"
+  },
+  "growth": {
+    "easy": "How big it is now",
+    "full": "Size so far, beside a full-grown one"
+  },
+  "guess": {
+    "easy": "We made a guess for this bar. Nobody has measured it for us.",
+    "full": "This bar is our estimate, because our sources do not give a length for this stage."
+  },
+  "adult": {
+    "easy": "Full grown",
+    "full": "Full grown"
+  },
+  "now": {
+    "easy": "Now",
+    "full": "Now"
+  },
+  "next": {
+    "easy": "Grow up a bit",
+    "full": "On to the next stage"
+  },
+  "few": {
+    "easy": "How many grow up?",
+    "full": "How many young grow up?"
+  },
+  "again": {
+    "easy": "Follow another life",
+    "full": "Follow another life"
+  },
+  "dots": {
+    "easy": "Each dot is a chick. The filled dots are the ones that reach their first birthday.",
+    "full": "Each dot stands for one chick in every hundred. The filled dots reach their first birthday."
+  },
+  "lives": [
+    {
+      "id": "green-turtle",
+      "name": {
+        "easy": "Green turtle",
+        "full": "Green turtle"
+      },
+      "stages": [
+        {
+          "id": "egg",
+          "name": {
+            "easy": "In the nest",
+            "full": "Buried in the sand"
+          },
+          "age": {
+            "text": {
+              "easy": "The eggs hatch after about 50 to 70 days.",
+              "full": "The eggs hatch after about 50 to 70 days."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "size": {
+            "text": {
+              "easy": "Each egg is about 4 and a half centimetres wide, like a table tennis ball.",
+              "full": "Each round, white egg is about 4.5 centimetres across."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "metres": 0.045,
+          "fact": {
+            "text": {
+              "easy": "Mum digs a hole, lays her eggs and covers them with sand.",
+              "full": "A nest holds between 85 and 200 eggs. The mother covers them and goes back to the sea."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "play": {
+            "ask": {
+              "easy": "The sand is hot here, above 30 degrees. What will most of the eggs become?",
+              "full": "This nest is warmer than 30 degrees Celsius. What will most of the hatchlings be?"
+            },
+            "options": [
+              {
+                "easy": "Boys",
+                "full": "Males"
+              },
+              {
+                "easy": "Girls",
+                "full": "Females"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Warm nests and cool nests are different. Try the other one.",
+              "full": "Warm nests and cool nests are different. Try the other one."
+            },
+            "why": {
+              "easy": "Yes. Warm nests make girls, and cool nests make boys.",
+              "full": "Yes. Nests above about 30 degrees produce mostly females, and cooler nests produce males."
+            },
+            "source": "w-green-turtle",
+            "fact": true
+          }
+        },
+        {
+          "id": "hatchling",
+          "name": {
+            "easy": "Out of the sand",
+            "full": "The dash to the sea"
+          },
+          "age": {
+            "text": {
+              "easy": "About two months after the eggs were laid, the babies climb out.",
+              "full": "After about two months in the warm sand, the hatchlings climb out."
+            },
+            "fact": true,
+            "source": "noaa-green-turtle"
+          },
+          "size": {
+            "text": {
+              "easy": "It is 5 centimetres long and weighs as much as a small biscuit or two.",
+              "full": "A hatchling is about 5 centimetres long and weighs about 25 grams."
+            },
+            "fact": true,
+            "source": "c-chelonia"
+          },
+          "metres": 0.05,
+          "fact": {
+            "text": {
+              "easy": "They come out together, at night.",
+              "full": "The hatchlings wait under the sand until they can all come out together at night."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "play": {
+            "ask": {
+              "easy": "Which way should the baby turtle crawl?",
+              "full": "How does a hatchling know which way to crawl?"
+            },
+            "options": [
+              {
+                "easy": "To the dark sand hills",
+                "full": "Towards the dark shape of the dunes"
+              },
+              {
+                "easy": "To the bright sky over the sea",
+                "full": "Towards the brightest horizon"
+              },
+              {
+                "easy": "To the street lights",
+                "full": "Towards the nearest street light"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Starlight and moonlight shine on the water.",
+              "full": "At night the open sea reflects the sky."
+            },
+            "why": {
+              "easy": "Yes. The sea is the brightest place on a dark beach.",
+              "full": "Yes. Hatchlings move away from the dark dunes and towards the brightest horizon. That is why lamps near beaches can confuse them."
+            },
+            "source": "noaa-green-turtle",
+            "fact": true
+          }
+        },
+        {
+          "id": "drifter",
+          "name": {
+            "easy": "Out in the open sea",
+            "full": "The drifting years"
+          },
+          "age": {
+            "text": {
+              "easy": "It stays far out at sea until it is 3 to 5 years old.",
+              "full": "It spends its first three to five years in the open ocean."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "size": {
+            "text": {
+              "easy": "It grows to about 40 centimetres long.",
+              "full": "By the time it is a juvenile its shell is about 40 centimetres long."
+            },
+            "fact": true,
+            "source": "c-chelonia"
+          },
+          "metres": 0.4,
+          "fact": {
+            "text": {
+              "easy": "It eats small animals and plants that float in seaweed.",
+              "full": "Young turtles feed on plants and animals found among drifting seaweed."
+            },
+            "fact": true,
+            "source": "noaa-green-turtle"
+          },
+          "play": {
+            "ask": {
+              "easy": "Where will your young turtle rest?",
+              "full": "Your young turtle needs a rest. Where should it go?"
+            },
+            "options": [
+              {
+                "easy": "Under floating seaweed",
+                "full": "Among floating seaweed"
+              },
+              {
+                "easy": "Beside a drifting branch",
+                "full": "Beside a drifting log"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Good choice. There is food there too.",
+                "full": "A good choice. Drifting seaweed gives food as well as shelter."
+              },
+              {
+                "easy": "That can work too. Things that float often gather together.",
+                "full": "That could work too. Floating things often gather where currents meet."
+              }
+            ]
+          }
+        },
+        {
+          "id": "grazer",
+          "name": {
+            "easy": "In the seagrass",
+            "full": "Settling in the seagrass"
+          },
+          "age": {
+            "text": {
+              "easy": "It takes 27 to 50 years to grow up.",
+              "full": "It becomes an adult at somewhere between 27 and 50 years old."
+            },
+            "fact": true,
+            "source": "c-chelonia"
+          },
+          "size": {
+            "text": {
+              "easy": "A grown-up shell is about 1 metre long.",
+              "full": "An adult shell is usually 78 to 112 centimetres long."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "metres": 1,
+          "fact": {
+            "text": {
+              "easy": "Now it eats mostly seagrass.",
+              "full": "It moves to shallow water and changes to a diet of mostly seagrass and algae."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "play": {
+            "ask": {
+              "easy": "Your turtle has eaten for five minutes. What does it need?",
+              "full": "Your turtle has been grazing for about five minutes. What does it need now?"
+            },
+            "options": [
+              {
+                "easy": "A breath of air",
+                "full": "To swim up for a breath"
+              },
+              {
+                "easy": "A drink of cold water",
+                "full": "To cool down in deep water"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "easy": "Turtles do not have gills.",
+              "full": "A turtle is a reptile, with lungs like yours."
+            },
+            "why": {
+              "easy": "Yes. It breathes for a second or two, and goes down again.",
+              "full": "Yes. It takes a breath for one to three seconds, then dives again."
+            },
+            "source": "w-green-turtle",
+            "fact": true
+          }
+        },
+        {
+          "id": "parent",
+          "name": {
+            "easy": "Back to the beach",
+            "full": "Home to the beach"
+          },
+          "age": {
+            "text": {
+              "easy": "Green turtles can live for up to 90 years.",
+              "full": "A turtle that reaches adulthood may live to 90 years."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "size": {
+            "text": {
+              "easy": "She is about 1 metre long.",
+              "full": "An adult is usually 90 to 120 centimetres long."
+            },
+            "fact": true,
+            "source": "noaa-green-turtle"
+          },
+          "metres": 1.1,
+          "fact": {
+            "text": {
+              "easy": "She goes back to the beach where she hatched.",
+              "full": "Females return to the beach where they hatched, and lay three to five clutches of eggs in one season."
+            },
+            "fact": true,
+            "source": "w-green-turtle"
+          },
+          "play": {
+            "ask": {
+              "easy": "A turtle is on the beach at night. What helps her most?",
+              "full": "You see a turtle nesting at night. What helps her most?"
+            },
+            "options": [
+              {
+                "easy": "Shining a torch",
+                "full": "Shining a torch so she can see"
+              },
+              {
+                "easy": "Staying back, quiet and dark",
+                "full": "Staying well back, in the dark and quiet"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "She found the way without a light.",
+              "full": "She found the way without a light."
+            },
+            "why": {
+              "easy": "Yes. Give her space, and she can finish her nest.",
+              "full": "Yes. Space, quiet and darkness let her finish her nest."
+            }
+          }
+        }
+      ],
+      "survive": {
+        "note": {
+          "text": {
+            "easy": "Only a few babies grow up. It may be 1 in every 1,000. That is why turtles lay so many eggs.",
+            "full": "Few hatchlings survive to become adults. Estimates range from one in 1,000 to one in 10,000. Laying many eggs gives each nest a chance."
+          },
+          "fact": true,
+          "source": "c-noaa-turtles"
+        }
+      }
+    },
+    {
+      "id": "emperor-penguin",
+      "name": {
+        "easy": "Emperor penguin",
+        "full": "Emperor penguin"
+      },
+      "stages": [
+        {
+          "id": "egg",
+          "name": {
+            "easy": "On Dad's feet",
+            "full": "On Father's feet"
+          },
+          "age": {
+            "text": {
+              "easy": "Dad keeps the egg warm for more than two months.",
+              "full": "The father keeps the egg warm for just over two months, through the winter."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "size": {
+            "text": {
+              "easy": "The egg is about 12 centimetres long.",
+              "full": "The egg is about 12 centimetres long and weighs around 460 grams."
+            },
+            "fact": true,
+            "source": "c-penguin-egg"
+          },
+          "metres": 0.12,
+          "fact": {
+            "text": {
+              "easy": "The egg sits on his feet, under a warm fold of skin.",
+              "full": "The egg balances on his feet, against a warm patch of bare skin."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "play": {
+            "ask": {
+              "easy": "A cold wind blows. What do the dads do?",
+              "full": "A blizzard is blowing. What do the fathers do?"
+            },
+            "options": [
+              {
+                "easy": "Stand far apart",
+                "full": "Spread out across the ice"
+              },
+              {
+                "easy": "Stand close together and take turns in the middle",
+                "full": "Huddle, and take turns on the windy edge"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Think about how you keep warm with friends.",
+              "full": "Think about how you keep warm with friends."
+            },
+            "why": {
+              "easy": "Yes. They huddle, and everyone gets a turn in the warm.",
+              "full": "Yes. Up to ten birds pack into each square metre, and birds on the windy edge shuffle round to the sheltered side."
+            },
+            "source": "c-aad-emperor",
+            "fact": true
+          }
+        },
+        {
+          "id": "chick",
+          "name": {
+            "easy": "A new chick",
+            "full": "Hatching in midwinter"
+          },
+          "age": {
+            "text": {
+              "easy": "Mum comes back when the chick is less than 10 days old.",
+              "full": "The mother returns between hatching and ten days afterwards, from mid-July to early August."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "size": {
+            "text": {
+              "easy": "It weighs about as much as three small apples.",
+              "full": "A newly hatched chick weighs around 315 grams."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "metres": 0.16,
+          "fact": {
+            "text": {
+              "easy": "Dad can feed it a kind of milk for a few days.",
+              "full": "If the mother is not back yet, the father can feed the chick a kind of milk from his throat for three to seven days."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "play": {
+            "ask": {
+              "easy": "How does Mum find her family in the crowd?",
+              "full": "How does the mother find her family among hundreds of birds?"
+            },
+            "options": [
+              {
+                "easy": "She listens for his voice",
+                "full": "She listens for the father's call"
+              },
+              {
+                "easy": "She looks for his hat",
+                "full": "She looks for his nest"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "easy": "Emperor penguins do not build nests.",
+              "full": "Emperors build no nests, and they all look alike. What else could be different?"
+            },
+            "why": {
+              "easy": "Yes. Each penguin has its own call.",
+              "full": "Yes. Every emperor has its own call."
+            },
+            "source": "w-emperor-penguin",
+            "fact": true
+          },
+          "guess": true
+        },
+        {
+          "id": "creche",
+          "name": {
+            "easy": "With the other chicks",
+            "full": "In the crèche"
+          },
+          "age": {
+            "text": {
+              "easy": "At about 7 weeks old, chicks stand together in a big group.",
+              "full": "About 45 to 50 days after hatching, the chicks gather in a group called a crèche."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "size": {
+            "text": {
+              "easy": "It hatched as heavy as three small apples. At 5 months it will be half as big as its parents. Now it is in between.",
+              "full": "It weighed about 315 grams when it hatched. At 5 months it will be about half the size of an adult, so now it is somewhere between the two."
+            },
+            "source": "c-adw-emperor",
+            "fact": true
+          },
+          "metres": 0.35,
+          "fact": {
+            "text": {
+              "easy": "Now both parents can go fishing.",
+              "full": "The group keeps the chicks warm, so both parents can go to sea for food at the same time."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "play": {
+            "ask": {
+              "easy": "Snow is falling. Where will your chick stand?",
+              "full": "Snow is falling. Where will your chick stand?"
+            },
+            "options": [
+              {
+                "easy": "In the middle",
+                "full": "In the middle of the group"
+              },
+              {
+                "easy": "Beside a friend at the edge",
+                "full": "Beside a neighbour near the edge"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "It is snug in there.",
+                "full": "It is warm in there, and the group keeps moving."
+              },
+              {
+                "easy": "A neighbour keeps you warm too. Soon everyone moves round.",
+                "full": "Leaning on a neighbour helps, and the group soon shuffles round."
+              }
+            ]
+          },
+          "guess": true
+        },
+        {
+          "id": "fledge",
+          "name": {
+            "easy": "New feathers",
+            "full": "Ready for the sea"
+          },
+          "age": {
+            "text": {
+              "easy": "At 5 months old, a chick can look after itself.",
+              "full": "Young emperors are independent at around 5 months old."
+            },
+            "fact": true,
+            "source": "c-adw-emperor"
+          },
+          "size": {
+            "text": {
+              "easy": "It is about half as heavy as its parents.",
+              "full": "It weighs about half as much as an adult when it grows its sea-going feathers."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "metres": 0.58,
+          "fact": {
+            "text": {
+              "easy": "Grey fluff is swapped for smooth feathers.",
+              "full": "Its fluffy grey down is replaced by the smooth feathers that it needs for swimming."
+            },
+            "fact": true,
+            "source": "c-adw-emperor"
+          },
+          "play": {
+            "ask": {
+              "easy": "Why must the chick wait before it swims?",
+              "full": "Why does a chick wait for its new feathers before swimming?"
+            },
+            "options": [
+              {
+                "easy": "Fluff would get wet and cold",
+                "full": "Down does not keep out icy water"
+              },
+              {
+                "easy": "It has to learn to fly",
+                "full": "It has to practise flying first"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "easy": "Penguins cannot fly.",
+              "full": "Penguins never fly. Think about a wet jumper."
+            },
+            "why": {
+              "easy": "Yes. The new feathers keep it warm and dry.",
+              "full": "Yes. Its adult feathers overlap closely and keep the cold water out."
+            }
+          },
+          "guess": true
+        },
+        {
+          "id": "parent",
+          "name": {
+            "easy": "A grown-up penguin",
+            "full": "A parent in turn"
+          },
+          "age": {
+            "text": {
+              "easy": "Emperor penguins live for about 20 years.",
+              "full": "An emperor typically lives for 20 years in the wild."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "size": {
+            "text": {
+              "easy": "It is more than 1 metre long, from beak to tail.",
+              "full": "An adult is about 115 centimetres from bill to tail, and weighs between 22 and 45 kilograms."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "metres": 1.15,
+          "fact": {
+            "text": {
+              "easy": "It walks a long way over the ice to find a partner.",
+              "full": "It walks 50 to 120 kilometres over the ice to the breeding colony."
+            },
+            "fact": true,
+            "source": "w-emperor-penguin"
+          },
+          "play": {
+            "ask": {
+              "easy": "Your penguin is tired of walking. What will it do?",
+              "full": "Your penguin is tired of walking. What will it do?"
+            },
+            "options": [
+              {
+                "easy": "Slide on its tummy",
+                "full": "Slide on its belly"
+              },
+              {
+                "easy": "Keep on waddling",
+                "full": "Carry on with its waddling walk"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Whee! Emperors really do this.",
+                "full": "Emperors really do slide along on their bellies."
+              },
+              {
+                "easy": "Slow and steady. The colony will be there.",
+                "full": "Slow and steady. Emperors really do cover long distances on foot."
+              }
+            ]
+          }
+        }
+      ],
+      "survive": {
+        "dots": 19,
+        "note": {
+          "text": {
+            "easy": "About 19 chicks in every 100 reach their first birthday. Most grown-ups then live for many years.",
+            "full": "Only 19 per cent of chicks survive their first year. Adults do much better: about 95 in every 100 survive each year."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        }
+      }
+    },
+    {
+      "id": "clownfish",
+      "name": {
+        "easy": "Clownfish",
+        "full": "Clownfish"
+      },
+      "stages": [
+        {
+          "id": "egg",
+          "name": {
+            "easy": "Eggs on a rock",
+            "full": "Eggs beside the anemone"
+          },
+          "age": {
+            "text": {
+              "easy": "The eggs hatch after 6 or 7 days.",
+              "full": "The eggs are looked after for 6 to 7 days."
+            },
+            "fact": true,
+            "source": "c-percula"
+          },
+          "size": {
+            "text": {
+              "easy": "The mother is only about 8 centimetres long, so each egg is tiny.",
+              "full": "The mother is only about 8 centimetres long, yet she can lay 400 to 1,500 tiny eggs."
+            },
+            "fact": true,
+            "source": "c-percula-wiki"
+          },
+          "metres": 0.003,
+          "fact": {
+            "text": {
+              "easy": "Dad fans the eggs with his fins.",
+              "full": "The male guards the eggs and fans them, which brings them oxygen."
+            },
+            "fact": true,
+            "source": "c-percula-wiki"
+          },
+          "play": {
+            "ask": {
+              "easy": "Where is the safest place for the eggs?",
+              "full": "Where should the pair lay their eggs?"
+            },
+            "options": [
+              {
+                "easy": "Out on open sand",
+                "full": "Out on open sand"
+              },
+              {
+                "easy": "On a rock beside their anemone",
+                "full": "On clean rock close to their anemone"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Which place has a guard with stings?",
+              "full": "Where can the parents hide quickly if something comes?"
+            },
+            "why": {
+              "easy": "Yes. The parents can guard them there.",
+              "full": "Yes. The parents stay near, and can slip into the anemone if they need to."
+            },
+            "source": "c-percula-wiki",
+            "fact": true
+          }
+        },
+        {
+          "id": "larva",
+          "name": {
+            "easy": "A tiny drifter",
+            "full": "Riding the currents"
+          },
+          "age": {
+            "text": {
+              "easy": "It drifts for about 8 to 12 days.",
+              "full": "It drifts in the open sea for about 8 to 12 days."
+            },
+            "fact": true,
+            "source": "c-percula"
+          },
+          "size": {
+            "text": {
+              "easy": "It is 3 or 4 millimetres long, and you can see through it.",
+              "full": "It is 3 to 4 millimetres long, and transparent."
+            },
+            "fact": true,
+            "source": "c-percula"
+          },
+          "metres": 0.004,
+          "fact": {
+            "text": {
+              "easy": "It hatches at night and swims up to the open sea.",
+              "full": "The eggs hatch soon after sunset. The larvae swim up and are carried away by the currents."
+            },
+            "fact": true,
+            "source": "c-percula-wiki"
+          },
+          "play": {
+            "ask": {
+              "easy": "Your larva is hungry. What will it try?",
+              "full": "Your larva is hungry. What will it try?"
+            },
+            "options": [
+              {
+                "easy": "Drifting algae",
+                "full": "Drifting algae"
+              },
+              {
+                "easy": "Tiny drifting animals",
+                "full": "Tiny drifting animals"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "A tasty start. Clownfish eat algae all their lives.",
+                "full": "A good start. Algae are on the menu all through its life."
+              },
+              {
+                "easy": "Good hunting. Plankton is its main food out here.",
+                "full": "Good hunting. Tiny drifting animals are its main food out here."
+              }
+            ]
+          }
+        },
+        {
+          "id": "settle",
+          "name": {
+            "easy": "Finding a home",
+            "full": "Choosing an anemone"
+          },
+          "age": {
+            "text": {
+              "easy": "It is about 10 days old when it goes to live on the reef.",
+              "full": "It settles on the reef when it is roughly 8 to 12 days old."
+            },
+            "fact": true,
+            "source": "c-percula"
+          },
+          "size": {
+            "text": {
+              "easy": "The smallest ones in a group are about 1 centimetre long.",
+              "full": "The smallest fish in a clownfish group are only 6 to 15 millimetres long."
+            },
+            "fact": true,
+            "source": "wikipedia-clownfish"
+          },
+          "metres": 0.012,
+          "fact": {
+            "text": {
+              "easy": "It can smell the right kind of anemone.",
+              "full": "It finds the right kind of anemone by chemicals that the anemone gives off in the water."
+            },
+            "fact": true,
+            "source": "c-percula-wiki"
+          },
+          "play": {
+            "ask": {
+              "easy": "How should a small fish meet a stinging anemone?",
+              "full": "How does a young clownfish get used to its anemone?"
+            },
+            "options": [
+              {
+                "easy": "Dash straight in",
+                "full": "Rush into the middle"
+              },
+              {
+                "easy": "Touch it gently, a little at a time",
+                "full": "Touch the tentacles gently, again and again"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Would you jump straight into a cold pool?",
+              "full": "Think slow and careful."
+            },
+            "why": {
+              "easy": "Yes. Slowly does it.",
+              "full": "Yes. Clownfish touch and nip the tentacles over minutes, or even days, until they are used to them."
+            },
+            "source": "wikipedia-clownfish",
+            "fact": true
+          }
+        },
+        {
+          "id": "parent",
+          "name": {
+            "easy": "Head of the family",
+            "full": "Moving up the family"
+          },
+          "age": {
+            "text": {
+              "easy": "A mother may lead her family for about 12 years.",
+              "full": "A breeding female may keep her place for about 12 years."
+            },
+            "fact": true,
+            "source": "c-percula-wiki"
+          },
+          "size": {
+            "text": {
+              "easy": "It is about 8 centimetres long.",
+              "full": "It is usually about 8 centimetres long, and the largest reach 11 centimetres."
+            },
+            "fact": true,
+            "source": "fishbase-amphiprion-percula"
+          },
+          "metres": 0.08,
+          "fact": {
+            "text": {
+              "easy": "The biggest fish is the mum. If she goes, the dad turns into the new mum.",
+              "full": "The largest fish is the breeding female. If she disappears, the breeding male changes sex and takes her place."
+            },
+            "fact": true,
+            "source": "wikipedia-clownfish"
+          },
+          "play": {
+            "ask": {
+              "easy": "Mum has gone from the anemone. What happens now?",
+              "full": "The female has gone. Who becomes the new female?"
+            },
+            "options": [
+              {
+                "easy": "A new mum swims in",
+                "full": "A female arrives from another reef"
+              },
+              {
+                "easy": "The dad changes into a mum",
+                "full": "The breeding male"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Every clownfish starts life as a boy.",
+              "full": "Every clownfish begins life as a male."
+            },
+            "why": {
+              "easy": "Yes. Then the next biggest fish becomes the dad.",
+              "full": "Yes. Everyone else then moves up one place."
+            },
+            "source": "wikipedia-clownfish",
+            "fact": true
+          }
+        }
+      ],
+      "survive": {
+        "note": {
+          "text": {
+            "easy": "Only a few babies grow up. Many animals in the open sea eat tiny fish. So clownfish lay lots of eggs.",
+            "full": "Few of the young survive. Fish larvae drift among many animals that feed on them, so a clownfish pair lays hundreds of eggs, again and again."
+          },
+          "fact": true,
+          "source": "c-ichthyo"
+        }
+      }
+    }
+  ]
+}

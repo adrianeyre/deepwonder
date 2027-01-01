@@ -1,0 +1,187 @@
+{
+  "id": "flapper-skate",
+  "name": "Flapper skate",
+  "species": "Dipturus intermedius",
+  "site": "scotland",
+  "group": "shark or ray",
+  "size": {
+    "metres": 1.6,
+    "measure": "long",
+    "text": {
+      "easy": "It can grow to more than 2 metres long. That is longer than a bed.",
+      "full": "It is the largest skate in the world. Females are not ready to breed until they are about 2 metres long."
+    },
+    "source": "scotland-fishbase-skate"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [18, 40],
+    "speed": 0.6,
+    "shy": 2.5,
+    "hugsBottom": true,
+    "special": ["rest", "feed"]
+  },
+  "look": {
+    "easy": "It is flat and brown like a giant kite, with a pointed nose and a long tail.",
+    "full": "A huge, flat, grey-brown fish shaped like a diamond, with a long pointed snout and a thorny tail."
+  },
+  "hint": {
+    "easy": "Look for a huge, flat diamond on the seabed.",
+    "full": "Look for a very large diamond shape that lies flat on sand or mud."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest skate in the world.",
+        "full": "It is the largest species of skate."
+      },
+      "source": "wikipedia-flapper-skate",
+      "behaviour": "rest"
+    },
+    {
+      "id": "egg",
+      "text": {
+        "easy": "Its egg is in a tough case, as long as your foot. You may find an empty one on a beach!",
+        "full": "It lays eggs in tough cases up to 23 centimetres long, not counting the horns."
+      },
+      "source": "wikipedia-flapper-skate"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "For a long time, people thought that two kinds of skate were one.",
+        "full": "It was once counted as the same species as the blue skate. Together they were called the common skate."
+      },
+      "source": "wikipedia-flapper-skate"
+    },
+    {
+      "id": "lost",
+      "text": {
+        "easy": "It used to live in many more places. People caught too many.",
+        "full": "Overfishing has made its range much smaller."
+      },
+      "source": "wikipedia-flapper-skate"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, small sharks and other skates.",
+      "full": "It eats crustaceans, other skates and small sharks."
+    },
+    "source": "wikipedia-flapper-skate"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the sea by Scotland, Ireland and Norway.",
+      "full": "It lives in the north-east Atlantic, and most are found off southern Norway, Scotland and Ireland."
+    },
+    "source": "wikipedia-flapper-skate"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "It is in very great danger. People caught too many.",
+      "full": "Critically Endangered, because of overfishing."
+    },
+    "source": "wikipedia-flapper-skate"
+  },
+  "quiz": [
+    {
+      "id": "egg",
+      "ask": {
+        "easy": "What do its eggs have?",
+        "full": "What do its eggs have?"
+      },
+      "options": [
+        {
+          "easy": "A tough case",
+          "full": "A tough case"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        },
+        {
+          "easy": "A shell like a hen’s egg",
+          "full": "A shell like a hen’s egg"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You may find one on a beach.",
+        "full": "You may find one on a beach."
+      },
+      "why": {
+        "easy": "Each egg is in a tough case with horns at the corners.",
+        "full": "Each egg is in a tough case with horns at the corners."
+      },
+      "source": "wikipedia-flapper-skate"
+    },
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What shape is it?",
+        "full": "What shape is it?"
+      },
+      "options": [
+        {
+          "easy": "A diamond",
+          "full": "A diamond"
+        },
+        {
+          "easy": "A ball",
+          "full": "A ball"
+        },
+        {
+          "easy": "A sausage",
+          "full": "A sausage"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a kite.",
+        "full": "Think of a kite."
+      },
+      "why": {
+        "easy": "Its flat body is shaped like a diamond.",
+        "full": "Its flat body is shaped like a diamond."
+      },
+      "source": "wikipedia-flapper-skate"
+    },
+    {
+      "id": "danger",
+      "ask": {
+        "easy": "Why are there so few?",
+        "full": "Why are there so few?"
+      },
+      "options": [
+        {
+          "easy": "People caught too many",
+          "full": "People caught too many"
+        },
+        {
+          "easy": "They fly away in winter",
+          "full": "They fly away in winter"
+        },
+        {
+          "easy": "They turn into sharks",
+          "full": "They turn into sharks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Fishing nets caught them.",
+        "full": "Fishing nets caught them."
+      },
+      "why": {
+        "easy": "People fished too many of them.",
+        "full": "People fished too many of them."
+      },
+      "source": "wikipedia-flapper-skate"
+    }
+  ],
+  "eats": ["crab", "skate", "small sharks"],
+  "traits": ["has fins", "lays eggs", "lives on the bottom", "lives in cool water"]
+}

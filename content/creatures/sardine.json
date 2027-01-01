@@ -1,0 +1,195 @@
+{
+  "id": "sardine",
+  "name": "Sardine",
+  "species": "Sardinops sagax",
+  "site": "sardinerun",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 20 cm long.",
+      "full": "It is commonly about 20 centimetres long."
+    },
+    "source": "fishbase-sardinops-sagax"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 260,
+    "depth": [2, 45],
+    "speed": 1.2,
+    "shy": 2.2,
+    "special": ["feed"],
+    "seasons": ["winter"]
+  },
+  "season": {
+    "text": {
+      "easy": "The great shoals come past here in winter.",
+      "full": "The sardine run passes this coast in the southern winter, when the water is cool enough."
+    },
+    "source": "wikipedia-sardine-run"
+  },
+  "look": {
+    "easy": "It is a slim, silver fish with a blue-green back.",
+    "full": "A slim fish with a blue-green back, pale silvery sides and a row of dark spots."
+  },
+  "hint": {
+    "easy": "Look for a giant, shiny cloud that moves.",
+    "full": "Look for a silver cloud that twists and turns as if it were one animal."
+  },
+  "facts": [
+    {
+      "id": "shoal",
+      "behaviour": "school",
+      "text": {
+        "easy": "Huge numbers swim together. This is called a shoal.",
+        "full": "Sardines travel in huge shoals. During the sardine run, a shoal can be more than 7 kilometres long."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "run",
+      "text": {
+        "easy": "Most winters, they swim along the coast of South Africa.",
+        "full": "Most years, between May and July, billions of sardines move north along the east coast of South Africa."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "ball",
+      "behaviour": "flee",
+      "text": {
+        "easy": "When dolphins come, the fish make a tight ball.",
+        "full": "Dolphins herd the sardines into tight groups called bait balls, up to 20 metres across. They seldom last longer than 10 minutes."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "cool",
+      "text": {
+        "easy": "They like cool water.",
+        "full": "The run happens in winter, when the water along the coast is cool enough for sardines."
+      },
+      "source": "wikipedia-sardine-run"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats plankton, which is made of tiny living things.",
+      "full": "Sardines eat plankton. Young fish eat tiny animals, and adults also eat tiny algae."
+    },
+    "source": "fishbase-sardinops-sagax"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in cool parts of the Indian and Pacific Oceans, and near South Africa.",
+      "full": "This fish lives around southern Africa, and in the Indian and Pacific Oceans."
+    },
+    "source": "fishbase-sardinops-sagax"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still lots of them. Many animals need them for food.",
+      "full": "Least Concern. Many larger animals depend on them for food."
+    },
+    "source": "fishbase-sardinops-sagax"
+  },
+  "quiz": [
+    {
+      "id": "group",
+      "ask": {
+        "easy": "What is a big group of fish called?",
+        "full": "What do we call a large group of sardines swimming together?"
+      },
+      "options": [
+        {
+          "easy": "A shoal",
+          "full": "A shoal"
+        },
+        {
+          "easy": "A flock",
+          "full": "A flock"
+        },
+        {
+          "easy": "A herd of cows",
+          "full": "A pack"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It begins with the sound \"sh\".",
+        "full": "It rhymes with \"goal\"."
+      },
+      "why": {
+        "easy": "A big group of fish is a shoal.",
+        "full": "Sardines travel in huge shoals."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "ball",
+      "ask": {
+        "easy": "Who makes the fish swim in a ball?",
+        "full": "Which animals herd sardines into bait balls?"
+      },
+      "options": [
+        {
+          "easy": "Snails",
+          "full": "Sea snails"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        },
+        {
+          "easy": "Dolphins",
+          "full": "Dolphins"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are clever and they breathe air.",
+        "full": "They are mammals that hunt in groups."
+      },
+      "why": {
+        "easy": "Dolphins herd the fish together.",
+        "full": "Dolphins do most of the work of rounding up the sardines."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "when",
+      "ask": {
+        "easy": "When is the sardine run?",
+        "full": "At what time of year is the sardine run in South Africa?"
+      },
+      "options": [
+        {
+          "easy": "In summer",
+          "full": "In midsummer"
+        },
+        {
+          "easy": "In winter",
+          "full": "In winter, from May to July"
+        },
+        {
+          "easy": "Every day",
+          "full": "All year round"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "The water is cool then.",
+        "full": "It happens when the coastal water is cool."
+      },
+      "why": {
+        "easy": "They come when the water is cool.",
+        "full": "Winter in South Africa includes June and July."
+      },
+      "source": "wikipedia-sardine-run"
+    }
+  ],
+  "eats": ["plankton", "algae"],
+  "traits": ["has fins", "has scales", "swims in groups", "is silver", "smaller than a ruler"]
+}

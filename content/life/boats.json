@@ -1,0 +1,705 @@
+[
+  {
+    "kind": "thing",
+    "id": "rowing-boat",
+    "name": "Rowing boat",
+    "species": "Clinker-built rowing dinghy",
+    "site": "scotland",
+    "lives": {
+      "note": "A boat builder at Lochgilphead in Argyll, on this coast, makes small wooden rowing dinghies with overlapping (clinker) planks. The mooring here is our choice.",
+      "source": "l-aandr-boats"
+    },
+    "size": {
+      "metres": 4.06,
+      "measure": "long",
+      "source": "l-dinghy"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Clinker_built_dinghy_awaiting_restoration.jpg",
+        "checked": "Overlapping planks, ribs, thwarts and the knees that hold them"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Row_boat_dinghy_Hatfield_Forest_Lake.jpg",
+        "checked": "Side shape, sheer line, transom and rubbing strake"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 40],
+    "grows": [4.06, 4.06],
+    "up": "surface",
+    "rides": 0.175,
+    "at": [[18, 22, 0.7]],
+    "large": true,
+    "solid": {
+      "radius": 0.19,
+      "height": 0.219,
+      "length": 1
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "kayak",
+    "name": "Kayak",
+    "species": "Sea kayak",
+    "site": "rockpools",
+    "lives": {
+      "note": "The National Trust says that Wembury in south Devon is a great place for surfing, kayaking and snorkelling. This one is empty, with its paddle across the deck.",
+      "source": "l-wembury"
+    },
+    "size": {
+      "metres": 5.2,
+      "measure": "long",
+      "source": "l-sea-kayak"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Explorer_sea_kayak_side_view.jpg",
+        "checked": "Side shape, yellow deck over a white hull, upturned ends"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/File:Plywood_Sea_Kayak.jpg",
+        "checked": "Shape from above, cockpit, hatches and deck lines"
+      }
+    ],
+    "count": 1,
+    "depth": [1, 5],
+    "grows": [5.2, 5.2],
+    "up": "surface",
+    "rides": 0.119,
+    "at": [[14, -6, 0.9]]
+  },
+  {
+    "kind": "thing",
+    "id": "sailing-dinghy",
+    "name": "Sailing dinghy",
+    "species": "Two-sail wooden sailing dinghy",
+    "site": "rockpools",
+    "lives": {
+      "note": "Mount Batten in Plymouth Sound, on the south Devon coast, has a sailing and watersports centre. The place in the bay is our choice. No sail number or class sign is on it.",
+      "source": "l-mount-batten"
+    },
+    "size": {
+      "metres": 5.07,
+      "measure": "long",
+      "source": "l-wayfarer"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Wayfarer-dinghy-W1720.jpg",
+        "checked": "Mainsail and jib shapes, mast and hull sides"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Frank_Dye_wayfarer_W48_-_Wanderer.jpg",
+        "checked": "Wooden deck, open cockpit, thwart and boom"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 6],
+    "grows": [5.07, 5.07],
+    "up": "surface",
+    "rides": 2.8,
+    "at": [[16, -22, 1.2]],
+    "large": true,
+    "solid": {
+      "radius": 0.18,
+      "height": 1.538,
+      "length": 0.9
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "lifeboat",
+    "name": "Lifeboat",
+    "species": "All-weather rescue lifeboat",
+    "site": "rockpools",
+    "lives": {
+      "note": "Plymouth, on the south Devon coast, has had a large all-weather lifeboat since 2003. It is seen far off from the surface. The colours are our own, and are not those of any real rescue service.",
+      "source": "l-plymouth-lifeboat"
+    },
+    "size": {
+      "metres": 17.339,
+      "measure": "long",
+      "source": "l-severn-class"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Harwich_Lifeboat_17-03_Albert_Brown_at_its_mooring.JPG",
+        "checked": "Side view: wheelhouse, sheer and mast"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Relief_Lifeboat_The_Will_out_of_the_water.jpg",
+        "checked": "Hull below the water, bow and fender"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 6],
+    "grows": [17.339, 17.339],
+    "up": "surface",
+    "rides": 2.941,
+    "at": [[40, -58, 1.9]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "wooden-jetty",
+    "name": "Wooden jetty",
+    "species": "Timber jetty on piles",
+    "site": "rockpools",
+    "lives": {
+      "note": "Dartmouth, on the same south Devon coast, has a riverside building on piles with a pier and a jetty. No source shows a small timber jetty in this very bay, so its shape and place are our choice.",
+      "source": "l-dartmouth-jetty"
+    },
+    "size": {
+      "metres": 16.176,
+      "measure": "long",
+      "source": "l-dartmouth-jetty"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Private_jetties_near_the_mouth_of_the_Nambucca_River%2C_NSW.jpg",
+        "checked": "Piles that stand above the deck, planks across, narrow width"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Two_wooden_piers_-_geograph.org.uk_-_7300639.jpg",
+        "checked": "Cross braces between the piles, weathered wood and weed"
+      }
+    ],
+    "count": 1,
+    "depth": [0.5, 5],
+    "grows": [16.176, 16.176],
+    "sink": 0.055,
+    "at": [[-22, 6, 0]],
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "tide-gauge",
+    "name": "Tide gauge",
+    "species": "Tide gauge with a stilling well and a tide staff",
+    "site": "rockpools",
+    "lives": {
+      "note": "The UK network of tide gauges has one at Plymouth (Devonport), on the south Devon coast. This one stands on its own piles so that its staff and pipe can be seen, which is our choice.",
+      "source": "l-tide-network"
+    },
+    "size": {
+      "metres": 8.35,
+      "measure": "tall",
+      "source": "l-noaa-old-gauge"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:NOAA_Tide_Level_Juneau_28.jpg",
+        "checked": "Tide staffs with marks and numbers, on timber posts"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cascaistidegauge3.jpg",
+        "checked": "Pipe of a gauge going down into the water beside a wall"
+      }
+    ],
+    "count": 1,
+    "depth": [1, 5],
+    "grows": [8.35, 8.35],
+    "sink": 0.04,
+    "at": [[-14, -5, 0.6]],
+    "solid": {
+      "radius": 0.09,
+      "height": 0.9
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "fishing-trawler",
+    "name": "Fishing trawler",
+    "species": "Stern trawler",
+    "site": "scotland",
+    "lives": {
+      "note": "Mallaig was the main commercial fishing port on the west coast of Scotland. The trawler has no name, number or flag, and its nets are aboard, so none is in the water.",
+      "source": "l-mallaig"
+    },
+    "size": {
+      "metres": 24.658,
+      "measure": "long",
+      "source": "l-fishing-trawler"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:%27Novantae%27_at_Mallaig_-_geograph.org.uk_-_5357035.jpg",
+        "checked": "Bow and hull out of the water, wheelhouse forward and mast"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:2025-09-02_Trawler_Aurora_Boreal_in_Olh%C3%A3o.jpg",
+        "checked": "Side view: wheelhouse forward, open working deck and stern gantry"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Togari.jpg",
+        "checked": "Stern gantry and trawl doors"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 40],
+    "grows": [24.658, 24.658],
+    "up": "surface",
+    "rides": 4.557,
+    "at": [[-48, -30, 1.2]],
+    "large": true,
+    "solid": {
+      "radius": 0.15,
+      "height": 0.669,
+      "length": 1
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "tidal-turbine",
+    "name": "Tidal turbine",
+    "species": "Seabed tidal-stream turbine",
+    "site": "scotland",
+    "lives": {
+      "note": "A tidal array was approved for the Sound of Islay, in the Inner Hebrides, but we found no proof that it was built. Turbines of this kind stand on the seabed at MeyGen, in the north of Scotland. The rotor stands still.",
+      "source": "l-islay-tidal"
+    },
+    "size": {
+      "metres": 22.055,
+      "measure": "tall",
+      "source": "l-meygen"
+    },
+    "references": [
+      {
+        "url": "https://tethys.pnnl.gov/project-sites/sound-islay-demonstration-tidal-array",
+        "checked": "Artist’s view of three-bladed turbines on three-footed bases on the seabed"
+      },
+      {
+        "url": "https://www.emec.org.uk/about-us/our-tidal-clients/andritz-hydro-hammerfest/",
+        "checked": "Three slim blades, round hub and fat nacelle"
+      }
+    ],
+    "count": 1,
+    "depth": [36, 40],
+    "grows": [22.055, 22.055],
+    "sink": 0.01,
+    "at": [[18, -62, 0.5]],
+    "large": true,
+    "solid": {
+      "radius": 0.12,
+      "height": 0.6
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "lighthouse",
+    "name": "Lighthouse",
+    "species": "Granite lighthouse tower",
+    "site": "scotland",
+    "lives": {
+      "note": "The lighthouse on Ardnamurchan Point, on this coast, is a tower of grey granite 35 m tall. Ours is like it but stands on a sea rock of our own, so it is 50 m from the foot of the rock to the top. It is seen far off from the surface.",
+      "source": "l-nlb-ardnamurchan"
+    },
+    "size": {
+      "metres": 50.078,
+      "measure": "tall",
+      "source": "l-nlb-ardnamurchan"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ardnamurchan_Lighthouse_-_geograph.org.uk_-_3679109.jpg",
+        "checked": "Tower shape, gallery on stone brackets, black lantern roof"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ardnamurchan_Lighthouse_%284976812794%29.jpg",
+        "checked": "Pale keepers’ house beside the tower, and the rock below"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 40],
+    "grows": [50.078, 50.078],
+    "up": "surface",
+    "rides": 18.561,
+    "at": [[-125, -70, 0.6]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "offshore-wind-turbine",
+    "name": "Offshore wind turbine",
+    "species": "Three-bladed offshore wind turbine",
+    "site": "scotland",
+    "lives": {
+      "note": "This Dive Site is on the Scottish coast. Robin Rigg, in the Solway Firth, was the first Scottish offshore wind farm, with turbines of this size. It is south of the Hebrides, and we found none in the Hebrides themselves, so the exact place is our choice. It is seen far off from the surface, and the rotor stands still.",
+      "source": "l-robin-rigg"
+    },
+    "size": {
+      "metres": 132.862,
+      "measure": "tall",
+      "source": "l-vestas-v90"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Robin_Rigg_Wind_Farm.jpg",
+        "checked": "Proportions of tower and blades, and the yellow foot"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Vestas_V90_3MW.JPG",
+        "checked": "Nacelle, hub and roots of the blades"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 40],
+    "grows": [132.862, 132.862],
+    "up": "surface",
+    "rides": 56.431,
+    "at": [[130, -130, -0.8]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "oil-platform",
+    "name": "Oil platform",
+    "species": "Steel jacket oil platform",
+    "site": "kelp",
+    "lives": {
+      "note": "This Dive Site is in California, which has 27 offshore platforms between Huntington Beach and Point Conception. It is seen far off from the surface. Only the top of its legs is modelled.",
+      "source": "l-california-oil"
+    },
+    "size": {
+      "metres": 91.977,
+      "measure": "tall",
+      "source": "l-platform-holly"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:PlatformHolly.jpg",
+        "checked": "Legs, decks, cranes and flare boom against the light"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Oil_platform.jpeg",
+        "checked": "Braced legs, stacked decks and drilling tower"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 60],
+    "grows": [91.977, 91.977],
+    "up": "surface",
+    "rides": 21.862,
+    "at": [[-130, -140, 0.7]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "container-ship",
+    "name": "Container ship",
+    "species": "Feeder container ship",
+    "site": "bluewater",
+    "lives": {
+      "note": "The Azores lie on the shipping route between Europe and the Americas, and hundreds of ships from abroad call at Ponta Delgada in a year. No name, company or flag is on the ship or its boxes. The source for its size names the class only, not a length: the smaller sort, which carries up to 3,000 boxes 20 feet long. It is seen far off from the surface.",
+      "source": "l-azores-ships"
+    },
+    "size": {
+      "metres": 160.674,
+      "measure": "long",
+      "source": "l-feeder-ship"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Helga_%28IMO_9277395%29_Greenock_2018.jpg",
+        "checked": "Bow, stacks of boxes, wheelhouse and funnel aft"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:MV_TransAtlantic.jpg",
+        "checked": "Stern, tall wheelhouse block and lifeboat"
+      }
+    ],
+    "count": 1,
+    "depth": [200, 4000],
+    "grows": [160.674, 160.674],
+    "up": "surface",
+    "rides": 14.4,
+    "at": [[-205, -160, -0.66]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "tall-ship",
+    "name": "Tall ship",
+    "species": "Three-masted full-rigged ship",
+    "site": "bluewater",
+    "lives": {
+      "note": "Full-rigged ships sailed in these waters: the Rickmer Rickmers was captured at Horta in the Azores in the First World War, and was later a ship for cadets. This one has no name or flag. It is seen far off from the surface.",
+      "source": "l-rickmer-rickmers"
+    },
+    "size": {
+      "metres": 73.143,
+      "measure": "long",
+      "source": "l-stad-amsterdam"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Amerigo_vespucci_1976_nyc_aufgetakelt.jpg",
+        "checked": "Three masts, black hull with white bands, bowsprit and staysails"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Royal-clipper.jpg",
+        "checked": "Square sails, how they narrow upwards, and jibs"
+      }
+    ],
+    "count": 1,
+    "depth": [200, 4000],
+    "grows": [73.143, 73.143],
+    "up": "surface",
+    "rides": 21.221,
+    "at": [[200, -150, 0.95]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "research-ship",
+    "name": "Research ship",
+    "species": "Oceanographic research ship",
+    "site": "vents",
+    "lives": {
+      "note": "The research ship Atlantis has carried the submersible Alvin to the TAG vents and others on this ridge. Ours is of that size, with no name or flag, and floats above the vents.",
+      "source": "l-whoi-tag-dives"
+    },
+    "size": {
+      "metres": 85.2,
+      "measure": "long",
+      "source": "l-rv-atlantis"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:RV_Atlantis_AT42-22.jpg",
+        "checked": "Dark hull, white decks, wheelhouse forward and mast"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DANA_2004_ubt.jpeg",
+        "checked": "Blue hull, side view and gear at the stern"
+      }
+    ],
+    "count": 1,
+    "depth": [3400, 4000],
+    "grows": [85.2, 85.2],
+    "up": "surface",
+    "rides": 11.881,
+    "at": [[-45, -20, 0]],
+    "large": true,
+    "solid": {
+      "radius": 0.098,
+      "height": 0.414,
+      "length": 1
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "icebreaker",
+    "name": "Icebreaker",
+    "species": "Polar icebreaker",
+    "site": "arctic",
+    "lives": {
+      "note": "A Canadian research icebreaker worked at stations across Baffin Bay and Lancaster Sound in 2021. Ours is of that size, in our own colours, with no name or flag. It is seen far off from the surface.",
+      "source": "l-amundsen-2021"
+    },
+    "size": {
+      "metres": 99.2,
+      "measure": "long",
+      "source": "l-ccgs-amundsen"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Swedish_icebreaker_Oden.jpg",
+        "checked": "High block of decks, wide hull and dark paint in ice"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:CCGS_Amundsen_at_Port_Weller_2013.jpg",
+        "checked": "Side view: sloping bow, white decks, helicopter deck and cranes"
+      }
+    ],
+    "count": 1,
+    "depth": [10, 800],
+    "grows": [99.2, 99.2],
+    "up": "surface",
+    "rides": 12.908,
+    "at": [[150, -60, 1.2]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "catamaran",
+    "name": "Catamaran",
+    "species": "Cruising sailing catamaran",
+    "site": "reef",
+    "lives": {
+      "note": "Sailing catamarans carry visitors to Michaelmas Cay on the Great Barrier Reef. Theirs is 32 m long; ours is a smaller cruising one, with its sail put away. The mooring is our choice.",
+      "source": "l-michaelmas-catamaran"
+    },
+    "size": {
+      "metres": 13.403,
+      "measure": "long",
+      "source": "l-catamaran"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Catamaran_de_croisi%C3%A8re_Lagoon_560.JPG",
+        "checked": "Two hulls with steps at the stern, cabin, windows and dinghy"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Brady_45%27_strip-built_catamaran_with_fractional_Bermuda_rig.jpg",
+        "checked": "Mast height and rig, and hulls from ahead"
+      }
+    ],
+    "count": 1,
+    "depth": [5, 40],
+    "grows": [13.403, 13.403],
+    "up": "surface",
+    "rides": 8.678,
+    "at": [[28, -4, 0.8]],
+    "large": true,
+    "solid": {
+      "radius": 0.27,
+      "height": 1.503,
+      "length": 0.95
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "inflatable-research-boat",
+    "name": "Inflatable research boat",
+    "species": "Inflatable boat with an outboard motor",
+    "site": "antarctic",
+    "lives": {
+      "note": "The United States programme uses inflatable boats at Palmer Station, on the Antarctic Peninsula, as platforms for science. This one carries a plankton net and boxes, and is empty.",
+      "source": "l-usap-field-manual"
+    },
+    "size": {
+      "metres": 5.898,
+      "measure": "long",
+      "source": "l-usap-field-manual"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Antarctica_%288381226071%29.jpg",
+        "checked": "Dark tubes, raised bow, low sides and outboard motor"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:AMLR_scientists_aboard_a_Zodiac_near_a_glacier%2C_South_Shetland_Islands.jpg",
+        "checked": "Scientists in a boat of this kind near ice, and its size beside people"
+      }
+    ],
+    "count": 1,
+    "depth": [5, 60],
+    "grows": [5.898, 5.898],
+    "up": "surface",
+    "rides": 0.215,
+    "at": [[44, 56, 0.8]],
+    "large": true,
+    "solid": {
+      "radius": 0.17,
+      "height": 0.303,
+      "length": 1
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "polar-research-hut",
+    "name": "Polar research hut",
+    "species": "Wooden Antarctic research hut",
+    "site": "antarctic",
+    "lives": {
+      "note": "Base A was set up in 1944 on Goudier Island at Port Lockroy, on the Antarctic Peninsula, with a wooden hut. Ours is like it, with no flag, on a small rock of our own. The size is of the whole rock. It is seen far off from the surface.",
+      "source": "l-ukaht-lockroy"
+    },
+    "size": {
+      "metres": 38.99,
+      "measure": "long",
+      "source": "l-ukaht-lockroy"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Port-Lockroy.jpg",
+        "checked": "Dark boards, red window frames and door, roof and low piles"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/File:Port_Lockroy_base%2C_December_2014.jpg",
+        "checked": "How low the hut looks on its rocky island, with snow"
+      }
+    ],
+    "count": 1,
+    "depth": [5, 60],
+    "grows": [38.99, 38.99],
+    "up": "surface",
+    "rides": 3.479,
+    "at": [[-135, -30, 1.1]],
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "stilt-house",
+    "name": "Stilt house",
+    "species": "Amazon river house on stilts",
+    "site": "amazon",
+    "lives": {
+      "note": "People of the Mamirauá Reserve live in houses on stilts, which keep them dry in the flood season. The water here is at its flood height. The place is our choice.",
+      "source": "l-mamiraua-people"
+    },
+    "size": {
+      "metres": 11.061,
+      "measure": "long",
+      "source": "l-stilt-house"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Amazonia-moradia.jpg",
+        "checked": "Small board house on stilts by an Amazon river, porch and canoe"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Palafita_Brasil.JPG",
+        "checked": "Thin posts, boards and wooden walkways"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 5],
+    "grows": [11.061, 11.061],
+    "sink": 0.08,
+    "at": [[-2, 54, 0]],
+    "large": true
+  },
+  {
+    "kind": "thing",
+    "id": "dugout-canoe",
+    "name": "Dugout canoe",
+    "species": "Canoe carved from one log",
+    "site": "amazon",
+    "lives": {
+      "note": "Fishers use small canoes in the lakes of Mamirauá. The source does not say that those are carved from one log, but canoes of that kind were made elsewhere in the Brazilian Amazon.",
+      "source": "l-mamiraua-canoes"
+    },
+    "size": {
+      "metres": 5.404,
+      "measure": "long",
+      "source": "l-shuar-dugout"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:XIXth_century_Amazonian_canoe_exhibited_in_Reggio_Emilia.jpg",
+        "checked": "Low, narrow shape with pointed ends, made from one log by Paumari people in Brazil"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Boats_at_the_shore_of_the_malawi_lake.jpg",
+        "checked": "Weathered grey wood, thick sides and blunt ends"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 9],
+    "grows": [5.404, 5.404],
+    "up": "surface",
+    "rides": 0.104,
+    "at": [[14, 50, 0.8]]
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "scene": {
+    "easy": "The view above the waves, through a periscope",
+    "full": "The view above the waves, through a periscope"
+  },
+  "turn": {
+    "easy": "Turn the periscope",
+    "full": "Turn the periscope"
+  },
+  "left": {
+    "easy": "Turn left",
+    "full": "Turn left"
+  },
+  "right": {
+    "easy": "Turn right",
+    "full": "Turn right"
+  },
+  "look": {
+    "easy": "What can you see?",
+    "full": "What can you see?"
+  },
+  "spot": {
+    "easy": "I see it!",
+    "full": "I see it!"
+  },
+  "facing": {
+    "easy": "Facing {name}",
+    "full": "Facing {name}"
+  },
+  "nothing": {
+    "easy": "Only sea and sky. Turn a little more.",
+    "full": "Only sea and sky. Turn a little more."
+  },
+  "things": [
+    {
+      "id": "boat",
+      "at": -40,
+      "text": {
+        "easy": "There is our Boat, the Curious Turtle.",
+        "full": "There is our Boat, waiting for us."
+      }
+    },
+    {
+      "id": "gull",
+      "at": 25,
+      "text": {
+        "easy": "A gull is gliding over the waves.",
+        "full": "A gull glides low over the waves."
+      }
+    },
+    {
+      "id": "dolphin",
+      "at": 95,
+      "text": {
+        "easy": "Dolphins! They leap out and splash back.",
+        "full": "Common dolphins are leaping clear of the water."
+      }
+    },
+    {
+      "id": "whale",
+      "at": 170,
+      "text": {
+        "easy": "A whale has come up to breathe.",
+        "full": "A humpback whale rests at the surface and breathes."
+      }
+    },
+    {
+      "id": "puffin",
+      "at": -120,
+      "text": {
+        "easy": "A puffin is floating on the sea.",
+        "full": "A puffin sits on the water between dives."
+      }
+    }
+  ],
+  "mirror": {
+    "easy": "How it works",
+    "full": "How it works"
+  },
+  "mirrorlabel": {
+    "easy": "Light comes in at the top, bounces off one mirror, goes down the tube, bounces off a second mirror, and reaches your eye.",
+    "full": "Light comes in at the top, bounces off one mirror, goes down the tube, bounces off a second mirror, and reaches your eye."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "A periscope is a tube with two mirrors. Light bounces off the top one, then the bottom one, and into your eye.",
+        "full": "A simple periscope is a tube with a mirror at each end. Both are set at 45 degrees and face each other, so light turns two corners and still reaches your eye."
+      },
+      "source": "d-periscope",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Big submarines used lenses or prisms too.",
+        "full": "Real submarine periscopes use lenses and prisms. Many newer submarines have cameras on a mast instead."
+      },
+      "source": "d-periscope",
+      "fact": true
+    }
+  ]
+}

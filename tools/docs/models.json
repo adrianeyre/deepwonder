@@ -1,0 +1,453 @@
+{
+  "about": "Names and descriptions of the models that have no entry of their own in content, for scripts/model-docs.mjs. Litter is in content/captain.json.",
+  "groups": {
+    "Vessels and the Buddy": [
+      {
+        "id": "boat",
+        "name": "The Boat",
+        "about": "The fishing boat where every Dive starts and ends. The Captain stays on it, and the activities between Dives take place there."
+      },
+      {
+        "id": "submarine",
+        "name": "The Submarine",
+        "about": "The Player’s own vessel for the deep. It has a glass dome in front, lights, sonar and a robotic arm, and the Player chooses its paint and cabin. It starts with a Depth Rating of 200 m, which Upgrades raise to 1,000 m and then 4,000 m."
+      },
+      {
+        "id": "bathyscaphe",
+        "name": "The Expedition’s vessel",
+        "about": "The special vessel that goes to the Mariana Trench and nowhere else. The Expedition is linked to the dive of *Trieste* by Jacques Piccard and Don Walsh in 1960. It is seen on that Dive in place of the Submarine."
+      },
+      {
+        "id": "scooter",
+        "name": "Underwater scooter",
+        "about": "Pulls a Scuba diver along quickly. It is noisy, so shy Creatures keep away until it is put away."
+      },
+      {
+        "id": "buddy",
+        "name": "The Buddy",
+        "about": "The diver who joins every Scuba Dive, and talks only with hand signals and captions."
+      },
+      {
+        "id": "station",
+        "name": "Research station",
+        "about": "An invented station on the seabed, like the real Aquarius. The Player comes up inside through a pool in its floor.",
+        "activities": [
+          "F66"
+        ]
+      }
+    ],
+    "Animals of the Encounters and partners": [
+      {
+        "id": "archerfish",
+        "name": "Archerfish",
+        "about": "Squirts a jet of water at an insect on a plant above, in a mangrove estuary in Southeast Asia.",
+        "activities": [
+          "F114"
+        ]
+      },
+      {
+        "id": "cleaner-wrasse",
+        "name": "Bluestreak cleaner wrasse",
+        "about": "Eats parasites and dead skin from larger fish. It works beside the parrotfish of the tropical reef.",
+        "activities": [
+          "F67",
+          "F69"
+        ]
+      },
+      {
+        "id": "cuttlefish",
+        "name": "Cuttlefish",
+        "about": "Changes the pattern on its skin. It is drawn with its own moving patterns.",
+        "activities": [
+          "F24",
+          "F115"
+        ]
+      },
+      {
+        "id": "flying-fish",
+        "name": "Flying fish",
+        "about": "Takes off from the surface and glides, to get away from a bigger fish.",
+        "activities": [
+          "F119"
+        ]
+      },
+      {
+        "id": "garden-eel",
+        "name": "Garden eel",
+        "about": "Lives in a colony that sways above the sand, and sinks into its burrow when somebody comes too close.",
+        "activities": [
+          "F117"
+        ]
+      },
+      {
+        "id": "gull",
+        "name": "Gull",
+        "about": "The gull that visits the Boat. Its footprints are in Animal tracks too.",
+        "activities": [
+          "F65",
+          "F149",
+          "F151"
+        ]
+      },
+      {
+        "id": "hagfish",
+        "name": "Hagfish",
+        "about": "One of the first to reach a dead whale on the deep seabed.",
+        "activities": [
+          "F68"
+        ]
+      },
+      {
+        "id": "host-anemone",
+        "name": "Sea anemone",
+        "about": "The home of the clownfish, on the tropical reef.",
+        "activities": [
+          "F69"
+        ]
+      },
+      {
+        "id": "jellyfish",
+        "name": "Jellyfish of the bloom",
+        "about": "Drawn in very large numbers round the Submarine, which stops its motor and drifts.",
+        "activities": [
+          "F118"
+        ]
+      },
+      {
+        "id": "king-crab",
+        "name": "King crab",
+        "about": "Comes to the bones of a whale on the deep seabed.",
+        "activities": [
+          "F68"
+        ]
+      },
+      {
+        "id": "mantis-shrimp",
+        "name": "Peacock mantis shrimp",
+        "about": "Punches an empty shell with two hard clubs. It is shown larger than life.",
+        "activities": [
+          "F116"
+        ]
+      },
+      {
+        "id": "remora",
+        "name": "Remora",
+        "about": "Holds on to larger animals with the sucker on its head. It rides on the whale shark at the seamount.",
+        "activities": [
+          "F69",
+          "F120"
+        ]
+      },
+      {
+        "id": "sailfish",
+        "name": "Sailfish",
+        "about": "One of the animals that can take part in Creature athletics. No Dive Site has it.",
+        "activities": [
+          "F77"
+        ]
+      },
+      {
+        "id": "shrimp-goby",
+        "name": "Shrimp goby",
+        "about": "Keeps watch at the door of a burrow that it shares with a snapping shrimp, on the tropical reef.",
+        "activities": [
+          "F69"
+        ]
+      },
+      {
+        "id": "snapping-shrimp",
+        "name": "Snapping shrimp",
+        "about": "Digs the burrow that it shares with a shrimp goby. One of its claws is much bigger than the other, and it snaps shut. In its Encounter it is drawn much bigger than life.",
+        "activities": [
+          "F69",
+          "F85",
+          "F112"
+        ]
+      },
+      {
+        "id": "white-spotted-pufferfish",
+        "name": "White-spotted pufferfish",
+        "about": "Draws a circle in the sand that is about 2 metres across, off Amami Ōshima in Japan.",
+        "activities": [
+          "F111"
+        ]
+      },
+      {
+        "id": "yellow-tang",
+        "name": "Yellow tang",
+        "about": "Grazes the algae from the shell of a turtle at a cleaning station.",
+        "activities": [
+          "F67"
+        ]
+      },
+      {
+        "id": "sunken-fish",
+        "name": "Sunken fish",
+        "about": "A dead fish that has sunk to the seabed. Animals that scavenge come to it."
+      },
+      {
+        "id": "whale-bones",
+        "name": "Whale bones",
+        "about": "The skeleton of a whale on the deep seabed, which feeds a whole community for decades.",
+        "activities": [
+          "F68"
+        ]
+      },
+      {
+        "id": "empty-shell",
+        "name": "Empty shell",
+        "about": "The house that hermit crabs swap, the shell that the mantis shrimp punches, and a decoration for the pufferfish’s circle.",
+        "activities": [
+          "F111",
+          "F113",
+          "F116"
+        ]
+      }
+    ],
+    "Corals, plants and other growth": [
+      {
+        "id": "coral-brain",
+        "name": "Brain coral",
+        "about": "A rounded coral with folds like a brain.",
+        "activities": [
+          "F24"
+        ]
+      },
+      {
+        "id": "coral-deep",
+        "name": "Deep-sea coral",
+        "about": "An outcrop of coral on the deep seabed."
+      },
+      {
+        "id": "coral-organpipe",
+        "name": "Organ pipe coral",
+        "about": "A red coral made of small tubes side by side."
+      },
+      {
+        "id": "coral-pavona",
+        "name": "Pavona coral",
+        "about": "A coral that grows in thin plates.",
+        "activities": [
+          "F66",
+          "F74"
+        ]
+      },
+      {
+        "id": "coral-staghorn",
+        "name": "Staghorn coral, scanned",
+        "about": "A scan of a real staghorn coral, with branches like antlers."
+      },
+      {
+        "id": "flora-staghorn",
+        "name": "Staghorn coral",
+        "about": "A branching coral that was made for this project. It forms thickets on the reef."
+      },
+      {
+        "id": "flora-table",
+        "name": "Table coral",
+        "about": "A coral that spreads out flat, like a table top."
+      },
+      {
+        "id": "flora-soft",
+        "name": "Soft coral",
+        "about": "A coral without a hard skeleton, in several colours.",
+        "activities": [
+          "F9",
+          "F66"
+        ]
+      },
+      {
+        "id": "flora-fan",
+        "name": "Sea fan",
+        "about": "A flat, branching coral that stands across the current."
+      },
+      {
+        "id": "flora-sponge",
+        "name": "Sponge",
+        "about": "A sponge of warm water, in several colours."
+      },
+      {
+        "id": "flora-barrel",
+        "name": "Barrel sponge",
+        "about": "A sponge with the shape of a barrel, used in cold and deep water."
+      },
+      {
+        "id": "flora-seagrass",
+        "name": "Seagrass",
+        "about": "Grows in meadows that turtles graze. It sways with the water."
+      },
+      {
+        "id": "flora-algae",
+        "name": "Algae",
+        "about": "Short growth on shallow rock, which grazing animals eat.",
+        "activities": [
+          "F24"
+        ]
+      },
+      {
+        "id": "flora-wrack",
+        "name": "Wrack",
+        "about": "Brown seaweed of cold shores. The Amazon forest uses the same shape for fallen leaves."
+      },
+      {
+        "id": "flora-kelp",
+        "name": "Giant kelp",
+        "about": "Grows from the seabed up to the surface, and is drawn as tall as the water is deep."
+      },
+      {
+        "id": "flora-kelpcold",
+        "name": "Cold-water kelp",
+        "about": "The shorter kelp of cold seas."
+      },
+      {
+        "id": "flora-sargassum",
+        "name": "Sargassum",
+        "about": "Brown seaweed that floats at the surface in rafts."
+      },
+      {
+        "id": "mangrove",
+        "name": "Mangrove",
+        "about": "A tree that stands in the water on its roots. The flooded Amazon forest uses the same shape for its trees."
+      },
+      {
+        "id": "inoceramid",
+        "name": "Inoceramid clam",
+        "about": "A huge, flat clam from the seabed of the Late Cretaceous sea. It is extinct, so its colours are a guess."
+      }
+    ],
+    "Rocks, ice and minerals": [
+      {
+        "id": "rock-reef",
+        "name": "Reef rock",
+        "about": "Rock with growth on it, for the tropical reef."
+      },
+      {
+        "id": "rock-grey",
+        "name": "Grey rock",
+        "about": "The ordinary rock of most Dive Sites."
+      },
+      {
+        "id": "rock-dark",
+        "name": "Dark rock",
+        "about": "Volcanic rock."
+      },
+      {
+        "id": "nodule",
+        "name": "Mineral nodule",
+        "about": "A dark lump on the deep seabed. Drawn small and pale, the same shape makes the barnacles of the rock pools.",
+        "activities": [
+          "F68",
+          "F144"
+        ]
+      },
+      {
+        "id": "stalactite",
+        "name": "Stalactite",
+        "about": "Hangs from the roof of the flooded cave."
+      },
+      {
+        "id": "vent-chimney",
+        "name": "Vent chimney",
+        "about": "A chimney of minerals from the hot water. Dark “smoke” pours from its top."
+      },
+      {
+        "id": "ice-floe",
+        "name": "Ice floe",
+        "about": "A piece of sea ice. It is solid, so a diver has to go round it."
+      },
+      {
+        "id": "ice-pack",
+        "name": "Pack ice",
+        "about": "A large sheet of Arctic sea ice, with melt pools and a ridge."
+      },
+      {
+        "id": "iceberg",
+        "name": "Iceberg",
+        "about": "Made from a scan of a real iceberg in Svalbard."
+      }
+    ],
+    "Wrecks, ruins and course markers": [
+      {
+        "id": "wreck-wood",
+        "name": "Wooden wreck",
+        "about": "An invented ship that has turned into a reef. No real wreck looks exactly like it.",
+        "activities": [
+          "F9"
+        ]
+      },
+      {
+        "id": "wreck-steel",
+        "name": "Steel wreck",
+        "about": "An invented ship that has turned into a reef.",
+        "activities": [
+          "F9"
+        ]
+      },
+      {
+        "id": "ship-bell",
+        "name": "Ship’s bell",
+        "about": "A bell often carries the name of its ship. The Player photographs it, and leaves it where it lies.",
+        "activities": [
+          "F9",
+          "F44"
+        ]
+      },
+      {
+        "id": "anchor",
+        "name": "Anchor",
+        "about": "An old iron anchor, in the wrecks, the sunken harbour and the treasure hunts.",
+        "activities": [
+          "F9",
+          "F21",
+          "F44",
+          "F169"
+        ]
+      },
+      {
+        "id": "amphora",
+        "name": "Amphora",
+        "about": "A clay jar that ships once carried. It lies in the invented harbour of Marisel.",
+        "activities": [
+          "F169"
+        ]
+      },
+      {
+        "id": "arch",
+        "name": "Stone arch",
+        "about": "The gate of the invented harbour of Marisel.",
+        "activities": [
+          "F169"
+        ]
+      },
+      {
+        "id": "column",
+        "name": "Stone column",
+        "about": "Stands in the invented harbour of Marisel.",
+        "activities": [
+          "F169"
+        ]
+      },
+      {
+        "id": "column-broken",
+        "name": "Fallen column",
+        "about": "Lies in the invented harbour of Marisel.",
+        "activities": [
+          "F169"
+        ]
+      },
+      {
+        "id": "harbour-wall",
+        "name": "Harbour wall",
+        "about": "The quay of the invented harbour of Marisel.",
+        "activities": [
+          "F169"
+        ]
+      },
+      {
+        "id": "hoop",
+        "name": "Hoop",
+        "about": "Marks the way on the courses of Dive School."
+      }
+    ]
+  }
+}

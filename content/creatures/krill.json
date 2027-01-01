@@ -1,0 +1,202 @@
+{
+  "id": "krill",
+  "name": "Antarctic krill",
+  "species": "Euphausia superba",
+  "site": "antarctic",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.06,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 6 cm long. That is about as long as your finger.",
+      "full": "Antarctic krill grow to about 6 centimetres long and weigh up to 2 grams."
+    },
+    "source": "w-krill"
+  },
+  "behaviour": {
+    "style": "swarm",
+    "count": 300,
+    "depth": [3, 80],
+    "speed": 0.5,
+    "shy": 1.2,
+    "special": ["feed", "glow"]
+  },
+  "look": {
+    "easy": "It looks like a little shrimp. You can see through its skin.",
+    "full": "A small, shrimp-like animal with see-through skin and round, dark eyes. Its full gut can shine green."
+  },
+  "hint": {
+    "easy": "Look for a cloud in the water. The cloud is alive!",
+    "full": "Look for a cloud that changes shape. It is made of thousands of animals."
+  },
+  "facts": [
+    {
+      "id": "swarm",
+      "behaviour": "school",
+      "text": {
+        "easy": "Krill swim together in a huge group. It is called a swarm.",
+        "full": "Krill live in swarms that can hold 10,000 to 30,000 animals in every cubic metre of water."
+      },
+      "source": "w-krill"
+    },
+    {
+      "id": "feed",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Its front legs make a little basket. The basket catches tiny green food.",
+        "full": "Its front legs form a basket that filters tiny algae, called phytoplankton, from the water."
+      },
+      "source": "adw-antarctic-krill"
+    },
+    {
+      "id": "ice",
+      "text": {
+        "easy": "It also eats green algae that grows under the ice.",
+        "full": "Krill scrape algae from the underside of the sea ice."
+      },
+      "source": "whoi-krill"
+    },
+    {
+      "id": "glow",
+      "behaviour": "glow",
+      "text": {
+        "easy": "Krill can glow in the dark.",
+        "full": "Krill have special organs that give out light."
+      },
+      "source": "w-krill"
+    },
+    {
+      "id": "total",
+      "text": {
+        "easy": "There are so many krill that together they weigh more than you can imagine.",
+        "full": "Scientists estimate that all the Antarctic krill together weigh about 400 million tonnes."
+      },
+      "source": "aad-krill"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny algae.",
+      "full": "Mostly phytoplankton and ice algae, with some tiny animals."
+    },
+    "source": "aad-krill"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold sea all around Antarctica.",
+      "full": "The Southern Ocean, all the way around Antarctica."
+    },
+    "source": "plos-krill-habitat"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots of krill. Many animals need them, and krill need the ice.",
+      "full": "Least Concern, but less sea ice means less of the algae that krill feed on."
+    },
+    "source": "w-krill"
+  },
+  "quiz": [
+    {
+      "id": "swarm",
+      "ask": {
+        "easy": "What is a big group of krill called?",
+        "full": "What is a large group of krill called?"
+      },
+      "options": [
+        {
+          "easy": "A swarm",
+          "full": "A swarm"
+        },
+        {
+          "easy": "A herd",
+          "full": "A herd"
+        },
+        {
+          "easy": "A class",
+          "full": "A flock"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Bees make one too.",
+        "full": "The same word is used for bees."
+      },
+      "why": {
+        "easy": "Krill swim in a swarm.",
+        "full": "Swarms can hold thousands of krill in each cubic metre."
+      },
+      "source": "aad-krill"
+    },
+    {
+      "id": "basket",
+      "ask": {
+        "easy": "What do krill use to catch food?",
+        "full": "What does a krill use to filter food?"
+      },
+      "options": [
+        {
+          "easy": "A net of bubbles",
+          "full": "A net of bubbles"
+        },
+        {
+          "easy": "Their front legs",
+          "full": "A basket made by its front legs"
+        },
+        {
+          "easy": "A long tongue",
+          "full": "A long, sticky tongue"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They bend them to make a basket.",
+        "full": "It is formed by parts of the body."
+      },
+      "why": {
+        "easy": "Their legs make a tiny basket.",
+        "full": "The front legs form a feeding basket."
+      },
+      "source": "adw-antarctic-krill"
+    },
+    {
+      "id": "light",
+      "ask": {
+        "easy": "What can krill do in the dark?",
+        "full": "What can a krill's special organs do?"
+      },
+      "options": [
+        {
+          "easy": "Bark",
+          "full": "Make a bark"
+        },
+        {
+          "easy": "Fly",
+          "full": "Help it to fly"
+        },
+        {
+          "easy": "Glow",
+          "full": "Give out light"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of a tiny torch.",
+        "full": "They work like tiny torches."
+      },
+      "why": {
+        "easy": "They can shine in the dark.",
+        "full": "Their light organs shine in the dark."
+      },
+      "source": "w-krill"
+    }
+  ],
+  "eats": ["plankton", "algae"],
+  "traits": [
+    "has a hard outer skin",
+    "lives in a group",
+    "lives in cold water",
+    "glows",
+    "smaller than your hand"
+  ]
+}

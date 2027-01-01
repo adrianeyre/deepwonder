@@ -1,0 +1,196 @@
+{
+  "id": "guineafowl-puffer",
+  "name": "Guineafowl puffer",
+  "species": "Arothron meleagris",
+  "site": "seamount",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.4,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 40 cm long. Big ones can be nearly 50 cm.",
+      "full": "This one is about 40 centimetres long. The largest grow to almost 50 centimetres."
+    },
+    "source": "m-sdnhm-guineafowl-puffer"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [24, 34],
+    "speed": 0.5,
+    "shy": 1.5,
+    "hugsBottom": true,
+    "special": ["feed"],
+    "grazes": true
+  },
+  "look": {
+    "easy": "It is round and black with lots of white spots, like a starry sky.",
+    "full": "A round, blunt fish, black with hundreds of white spots, with thick lips and small fins near its tail."
+  },
+  "hint": {
+    "easy": "Look near the rock for a round fish with white spots.",
+    "full": "Look close to the rock for a slow, round fish that seems to be covered in stars."
+  },
+  "facts": [
+    {
+      "id": "graze",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It bites food off the rock and the coral.",
+        "full": "It feeds by day. It grazes on coral, and on rocks that are covered in small plants and animals."
+      },
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "puff",
+      "text": {
+        "easy": "If it is scared, it drinks water and gets big and round.",
+        "full": "When it is in danger it swallows water and swells up. That helps to keep other animals away."
+      },
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "gold",
+      "text": {
+        "easy": "Some of them are bright yellow!",
+        "full": "It comes in two colours. Most are black with white spots, and some are golden yellow all over."
+      },
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "poison",
+      "text": {
+        "easy": "There is poison inside it, so it is not safe to eat.",
+        "full": "It makes a strong poison in its skin and inside its body. People who eat it can become very ill."
+      },
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "alone",
+      "text": {
+        "easy": "It likes to swim alone.",
+        "full": "It usually lives alone, not in a shoal."
+      },
+      "source": "m-fb-guineafowl-puffer"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats coral, sponges and shellfish.",
+      "full": "It eats mostly the tips of branching corals. It also eats sponges, molluscs, sea squirts and algae."
+    },
+    "source": "m-fb-guineafowl-puffer"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas, from Africa to Central America.",
+      "full": "It lives across the Indian and Pacific Oceans, from East Africa to Mexico, Panama and Ecuador."
+    },
+    "source": "m-fb-guineafowl-puffer"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that there are plenty of them.",
+      "full": "Least Concern. It lives in many places, in two oceans."
+    },
+    "source": "m-fb-guineafowl-puffer"
+  },
+  "quiz": [
+    {
+      "id": "puff",
+      "ask": {
+        "easy": "What does it do when it is scared?",
+        "full": "What does it do when it is in danger?"
+      },
+      "options": [
+        {
+          "easy": "It hides in a shell",
+          "full": "It folds itself flat"
+        },
+        {
+          "easy": "It gets big and round",
+          "full": "It swells up with water"
+        },
+        {
+          "easy": "It jumps on a boat",
+          "full": "It leaves the sea"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think of a balloon.",
+        "full": "Its name gives you a clue."
+      },
+      "why": {
+        "easy": "It drinks water and gets big and round.",
+        "full": "It swallows water and swells up."
+      },
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What other colour can it be?",
+        "full": "Which other colour does this fish come in?"
+      },
+      "options": [
+        {
+          "easy": "Golden yellow",
+          "full": "Golden yellow all over"
+        },
+        {
+          "easy": "Pink",
+          "full": "Pink with stripes"
+        },
+        {
+          "easy": "Bright blue",
+          "full": "Bright blue with a white tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is the colour of the sun.",
+        "full": "Its other name is golden puffer."
+      },
+      "why": {
+        "easy": "Some of them are bright yellow.",
+        "full": "Some are golden yellow instead of black with white spots."
+      },
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Where does it find its food?",
+        "full": "What does it eat most of all?"
+      },
+      "options": [
+        {
+          "easy": "In the sky",
+          "full": "Flying fish"
+        },
+        {
+          "easy": "On land",
+          "full": "Leaves from the shore"
+        },
+        {
+          "easy": "On rock and coral",
+          "full": "The tips of branching corals"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It does not swim far for it.",
+        "full": "It needs a strong bite."
+      },
+      "why": {
+        "easy": "It bites food off rock and coral.",
+        "full": "It eats mostly the tips of branching corals."
+      },
+      "source": "m-fb-guineafowl-puffer"
+    }
+  ],
+  "eats": ["coral", "sponges", "snails", "algae"],
+  "traits": ["has fins", "has spots", "puffs itself up", "lives near the bottom", "lives alone"]
+}

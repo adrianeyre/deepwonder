@@ -1,0 +1,186 @@
+{
+  "id": "swimming-sea-cucumber",
+  "name": "Swimming sea cucumber",
+  "species": "Enypniastes eximia",
+  "site": "deep",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.22,
+    "measure": "tall",
+    "text": {
+      "easy": "It is 11 to 25 cm long. That is about as long as your foot.",
+      "full": "It is 11 to 25 centimetres long."
+    },
+    "source": "deep-2-w-enypniastes"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 4,
+    "depth": [1500, 3500],
+    "speed": 0.2,
+    "shy": 1,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It looks like a pink jelly with a cape. You can see its tummy inside.",
+    "full": "A clear pink or red-brown body with webs like fins at each end, through which its gut can be seen."
+  },
+  "hint": {
+    "easy": "Look just above the deep seabed for something pink that waves its cape.",
+    "full": "Look above the deep seabed for a see-through, pink animal with webs like fins."
+  },
+  "facts": [
+    {
+      "id": "swim",
+      "text": {
+        "easy": "Most sea cucumbers crawl. This one swims!",
+        "full": "It has webs like fins at its front and back, and can swim as much as 1,000 metres up from the seabed."
+      },
+      "source": "deep-2-w-enypniastes"
+    },
+    {
+      "id": "clear",
+      "text": {
+        "easy": "After it eats, you can see the food inside it.",
+        "full": "Its body is partly transparent, so its gut can be seen, above all after it has fed."
+      },
+      "source": "deep-2-w-enypniastes"
+    },
+    {
+      "id": "quick",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It lands, eats some mud and is gone in about a minute.",
+        "full": "It comes down to the seabed only to feed, for 64 seconds at most."
+      },
+      "source": "deep-2-w-enypniastes"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Scientists gave it a funny name: the headless chicken monster.",
+        "full": "Its odd shape has earned it the nickname “headless chicken monster”."
+      },
+      "source": "deep-2-w-enypniastes"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats bits of food in the mud.",
+      "full": "It pushes mud from the seabed into its mouth with its tentacles, and digests the food in it."
+    },
+    "source": "deep-2-w-enypniastes"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep sea in many parts of the world.",
+      "full": "It lives in deep water in many oceans, and was filmed near Antarctica in 2018."
+    },
+    "source": "deep-2-w-enypniastes"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-enypniastes-eximia"
+  },
+  "quiz": [
+    {
+      "id": "move",
+      "ask": {
+        "easy": "What can it do that most sea cucumbers cannot?",
+        "full": "What can it do that most sea cucumbers cannot?"
+      },
+      "options": [
+        {
+          "easy": "Swim",
+          "full": "Swim"
+        },
+        {
+          "easy": "Sing",
+          "full": "Sing"
+        },
+        {
+          "easy": "Jump on land",
+          "full": "Jump on land"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has webs like fins.",
+        "full": "It has webs like fins."
+      },
+      "why": {
+        "easy": "It swims up off the seabed.",
+        "full": "Its webs let it swim high above the seabed."
+      },
+      "source": "deep-2-w-enypniastes"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What is its funny nickname?",
+        "full": "What is its funny nickname?"
+      },
+      "options": [
+        {
+          "easy": "Headless chicken monster",
+          "full": "Headless chicken monster"
+        },
+        {
+          "easy": "Purple potato",
+          "full": "Purple potato"
+        },
+        {
+          "easy": "King of the cucumbers",
+          "full": "King of the cucumbers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a farm bird.",
+        "full": "It is a farm bird."
+      },
+      "why": {
+        "easy": "People call it the headless chicken monster.",
+        "full": "People call it the headless chicken monster."
+      },
+      "source": "deep-2-w-enypniastes"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Where does it find its food?",
+        "full": "Where does it find its food?"
+      },
+      "options": [
+        {
+          "easy": "In the mud",
+          "full": "In the mud"
+        },
+        {
+          "easy": "In the trees",
+          "full": "In the trees"
+        },
+        {
+          "easy": "At the top of the sea",
+          "full": "At the top of the sea"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has to land to eat.",
+        "full": "It has to land to eat."
+      },
+      "why": {
+        "easy": "It eats tiny bits of food in the mud.",
+        "full": "It feeds on sediment from the seabed."
+      },
+      "source": "deep-2-w-enypniastes"
+    }
+  ],
+  "eats": ["seabed scraps"],
+  "traits": ["is pink", "is see-through", "has a soft body", "lives in the deep"]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "polar-bear",
+  "name": "Polar bear",
+  "species": "Ursus maritimus",
+  "site": "arctic",
+  "group": "mammal",
+  "size": {
+    "metres": 2.2,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 2.5 metres long. That is longer than a bed.",
+      "full": "Males are usually 2 to 2.5 metres long, and females 1.8 to 2 metres."
+    },
+    "source": "wikipedia-polar-bear"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [0.4, 3],
+    "speed": 1.1,
+    "shy": 4,
+    "breath": 25,
+    "haulsOut": true
+  },
+  "look": {
+    "easy": "It is a huge white bear with a black nose.",
+    "full": "A huge bear with white or yellowish fur, a long neck and large paws."
+  },
+  "hint": {
+    "easy": "Look on the ice and at the top of the water for something big and white.",
+    "full": "Look along the edge of the ice, and at the surface, for a big white swimmer."
+  },
+  "facts": [
+    {
+      "id": "skin",
+      "text": {
+        "easy": "Under its white fur, its skin is black.",
+        "full": "Its fur looks white, but its skin is black, with a thick layer of fat below."
+      },
+      "source": "wikipedia-polar-bear"
+    },
+    {
+      "id": "paws",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It swims with its big paws.",
+        "full": "Its large paws help it to walk on ice and to paddle in the water."
+      },
+      "source": "wikipedia-polar-bear"
+    },
+    {
+      "id": "smell",
+      "text": {
+        "easy": "It has a very good nose. It can smell food from far away.",
+        "full": "Its sense of smell is made for finding prey over great distances."
+      },
+      "source": "wikipedia-polar-bear"
+    },
+    {
+      "id": "den",
+      "text": {
+        "easy": "Baby bears are born in winter, in a den.",
+        "full": "Mothers give birth to their cubs in dens during the winter."
+      },
+      "source": "wikipedia-polar-bear"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats seals.",
+      "full": "It eats mostly seals, above all ringed seals."
+    },
+    "source": "wikipedia-polar-bear"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Arctic, on and near the sea ice.",
+      "full": "It lives in the Arctic and nearby areas, mostly on the sea ice."
+    },
+    "source": "wikipedia-polar-bear"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It is in danger, because the sea ice is melting.",
+      "full": "Vulnerable. Climate change is melting the sea ice it hunts on."
+    },
+    "source": "wikipedia-polar-bear"
+  },
+  "quiz": [
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "What colour is its skin under the fur?",
+        "full": "What colour is its skin under the fur?"
+      },
+      "options": [
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Pink",
+          "full": "Pink"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is the same as its nose.",
+        "full": "It is the same as its nose."
+      },
+      "why": {
+        "easy": "Its skin is black.",
+        "full": "Its skin is black."
+      },
+      "source": "wikipedia-polar-bear"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it hunt?",
+        "full": "What does it hunt?"
+      },
+      "options": [
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        },
+        {
+          "easy": "Penguins",
+          "full": "Penguins"
+        },
+        {
+          "easy": "Trees",
+          "full": "Trees"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They come up to breathe at holes in the ice.",
+        "full": "They come up to breathe at holes in the ice."
+      },
+      "why": {
+        "easy": "It hunts seals. Penguins live at the other end of the world!",
+        "full": "It hunts seals. Penguins live at the other end of the world!"
+      },
+      "source": "wikipedia-polar-bear"
+    },
+    {
+      "id": "ice",
+      "ask": {
+        "easy": "Why is it in danger?",
+        "full": "Why is it in danger?"
+      },
+      "options": [
+        {
+          "easy": "The sea ice is melting",
+          "full": "The sea ice is melting"
+        },
+        {
+          "easy": "It is too cold",
+          "full": "It is too cold"
+        },
+        {
+          "easy": "It has lost its map",
+          "full": "It has lost its map"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It needs ice to hunt on.",
+        "full": "It needs ice to hunt on."
+      },
+      "why": {
+        "easy": "The world is getting warmer and the ice is melting.",
+        "full": "The world is getting warmer and the ice is melting."
+      },
+      "source": "wikipedia-polar-bear"
+    }
+  ],
+  "eats": ["ringed seal", "seal"],
+  "traits": [
+    "has fur",
+    "breathes air",
+    "is a mammal",
+    "comes onto land",
+    "lives in cold water",
+    "has live young"
+  ]
+}

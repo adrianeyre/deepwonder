@@ -1,0 +1,189 @@
+{
+  "id": "harbour-porpoise",
+  "name": "Harbour porpoise",
+  "species": "Phocoena phocoena",
+  "site": "scotland",
+  "group": "mammal",
+  "size": {
+    "metres": 1.6,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 1.6 metres long. That is as long as a grown-up is tall.",
+      "full": "Adults are 1.4 to 1.9 metres long."
+    },
+    "source": "wikipedia-harbour-porpoise"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 30],
+    "speed": 1.8,
+    "shy": 4,
+    "breath": 50,
+    "group": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is small and grey, with a round face and a little triangle on its back.",
+    "full": "A small, dark grey whale with a pale belly, a blunt face without a beak, and a low, triangular back fin."
+  },
+  "hint": {
+    "easy": "Look for a small, dark triangle that rolls at the surface.",
+    "full": "Watch calm water for a small, triangular fin that rolls forward and is gone."
+  },
+  "facts": [
+    {
+      "id": "small",
+      "text": {
+        "easy": "It is one of the smallest of all the whales and dolphins.",
+        "full": "It is one of the smallest cetaceans, the group of whales, dolphins and porpoises."
+      },
+      "source": "wikipedia-harbour-porpoise"
+    },
+    {
+      "id": "puff",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It puffs when it breathes. In Canada, people call it the puffing pig!",
+        "full": "Its loud puff when it breathes gave it the name “puffing pig” in parts of Canada."
+      },
+      "source": "wikipedia-harbour-porpoise"
+    },
+    {
+      "id": "dive",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It dives to find fish near the bottom. It stays down for about 4 minutes.",
+        "full": "It mostly feeds near the seabed, in dives of about 4 minutes."
+      },
+      "source": "adw-phocoena-phocoena"
+    },
+    {
+      "id": "calf",
+      "text": {
+        "easy": "The mother has one baby. She feeds it milk for most of a year.",
+        "full": "A female has one calf, and feeds it milk for about 8 months or longer."
+      },
+      "source": "adw-phocoena-phocoena"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish such as herring and cod.",
+      "full": "It eats fish such as herring, cod, hake and sardines."
+    },
+    "source": "adw-phocoena-phocoena"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near the coast in the cold north.",
+      "full": "It lives in coastal seas of the northern half of the world."
+    },
+    "source": "wikipedia-harbour-porpoise"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them, but fishing nets can trap them.",
+      "full": "Least Concern, though some groups, such as that of the Baltic Sea, are in danger."
+    },
+    "source": "wikipedia-harbour-porpoise"
+  },
+  "quiz": [
+    {
+      "id": "pig",
+      "ask": {
+        "easy": "Why is it called the puffing pig?",
+        "full": "Why is it called the puffing pig?"
+      },
+      "options": [
+        {
+          "easy": "It puffs when it breathes",
+          "full": "It puffs when it breathes"
+        },
+        {
+          "easy": "It eats mud",
+          "full": "It eats mud"
+        },
+        {
+          "easy": "It has a curly tail",
+          "full": "It has a curly tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Listen!",
+        "full": "Listen!"
+      },
+      "why": {
+        "easy": "It makes a loud puff when it comes up to breathe.",
+        "full": "It makes a loud puff when it comes up to breathe."
+      },
+      "source": "wikipedia-harbour-porpoise"
+    },
+    {
+      "id": "fin",
+      "ask": {
+        "easy": "What shape is the fin on its back?",
+        "full": "What shape is the fin on its back?"
+      },
+      "options": [
+        {
+          "easy": "A triangle",
+          "full": "A triangle"
+        },
+        {
+          "easy": "A circle",
+          "full": "A circle"
+        },
+        {
+          "easy": "A square",
+          "full": "A square"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has three sides.",
+        "full": "It has three sides."
+      },
+      "why": {
+        "easy": "It has a small, triangular fin.",
+        "full": "It has a small, triangular fin."
+      },
+      "source": "wikipedia-harbour-porpoise"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Herring is one.",
+        "full": "Herring is one."
+      },
+      "why": {
+        "easy": "It eats fish such as herring and cod.",
+        "full": "It eats fish such as herring and cod."
+      },
+      "source": "adw-phocoena-phocoena"
+    }
+  ],
+  "eats": ["fish", "sardine"],
+  "traits": ["breathes air", "is a mammal", "has live young", "lives in cool water"]
+}

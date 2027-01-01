@@ -1,0 +1,198 @@
+{
+  "scene": {
+    "easy": "A cuttlefish changes the pattern on its skin",
+    "full": "A cuttlefish changes the pattern on its skin"
+  },
+  "free": {
+    "easy": "Watch each pattern",
+    "full": "Watch each pattern"
+  },
+  "decode": {
+    "easy": "Now read the patterns",
+    "full": "Now read the patterns"
+  },
+  "patterns": [
+    {
+      "id": "plain",
+      "name": {
+        "easy": "Plain dark",
+        "full": "Plain dark"
+      },
+      "words": {
+        "easy": "One smooth, even grey-brown, with no stripes.",
+        "full": "The whole body turns one smooth, even grey-brown."
+      }
+    },
+    {
+      "id": "zebra",
+      "name": {
+        "easy": "Zebra stripes",
+        "full": "Zebra stripes"
+      },
+      "words": {
+        "easy": "Bold white and dark stripes across the back.",
+        "full": "Bold pale and dark stripes run across the back."
+      }
+    },
+    {
+      "id": "mottle",
+      "name": {
+        "easy": "Speckles",
+        "full": "Speckles"
+      },
+      "words": {
+        "easy": "Small light and dark blotches, like pebbles.",
+        "full": "Small light and dark blotches cover the body, like gravel."
+      }
+    },
+    {
+      "id": "eyes",
+      "name": {
+        "easy": "Two dark spots",
+        "full": "Two dark spots"
+      },
+      "words": {
+        "easy": "It turns pale. Two big dark spots show on its back.",
+        "full": "The body turns pale, and two large dark spots appear on the back."
+      }
+    },
+    {
+      "id": "cloud",
+      "name": {
+        "easy": "Passing cloud",
+        "full": "Passing cloud"
+      },
+      "words": {
+        "easy": "Soft dark bands move slowly along the body.",
+        "full": "Soft dark bands travel slowly forwards along the body."
+      }
+    }
+  ],
+  "rounds": [
+    {
+      "id": "zebra",
+      "ask": {
+        "easy": "Two males meet. One shows bold stripes. What does it mean?",
+        "full": "Two male cuttlefish meet, and one shows bold zebra stripes. What might it be saying?"
+      },
+      "options": [
+        {
+          "easy": "Look how strong I am",
+          "full": "I am strong. Keep away from my mate"
+        },
+        {
+          "easy": "I am a stone",
+          "full": "I am a stone"
+        },
+        {
+          "easy": "I am sleepy",
+          "full": "I am sleepy"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "Another male is watching.",
+          "full": "It is aimed at another male."
+        },
+        {
+          "easy": "Bold stripes are easy to see. He is not hiding.",
+          "full": "Bold stripes are easy to see. He is not hiding."
+        }
+      ],
+      "why": {
+        "easy": "Yes. Males show off to each other with strong stripes.",
+        "full": "Males use an intense zebra pattern in contests with other males."
+      },
+      "source": "d-cuttlefish"
+    },
+    {
+      "id": "mottle",
+      "ask": {
+        "easy": "It sits on gravel and turns speckled. Why?",
+        "full": "It settles on gravel, and its skin turns blotchy. Why?"
+      },
+      "options": [
+        {
+          "easy": "To hide",
+          "full": "To hide"
+        },
+        {
+          "easy": "To say hello",
+          "full": "To say hello"
+        },
+        {
+          "easy": "To keep warm",
+          "full": "To keep warm"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "Look at the ground.",
+          "full": "Compare the skin with the seabed."
+        }
+      ],
+      "why": {
+        "easy": "Yes. It looks like the stones.",
+        "full": "Mottled patterns help it to blend in with a seabed of small stones."
+      },
+      "source": "d-cuttlefish"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "A fish comes close. The cuttlefish goes pale with two dark spots. What does it mean?",
+        "full": "A hunter comes too close. The cuttlefish turns pale and shows two dark spots. What might that mean?"
+      },
+      "options": [
+        {
+          "easy": "Go away!",
+          "full": "Go away!"
+        },
+        {
+          "easy": "Come and play",
+          "full": "Come and play"
+        },
+        {
+          "easy": "I am hungry",
+          "full": "I am hungry"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "The spots look a bit like big eyes.",
+          "full": "The spots can look like the eyes of a larger animal."
+        }
+      ],
+      "why": {
+        "easy": "Yes. It is a warning that may startle a hunter.",
+        "full": "This warning, called a deimatic display, may startle a hunter for long enough to escape."
+      },
+      "source": "d-cuttlefish"
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Nobody can ask a cuttlefish. These are the best ideas that scientists have.",
+        "full": "These meanings are what scientists think, from watching what happens next. We cannot be certain, and some patterns are still a mystery."
+      }
+    },
+    {
+      "text": {
+        "easy": "Tiny bags of colour in the skin open and close.",
+        "full": "Thousands of tiny sacs of colour in the skin, called chromatophores, open and close. Muscles pull them wider in a fraction of a second."
+      },
+      "source": "d-cuttlefish",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Real changes can be very quick. We made them slow, so nothing flashes.",
+        "full": "Real cuttlefish can change much faster than this. We have slowed the patterns down so that nothing flashes."
+      }
+    }
+  ]
+}

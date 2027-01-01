@@ -1,0 +1,126 @@
+{
+  "scene": {
+    "easy": "Film from a camera on the deep seabed",
+    "full": "Film from a camera on the deep seabed"
+  },
+  "films": [
+    {
+      "id": "slope",
+      "name": {
+        "easy": "800 metres down",
+        "full": "800 metres down"
+      },
+      "depth": 800,
+      "parts": [
+        {
+          "from": 0,
+          "text": {
+            "easy": "Scientists lowered this camera on a frame. It has a small box of fish on it.",
+            "full": "Scientists lowered this frame from a ship. It carries a camera, a light and a small box of mackerel."
+          }
+        },
+        {
+          "from": 0.25,
+          "text": {
+            "easy": "Hagfish smell the bait first.",
+            "full": "Hagfish arrive first. They are nearly blind, and find food by smell and touch."
+          },
+          "source": "d-hagfish",
+          "fact": true
+        },
+        {
+          "from": 0.5,
+          "text": {
+            "easy": "This is a giant isopod. It is like a huge woodlouse.",
+            "full": "A giant isopod walks in. It is a relative of the woodlouse, and eats what falls to the seabed."
+          },
+          "source": "d-isopod",
+          "fact": true
+        },
+        {
+          "from": 0.75,
+          "text": {
+            "easy": "A prickly shark looks at the camera and swims off.",
+            "full": "A prickly shark comes to look, then swims slowly away."
+          }
+        }
+      ]
+    },
+    {
+      "id": "trench",
+      "name": {
+        "easy": "7,000 metres down",
+        "full": "7,000 metres down"
+      },
+      "depth": 7000,
+      "parts": [
+        {
+          "from": 0,
+          "text": {
+            "easy": "Now the camera is in the Mariana Trench. It took hours to sink.",
+            "full": "This camera is in the Mariana Trench. It sank for hours to get here."
+          }
+        },
+        {
+          "from": 0.25,
+          "text": {
+            "easy": "Small amphipods come first. They look like shrimps.",
+            "full": "Amphipods find the bait first. They look like shrimps, and deep-sea kinds can grow surprisingly large."
+          },
+          "source": "d-supergiant",
+          "fact": true
+        },
+        {
+          "from": 0.5,
+          "text": {
+            "easy": "This is a Mariana snailfish. It is one of the deepest fish!",
+            "full": "The Mariana snailfish lives between about 6,200 and 8,100 metres down. It is one of the deepest fish known."
+          },
+          "source": "d-snailfish",
+          "fact": true
+        },
+        {
+          "from": 0.75,
+          "text": {
+            "easy": "A deep red prawn drifts by.",
+            "full": "A deep-sea prawn drifts in as well."
+          }
+        }
+      ]
+    }
+  ],
+  "why": {
+    "easy": "Why do scientists use bait?",
+    "full": "Why do scientists use bait?"
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "The deep sea is huge and dark. The smell of fish brings animals to the camera.",
+        "full": "“The deep sea is huge, and its animals are spread out. The smell of a little bait brings them to one camera, so we can see which species live there without catching them.”"
+      },
+      "source": "d-bruv",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The scientists use the same amount each time. Then they can compare.",
+        "full": "“We use the same amount of bait and the same length of film each time, so that we can compare one place with another.”"
+      },
+      "source": "d-bruv",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Only scientists do this. We never feed sea animals.",
+        "full": "Only the scientists use bait, and only a little. In Deepwonder nobody feeds wild animals, because it can change how they behave."
+      }
+    },
+    {
+      "text": {
+        "easy": "The scientists’ words are ours, and this film is drawn.",
+        "full": "We wrote the scientists’ words from what the sources say. The film is drawn, not real footage."
+      }
+    }
+  ]
+}

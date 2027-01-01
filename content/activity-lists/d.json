@@ -1,0 +1,374 @@
+[
+  {
+    "id": "F38",
+    "group": "grownups",
+    "title": {
+      "easy": "Grown-up summary",
+      "full": "Grown-up summary"
+    },
+    "about": {
+      "easy": "For Grown-ups. See what has been explored, and find things to talk about.",
+      "full": "For Grown-ups: the topics that have been explored, with ideas for talking about them together."
+    }
+  },
+  {
+    "id": "F45",
+    "group": "boat",
+    "title": {
+      "easy": "Hologram aquarium",
+      "full": "Hologram aquarium"
+    },
+    "about": {
+      "easy": "Make glowing pictures of animals you have Scanned. The real ones stay in the sea.",
+      "full": "Arrange holograms of the Creatures you have Scanned by habitat, and compare them at true size."
+    }
+  },
+  {
+    "id": "F46",
+    "group": "print",
+    "title": {
+      "easy": "Certificates and colouring",
+      "full": "Certificates and colouring"
+    },
+    "about": {
+      "easy": "Print a certificate, or a picture to colour in.",
+      "full": "Print a certificate for something you have done, or an accurate line drawing of any Creature to colour in."
+    }
+  },
+  {
+    "id": "F53",
+    "group": "dives",
+    "title": {
+      "easy": "Kit check",
+      "full": "Kit check"
+    },
+    "about": {
+      "easy": "Check your kit with your Buddy before you dive.",
+      "full": "Work through the check that divers do with a Buddy before every dive, and learn what each piece of kit does."
+    }
+  },
+  {
+    "id": "F59",
+    "group": "boat",
+    "title": {
+      "easy": "Robotic arm",
+      "full": "Robotic arm"
+    },
+    "about": {
+      "easy": "Move the robot arm to collect a little water and mud. Animals are never collected.",
+      "full": "Work a Submarine’s robotic arm to collect small samples of water and sediment, then study them on the Boat. It never collects living things."
+    }
+  },
+  {
+    "id": "F63",
+    "group": "boat",
+    "title": {
+      "easy": "Sailing",
+      "full": "Sailing"
+    },
+    "about": {
+      "easy": "Steer the Boat with the wind. You can always use the map instead.",
+      "full": "Steer the Boat with the wind, the tide and a chart. You can always travel by map instead."
+    }
+  },
+  {
+    "id": "F81",
+    "group": "make",
+    "title": {
+      "easy": "Design a creature",
+      "full": "Design a creature"
+    },
+    "about": {
+      "easy": "Choose a body, eyes and more. See how it gets on in the sea.",
+      "full": "Put body parts together to make a new Creature, then see how it copes in four Zones of the ocean."
+    }
+  },
+  {
+    "id": "F82",
+    "group": "make",
+    "title": {
+      "easy": "Field sketchbook",
+      "full": "Field sketchbook"
+    },
+    "about": {
+      "easy": "Trace an animal and put names on its parts.",
+      "full": "Trace a Creature as a naturalist would, and label the parts of its body."
+    }
+  },
+  {
+    "id": "F84",
+    "group": "make",
+    "title": {
+      "easy": "Nature documentary",
+      "full": "Nature documentary"
+    },
+    "about": {
+      "easy": "Join clips from your Dives to make a film. Write your own words.",
+      "full": "Join clips from your Dives into a film, and write the captions yourself. Clips stay on this device."
+    }
+  },
+  {
+    "id": "F95",
+    "group": "print",
+    "title": {
+      "easy": "Pledge cards",
+      "full": "Pledge cards"
+    },
+    "about": {
+      "easy": "Choose something kind to do for the sea. Print a card to remind you.",
+      "full": "Choose things to do for the sea at home, and print cards to remind you. The game never checks."
+    }
+  },
+  {
+    "id": "F96",
+    "group": "games",
+    "title": {
+      "easy": "Pass and play",
+      "full": "Pass and play"
+    },
+    "about": {
+      "easy": "Two players, one Submarine. One steers and one Scans.",
+      "full": "Two children share one screen. One steers the Submarine while the other spots and Scans, and it takes both."
+    }
+  },
+  {
+    "id": "F97",
+    "group": "grownups",
+    "title": {
+      "easy": "Classroom link",
+      "full": "Classroom link"
+    },
+    "about": {
+      "easy": "For teachers. Make a link that opens one place and one topic.",
+      "full": "For teachers: make a link that opens a chosen Dive Site and topic. It holds nothing about any child."
+    }
+  },
+  {
+    "id": "F98",
+    "group": "stories",
+    "title": {
+      "easy": "Bedtime drift",
+      "full": "Bedtime drift"
+    },
+    "about": {
+      "easy": "Lie back and drift through a quiet sea. It ends by itself.",
+      "full": "A slow, quiet drift through the night sea, with a gentle voice. It ends by itself and does not start again."
+    }
+  },
+  {
+    "id": "F146",
+    "group": "dives",
+    "title": {
+      "easy": "Dive planner",
+      "full": "Dive planner"
+    },
+    "about": {
+      "easy": "Plan how deep, how long and where to swim. You do not have to.",
+      "full": "Plan the depth, the time and the route of a Dive before you go. Planning is always optional."
+    }
+  },
+  {
+    "id": "F147",
+    "group": "dives",
+    "title": {
+      "easy": "Map pins",
+      "full": "Map pins"
+    },
+    "about": {
+      "easy": "Put a pin on a place you like, and give it a name.",
+      "full": "Mark your favourite places on the chart of a Dive Site, and give each one a name."
+    }
+  },
+  {
+    "id": "F148",
+    "group": "dives",
+    "title": {
+      "easy": "Dive replay",
+      "full": "Dive replay"
+    },
+    "about": {
+      "easy": "See where you swam, on a map with hills and valleys.",
+      "full": "Retrace the route of your last Dive on a 3D map of the seabed."
+    }
+  },
+  {
+    "id": "F171",
+    "group": "make",
+    "title": {
+      "easy": "Museum curator",
+      "full": "Museum curator"
+    },
+    "about": {
+      "easy": "Hang your photos in your own museum. Write the labels.",
+      "full": "Arrange your photos into an exhibition, write a label for each one, and print it."
+    }
+  },
+  {
+    "id": "F172",
+    "group": "make",
+    "title": {
+      "easy": "Submarine designer",
+      "full": "Submarine designer"
+    },
+    "about": {
+      "easy": "Build a Submarine. Test it in the tank. Fix it and try again.",
+      "full": "Choose the shape, weight and power of a Submarine, then test it in the water and improve it."
+    }
+  },
+  {
+    "id": "F173",
+    "group": "print",
+    "title": {
+      "easy": "Postcards",
+      "full": "Postcards"
+    },
+    "about": {
+      "easy": "Print a postcard from any Dive Site. Use your own photo if you like.",
+      "full": "Print a postcard from any of the 19 Dive Sites, with its own picture or one of your photos."
+    }
+  },
+  {
+    "id": "F174",
+    "group": "make",
+    "title": {
+      "easy": "Photo editor",
+      "full": "Photo editor"
+    },
+    "about": {
+      "easy": "Bring back the red that the water took away.",
+      "full": "Restore the colours that a photo lost at depth, and compare it with the original."
+    }
+  },
+  {
+    "id": "F175",
+    "group": "make",
+    "title": {
+      "easy": "Comic maker",
+      "full": "Comic maker"
+    },
+    "about": {
+      "easy": "Make a comic with your photos. Add words and speech bubbles.",
+      "full": "Put your photos into panels, and add captions and speech bubbles to tell a story."
+    }
+  },
+  {
+    "id": "F176",
+    "group": "print",
+    "title": {
+      "easy": "Paper models",
+      "full": "Paper models"
+    },
+    "about": {
+      "easy": "Print, cut, fold and glue a sea animal.",
+      "full": "Print a Creature, cut it out, fold it and glue it into a model that stands up."
+    }
+  },
+  {
+    "id": "F177",
+    "group": "make",
+    "title": {
+      "easy": "Reef builder",
+      "full": "Reef builder"
+    },
+    "about": {
+      "easy": "Add animals to a reef. Try to keep it in balance.",
+      "full": "Add Creatures and plants to build a reef that stays in balance, and see what happens if there is too much of one thing."
+    }
+  },
+  {
+    "id": "F178",
+    "group": "make",
+    "title": {
+      "easy": "Undersea station",
+      "full": "Undersea station"
+    },
+    "about": {
+      "easy": "Plan a home under the sea. Give it air, power and space.",
+      "full": "Design an underwater research station with enough air, power and space for its crew."
+    }
+  },
+  {
+    "id": "F180",
+    "group": "make",
+    "title": {
+      "easy": "Quiz maker",
+      "full": "Quiz maker"
+    },
+    "about": {
+      "easy": "Write a quiz for a friend to play on this device.",
+      "full": "Write your own ocean quiz, then hand over the device and let a friend try it."
+    }
+  },
+  {
+    "id": "F181",
+    "group": "print",
+    "title": {
+      "easy": "Beach checklist",
+      "full": "Beach checklist"
+    },
+    "about": {
+      "easy": "Print a list of things to spot at the beach.",
+      "full": "Print a spotting list for a British beach, with the Seashore Code and advice for staying safe."
+    }
+  },
+  {
+    "id": "F182",
+    "group": "print",
+    "title": {
+      "easy": "Kitchen science",
+      "full": "Kitchen science"
+    },
+    "about": {
+      "easy": "Seven ocean experiments with things from the kitchen.",
+      "full": "Seven ocean experiments that use ordinary things from the kitchen, with the science behind each one."
+    }
+  },
+  {
+    "id": "F183",
+    "group": "print",
+    "title": {
+      "easy": "Aquarium trip sheets",
+      "full": "Aquarium trip sheets"
+    },
+    "about": {
+      "easy": "Print sheets to take to an aquarium.",
+      "full": "Print sheets for a visit to any aquarium. They help you to watch closely and quietly."
+    }
+  },
+  {
+    "id": "F186",
+    "group": "games",
+    "title": {
+      "easy": "Family challenge",
+      "full": "Family challenge"
+    },
+    "about": {
+      "easy": "Two to four people solve a Mission together. Everyone knows something different.",
+      "full": "A Mission for two to four people on one device. Each person has a different instrument, and only together can you find the right place."
+    }
+  },
+  {
+    "id": "F187",
+    "group": "grownups",
+    "title": {
+      "easy": "Lesson plans",
+      "full": "Lesson plans"
+    },
+    "about": {
+      "easy": "For teachers. Six lessons to print.",
+      "full": "For teachers: six printable lesson plans for ages 7 to 11, each linked to a topic in the science curriculum."
+    }
+  },
+  {
+    "id": "F190",
+    "group": "print",
+    "title": {
+      "easy": "Craft guides",
+      "full": "Craft guides"
+    },
+    "about": {
+      "easy": "Fold and make sea animals and toys.",
+      "full": "Seven things to make with paper: folded animals, a boat, a snapping fish, a pop-up card and two moving toys."
+    }
+  }
+]

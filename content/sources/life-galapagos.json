@@ -1,0 +1,122 @@
+{
+  "galapagos-fb-salema": {
+    "title": "Xenocys jessiae, Black-striped salema",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Xenocys-jessiae.html"
+  },
+  "galapagos-fb-razor": {
+    "title": "Prionurus laticlavius, Razor surgeonfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Prionurus-laticlavius.html"
+  },
+  "galapagos-fb-hogfish": {
+    "title": "Bodianus diplotaenia, Mexican hogfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Bodianus-diplotaenia.html"
+  },
+  "galapagos-fb-parrotfish": {
+    "title": "Scarus ghobban, Blue-barred parrotfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Scarus-ghobban.html"
+  },
+  "galapagos-w-ghobban": {
+    "title": "Scarus ghobban",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scarus_ghobban"
+  },
+  "galapagos-fb-shark": {
+    "title": "Carcharhinus galapagensis, Galapagos shark",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-galapagensis.html"
+  },
+  "galapagos-fb-bullhead": {
+    "title": "Heterodontus quoyi, Galapagos bullhead shark",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Heterodontus-quoyi.html"
+  },
+  "galapagos-fb-cownose": {
+    "title": "Rhinoptera steindachneri, Pacific cownose ray",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Rhinoptera-steindachneri.html"
+  },
+  "galapagos-w-stingray": {
+    "title": "Diamond stingray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diamond_stingray"
+  },
+  "galapagos-fb-stingray": {
+    "title": "Hypanus dipterurus, Diamond stingray",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hypanus-dipterurus.html"
+  },
+  "galapagos-w-nidorellia": {
+    "title": "Nidorellia armata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nidorellia_armata"
+  },
+  "galapagos-rls-star": {
+    "title": "Nidorellia armata",
+    "publisher": "Reef Life Survey",
+    "url": "https://reeflifesurvey.com/species/nidorellia-armata/"
+  },
+  "galapagos-slb-crab": {
+    "title": "Grapsus grapsus, Sally lightfoot crab",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Grapsus-grapsus.html"
+  },
+  "galapagos-slb-lobster": {
+    "title": "Scyllarides astori, Galapagos slipper lobster",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Scyllarides-astori.html"
+  },
+  "galapagos-gct-albatross": {
+    "title": "Waved albatross",
+    "publisher": "Galápagos Conservation Trust",
+    "url": "https://galapagosconservation.org.uk/species/waved-albatross/"
+  },
+  "galapagos-w-frigatebird": {
+    "title": "Magnificent frigatebird",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Magnificent_frigatebird"
+  },
+  "galapagos-slb-frigatebird": {
+    "title": "Fregata magnificens, Magnificent frigatebird",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Fregata-magnificens.html"
+  },
+  "galapagos-w-cormorant": {
+    "title": "Flightless cormorant",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flightless_cormorant"
+  },
+  "galapagos-gct-cormorant": {
+    "title": "Flightless cormorant",
+    "publisher": "Galápagos Conservation Trust",
+    "url": "https://galapagosconservation.org.uk/species/flightless-cormorant/"
+  },
+  "galapagos-adw-fur-seal": {
+    "title": "Arctocephalus galapagoensis",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Arctocephalus_galapagoensis/"
+  },
+  "galapagos-dm-kicker": {
+    "title": "Kicker Rock dive site",
+    "publisher": "DiveMemo",
+    "url": "https://divememo.com/en/dive-sites/kicker-rock"
+  },
+  "galapagos-w-stack": {
+    "title": "Stack (geology)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stack_(geology)"
+  },
+  "galapagos-dive-tuneles": {
+    "title": "Los Túneles, Isabela Island",
+    "publisher": "Dive One Club",
+    "url": "https://diveoneclub.com/en/dive-sites/isabela-island-los-tuneles-galapagos"
+  },
+  "galapagos-w-lava-tube": {
+    "title": "Lava tube",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lava_tube"
+  }
+}

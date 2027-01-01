@@ -1,0 +1,198 @@
+{
+  "id": "giant-moray",
+  "name": "Giant moray",
+  "species": "Gymnothorax javanicus",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 2.4,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 3 metres long. That is as long as a small car.",
+      "full": "It can grow to about 3 metres long and 30 kilograms in weight."
+    },
+    "source": "wikipedia-giant-moray"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [1, 50],
+    "speed": 0.5,
+    "shy": 0.5,
+    "hugsBottom": true,
+    "special": ["hide", "gape", "clean"],
+    "night": {
+      "style": "roam",
+      "special": ["hunt"]
+    }
+  },
+  "look": {
+    "easy": "It is long, thick and brown with spots like a leopard.",
+    "full": "A very large, thick, brown eel with dark spots like those of a leopard."
+  },
+  "hint": {
+    "easy": "Look into the holes of the reef for a big head with its mouth open.",
+    "full": "Look into holes in the reef for a large, spotted head with an open mouth."
+  },
+  "facts": [
+    {
+      "id": "team",
+      "text": {
+        "easy": "It hunts with a fish called a grouper. The eel looks in the holes, and the grouper waits outside.",
+        "full": "It sometimes hunts together with the roving coral grouper. Prey that hides from one may be caught by the other."
+      },
+      "source": "wikipedia-giant-moray"
+    },
+    {
+      "id": "clean",
+      "behaviour": "clean",
+      "text": {
+        "easy": "Little fish clean the inside of its mouth. It does not eat them.",
+        "full": "Cleaner wrasses swim into its mouth and clean it."
+      },
+      "source": "wikipedia-giant-moray"
+    },
+    {
+      "id": "smell",
+      "text": {
+        "easy": "It hunts with its nose more than with its eyes.",
+        "full": "The part of its brain that deals with sight is small, so it probably hunts mostly by smell."
+      },
+      "source": "wikipedia-giant-moray"
+    },
+    {
+      "id": "calm",
+      "text": {
+        "easy": "It does not want to bite people. Never put your hand in a hole!",
+        "full": "It is not usually aggressive, but it may bite if it is cornered or if there is food."
+      },
+      "source": "wikipedia-giant-moray"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, and sometimes crabs.",
+      "full": "It eats mostly fish, and sometimes crustaceans."
+    },
+    "source": "wikipedia-giant-moray"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on reefs in the Indian and Pacific oceans.",
+      "full": "It lives on coral reefs in the Indo-Pacific region."
+    },
+    "source": "wikipedia-giant-moray"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-giant-moray"
+  },
+  "quiz": [
+    {
+      "id": "friend",
+      "ask": {
+        "easy": "Who helps it to hunt?",
+        "full": "Who helps it to hunt?"
+      },
+      "options": [
+        {
+          "easy": "A grouper",
+          "full": "A grouper"
+        },
+        {
+          "easy": "A seahorse",
+          "full": "A seahorse"
+        },
+        {
+          "easy": "A turtle",
+          "full": "A turtle"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a big fish.",
+        "full": "It is a big fish."
+      },
+      "why": {
+        "easy": "The grouper waits outside the holes.",
+        "full": "The moray and the grouper catch what each other scares out."
+      },
+      "source": "wikipedia-giant-moray"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "Who cleans its mouth?",
+        "full": "Who cleans its mouth?"
+      },
+      "options": [
+        {
+          "easy": "Small fish",
+          "full": "Small fish"
+        },
+        {
+          "easy": "A dentist",
+          "full": "A dentist"
+        },
+        {
+          "easy": "A shark",
+          "full": "A shark"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They get a free meal.",
+        "full": "They get a free meal."
+      },
+      "why": {
+        "easy": "Little cleaner wrasses pick it clean.",
+        "full": "Little cleaner wrasses pick it clean."
+      },
+      "source": "wikipedia-giant-moray"
+    },
+    {
+      "id": "day",
+      "ask": {
+        "easy": "Where is it by day?",
+        "full": "Where is it by day?"
+      },
+      "options": [
+        {
+          "easy": "In a hole",
+          "full": "In a hole"
+        },
+        {
+          "easy": "On the beach",
+          "full": "On the beach"
+        },
+        {
+          "easy": "At the surface",
+          "full": "At the surface"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is dark and safe there.",
+        "full": "It is dark and safe there."
+      },
+      "why": {
+        "easy": "It shelters in holes in the reef.",
+        "full": "It shelters in holes in the reef."
+      },
+      "source": "wikipedia-giant-moray"
+    }
+  ],
+  "eats": ["fish", "crab"],
+  "traits": ["is long and thin", "has spots", "longer than a grown-up", "lives in warm water"],
+  "night": {
+    "text": {
+      "easy": "By day it stays in its hole. At night it comes out to hunt.",
+      "full": "It shelters in holes by day, and hunts at night."
+    },
+    "source": "wikipedia-giant-moray"
+  }
+}

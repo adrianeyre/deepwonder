@@ -1,0 +1,338 @@
+{
+  "ui": {
+    "pic": {
+      "easy": "One drop of sea water under a microscope. {n} living things are in view.",
+      "full": "A round microscope view of one drop of sea water, {f} across. In view: {n} living things."
+    },
+    "zoom": {
+      "easy": "How close?",
+      "full": "Magnification"
+    },
+    "z0": {
+      "easy": "Whole drop",
+      "full": "Whole drop"
+    },
+    "z1": {
+      "easy": "Closer",
+      "full": "Closer"
+    },
+    "z2": {
+      "easy": "Very close",
+      "full": "Very close"
+    },
+    "z3": {
+      "easy": "Closest",
+      "full": "Closest"
+    },
+    "left": {
+      "easy": "Left",
+      "full": "Left"
+    },
+    "right": {
+      "easy": "Right",
+      "full": "Right"
+    },
+    "up": {
+      "easy": "Up",
+      "full": "Up"
+    },
+    "down": {
+      "easy": "Down",
+      "full": "Down"
+    },
+    "find": {
+      "easy": "Find something new",
+      "full": "Move to something new"
+    },
+    "bar": {
+      "easy": "{n}",
+      "full": "{n}"
+    },
+    "mm": {
+      "easy": "{n} mm",
+      "full": "{n} mm"
+    },
+    "um": {
+      "easy": "{n} thousandths of a mm",
+      "full": "{n} µm"
+    },
+    "what": {
+      "easy": "What is it?",
+      "full": "Which kind of plankton is this?"
+    },
+    "found": {
+      "easy": "You have named {n} of {all}",
+      "full": "Identified: {n} of {all}"
+    },
+    "size": {
+      "easy": "Size: {s}",
+      "full": "Size: {s}"
+    },
+    "chart": {
+      "easy": "Side by side, to the same scale",
+      "full": "All to the same scale"
+    },
+    "chartPic": {
+      "easy": "The plankton that you have named, drawn side by side at the same scale.",
+      "full": "The plankton that you have named, drawn side by side at the same scale."
+    },
+    "chartFor": {
+      "easy": "Show at the scale of",
+      "full": "Show at the scale of"
+    },
+    "um2": {
+      "easy": "One µm is one thousandth of a millimetre.",
+      "full": "One µm (micrometre) is one thousandth of a millimetre."
+    }
+  },
+  "lead": {
+    "easy": "This is one drop of the sea. Move about, look closer, and name what you find.",
+    "full": "This is a single drop of the sea. Move around, look closer, and work out what lives in it."
+  },
+  "crowd": {
+    "text": {
+      "easy": "This is a very full drop. A real drop may hold thousands of the tiny ones, and none of the big ones.",
+      "full": "This drop is unusually crowded, so that everything can be found in one place. Most real drops hold only the smaller kinds."
+    }
+  },
+  "kinds": [
+    {
+      "id": "copepod",
+      "mm": 1.2,
+      "x": -0.9,
+      "y": -0.5,
+      "turn": 0.4,
+      "name": {
+        "easy": "Copepod",
+        "full": "Copepod"
+      },
+      "clue": {
+        "easy": "It has long feelers, a red eye and rowing legs.",
+        "full": "A teardrop body, very long antennae, one red eye and legs that row."
+      },
+      "info": {
+        "easy": "A copepod is a tiny cousin of crabs. There are more of them than almost any other animal in the sea.",
+        "full": "A copepod is a tiny relative of crabs and shrimps. Most are 1 to 2 mm long. Together they may weigh more than any other group of animals on Earth."
+      },
+      "source": "a-w-copepod"
+    },
+    {
+      "id": "foram",
+      "mm": 0.45,
+      "x": 1.1,
+      "y": -0.7,
+      "turn": 0,
+      "name": {
+        "easy": "Foram",
+        "full": "Foraminiferan"
+      },
+      "clue": {
+        "easy": "It has round rooms, like bubbles, and thin spines.",
+        "full": "Its shell is made of round rooms, like bubbles, with fine spines."
+      },
+      "info": {
+        "easy": "It has just one cell, but it builds a chalky shell.",
+        "full": "It is a single cell that builds a shell of rooms, often of chalk. Most are smaller than 1 mm."
+      },
+      "source": "a-w-foram"
+    },
+    {
+      "id": "glow",
+      "mm": 0.6,
+      "x": 0.35,
+      "y": 1.05,
+      "turn": 0,
+      "name": {
+        "easy": "Sea sparkle",
+        "full": "Sea sparkle (Noctiluca)"
+      },
+      "clue": {
+        "easy": "It is a clear ball with one short arm.",
+        "full": "A clear ball with a dent, thin threads inside and one short tentacle."
+      },
+      "info": {
+        "easy": "At night, when the water is stirred, it flashes with blue light.",
+        "full": "It is a single cell. When waves disturb it at night, it gives out a flash of blue light."
+      },
+      "source": "a-w-noctiluca"
+    },
+    {
+      "id": "butterfly",
+      "mm": 0.3,
+      "x": -0.55,
+      "y": 0.85,
+      "turn": 0.1,
+      "name": {
+        "easy": "Baby sea butterfly",
+        "full": "Young sea butterfly"
+      },
+      "clue": {
+        "easy": "It has a curly shell and two wings.",
+        "full": "It has a coiled shell and two flapping wings."
+      },
+      "info": {
+        "easy": "It is a snail that swims! Its foot has turned into wings.",
+        "full": "It is a swimming sea snail, only 0.2 to 0.4 mm across when young. Adults grow to about 1 cm."
+      },
+      "source": "a-w-limacina"
+    },
+    {
+      "id": "chain",
+      "mm": 0.25,
+      "x": 0.75,
+      "y": 0.35,
+      "turn": 0.5,
+      "name": {
+        "easy": "Chain diatom",
+        "full": "Chain diatom"
+      },
+      "clue": {
+        "easy": "It is a row of little boxes with long spines.",
+        "full": "A row of glassy boxes, joined together, with long thin spines."
+      },
+      "info": {
+        "easy": "Each box is a living cell. It uses sunlight, as plants do.",
+        "full": "Each box is one cell with a glassy shell. Some diatoms join into ribbons, fans, zigzags and stars."
+      },
+      "source": "a-w-diatom"
+    },
+    {
+      "id": "horn",
+      "mm": 0.25,
+      "x": -0.15,
+      "y": -0.95,
+      "turn": 0.3,
+      "name": {
+        "easy": "Horned dinoflagellate",
+        "full": "Horned dinoflagellate"
+      },
+      "clue": {
+        "easy": "It has three long horns.",
+        "full": "It wears armour, with one horn in front and two behind."
+      },
+      "info": {
+        "easy": "It spins along with two tiny whips.",
+        "full": "It pushes itself along with two whip-like threads. Its group, the dinoflagellates, is named after a Greek word for whirling."
+      },
+      "source": "a-w-dino"
+    },
+    {
+      "id": "glass",
+      "mm": 0.15,
+      "x": 1.3,
+      "y": 0.75,
+      "turn": 0,
+      "name": {
+        "easy": "Radiolarian",
+        "full": "Radiolarian"
+      },
+      "clue": {
+        "easy": "It is a ball of glass lace, with needles all round.",
+        "full": "A ball like glass lace, with long needles all round."
+      },
+      "info": {
+        "easy": "Its skeleton is made of glassy stuff called silica.",
+        "full": "Its lacy skeleton is made of silica, the main ingredient of glass. Most are 0.1 to 0.2 mm across."
+      },
+      "source": "a-w-radio"
+    },
+    {
+      "id": "vase",
+      "mm": 0.12,
+      "x": 0.15,
+      "y": -0.25,
+      "turn": -0.2,
+      "name": {
+        "easy": "Tintinnid",
+        "full": "Tintinnid"
+      },
+      "clue": {
+        "easy": "It lives in a clear vase, and waves a crown of hairs.",
+        "full": "An animal-like cell in a clear vase, with a crown of moving hairs."
+      },
+      "info": {
+        "easy": "Its name means a little tinkling bell.",
+        "full": "It eats smaller plankton. Its name comes from a Latin word for a small tinkling bell."
+      },
+      "source": "a-w-tintinnid"
+    },
+    {
+      "id": "round",
+      "mm": 0.08,
+      "x": -1.25,
+      "y": 0.35,
+      "turn": 0,
+      "name": {
+        "easy": "Round diatom",
+        "full": "Round diatom"
+      },
+      "clue": {
+        "easy": "It is flat and round, with golden grains and rays of dots.",
+        "full": "A round glass box, with golden-brown grains and rays of tiny holes."
+      },
+      "info": {
+        "easy": "It makes food from sunlight, and gives out oxygen.",
+        "full": "It makes food from sunlight. Diatoms make about 20 to 50 per cent of the oxygen produced on Earth each year."
+      },
+      "source": "a-w-diatom"
+    },
+    {
+      "id": "cocco",
+      "mm": 0.012,
+      "x": 0.5,
+      "y": -0.55,
+      "turn": 0,
+      "name": {
+        "easy": "Coccolithophore",
+        "full": "Coccolithophore"
+      },
+      "clue": {
+        "easy": "It is a ball covered in little chalk wheels.",
+        "full": "A ball covered in overlapping plates, like tiny chalk wheels."
+      },
+      "info": {
+        "easy": "Its plates are made of chalk.",
+        "full": "It is a single cell, only a few thousandths of a millimetre across, covered in plates of calcium carbonate, which is what chalk is made of."
+      },
+      "source": "a-w-cocco"
+    },
+    {
+      "id": "cell",
+      "mm": 0.0007,
+      "x": -0.35,
+      "y": 0.2,
+      "turn": 0.4,
+      "name": {
+        "easy": "Prochlorococcus",
+        "full": "Prochlorococcus"
+      },
+      "clue": {
+        "easy": "It is a tiny green egg shape. It is the smallest thing here.",
+        "full": "The smallest thing here: a green oval with thin layers just inside its edge."
+      },
+      "info": {
+        "easy": "It is tiny, but there are so many that they make a lot of our oxygen.",
+        "full": "It is the smallest living thing known to make food from sunlight, yet it makes up to 20 per cent of the oxygen on Earth."
+      },
+      "source": "a-noaa-oxygen"
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "About half of the oxygen made on Earth comes from the sea. Most of that is made by plankton.",
+        "full": "Scientists estimate that about half of the oxygen made on Earth comes from the ocean, and most of that from drifting plankton."
+      },
+      "source": "a-noaa-oxygen",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Sea animals breathe in about the same amount.",
+        "full": "Living things in the sea also use about the same amount of oxygen as the sea makes."
+      },
+      "source": "a-noaa-oxygen",
+      "fact": true
+    }
+  ]
+}

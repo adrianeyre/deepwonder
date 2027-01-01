@@ -1,0 +1,154 @@
+{
+  "ui": {
+    "title": {
+      "easy": "Title of your comic",
+      "full": "Title of your comic"
+    },
+    "untitled": {
+      "easy": "An ocean story",
+      "full": "An ocean story"
+    },
+    "stay": {
+      "easy": "Your comic stays on this device, saved with your Profile.",
+      "full": "Your comic stays on this device, saved with your Profile."
+    },
+    "panels": {
+      "easy": "Panels",
+      "full": "Panels"
+    },
+    "panel": {
+      "easy": "Panel {n}",
+      "full": "Panel {n}"
+    },
+    "choose": {
+      "easy": "Choose a panel to change",
+      "full": "Choose a panel to change"
+    },
+    "pic": {
+      "easy": "Picture for panel {n}",
+      "full": "Picture for panel {n}"
+    },
+    "caption": {
+      "easy": "Caption for panel {n}",
+      "full": "Caption for panel {n}"
+    },
+    "bubble": {
+      "easy": "Words in the bubble",
+      "full": "Words in the bubble"
+    },
+    "kind": {
+      "easy": "Bubble",
+      "full": "Bubble"
+    },
+    "none": {
+      "easy": "No bubble",
+      "full": "No bubble"
+    },
+    "speech": {
+      "easy": "Speech",
+      "full": "Speech"
+    },
+    "thought": {
+      "easy": "Thought",
+      "full": "Thought"
+    },
+    "place": {
+      "easy": "Where the bubble goes",
+      "full": "Where the bubble goes"
+    },
+    "tl": {
+      "easy": "Top left",
+      "full": "Top left"
+    },
+    "tr": {
+      "easy": "Top right",
+      "full": "Top right"
+    },
+    "bl": {
+      "easy": "Bottom left",
+      "full": "Bottom left"
+    },
+    "br": {
+      "easy": "Bottom right",
+      "full": "Bottom right"
+    },
+    "back": {
+      "easy": "Background",
+      "full": "Background"
+    },
+    "sea": {
+      "easy": "Blue sea",
+      "full": "Blue sea"
+    },
+    "night": {
+      "easy": "Deep sea",
+      "full": "Deep sea"
+    },
+    "sun": {
+      "easy": "Sunny",
+      "full": "Sunny"
+    },
+    "plain": {
+      "easy": "White",
+      "full": "White"
+    },
+    "zoom": {
+      "easy": "Size of the picture",
+      "full": "Size of the picture"
+    },
+    "pct": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "flip": {
+      "easy": "Turn the picture round",
+      "full": "Turn the picture round"
+    },
+    "clear": {
+      "easy": "Empty this panel",
+      "full": "Empty this panel"
+    },
+    "earlier": {
+      "easy": "Move panel earlier",
+      "full": "Move panel earlier"
+    },
+    "later": {
+      "easy": "Move panel later",
+      "full": "Move panel later"
+    },
+    "by": {
+      "easy": "A comic by a deepwonder Player",
+      "full": "A comic by a deepwonder Player"
+    },
+    "ideas": {
+      "easy": "Stuck? Try one of these",
+      "full": "Stuck? Try one of these"
+    },
+    "alt": {
+      "easy": "Panel {n}. {pic}. {bubble} {caption}",
+      "full": "Panel {n}. {pic}. {bubble} {caption}"
+    },
+    "empty": {
+      "easy": "Empty",
+      "full": "Empty"
+    }
+  },
+  "ideas": [
+    {
+      "easy": "Who is it?",
+      "full": "Begin by showing who the story is about, and where they are."
+    },
+    {
+      "easy": "What do they want?",
+      "full": "Give them something to look for."
+    },
+    {
+      "easy": "What gets in the way?",
+      "full": "Let something surprising happen."
+    },
+    {
+      "easy": "How does it end?",
+      "full": "End with a smile, or with a question."
+    }
+  ]
+}

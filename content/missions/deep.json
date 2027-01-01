@@ -1,0 +1,240 @@
+[
+  {
+    "id": "deep-twilight",
+    "site": "deep",
+    "title": {
+      "easy": "Into the twilight",
+      "full": "Into the twilight"
+    },
+    "brief": {
+      "easy": "The light is fading. Look for animals that make their own.",
+      "full": "We are going below the sunlight. Down there, look for animals that carry lights of their own."
+    },
+    "goals": [
+      {
+        "kind": "depth",
+        "count": 500,
+        "way": "submarine",
+        "text": {
+          "easy": "Go down to 500 metres.",
+          "full": "Take the Submarine down to 500 metres."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "lanternfish",
+        "text": {
+          "easy": "Scan the lanternfish.",
+          "full": "Scan a school of lanternfish."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "lanternfish",
+        "behaviour": "glow",
+        "text": {
+          "easy": "Watch the lanternfish glow.",
+          "full": "Watch the lanternfish light up."
+        }
+      }
+    ],
+    "done": {
+      "easy": "They look like stars, don't they?",
+      "full": "Living lights in the dark. You have reached the twilight Zone."
+    },
+    "reward": 2,
+    "after": []
+  },
+  {
+    "id": "deep-sperm-whale",
+    "site": "deep",
+    "title": {
+      "easy": "The deep diver",
+      "full": "The champion diver"
+    },
+    "brief": {
+      "easy": "A big whale dives here to find food. Look for its square head.",
+      "full": "Sperm whales rest at the surface, then dive far down to hunt in the dark. See if you can find one."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "sperm-whale",
+        "text": {
+          "easy": "Scan a sperm whale.",
+          "full": "Scan a sperm whale."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "sperm-whale",
+        "behaviour": "fluke",
+        "text": {
+          "easy": "Watch its tail come up as it dives.",
+          "full": "Watch the whale lift its fluke as it begins a dive."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What a big tail! What a big whale!",
+      "full": "Wonderful. Few people ever see that."
+    },
+    "reward": 2,
+    "after": []
+  },
+  {
+    "id": "deep-strange-lights",
+    "site": "deep",
+    "title": {
+      "easy": "A cloak and a light",
+      "full": "A cloak and a lantern"
+    },
+    "brief": {
+      "easy": "One animal has a cloak. One has a light on its head. Find them both.",
+      "full": "Two unusual animals live in the dim water below. One wears a cloak and the other carries a light."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "vampire-squid",
+        "text": {
+          "easy": "Scan a vampire squid.",
+          "full": "Scan a vampire squid."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "vampire-squid",
+        "behaviour": "fold",
+        "text": {
+          "easy": "Watch it hide in its cloak.",
+          "full": "Watch the vampire squid fold its cloak over itself."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "anglerfish",
+        "text": {
+          "easy": "Scan an anglerfish.",
+          "full": "Scan an anglerfish. Look for a single light."
+        }
+      }
+    ],
+    "done": {
+      "easy": "They look strange, but they are just at home in the dark.",
+      "full": "They look unusual to us, but each is perfectly suited to its home."
+    },
+    "reward": 3,
+    "after": ["deep-twilight"]
+  },
+  {
+    "id": "deep-midnight",
+    "site": "deep",
+    "title": {
+      "easy": "Into the midnight Zone",
+      "full": "Into the midnight Zone"
+    },
+    "brief": {
+      "easy": "No sunlight comes here. Our strong Submarine keeps us safe.",
+      "full": "With the stronger hull, we can go below 1,000 metres, where sunlight never reaches."
+    },
+    "goals": [
+      {
+        "kind": "depth",
+        "count": 2000,
+        "way": "submarine",
+        "text": {
+          "easy": "Go down to 2,000 metres.",
+          "full": "Take the Submarine down to 2,000 metres."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "gulper-eel",
+        "text": {
+          "easy": "Scan a gulper eel.",
+          "full": "Scan a gulper eel."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "gulper-eel",
+        "behaviour": "gape",
+        "text": {
+          "easy": "Watch it open its big mouth.",
+          "full": "Watch the gulper eel open its enormous mouth."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What a big mouth for such a thin eel!",
+      "full": "You have explored a place that few people have ever seen."
+    },
+    "reward": 3,
+    "after": ["deep-twilight"]
+  },
+  {
+    "id": "deep-sea-floor",
+    "site": "deep",
+    "title": {
+      "easy": "The bottom of the sea",
+      "full": "The deep seabed"
+    },
+    "brief": {
+      "easy": "Let us go right to the bottom. Who lives there?",
+      "full": "The seabed here lies nearly 4,000 metres down. Even there, animals are at home."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "dumbo-octopus",
+        "text": {
+          "easy": "Scan an octopus with ears.",
+          "full": "Scan a dumbo octopus."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "giant-isopod",
+        "text": {
+          "easy": "Scan a giant isopod.",
+          "full": "Scan a giant isopod."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You went right to the bottom! I am proud of you.",
+      "full": "From the surface to the seabed. That is real exploring."
+    },
+    "reward": 3,
+    "after": ["deep-midnight"]
+  },
+  {
+    "id": "deep-giant-squid",
+    "site": "deep",
+    "title": {
+      "easy": "The hidden giant",
+      "full": "The hidden giant"
+    },
+    "brief": {
+      "easy": "The giant squid is very hard to find. You do not have to find it. Just look when you like.",
+      "full": "This one is an extra. Scientists searched for many years before they photographed a live giant squid in the deep. Keep an eye open whenever you are here, and do not worry if you never meet one."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "giant-squid",
+        "text": {
+          "easy": "Scan a giant squid.",
+          "full": "Scan a giant squid."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You found it! Hardly anyone has seen one.",
+      "full": "Remarkable! Very few people have ever seen a living giant squid."
+    },
+    "reward": 1,
+    "after": ["deep-twilight"]
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "id": "white-marlin",
+  "name": "White marlin",
+  "species": "Kajikia albida",
+  "site": "bluewater",
+  "group": "bony fish",
+  "size": {
+    "metres": 2.1,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long. That is as long as a bed.",
+      "full": "It is commonly about 2.1 metres long, and can reach 3 metres."
+    },
+    "source": "fishbase-kajikia-albida"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 2,
+    "depth": [1, 100],
+    "speed": 2.4,
+    "shy": 5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is dark blue on top and white below. Its nose is long and thin.",
+    "full": "Dark blue above and silvery white below, with a long, round, spear-like bill and a deeply forked tail."
+  },
+  "hint": {
+    "easy": "Look for a fast fish with a nose like a spear.",
+    "full": "Watch the open water for a fast, slender fish with a long bill."
+  },
+  "facts": [
+    {
+      "id": "hide",
+      "text": {
+        "easy": "Blue on top and white below helps it to hide.",
+        "full": "Its dark back and pale belly make it hard to see from above and from below. This is called countershading."
+      },
+      "source": "wikipedia-atlantic-white-marlin"
+    },
+    {
+      "id": "far",
+      "text": {
+        "easy": "It can swim a very long way.",
+        "full": "One tagged white marlin was found again 6,517 kilometres away."
+      },
+      "source": "wikipedia-atlantic-white-marlin"
+    },
+    {
+      "id": "top",
+      "text": {
+        "easy": "It likes to stay near the top of very deep water.",
+        "full": "It lives where the sea is more than 100 metres deep, but it usually stays near the surface."
+      },
+      "source": "wikipedia-atlantic-white-marlin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It feeds on fish and squid."
+    },
+    "source": "fishbase-kajikia-albida"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Atlantic Ocean. In summer it swims to cooler places.",
+      "full": "It lives in warm parts of the Atlantic, and swims further north and south during the warm seasons."
+    },
+    "source": "fishbase-kajikia-albida"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger of dying out now, but fishing has cut its numbers.",
+      "full": "Least Concern, although fishing has cut its numbers."
+    },
+    "source": "wikipedia-atlantic-white-marlin"
+  },
+  "quiz": [
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "What is its nose like?",
+        "full": "What shape is its bill?"
+      },
+      "options": [
+        {
+          "easy": "A long spear",
+          "full": "Long and round, like a spear"
+        },
+        {
+          "easy": "A spoon",
+          "full": "Flat, like a spoon"
+        },
+        {
+          "easy": "A ball",
+          "full": "Curled, like a hook"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is thin and pointed.",
+        "full": "It is thin and pointed."
+      },
+      "why": {
+        "easy": "It has a long bill.",
+        "full": "Its long bill is round if you look at it end on."
+      },
+      "source": "wikipedia-atlantic-white-marlin"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "Why is it blue on top and white below?",
+        "full": "What do its two colours help it to do?"
+      },
+      "options": [
+        {
+          "easy": "To look smart",
+          "full": "Keep warm"
+        },
+        {
+          "easy": "To hide",
+          "full": "Hide in open water"
+        },
+        {
+          "easy": "To glow",
+          "full": "Glow at night"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is hard to see.",
+        "full": "It is hard to see."
+      },
+      "why": {
+        "easy": "It is hard to spot from above or below.",
+        "full": "This is called countershading."
+      },
+      "source": "wikipedia-atlantic-white-marlin"
+    },
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Where does it usually swim?",
+        "full": "Which part of the sea does it use most?"
+      },
+      "options": [
+        {
+          "easy": "On the bottom",
+          "full": "On the seabed"
+        },
+        {
+          "easy": "In a river",
+          "full": "In river mouths"
+        },
+        {
+          "easy": "Near the top",
+          "full": "Near the surface"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "There is lots of light there.",
+        "full": "There is lots of light there."
+      },
+      "why": {
+        "easy": "It stays near the top.",
+        "full": "It lives over deep water but stays near the surface."
+      },
+      "source": "wikipedia-atlantic-white-marlin"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["has fins", "has a long bill", "is blue", "lives in warm water", "longer than a grown-up"]
+}

@@ -1,0 +1,107 @@
+{
+  "scene": {
+    "easy": "A whale skeleton on the deep seabed",
+    "full": "A whale skeleton on the deep seabed"
+  },
+  "visit": {
+    "easy": "Come back later",
+    "full": "Come back later"
+  },
+  "first": {
+    "easy": "Go back to the first visit",
+    "full": "Go back to the first visit"
+  },
+  "stages": [
+    {
+      "time": {
+        "easy": "A few months later",
+        "full": "A few months after the whale reached the seabed"
+      },
+      "creatures": ["hagfish", "giant-isopod", "prickly-shark"],
+      "note": {
+        "text": {
+          "easy": "An old whale died and sank. Now it feeds many animals.",
+          "full": "When an old whale dies, its body can sink to the deep seabed. Animals such as hagfish and sharks come from far away. This first stage can last for months or years."
+        },
+        "source": "d-whale-fall",
+        "fact": true
+      }
+    },
+    {
+      "time": {
+        "easy": "2 years later",
+        "full": "2 years after"
+      },
+      "creatures": ["king-crab", "vent-snail", "hagfish"],
+      "note": {
+        "text": {
+          "easy": "Worms, crabs and snails live in the sand around the bones.",
+          "full": "Next come smaller animals. Worms, crabs and snails gather in huge numbers on the bones, and in the rich mud around them."
+        },
+        "source": "d-whale-fall",
+        "fact": true
+      }
+    },
+    {
+      "time": {
+        "easy": "10 years later",
+        "full": "10 years after"
+      },
+      "creatures": ["vent-mussel", "vent-crab"],
+      "note": {
+        "text": {
+          "easy": "Red worms grow on the bones like tiny flowers.",
+          "full": "Bone worms called Osedax grow on the skeleton. They have no mouth or stomach, and dissolve the bone with acid to reach the fat inside."
+        },
+        "source": "d-osedax",
+        "fact": true
+      }
+    },
+    {
+      "time": {
+        "easy": "50 years later",
+        "full": "50 years after"
+      },
+      "creatures": ["vent-mussel", "vent-anemone", "king-crab"],
+      "note": {
+        "text": {
+          "easy": "The bones still feed life. Tiny bacteria cover them like a soft carpet.",
+          "full": "For decades, bacteria break down the fats in the bones. They feed a whole community of mussels, clams and worms, much like the life around a vent."
+        },
+        "source": "d-whale-fall",
+        "fact": true
+      }
+    },
+    {
+      "time": {
+        "easy": "100 years later",
+        "full": "100 years after"
+      },
+      "creatures": ["vent-anemone", "king-crab"],
+      "note": {
+        "text": {
+          "easy": "In the end the bones are like a small reef.",
+          "full": "Scientists think that when the food is gone, the hard bones may stay as a small reef for animals that need something firm to hold on to."
+        },
+        "source": "d-whale-fall",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "One whale can feed animals on the seabed for 50 years or more.",
+        "full": "The fats in the bones of one whale can support life on the seabed for 50 years, and possibly for 100."
+      },
+      "source": "d-whale-fall",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The years shown are examples. Each whale fall is different.",
+        "full": "The times shown here are examples. The stages overlap, and each whale fall is different."
+      }
+    }
+  ]
+}

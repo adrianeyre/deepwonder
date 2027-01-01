@@ -1,0 +1,115 @@
+[
+  {
+    "id": "scotland-big-mouth",
+    "site": "scotland",
+    "title": {
+      "easy": "A very big mouth",
+      "full": "A very big mouth"
+    },
+    "brief": {
+      "easy": "A huge shark is here. It is gentle. Look for its open mouth.",
+      "full": "One of the biggest fish in the sea is feeding here. It is gentle, so watch it calmly."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "basking-shark",
+        "count": 1,
+        "text": {
+          "easy": "Scan a basking shark.",
+          "full": "Scan a basking shark."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "basking-shark",
+        "count": 1,
+        "text": {
+          "easy": "See it open its mouth.",
+          "full": "See it feed with its mouth wide open."
+        },
+        "behaviour": "gape"
+      }
+    ],
+    "done": {
+      "easy": "What a big mouth! It eats tiny food.",
+      "full": "What a mouth, and all for tiny plankton."
+    },
+    "reward": 1
+  },
+  {
+    "id": "scotland-tidy-shore",
+    "site": "scotland",
+    "title": {
+      "easy": "Tidy the shore",
+      "full": "Tidy the shore"
+    },
+    "brief": {
+      "easy": "Some rubbish is in the water. Can you help?",
+      "full": "Litter can harm animals here. Help to tidy up, and say hello to a crab."
+    },
+    "goals": [
+      {
+        "kind": "litter",
+        "count": 4,
+        "text": {
+          "easy": "Pick up 4 pieces of litter.",
+          "full": "Pick up 4 pieces of litter."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "brown-crab",
+        "count": 1,
+        "text": {
+          "easy": "Scan a brown crab.",
+          "full": "Scan a brown crab."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Thank you! The sea is cleaner now.",
+      "full": "Thank you. The animals here have a cleaner home."
+    },
+    "reward": 1
+  },
+  {
+    "id": "scotland-wings-and-whiskers",
+    "site": "scotland",
+    "title": {
+      "easy": "Wings and whiskers",
+      "full": "Wings and whiskers"
+    },
+    "brief": {
+      "easy": "One animal flies under water. One has whiskers. Find both!",
+      "full": "Two air-breathers feed here. One beats its wings under water, and the other has whiskers."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "atlantic-puffin",
+        "count": 1,
+        "text": {
+          "easy": "See a puffin look for food.",
+          "full": "See a puffin feeding under water."
+        },
+        "behaviour": "feed"
+      },
+      {
+        "kind": "behaviour",
+        "creature": "grey-seal",
+        "count": 1,
+        "text": {
+          "easy": "See a grey seal rest on a rock.",
+          "full": "See a grey seal rest on a rock."
+        },
+        "behaviour": "haulout"
+      }
+    ],
+    "done": {
+      "easy": "You found them both. Super!",
+      "full": "Splendid. You found them both, and kept a kind distance."
+    },
+    "reward": 2
+  }
+]

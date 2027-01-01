@@ -1,0 +1,180 @@
+{
+  "id": "amazonian-manatee",
+  "name": "Amazonian manatee",
+  "species": "Trichechus inunguis",
+  "site": "amazon",
+  "group": "mammal",
+  "size": {
+    "metres": 2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long. That is as long as a bed.",
+      "full": "Wild ones that were measured were between 1.6 and 2.3 metres long."
+    },
+    "source": "wikipedia-amazonian-manatee"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [1, 6],
+    "speed": 1,
+    "shy": 3,
+    "breath": 90,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is big, grey and round. Its tail is like a paddle.",
+    "full": "A large, rounded, grey animal with two smooth flippers, a paddle-shaped tail and often a white patch on its chest."
+  },
+  "hint": {
+    "easy": "Look where water plants grow. Someone big and gentle may be eating.",
+    "full": "Search the calm shallows with plenty of plants for a large, slow, rounded shape."
+  },
+  "facts": [
+    {
+      "id": "small",
+      "text": {
+        "easy": "It is the smallest manatee.",
+        "full": "It is the smallest of the three living species of manatee, and it has no nails on its flippers."
+      },
+      "source": "wikipedia-amazonian-manatee"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe through its nose.",
+        "full": "It often comes up to breathe about every five minutes. Its nostrils close when it goes under."
+      },
+      "source": "wikipedia-amazonian-manatee"
+    },
+    {
+      "id": "plants",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats lots of water plants.",
+        "full": "In one day it can eat water plants weighing up to eight per cent of its own body weight."
+      },
+      "source": "adw-amazonian-manatee"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats water plants.",
+      "full": "It eats water plants, and also palm fruits that fall into the water."
+    },
+    "source": "wikipedia-amazonian-manatee"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Amazon in South America.",
+      "full": "It lives in the Amazon Basin, in Brazil, Peru, Colombia and Ecuador."
+    },
+    "source": "wikipedia-amazonian-manatee"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "People used to hunt it, and some still do. It needs our care.",
+      "full": "Vulnerable. Illegal hunting is the main threat."
+    },
+    "source": "wikipedia-amazonian-manatee"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does a manatee eat?",
+        "full": "What does an Amazonian manatee mostly eat?"
+      },
+      "options": [
+        {
+          "easy": "Water plants",
+          "full": "Water plants"
+        },
+        {
+          "easy": "Fish",
+          "full": "Fish"
+        },
+        {
+          "easy": "Birds",
+          "full": "Birds"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is green.",
+        "full": "It grows in calm water."
+      },
+      "why": {
+        "easy": "It eats lots of water plants.",
+        "full": "It feeds on water plants."
+      },
+      "source": "adw-amazonian-manatee"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "Which manatee is this?",
+        "full": "How does its size compare with other manatees?"
+      },
+      "options": [
+        {
+          "easy": "The biggest one",
+          "full": "It is the largest"
+        },
+        {
+          "easy": "The smallest one",
+          "full": "It is the smallest"
+        },
+        {
+          "easy": "They are all the same",
+          "full": "All are the same size"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is still big, but others are bigger.",
+        "full": "It is still big, but others are bigger."
+      },
+      "why": {
+        "easy": "Other manatees are bigger.",
+        "full": "It is the smallest of the three species."
+      },
+      "source": "wikipedia-amazonian-manatee"
+    },
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "What does its nose do under water?",
+        "full": "What happens to its nostrils under water?"
+      },
+      "options": [
+        {
+          "easy": "It glows",
+          "full": "They glow"
+        },
+        {
+          "easy": "It falls off",
+          "full": "They grow"
+        },
+        {
+          "easy": "It closes",
+          "full": "They close"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "This keeps water out.",
+        "full": "This keeps water out."
+      },
+      "why": {
+        "easy": "It keeps the water out.",
+        "full": "They close to keep water out."
+      },
+      "source": "wikipedia-amazonian-manatee"
+    }
+  ],
+  "eats": ["water plants", "fruit"],
+  "traits": ["breathes air", "has flippers", "eats plants", "lives in fresh water", "is grey"]
+}

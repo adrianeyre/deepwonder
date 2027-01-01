@@ -1,0 +1,309 @@
+{
+  "intro": {
+    "easy": "Rosa catches food for her town. She wants to catch only what she needs. Can you help?",
+    "full": "Rosa’s crew catch food for their town, and they want to catch only the fish that they need. Help them to compare nets and methods."
+  },
+  "target": {
+    "easy": "What are we fishing for today?",
+    "full": "What are we fishing for today?"
+  },
+  "change": {
+    "easy": "What could we change?",
+    "full": "Which change will help most?"
+  },
+  "most": {
+    "easy": "Many other animals could be caught this way.",
+    "full": "Other animals caught: more likely"
+  },
+  "some": {
+    "easy": "Some other animals could be caught.",
+    "full": "Other animals caught: less likely"
+  },
+  "few": {
+    "easy": "Few other animals are caught.",
+    "full": "Other animals caught: least likely"
+  },
+  "next": {
+    "easy": "Fish for something else",
+    "full": "Fish for something else"
+  },
+  "done": {
+    "easy": "You planned three good trips.",
+    "full": "You planned three careful trips. The crew can bring home food and leave other animals in the sea."
+  },
+  "scene": {
+    "easy": "A fishing boat on the sea, with its gear below and other animals swimming by",
+    "full": "A fishing boat on the sea, with its gear below and other animals swimming by"
+  },
+  "word": {
+    "text": {
+      "easy": "Bycatch means animals that get caught by mistake.",
+      "full": "Bycatch means animals that are caught by mistake. It is a problem for wildlife, and for the people who fish."
+    },
+    "fact": true,
+    "source": "c-bycatch"
+  },
+  "fair": {
+    "text": {
+      "easy": "Many people who fish help scientists to fix this.",
+      "full": "Many fishing crews work with scientists. They test new gear, keep records, and take observers to sea."
+    },
+    "fact": true,
+    "source": "c-bycatch"
+  },
+  "trips": [
+    {
+      "id": "shrimp",
+      "name": {
+        "easy": "Shrimps",
+        "full": "Shrimps on the seabed"
+      },
+      "creature": "common-prawn",
+      "other": "loggerhead-turtle",
+      "kind": "trawl",
+      "about": {
+        "text": {
+          "easy": "A trawl net is pulled along the seabed. Turtles rest there too.",
+          "full": "A trawl net is towed along the seabed. Turtles rest and feed there too, so they can swim into it."
+        },
+        "fact": true,
+        "source": "c-trawl"
+      },
+      "options": [
+        {
+          "name": {
+            "easy": "A plain net",
+            "full": "A plain net"
+          },
+          "level": "most",
+          "say": {
+            "text": {
+              "easy": "A turtle could swim in and not find the way out.",
+              "full": "Turtles have no way out of a plain net, and they need to come up for air."
+            },
+            "fact": true,
+            "source": "c-trawl"
+          }
+        },
+        {
+          "name": {
+            "easy": "A net with a way out for turtles",
+            "full": "A net with a turtle excluder, a grid and an opening"
+          },
+          "level": "few",
+          "best": true,
+          "say": {
+            "text": {
+              "easy": "Shrimps go through the bars. A turtle slides out of the door.",
+              "full": "Shrimps pass between the bars. Anything as large as a turtle meets the grid and slides out through the opening."
+            },
+            "fact": true,
+            "source": "c-ted"
+          }
+        },
+        {
+          "name": {
+            "easy": "Fewer turns at night",
+            "full": "The plain net, with fewer turns at night"
+          },
+          "level": "some",
+          "say": {
+            "text": {
+              "easy": "Some crews do this too. But a turtle could still swim in.",
+              "full": "Some crews take this step as well. On its own, it still leaves turtles no way out."
+            },
+            "fact": true,
+            "source": "c-trawl"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tuna",
+      "name": {
+        "easy": "Tuna",
+        "full": "Tuna in the open sea"
+      },
+      "creature": "yellowfin-tuna",
+      "other": "loggerhead-turtle",
+      "kind": "line",
+      "about": {
+        "text": {
+          "easy": "A long line has many hooks. Turtles like the bait too.",
+          "full": "A longline carries many baited hooks. Turtles sometimes take the bait as well."
+        },
+        "fact": true,
+        "source": "c-longline"
+      },
+      "options": [
+        {
+          "name": {
+            "easy": "J-shaped hooks with squid",
+            "full": "J-shaped hooks, with squid as bait"
+          },
+          "level": "most",
+          "say": {
+            "text": {
+              "easy": "Turtles are more likely to be caught on this hook.",
+              "full": "A turtle is more likely to swallow this hook than a round one."
+            },
+            "fact": true,
+            "source": "c-longline"
+          }
+        },
+        {
+          "name": {
+            "easy": "Round hooks with fish",
+            "full": "Circle hooks, with fish as bait"
+          },
+          "level": "few",
+          "best": true,
+          "say": {
+            "text": {
+              "easy": "Far fewer turtles are caught this way.",
+              "full": "Circle hooks with fish as bait greatly reduce the number of turtles caught."
+            },
+            "fact": true,
+            "source": "c-longline"
+          }
+        },
+        {
+          "name": {
+            "easy": "Round hooks with squid",
+            "full": "Circle hooks, with squid as bait"
+          },
+          "level": "some",
+          "say": {
+            "text": {
+              "easy": "The round hooks help. The bait matters too.",
+              "full": "The hook is a good change. Changing the bait as well does even more."
+            },
+            "fact": true,
+            "source": "c-longline"
+          }
+        }
+      ]
+    },
+    {
+      "id": "crab",
+      "name": {
+        "easy": "Crabs",
+        "full": "Crabs in pots"
+      },
+      "creature": "brown-crab",
+      "other": "humpback-whale",
+      "kind": "pot",
+      "about": {
+        "text": {
+          "easy": "Crab pots sit on the seabed. A rope goes up to a float.",
+          "full": "Pots sit on the seabed, and a rope runs up to a buoy. Whales can swim into the ropes."
+        },
+        "fact": true,
+        "source": "c-pots"
+      },
+      "options": [
+        {
+          "name": {
+            "easy": "One rope for each pot",
+            "full": "A strong rope for every pot"
+          },
+          "level": "most",
+          "say": {
+            "text": {
+              "easy": "That is a lot of rope for a whale to swim around.",
+              "full": "Many ropes stand in the water, and a strong rope will not let go."
+            },
+            "fact": true,
+            "source": "c-pots"
+          }
+        },
+        {
+          "name": {
+            "easy": "Many pots on one rope, with a weak link",
+            "full": "Pots joined in a row, with few ropes and a weak link in each"
+          },
+          "level": "few",
+          "best": true,
+          "say": {
+            "text": {
+              "easy": "Fewer ropes. If a whale pulls, the rope lets go.",
+              "full": "There are fewer upright ropes, and a weak link breaks if a large animal pulls on it."
+            },
+            "fact": true,
+            "source": "c-pots"
+          }
+        },
+        {
+          "name": {
+            "easy": "A weak link in every rope",
+            "full": "A rope for every pot, with a weak link"
+          },
+          "level": "some",
+          "say": {
+            "text": {
+              "easy": "Good. The rope lets go if a whale pulls.",
+              "full": "A weak link lets a large animal break free, but there are still many ropes."
+            },
+            "fact": true,
+            "source": "c-pots"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cod",
+      "name": {
+        "easy": "Fish near the coast",
+        "full": "Fish in coastal waters"
+      },
+      "creature": "grey-snapper",
+      "other": "common-dolphin",
+      "kind": "gill",
+      "about": {
+        "text": {
+          "easy": "This net hangs like a wall. Dolphins can swim into it.",
+          "full": "A gillnet hangs in the water like a wall of thin mesh. Dolphins and porpoises can swim into it."
+        },
+        "fact": true,
+        "source": "c-gillnet"
+      },
+      "options": [
+        {
+          "name": {
+            "easy": "A silent net",
+            "full": "A net with no warning"
+          },
+          "level": "most",
+          "say": {
+            "text": {
+              "easy": "Nothing tells a dolphin that the net is there.",
+              "full": "Nothing warns dolphins and porpoises that the net is there."
+            },
+            "fact": true,
+            "source": "c-gillnet"
+          }
+        },
+        {
+          "name": {
+            "easy": "A net with beepers",
+            "full": "A net with pingers, which make small sounds"
+          },
+          "level": "few",
+          "best": true,
+          "say": {
+            "text": {
+              "easy": "The beeps warn dolphins that something is there.",
+              "full": "Pingers make sounds that warn dolphins and porpoises that a net is there."
+            },
+            "fact": true,
+            "source": "c-gillnet"
+          }
+        }
+      ]
+    }
+  ],
+  "compare": {
+    "easy": "Try each one, and compare.",
+    "full": "Try each one, and compare the results."
+  }
+}

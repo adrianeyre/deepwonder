@@ -1,0 +1,115 @@
+[
+  {
+    "id": "baikal-lake-seal",
+    "site": "baikal",
+    "title": {
+      "easy": "A seal in a lake",
+      "full": "A seal in a lake"
+    },
+    "brief": {
+      "easy": "A seal lives in this lake. Look by the holes in the ice.",
+      "full": "One of the few freshwater seals lives here. Watch the holes in the ice."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "baikal-seal",
+        "count": 1,
+        "text": {
+          "easy": "Scan a Baikal seal.",
+          "full": "Scan a Baikal seal."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "baikal-seal",
+        "count": 1,
+        "text": {
+          "easy": "See it come up to breathe.",
+          "full": "See it come up to breathe."
+        },
+        "behaviour": "surface"
+      }
+    ],
+    "done": {
+      "easy": "You found the lake seal!",
+      "full": "You found a seal that lives far from any sea."
+    },
+    "reward": 1
+  },
+  {
+    "id": "baikal-spiky-giant",
+    "site": "baikal",
+    "title": {
+      "easy": "Small and spiky",
+      "full": "A spiky giant"
+    },
+    "brief": {
+      "easy": "Look at the rocks. Find a small animal with spines.",
+      "full": "Among the rocks lives a small animal that is a giant in its own family. Find it, then photograph it."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "baikal-amphipod",
+        "count": 1,
+        "text": {
+          "easy": "Scan a giant amphipod.",
+          "full": "Scan a giant amphipod."
+        }
+      },
+      {
+        "kind": "photo",
+        "creature": "baikal-amphipod",
+        "count": 1,
+        "text": {
+          "easy": "Take a photo of a giant amphipod.",
+          "full": "Take a photo of a giant amphipod."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Great looking! It is big for its family.",
+      "full": "Excellent. Most of its relatives are far smaller."
+    },
+    "reward": 1
+  },
+  {
+    "id": "baikal-clear-as-glass",
+    "site": "baikal",
+    "title": {
+      "easy": "The see-through fish",
+      "full": "The see-through fish"
+    },
+    "brief": {
+      "easy": "Go down deep in the Submarine. Find a fish you can almost see through.",
+      "full": "Take the Submarine into the deep lake and look for a fish that lets light through."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "golomyanka",
+        "count": 1,
+        "text": {
+          "easy": "Scan a golomyanka.",
+          "full": "Scan a golomyanka."
+        },
+        "way": "submarine"
+      },
+      {
+        "kind": "scan",
+        "creature": "baikal-sculpin",
+        "count": 1,
+        "text": {
+          "easy": "Scan a Baikal yellowfin sculpin.",
+          "full": "Scan a Baikal yellowfin sculpin."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You found it! Seals love to eat this fish.",
+      "full": "You found the golomyanka, the main food of the Baikal seal."
+    },
+    "reward": 2
+  }
+]

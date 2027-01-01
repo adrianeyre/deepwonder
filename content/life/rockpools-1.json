@@ -1,0 +1,871 @@
+[
+  {
+    "kind": "animal",
+    "id": "snakelocks-anemone",
+    "name": "Snakelocks anemone",
+    "species": "Anemonia viridis",
+    "site": "rockpools",
+    "lives": {
+      "note": "In the intertidal, mostly in pools, on the western coasts of Britain.",
+      "source": "marlin-snakelocks-anemone"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "wide",
+      "source": "marlin-snakelocks-anemone"
+    },
+    "group": "cnidarian",
+    "behaviour": {
+      "style": "fixed",
+      "count": 8,
+      "depth": [0.5, 4],
+      "speed": 0,
+      "shy": 1
+    },
+    "look": {
+      "motion": "sway",
+      "beat": 0.35
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/119522982",
+        "checked": "Colour, violet tips, and how the tentacles bend and crowd together."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/3630027",
+        "checked": "Length of the tentacles beside the disc, and how they hang to the outside."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1415",
+        "checked": "Up to about 200 tentacles, a span of 18 cm, base broader than the column. They rarely pull in, so this one never closes."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "strawberry-anemone",
+    "name": "Strawberry anemone",
+    "species": "Actinia fragacea",
+    "site": "rockpools",
+    "lives": {
+      "note": "On rocks of the lower shore, on the south and west coasts of Britain.",
+      "source": "marlin-strawberry-anemone"
+    },
+    "size": {
+      "metres": 0.11,
+      "measure": "wide",
+      "source": "marlin-strawberry-anemone"
+    },
+    "group": "cnidarian",
+    "behaviour": {
+      "style": "fixed",
+      "count": 4,
+      "depth": [0.8, 4.5],
+      "speed": 0,
+      "shy": 1,
+      "special": ["close"]
+    },
+    "look": {
+      "motion": "sway",
+      "beat": 0.3,
+      "pose": "float c = smoothstep(0.03, 0.1, p.y); p.xz *= 1.0 - po * (0.45 * smoothstep(-0.14, 0.05, p.y) + 0.35 * c); p.y -= (p.y - 0.045) * 0.85 * c * po;"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/61154685",
+        "checked": "Shape and colour of the tentacles, and the spots on the column."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/2132444",
+        "checked": "Size, spacing and colour of the spots, and the closed shape."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1857",
+        "checked": "Base up to 10 cm across, red column with many green spots."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "velvet-swimming-crab",
+    "name": "Velvet swimming crab",
+    "species": "Necora puber",
+    "site": "rockpools",
+    "lives": {
+      "note": "On stony and rocky ground, intertidal and in shallow water, on all British coasts.",
+      "source": "marlin-velvet-swimming-crab"
+    },
+    "size": {
+      "metres": 0.22,
+      "measure": "wide",
+      "source": "marlin-velvet-swimming-crab"
+    },
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1, 5],
+      "speed": 0.4,
+      "shy": 1.6,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/179506331",
+        "checked": "From above: outline of the shell, its teeth, length of the legs, and the paddles."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/6668173",
+        "checked": "From the front: red eyes, claws, blue lines and pale mouthparts."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1181",
+        "checked": "Shell to about 8 cm with five sharp teeth on each side and up to ten between the eyes. The model is measured across its legs."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "porcelain-crab",
+    "name": "Broad-clawed porcelain crab",
+    "species": "Porcellana platycheles",
+    "site": "rockpools",
+    "lives": {
+      "note": "Under boulders and stones of the middle and lower shore, and sometimes just below it, on all British coasts.",
+      "source": "marlin-porcelain-crab"
+    },
+    "size": {
+      "metres": 0.045,
+      "measure": "wide",
+      "source": "marlin-porcelain-crab"
+    },
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [0.5, 3],
+      "speed": 0.12,
+      "shy": 0.8,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.2
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/89794462",
+        "checked": "From above: round shell, size and shape of the claws, and the fringe."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/54312181",
+        "checked": "From the front: feelers, eyes, and hair on the legs."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1573",
+        "checked": "Shell to 15 mm, large flat hairy claws, only three pairs of walking legs show. The model is measured across its feelers."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "spiny-spider-crab",
+    "name": "Spiny spider crab",
+    "species": "Maja brachydactyla",
+    "site": "rockpools",
+    "lives": {
+      "note": "From extreme low water to about 50 m on rock and coarse sand, in south and west Britain.",
+      "source": "marlin-spiny-spider-crab"
+    },
+    "size": {
+      "metres": 0.42,
+      "measure": "wide",
+      "source": "marlin-spiny-spider-crab"
+    },
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [2, 5],
+      "speed": 0.2,
+      "shy": 1.4,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.7
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/286982906",
+        "checked": "Outline of the shell from above, knobs, and colour of the legs."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/204363611",
+        "checked": "Long spines on the edge of the shell, and the weed on its back."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/2225",
+        "checked": "Shell to 20 cm, narrow in front with two horns, tapering spines on the edge. The model is measured across its legs."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "black-squat-lobster",
+    "name": "Black squat lobster",
+    "species": "Galathea squamifera",
+    "site": "rockpools",
+    "lives": {
+      "note": "Under stones on the lower shore and in crevices below it, on nearly all British coasts.",
+      "source": "marlin-black-squat-lobster"
+    },
+    "size": {
+      "metres": 0.105,
+      "measure": "long",
+      "source": "marlin-black-squat-lobster"
+    },
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1, 5],
+      "speed": 0.2,
+      "shy": 1.6,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/173389573",
+        "checked": "From above: lines across the shell and tail, spines on the claws, banded legs."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/3511160",
+        "checked": "From the front: eyes, feelers, and scales on the claws."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/2010",
+        "checked": "Body to 65 mm, a snout with four spines on each side, claws half as long again as the body. The model is measured with its claws stretched out."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "common-limpet",
+    "name": "Common limpet",
+    "species": "Patella vulgata",
+    "site": "rockpools",
+    "lives": {
+      "note": "On rocks and in rock pools, from the high shore to just below it, on all British coasts.",
+      "source": "marlin-common-limpet"
+    },
+    "size": {
+      "metres": 0.05,
+      "measure": "long",
+      "source": "marlin-common-limpet"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "fixed",
+      "count": 8,
+      "depth": [0.2, 3],
+      "speed": 0,
+      "shy": 0.3
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/27603096",
+        "checked": "Height, blunt worn tip, rings of growth and barnacles."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/17884786",
+        "checked": "Uneven ribs, wavy edge and colours from above."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1371",
+        "checked": "Shell to 6 cm long, tip in the middle or slightly in front, coarse ribs and clear growth lines."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "dog-whelk",
+    "name": "Dog whelk",
+    "species": "Nucella lapillus",
+    "site": "rockpools",
+    "lives": {
+      "note": "On rocky shores from the middle of the shore downwards, on all rocky coasts of Britain.",
+      "source": "marlin-dog-whelk"
+    },
+    "size": {
+      "metres": 0.034,
+      "measure": "long",
+      "source": "marlin-dog-whelk"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 5,
+      "depth": [0.2, 3],
+      "speed": 0.02,
+      "shy": 0.3,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.25
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/42804358",
+        "checked": "Opening, thick outer lip, short channel and ridges."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/2611809",
+        "checked": "Brown bands, short pointed tip and large last whorl."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1501",
+        "checked": "Shell to 3 cm, about six whorls, 11 or more ridges on the last whorl."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "common-periwinkle",
+    "name": "Common periwinkle",
+    "species": "Littorina littorea",
+    "site": "rockpools",
+    "lives": {
+      "note": "On rocky coasts from the upper shore to below it, on nearly all British coasts.",
+      "source": "marlin-common-periwinkle"
+    },
+    "size": {
+      "metres": 0.035,
+      "measure": "long",
+      "source": "marlin-common-periwinkle"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 5,
+      "depth": [0.2, 3],
+      "speed": 0.02,
+      "shy": 0.3,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.25
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/3505851",
+        "checked": "Outline of the shell, fine spiral lines and pale tip."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/14316904",
+        "checked": "Black lines on the head and foot, and ringed tentacles."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1328",
+        "checked": "Shell to 52 mm at most, 5 or 6 whorls, shallow seams, black or dark grey-brown."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "painted-top-shell",
+    "name": "Painted top shell",
+    "species": "Calliostoma zizyphinum",
+    "site": "rockpools",
+    "lives": {
+      "note": "On weedy rocky shores from extreme low water downwards, on all British coasts.",
+      "source": "marlin-painted-top-shell"
+    },
+    "size": {
+      "metres": 0.035,
+      "measure": "long",
+      "source": "marlin-painted-top-shell"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [1, 5],
+      "speed": 0.02,
+      "shy": 0.3,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.3
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/3571133",
+        "checked": "Colours of a living one, and the marked rim on each whorl."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/7856755",
+        "checked": "Straight sides, flat base, opening and number of whorls."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1647",
+        "checked": "Shell to 3 cm high and 3 cm broad, up to 12 or 13 whorls, 4 or 5 pairs of tentacles on the foot."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "common-mussel",
+    "name": "Common mussel",
+    "species": "Mytilus edulis",
+    "site": "rockpools",
+    "lives": {
+      "note": "Fixed to rock by threads, from the high shore to shallow water, all round Britain.",
+      "source": "marlin-common-mussel"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "wide",
+      "source": "marlin-common-mussel"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "fixed",
+      "count": 6,
+      "depth": [0.2, 3],
+      "speed": 0,
+      "shy": 0.3
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/73540771",
+        "checked": "Outline of the shell, growth lines and worn pale point."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/246153320",
+        "checked": "How they crowd together, open shells and the frilled mantle."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1421",
+        "checked": "Shells 5 to 10 cm long, purple, blue or brown, with no ribs. The model is a clump of them, about 20 cm across."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "cushion-star",
+    "name": "Cushion star",
+    "species": "Asterina gibbosa",
+    "site": "rockpools",
+    "lives": {
+      "note": "Under stones of the lower shore and in rock pools, on most British coasts.",
+      "source": "marlin-cushion-star"
+    },
+    "size": {
+      "metres": 0.045,
+      "measure": "wide",
+      "source": "marlin-cushion-star"
+    },
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [0.5, 5],
+      "speed": 0.02,
+      "shy": 0.3,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/207470448",
+        "checked": "Outline, rows of spine tufts and blue-green and rust colours."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/229470661",
+        "checked": "Fringe on the edge, and the pale plate on the back."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1563",
+        "checked": "To 5 cm, five very short broad arms, groups of short stiff spines."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "common-brittle-star",
+    "name": "Common brittle star",
+    "species": "Ophiothrix fragilis",
+    "site": "rockpools",
+    "lives": {
+      "note": "In crevices and under boulders from the lower shore down, on all British coasts.",
+      "source": "marlin-common-brittle-star"
+    },
+    "size": {
+      "metres": 0.13,
+      "measure": "wide",
+      "source": "marlin-common-brittle-star"
+    },
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [1, 5],
+      "speed": 0.08,
+      "shy": 0.6,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.5
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/159812523",
+        "checked": "Curves of the arms, and how the spines stand out along them."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/14250261",
+        "checked": "Dark bands, glassy spines, and the disc."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1198",
+        "checked": "Disc to 2 cm, arms about five times as long as the disc is wide, seven spines beside each joint. The spines are fewer here."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "green-shore-urchin",
+    "name": "Green shore urchin",
+    "species": "Psammechinus miliaris",
+    "site": "rockpools",
+    "lives": {
+      "note": "On rocky shores under stones and weed, and below them, on all British coasts.",
+      "source": "marlin-green-shore-urchin"
+    },
+    "size": {
+      "metres": 0.06,
+      "measure": "wide",
+      "source": "marlin-green-shore-urchin"
+    },
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [0.8, 5],
+      "speed": 0.015,
+      "shy": 0.3,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/59056046",
+        "checked": "Violet tips, two lengths of spine and flattened shape."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/14418395",
+        "checked": "Closeness of the spines from above, and green and brown colours."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1189",
+        "checked": "Test typically 35 mm across, greenish, with short close spines tipped with violet. The model is measured across its spines."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "spotted-sea-hare",
+    "name": "Spotted sea hare",
+    "species": "Aplysia punctata",
+    "site": "rockpools",
+    "lives": {
+      "note": "Mainly in very shallow water, and on the lower shore and in rock pools, round the British Isles.",
+      "source": "marlin-spotted-sea-hare"
+    },
+    "size": {
+      "metres": 0.12,
+      "measure": "long",
+      "source": "marlin-spotted-sea-hare"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [0.5, 5],
+      "speed": 0.03,
+      "shy": 0.4,
+      "special": ["feed", "camouflage"],
+      "seasons": ["spring", "summer"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.3
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/636704447",
+        "checked": "Groups of white spots, the pale edge of the wings, and the tentacles."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/148130905",
+        "checked": "Long neck, hump, and place of the two pairs of tentacles."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/2017",
+        "checked": "Usually 7 cm and up to 20 cm, wings of skin that join high at the back, long slender rhinophores."
+      }
+    ],
+    "when": {
+      "note": "It lays its eggs from about May to October, and lives for only about one year.",
+      "source": "wikipedia-aplysia-punctata"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "grey-sea-slug",
+    "name": "Grey sea slug",
+    "species": "Aeolidia papillosa",
+    "site": "rockpools",
+    "lives": {
+      "note": "Intertidal and in shallow water, all round the British Isles.",
+      "source": "marlin-grey-sea-slug"
+    },
+    "size": {
+      "metres": 0.09,
+      "measure": "long",
+      "source": "marlin-grey-sea-slug"
+    },
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [0.5, 5],
+      "speed": 0.02,
+      "shy": 0.4,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "sway",
+      "beat": 0.3
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/768716662",
+        "checked": "From above: bare head and middle of the back, and rows of cerata."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/109781598",
+        "checked": "From the side: length and colour of the cerata, and both pairs of tentacles."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1986",
+        "checked": "To 12 cm, flattened cerata with white tips, bare middle of the back, a white V on the head."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "common-rock-goby",
+    "name": "Rock goby",
+    "species": "Gobius paganellus",
+    "site": "rockpools",
+    "lives": {
+      "note": "In rock pools and under stones, down to about 15 m, on the south and west coasts of England.",
+      "source": "marlin-common-rock-goby"
+    },
+    "size": {
+      "metres": 0.1,
+      "measure": "long",
+      "source": "marlin-common-rock-goby"
+    },
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [0.5, 5],
+      "speed": 0.3,
+      "shy": 1.6,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.2
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/280671486",
+        "checked": "Head, thick lips, orange band on the first fin and loose rays on the side fins."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/327847600",
+        "checked": "From the side: place and height of the fins, mottling and eye."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/2129",
+        "checked": "To 12 cm, rounded head, large eyes close together, two fins on the back, pale band on the first."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "tompot-blenny",
+    "name": "Tompot blenny",
+    "species": "Parablennius gattorugine",
+    "site": "rockpools",
+    "lives": {
+      "note": "Among boulders and weed at extreme low water, and in crevices below it, in the southern British Isles.",
+      "source": "marlin-tompot-blenny"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "long",
+      "source": "marlin-tompot-blenny"
+    },
+    "group": "bony fish",
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [1.5, 5],
+      "speed": 0.4,
+      "shy": 1,
+      "hugsBottom": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/477107",
+        "checked": "Steep face, pale lips, red eye, branched tentacles and side fin."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/343453257",
+        "checked": "Dark bars, pale net and shape of the long fin."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1725",
+        "checked": "To 30 cm, one branched tentacle over each eye, seven or more dark bars."
+      }
+    ]
+  },
+  {
+    "kind": "animal",
+    "id": "worm-pipefish",
+    "name": "Worm pipefish",
+    "species": "Nerophis lumbriciformis",
+    "site": "rockpools",
+    "lives": {
+      "note": "In rock pools and weed on the shore, in Cornwall and on other south and west coasts.",
+      "source": "cornwall-wildlife-trust-worm-pipefish"
+    },
+    "size": {
+      "metres": 0.14,
+      "measure": "long",
+      "source": "cornwall-wildlife-trust-worm-pipefish"
+    },
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [0.5, 4],
+      "speed": 0.1,
+      "shy": 0.8,
+      "special": ["hide", "feed"],
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.7
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/3404151",
+        "checked": "Short snout that turns up, eye, and pale marks on the cheek and throat."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/214028951",
+        "checked": "Thickness beside its length, the one small fin, and the plain round body."
+      },
+      {
+        "url": "https://www.cornwallwildlifetrust.org.uk/wildlife-explorer/marine/fish-including-sharks-skates-and-rays/worm-pipefish",
+        "checked": "To 15 cm, small round smooth body, upturned snout like a seahorse, one small fin on the back, light marks round the eyes and face."
+      }
+    ],
+    "when": {
+      "note": "Seen from April to October.",
+      "source": "cornwall-wildlife-trust-worm-pipefish"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cornish-sucker",
+    "name": "Cornish sucker",
+    "species": "Lepadogaster purpurea",
+    "site": "rockpools",
+    "lives": {
+      "note": "In rock pools and on weedy shores, under large boulders, in south-west England.",
+      "source": "marlin-cornish-sucker"
+    },
+    "size": {
+      "metres": 0.065,
+      "measure": "long",
+      "source": "marlin-cornish-sucker"
+    },
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [0.5, 3],
+      "speed": 0.15,
+      "shy": 1,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.2
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/241391147",
+        "checked": "From above: broad head, bill, blue eye-spots, spots and red fins."
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/537125234",
+        "checked": "From the side: bill, eye, fringed tentacle and pale lines."
+      },
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1537",
+        "checked": "To 8 cm, broad triangular head, duck-billed snout, sucker, large tentacles and two blue spots."
+      }
+    ]
+  }
+]

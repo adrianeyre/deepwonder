@@ -1,0 +1,213 @@
+{
+  "id": "burbot",
+  "name": "Burbot",
+  "species": "Lota lota",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.4,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 40 cm long, but some grow longer than you.",
+      "full": "It is often about 40 centimetres long. The largest on record was about one and a half metres."
+    },
+    "source": "m-fishbase-burbot"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 5,
+    "depth": [6, 60],
+    "speed": 0.35,
+    "shy": 1.2,
+    "hugsBottom": true,
+    "special": ["rest"],
+    "night": {
+      "style": "roam",
+      "special": ["feed"],
+      "hugsBottom": true
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "It rests in the day. At night it swims off to find food.",
+      "full": "It is most active at dusk and at night, when it moves about to feed."
+    },
+    "source": "m-fishbase-burbot"
+  },
+  "look": {
+    "easy": "It is long and brown with dark squiggles. It has one little whisker on its chin.",
+    "full": "A long, yellow-brown fish with dark, wavy blotches, a flat head and a single whisker, called a barbel, on its chin."
+  },
+  "hint": {
+    "easy": "Look down among the rocks. Someone long is lying very still.",
+    "full": "Search the lake bed between rocks for something like an eel with one whisker."
+  },
+  "facts": [
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It rests on the bottom in the day.",
+        "full": "By day it rests on the lake bed, and shelters under rocks, among roots or in cracks."
+      },
+      "source": "m-fishbase-burbot"
+    },
+    {
+      "id": "cod",
+      "text": {
+        "easy": "It is a kind of cod, but it lives in lakes and rivers.",
+        "full": "It is the only fish of the cod group that lives in fresh water. All its relatives live in the sea."
+      },
+      "source": "m-wikipedia-burbot"
+    },
+    {
+      "id": "whisker",
+      "text": {
+        "easy": "It has one little whisker on its chin.",
+        "full": "It has a single whisker, called a barbel, on its chin. Its name comes from an old word for “beard”."
+      },
+      "source": "m-wikipedia-burbot"
+    },
+    {
+      "id": "winter",
+      "text": {
+        "easy": "It lays its eggs in winter, often under the ice.",
+        "full": "Most freshwater fish lay eggs when it is warmer. Burbot do it in the middle of winter, often under ice."
+      },
+      "source": "m-wikipedia-burbot"
+    },
+    {
+      "id": "ball",
+      "text": {
+        "easy": "In winter they meet and make a big ball of fish.",
+        "full": "When it is time to lay eggs, up to 20 of them gather in a ball about 60 centimetres wide, and roll along the bottom."
+      },
+      "source": "m-fishbase-burbot"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Big ones eat fish. Small ones eat insects and shellfish.",
+      "full": "Adults eat mostly fish. Young ones eat insect larvae, molluscs and other small animals."
+    },
+    "source": "m-adw-burbot"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in cold lakes and rivers all round the north of the world.",
+      "full": "It lives in cold fresh water right round the north of the world, in Europe, Asia and North America."
+    },
+    "source": "m-adw-burbot"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty in most places, but they may be gone from Britain.",
+      "full": "Least Concern in the world as a whole. In the United Kingdom it may have died out: the last known catch was in 1970."
+    },
+    "source": "m-wikipedia-burbot"
+  },
+  "quiz": [
+    {
+      "id": "family",
+      "ask": {
+        "easy": "Which fish is it like?",
+        "full": "Which group of fish does it belong to?"
+      },
+      "options": [
+        {
+          "easy": "The shark",
+          "full": "The sharks"
+        },
+        {
+          "easy": "The seahorse",
+          "full": "The seahorses"
+        },
+        {
+          "easy": "The cod",
+          "full": "The cods"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Most of that family live in the sea.",
+        "full": "All the other fish in the group live in the sea."
+      },
+      "why": {
+        "easy": "It is a cod that lives in lakes and rivers.",
+        "full": "It is the only fish of the cod group in fresh water."
+      },
+      "source": "m-wikipedia-burbot"
+    },
+    {
+      "id": "chin",
+      "ask": {
+        "easy": "What is on its chin?",
+        "full": "What does it have on its chin?"
+      },
+      "options": [
+        {
+          "easy": "One whisker",
+          "full": "One barbel"
+        },
+        {
+          "easy": "A horn",
+          "full": "A short horn"
+        },
+        {
+          "easy": "A light",
+          "full": "A small light"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is like a tiny beard.",
+        "full": "Its name comes from a word for “beard”."
+      },
+      "why": {
+        "easy": "It has one little whisker.",
+        "full": "It has a single whisker, which is called a barbel."
+      },
+      "source": "m-wikipedia-burbot"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "When does it lay its eggs?",
+        "full": "When does a burbot lay its eggs?"
+      },
+      "options": [
+        {
+          "easy": "When it is hot",
+          "full": "On hot summer days"
+        },
+        {
+          "easy": "In winter",
+          "full": "In winter, often under ice"
+        },
+        {
+          "easy": "When leaves fall",
+          "full": "In the first week of autumn"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "There may be ice on the lake.",
+        "full": "Wrap up warm if you want to see it."
+      },
+      "why": {
+        "easy": "It lays them in the cold winter.",
+        "full": "It lays them in the middle of winter, often under ice."
+      },
+      "source": "m-wikipedia-burbot"
+    }
+  ],
+  "eats": ["fish", "insects", "snails"],
+  "traits": [
+    "has fins",
+    "lives in fresh water",
+    "lives in cold water",
+    "lives on the bottom",
+    "is long and thin"
+  ]
+}

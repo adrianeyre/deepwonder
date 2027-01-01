@@ -1,0 +1,182 @@
+{
+  "courses": [
+    {
+      "id": "spawning",
+      "name": {
+        "easy": "The night of the eggs",
+        "full": "The night the corals spawn"
+      },
+      "about": {
+        "easy": "Dive at night. Wait by the corals, and see their eggs float up.",
+        "full": "Dive on the reef after dark, wait beside the corals, and swim among their eggs as they rise."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "time": "night",
+      "season": "spring",
+      "start": [0, 3, 46],
+      "face": 0,
+      "spawning": [0, 0, 30],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [0, 2.2, 36.5],
+          "radius": 2.5,
+          "text": {
+            "easy": "Swim to the corals. Look for the light.",
+            "full": "Swim to the coral garden, where a small lamp marks a good place to wait."
+          }
+        },
+        {
+          "kind": "ask",
+          "text": {
+            "easy": "All the corals wait for the same night. How do they know which one?",
+            "full": "Corals have no eyes and no calendar, yet they all choose the same few nights. What tells them when?"
+          },
+          "options": [
+            {
+              "easy": "The warm sea, the moon and the dark",
+              "full": "The warming sea, the moon and the dark"
+            },
+            {
+              "easy": "A big fish tells them",
+              "full": "A passing fish tells them"
+            },
+            {
+              "easy": "They hear a boat",
+              "full": "The sound of a boat"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "easy": "Think about what changes in the sky and the sea.",
+            "full": "Think about what changes slowly in the sky and in the water."
+          },
+          "done": {
+            "text": {
+              "easy": "Warm water tells them the time of year. The moon tells them the week. The dark tells them the hour.",
+              "full": "The warming sea sets the season, the moon sets the week, and darkness sets the hour."
+            },
+            "source": "d-gbr",
+            "fact": true
+          }
+        },
+        {
+          "kind": "lights",
+          "seconds": 6,
+          "text": {
+            "easy": "Turn off your light. Stay still and wait.",
+            "full": "Turn off your light, keep still and wait. It is nearly time."
+          },
+          "hint": {
+            "easy": "Press the Lights button.",
+            "full": "Use the Lights button in the row of tools. If it is already off, just wait."
+          },
+          "done": {
+            "text": {
+              "easy": "Look! Tiny pink bundles float up from the corals.",
+              "full": "It has begun. Tiny pink bundles of eggs and sperm are floating up from the corals."
+            },
+            "source": "d-coral",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [0, 6, 31],
+          "radius": 3,
+          "text": {
+            "easy": "Swim up slowly with the eggs. Do not touch the corals.",
+            "full": "Rise slowly among the eggs, and keep clear of the corals below."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Corals cannot move. If they all let go together, more eggs meet and more baby corals can grow.",
+          "full": "Corals cannot swim to one another. Releasing eggs and sperm on the same nights is how they meet, and how new corals begin."
+        },
+        "source": "d-coral",
+        "fact": true
+      },
+      "pads": [[0, 30, 15, -9.5]]
+    }
+  ],
+  "scenes": {
+    "easy": "Or watch it here",
+    "full": "Or watch it from the Boat"
+  },
+  "scene": {
+    "easy": "Corals release their eggs at night",
+    "full": "Corals release their eggs at night"
+  },
+  "parts": [
+    {
+      "text": {
+        "easy": "It is night. The moon was full a few days ago. Let us wait by the reef.",
+        "full": "It is night, a few days after the full moon. Many corals spawn on nights like this, in the dark between sunset and moonrise."
+      },
+      "source": "d-coral",
+      "fact": true
+    },
+    {
+      "from": 0.25,
+      "text": {
+        "easy": "Look! Tiny pink balls float up. The corals are letting them go.",
+        "full": "Tiny pink bundles rise from the corals. On the inner Great Barrier Reef this happens in the week after the full moon in October."
+      },
+      "source": "d-gbr",
+      "fact": true
+    },
+    {
+      "from": 0.6,
+      "text": {
+        "easy": "There are so many! It looks like snow going up.",
+        "full": "Each bundle can hold eggs and sperm. They float up and break apart, and eggs meet sperm from other corals of the same kind."
+      },
+      "source": "d-coral",
+      "fact": true
+    },
+    {
+      "from": 0.85,
+      "text": {
+        "easy": "Some will grow into baby corals and make a new home.",
+        "full": "The young corals drift for days or longer. The lucky ones settle on something hard, and may start a new colony."
+      },
+      "source": "d-coral",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Why the same night? Warm water, the moon and the dark tell the corals when.",
+        "full": "How do they agree on a night? The warming sea sets the season, the moon sets the week, and darkness sets the hour."
+      },
+      "source": "d-gbr",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The sea has been getting warmer since spring began. Reefs near the coast go first, in October. Reefs further out go in November and December.",
+        "full": "The sea has to warm up first. On the Great Barrier Reef the inner reefs spawn in October, and the outer reefs in November and December."
+      },
+      "source": "d-gbr",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "If they all go at once, more eggs find a partner. Fish cannot eat them all.",
+        "full": "Corals cannot move, so eggs and sperm must meet in the water. Releasing them together gives the best chance."
+      },
+      "source": "d-coral",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Calm Mode makes this scene brighter.",
+        "full": "The scene is brighter in Calm Mode."
+      }
+    }
+  ]
+}

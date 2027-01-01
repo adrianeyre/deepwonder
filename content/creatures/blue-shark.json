@@ -1,0 +1,177 @@
+{
+  "id": "blue-shark",
+  "name": "Blue shark",
+  "species": "Prionace glauca",
+  "site": "bluewater",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.7,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 m long. That is longer than a bed.",
+      "full": "Adult females are commonly 2.2 to 3.3 metres long, and males 1.8 to 2.8 metres."
+    },
+    "source": "wikipedia-blue-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 4,
+    "depth": [1, 150],
+    "speed": 1.5,
+    "shy": 4,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is slim and very blue. Its tummy is white.",
+    "full": "A slender shark with a deep blue back, white belly and very long side fins."
+  },
+  "hint": {
+    "easy": "Look into the blue for a slim, blue shape with long fins.",
+    "full": "Watch for a slender shape with long side fins, almost the colour of the water."
+  },
+  "facts": [
+    {
+      "id": "blue",
+      "text": {
+        "easy": "Its blue back helps it to hide in the blue sea.",
+        "full": "Its deep blue back, paler sides and white belly help it to blend in with the open ocean."
+      },
+      "source": "wikipedia-blue-shark"
+    },
+    {
+      "id": "trip",
+      "text": {
+        "easy": "It swims very long trips across the sea.",
+        "full": "Blue sharks travel great distances. In the Atlantic they circle clockwise with the currents."
+      },
+      "source": "wikipedia-blue-shark"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "A mum can have lots of babies at once.",
+        "full": "A mother gives birth to live young, from about 25 to more than 100 pups at a time."
+      },
+      "source": "wikipedia-blue-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It mainly eats small fish and squid."
+    },
+    "source": "wikipedia-blue-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in oceans all over the world.",
+      "full": "It lives in cool and warm oceans around the world."
+    },
+    "source": "wikipedia-blue-shark"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "Too many are caught by fishing boats.",
+      "full": "Near Threatened. Very large numbers are caught by fishing boats."
+    },
+    "source": "wikipedia-blue-shark"
+  },
+  "quiz": [
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "Why is its back blue?",
+        "full": "How does its colour help a blue shark?"
+      },
+      "options": [
+        {
+          "easy": "To hide in the sea",
+          "full": "It blends in with the ocean"
+        },
+        {
+          "easy": "To keep warm",
+          "full": "It keeps the shark warm"
+        },
+        {
+          "easy": "To scare birds",
+          "full": "It frightens birds"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "What colour is the sea here?",
+        "full": "What colour is the sea here?"
+      },
+      "why": {
+        "easy": "It is hard to see in the blue.",
+        "full": "Its colours match the open water."
+      },
+      "source": "wikipedia-blue-shark"
+    },
+    {
+      "id": "pups",
+      "ask": {
+        "easy": "How many pups can a mum have?",
+        "full": "How many pups can a mother have at a time?"
+      },
+      "options": [
+        {
+          "easy": "Just one",
+          "full": "Only 1"
+        },
+        {
+          "easy": "Lots and lots",
+          "full": "25 to more than 100"
+        },
+        {
+          "easy": "None",
+          "full": "Exactly 3"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a big family.",
+        "full": "It is a big family."
+      },
+      "why": {
+        "easy": "She can have more than 100.",
+        "full": "Litters range from 25 to more than 100."
+      },
+      "source": "wikipedia-blue-shark"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does a blue shark mainly eat?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Turtles",
+          "full": "Coral"
+        },
+        {
+          "easy": "Fish and squid",
+          "full": "Small fish and squid"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They swim in the open sea.",
+        "full": "They swim in the open sea."
+      },
+      "why": {
+        "easy": "It catches small fish and squid.",
+        "full": "Small fish and squid are its main food."
+      },
+      "source": "wikipedia-blue-shark"
+    }
+  ],
+  "eats": ["small fish", "squid"],
+  "traits": ["has fins", "is blue", "has long side fins", "longer than a grown-up"]
+}

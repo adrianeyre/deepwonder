@@ -1,0 +1,219 @@
+{
+  "how": {
+    "easy": "Turn the microphone. When a call is strong, play it. Then work out who it is.",
+    "full": "Turn the hydrophone, which is an underwater microphone. Where a call is strong, play it, study its pattern, and work out who is there."
+  },
+  "posts": {
+    "easy": "Choose a listening post",
+    "full": "Choose a listening post"
+  },
+  "left": {
+    "easy": "Turn left",
+    "full": "Turn left"
+  },
+  "right": {
+    "easy": "Turn right",
+    "full": "Turn right"
+  },
+  "facing": {
+    "easy": "Pointing",
+    "full": "Pointing"
+  },
+  "dial": {
+    "easy": "A round dial. The arrow shows where the microphone points.",
+    "full": "A compass dial. The arrow shows which way the hydrophone points."
+  },
+  "dirs": [
+    {
+      "easy": "north",
+      "full": "north"
+    },
+    {
+      "easy": "north-east",
+      "full": "north-east"
+    },
+    {
+      "easy": "east",
+      "full": "east"
+    },
+    {
+      "easy": "south-east",
+      "full": "south-east"
+    },
+    {
+      "easy": "south",
+      "full": "south"
+    },
+    {
+      "easy": "south-west",
+      "full": "south-west"
+    },
+    {
+      "easy": "west",
+      "full": "west"
+    },
+    {
+      "easy": "north-west",
+      "full": "north-west"
+    }
+  ],
+  "strength": [
+    {
+      "easy": "Quiet here. Keep turning.",
+      "full": "Nothing here. Keep turning."
+    },
+    {
+      "easy": "You can just hear something. It is very close to this way.",
+      "full": "Faint. Something is calling a little to one side."
+    },
+    {
+      "easy": "Strong! Someone is calling.",
+      "full": "Strong. Someone is calling from this direction."
+    }
+  ],
+  "bars": {
+    "easy": "Signal",
+    "full": "Signal"
+  },
+  "play": {
+    "easy": "Play the call",
+    "full": "Play the call"
+  },
+  "who": {
+    "easy": "Who is it?",
+    "full": "Who is calling?"
+  },
+  "hint": {
+    "easy": "Hint",
+    "full": "Hint"
+  },
+  "cut": {
+    "easy": "Two of them are taken away.",
+    "full": "Two that it cannot be have been taken away."
+  },
+  "wrong": {
+    "easy": "Not that one. Listen again, and look at the shape.",
+    "full": "It is not that one. Listen again and look at the pattern."
+  },
+  "log": {
+    "easy": "In the logbook",
+    "full": "Heard so far"
+  },
+  "nobody": {
+    "easy": "Nobody yet",
+    "full": "Nobody yet"
+  },
+  "known": {
+    "easy": "You know who this is already.",
+    "full": "You have already named this caller."
+  },
+  "all": {
+    "easy": "You found everyone at this post.",
+    "full": "You have named everyone near this post."
+  },
+  "real": {
+    "easy": "The calls are real, but they come from different places. We put them together to make this game.",
+    "full": "Every call is a real recording, but they were made in different places and brought together for this post."
+  },
+  "list": [
+    {
+      "name": {
+        "easy": "Icy bay",
+        "full": "Northern bay"
+      },
+      "calls": [
+        {
+          "file": "humpback-whale.mp3",
+          "at": 1,
+          "hint": {
+            "easy": "It is slow and it slides. It is a song.",
+            "full": "Slow, sliding notes that go on and on. This is a song."
+          }
+        },
+        {
+          "file": "beluga.mp3",
+          "at": 4,
+          "hint": {
+            "easy": "It chirps like a bird.",
+            "full": "It is as chirpy as a canary."
+          }
+        },
+        {
+          "file": "orca.mp3",
+          "at": 6,
+          "hint": {
+            "easy": "It is loud and squeaky. Its family is near.",
+            "full": "Harsh calls that a whole family shares."
+          }
+        }
+      ],
+      "others": ["walrus", "narwhal", "ringed-seal"]
+    },
+    {
+      "name": {
+        "easy": "Deep blue water",
+        "full": "Open ocean"
+      },
+      "calls": [
+        {
+          "file": "sperm-whale.mp3",
+          "at": 2,
+          "hint": {
+            "easy": "Click, click, click. It is hunting in the dark.",
+            "full": "Clicks that work like sonar, for hunting in the dark."
+          }
+        },
+        {
+          "file": "common-dolphin.mp3",
+          "at": 5,
+          "hint": {
+            "easy": "The whistles are very high.",
+            "full": "Very high whistles that loop near the top of the pattern."
+          }
+        },
+        {
+          "file": "minke-whale.mp3",
+          "at": 7,
+          "hint": {
+            "easy": "Thump, thump, thump. It is very deep.",
+            "full": "A train of low thumps, right at the bottom of the pattern."
+          }
+        }
+      ],
+      "others": ["blue-shark", "ocean-sunfish", "giant-squid"]
+    },
+    {
+      "name": {
+        "easy": "Near the shore",
+        "full": "Near the shore"
+      },
+      "calls": [
+        {
+          "file": "snapping-shrimp.mp3",
+          "at": 0,
+          "hint": {
+            "easy": "It crackles. They are tiny, with a big claw.",
+            "full": "Hundreds of tiny animals, each snapping one big claw."
+          }
+        },
+        {
+          "file": "toadfish.mp3",
+          "at": 3,
+          "hint": {
+            "easy": "It hums. It is a fish!",
+            "full": "A steady hum, made by a fish that hides on the seabed."
+          }
+        },
+        {
+          "file": "harbour-seal.mp3",
+          "at": 5,
+          "hint": {
+            "easy": "It roars, but it has fur and whiskers.",
+            "full": "A long roar from someone with fur and whiskers."
+          }
+        }
+      ],
+      "others": ["octopus", "shore-crab", "green-turtle"]
+    }
+  ]
+}

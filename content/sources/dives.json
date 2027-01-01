@@ -1,0 +1,417 @@
+{
+  "d-heritage": {
+    "title": "UNESCO Convention on the Protection of the Underwater Cultural Heritage",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/UNESCO_Convention_on_the_Protection_of_the_Underwater_Cultural_Heritage"
+  },
+  "d-shark": {
+    "title": "Shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shark"
+  },
+  "d-lateral": {
+    "title": "Lateral line",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lateral_line"
+  },
+  "d-ampullae": {
+    "title": "Ampullae of Lorenzini",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ampullae_of_Lorenzini"
+  },
+  "d-hammerhead": {
+    "title": "Great hammerhead",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Great_hammerhead"
+  },
+  "d-oceanic-manta": {
+    "title": "Giant oceanic manta ray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray"
+  },
+  "d-biolum": {
+    "title": "Bioluminescence",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bioluminescence"
+  },
+  "d-counter": {
+    "title": "Counter-illumination",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Counter-illumination"
+  },
+  "d-stomiidae": {
+    "title": "Stomiidae (dragonfishes)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stomiidae"
+  },
+  "d-anglerfish": {
+    "title": "Anglerfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anglerfish"
+  },
+  "d-neutral": {
+    "title": "Neutral buoyancy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Neutral_buoyancy"
+  },
+  "d-bc": {
+    "title": "Buoyancy compensator (diving)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buoyancy_compensator_(diving)"
+  },
+  "d-stop": {
+    "title": "Decompression (diving)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Decompression_(diving)"
+  },
+  "d-nav": {
+    "title": "Diver navigation",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diver_navigation"
+  },
+  "d-compass": {
+    "title": "Compass",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Compass"
+  },
+  "d-drift": {
+    "title": "Drift diving",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drift_diving"
+  },
+  "d-ice": {
+    "title": "Ice diving",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ice_diving"
+  },
+  "d-seabed2030": {
+    "title": "Seabed 2030 Project issues update on global mapping coverage",
+    "publisher": "Environment Coastal & Offshore",
+    "url": "https://ecomagazine.com/news/research/seabed-2030-project-issues-update-on-global-mapping-coverage"
+  },
+  "d-hydro": {
+    "title": "Hydrographic survey",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hydrographic_survey"
+  },
+  "d-aquarius": {
+    "title": "Aquarius Reef Base",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aquarius_Reef_Base"
+  },
+  "d-habitat": {
+    "title": "Underwater habitat",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Underwater_habitat"
+  },
+  "d-saturation": {
+    "title": "Saturation diving",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saturation_diving"
+  },
+  "d-tektite": {
+    "title": "Tektite habitat",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tektite_habitat"
+  },
+  "d-moonpool": {
+    "title": "Moon pool",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Moon_pool"
+  },
+  "d-reefcheck": {
+    "title": "Reef Check",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Reef_Check"
+  },
+  "d-transect": {
+    "title": "Transect",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Transect"
+  },
+  "d-pavlopetri": {
+    "title": "Pavlopetri",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pavlopetri"
+  },
+  "d-heracleion": {
+    "title": "Heracleion",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heracleion"
+  },
+  "d-baiae": {
+    "title": "Baiae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baiae"
+  },
+  "d-portroyal": {
+    "title": "Port Royal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Port_Royal"
+  },
+  "d-puffer": {
+    "title": "Torquigener albomaculosus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Torquigener_albomaculosus"
+  },
+  "d-alpheidae": {
+    "title": "Alpheidae (snapping shrimps)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alpheidae"
+  },
+  "d-hermit": {
+    "title": "Hermit crab",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hermit_crab"
+  },
+  "d-archerfish": {
+    "title": "Archerfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Archerfish"
+  },
+  "d-banded-archer": {
+    "title": "Banded archerfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Banded_archerfish"
+  },
+  "d-cuttlefish": {
+    "title": "Cuttlefish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cuttlefish"
+  },
+  "d-common-cuttlefish": {
+    "title": "Common cuttlefish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_cuttlefish"
+  },
+  "d-mantis": {
+    "title": "Mantis shrimp",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mantis_shrimp"
+  },
+  "d-garden-eel": {
+    "title": "Garden eels",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heterocongrinae"
+  },
+  "d-spotted-garden-eel": {
+    "title": "Spotted garden eel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spotted_garden_eel"
+  },
+  "d-bloom": {
+    "title": "Jellyfish bloom",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jellyfish_bloom"
+  },
+  "d-jellyfish": {
+    "title": "Jellyfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Jellyfish"
+  },
+  "d-flying-fish": {
+    "title": "Flying fish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flying_fish"
+  },
+  "d-remora": {
+    "title": "Remora",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Remora"
+  },
+  "d-cleaning": {
+    "title": "Cleaning station",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cleaning_station"
+  },
+  "d-cleaner-wrasse": {
+    "title": "Bluestreak cleaner wrasse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bluestreak_cleaner_wrasse"
+  },
+  "d-whale-fall": {
+    "title": "Whale fall",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whale_fall"
+  },
+  "d-osedax": {
+    "title": "Osedax",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Osedax"
+  },
+  "d-bait-ball": {
+    "title": "Bait ball",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bait_ball"
+  },
+  "d-coral": {
+    "title": "Coral",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coral"
+  },
+  "d-restoration": {
+    "title": "Coral reef restoration",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coral_reef_restoration"
+  },
+  "d-elkhorn": {
+    "title": "Elkhorn coral",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Elkhorn_coral"
+  },
+  "d-coral-farm": {
+    "title": "Aquaculture of coral",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aquaculture_of_coral"
+  },
+  "d-schooling": {
+    "title": "Shoaling and schooling",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shoaling_and_schooling"
+  },
+  "d-boids": {
+    "title": "Boids",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Boids"
+  },
+  "d-periscope": {
+    "title": "Periscope",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Periscope"
+  },
+  "d-mimic": {
+    "title": "Mimic octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mimic_octopus"
+  },
+  "d-bruv": {
+    "title": "Baited remote underwater video",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baited_remote_underwater_video"
+  },
+  "d-yellow-tang": {
+    "title": "Yellow tang",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yellow_tang"
+  },
+  "d-staghorn": {
+    "title": "Staghorn coral",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Staghorn_coral"
+  },
+  "d-emperor": {
+    "title": "Emperor penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Emperor_penguin"
+  },
+  "d-gbr": {
+    "title": "Great Barrier Reef",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+  },
+  "d-sardine-run": {
+    "title": "Sardine run",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sardine_run"
+  },
+  "d-hagfish": {
+    "title": "Hagfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hagfish"
+  },
+  "d-octopus": {
+    "title": "Octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Octopus"
+  },
+  "d-seadragon": {
+    "title": "Leafy seadragon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leafy_seadragon"
+  },
+  "d-sargassumfish": {
+    "title": "Sargassum fish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sargassum_fish"
+  },
+  "d-camouflage": {
+    "title": "Underwater camouflage",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Underwater_camouflage"
+  },
+  "d-snailfish": {
+    "title": "Pseudoliparis swirei (Mariana snailfish)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pseudoliparis_swirei"
+  },
+  "d-supergiant": {
+    "title": "Alicella (giant deep-sea amphipod)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Alicella"
+  },
+  "d-isopod": {
+    "title": "Giant isopod",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_isopod"
+  },
+  "d-blow": {
+    "title": "Blowhole (anatomy)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blowhole_(anatomy)"
+  },
+  "d-refraction": {
+    "title": "Refraction",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Refraction"
+  },
+  "d-diel": {
+    "title": "Diel vertical migration",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diel_vertical_migration"
+  },
+  "d-speed": {
+    "title": "Speed limits",
+    "publisher": "GOV.UK",
+    "url": "https://www.gov.uk/speed-limits"
+  },
+  "d-nhs-stings": {
+    "title": "Jellyfish and other sea creature stings",
+    "publisher": "NHS",
+    "url": "https://www.nhs.uk/conditions/jellyfish-and-other-sea-creature-stings/"
+  },
+  "d-iaato": {
+    "title": "Don’t hug the penguins, and other rules in Antarctica",
+    "publisher": "International Association of Antarctica Tour Operators",
+    "url": "https://iaato.org/blog/dont-hug-the-penguins-and-other-rules-in-antarctica-3"
+  },
+  "d-raincoast": {
+    "title": "The ethics of flying drones over whales",
+    "publisher": "Raincoast Conservation Foundation",
+    "url": "https://www.raincoast.org/2024/08/ethics-drones-whales/"
+  },
+  "d-noaa-distance": {
+    "title": "Marine life viewing guidelines",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/topic/marine-life-viewing-guidelines"
+  },
+  "d-reef": {
+    "title": "Coral reef",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coral_reef"
+  },
+  "d-psvr2": {
+    "title": "PlayStation VR2 safety",
+    "publisher": "PlayStation",
+    "url": "https://www.playstation.com/en-gb/support/hardware/ps-vr2-safety/"
+  },
+  "d-quest": {
+    "title": "Meta Quest safety information for parents and children",
+    "publisher": "Meta",
+    "url": "https://www.meta.com/quest/parent-info/"
+  },
+  "d-visionpro": {
+    "title": "Important safety information for Apple Vision Pro",
+    "publisher": "Apple",
+    "url": "https://support.apple.com/guide/apple-vision-pro/important-safety-information-c0c84db82a44/visionos"
+  }
+}

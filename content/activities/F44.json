@@ -1,0 +1,301 @@
+{
+  "first": {
+    "easy": "These finds are made up.",
+    "full": "The finds in these hunts are invented."
+  },
+  "courses": [
+    {
+      "id": "captains-log",
+      "name": {
+        "easy": "The captain’s clue",
+        "full": "The captain’s clue"
+      },
+      "about": {
+        "easy": "Use the compass and the chart to find an old anchor and more.",
+        "full": "An old log book gives three clues. You need the compass and the chart to follow them."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [0, 1.6, 40],
+      "face": 0,
+      "pads": [
+        [-24, 30, 6, -5],
+        [-24, 14, 7, -11],
+        [4, 14, 7, -9]
+      ],
+      "props": [
+        {
+          "name": "anchor",
+          "at": [-24, 1.1, 30],
+          "scale": 2.6
+        },
+        {
+          "name": "amphora",
+          "at": [-24, 0.5, 14],
+          "tilt": 75,
+          "turn": 30,
+          "scale": 1.1
+        },
+        {
+          "name": "ship-bell",
+          "at": [4, 0.25, 14],
+          "tilt": 60,
+          "scale": 0.7
+        }
+      ],
+      "chart": [-10, 24, 24],
+      "steps": [
+        {
+          "kind": "photo",
+          "at": [-24, 1, 30],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“We dropped the anchor to the west, near the shallows.” Take its photo.",
+            "full": "The log says: “We let the anchor go to the west of the mooring, in the shallows.” Find it and photograph it."
+          },
+          "hint": {
+            "easy": "Turn until the compass shows W. Then swim.",
+            "full": "West is W on the compass. The arrow will help you now."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [-24, 0.5, 14],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“We rowed to square B2. The jar fell in.” Find it on the chart.",
+            "full": "“We rowed on to square B2 of the chart, until the water turned dark blue. There the jar went over the side.”"
+          },
+          "hint": {
+            "easy": "Go along to B, then up to 2. North is up on the chart.",
+            "full": "Find column B, then row 2. North is at the top of the chart, so swim north from the anchor."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [4, 0.3, 14],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“The bell fell off to the east.” Find it.",
+            "full": "“We turned east along the slope, and lost the bell.”"
+          },
+          "hint": {
+            "easy": "East is E. Stay at the same depth.",
+            "full": "Swim east along the slope, and keep your depth steady."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "The best find is a photo. The museum learns more if things stay put.",
+          "full": "Your photographs show exactly where each thing lies. That tells a museum far more than the object could on its own, which is why finds are left in place."
+        },
+        "source": "d-heritage",
+        "fact": true
+      }
+    },
+    {
+      "id": "kelp-riddle",
+      "name": {
+        "easy": "The kelp riddle",
+        "full": "The kelp riddle"
+      },
+      "about": {
+        "easy": "Follow the clues between the tall kelp.",
+        "full": "Three riddles lead through the kelp forest."
+      },
+      "site": "kelp",
+      "way": "scuba",
+      "start": [0, 1.8, 30],
+      "face": 0,
+      "pads": [
+        [22, 24, 6, -6],
+        [22, 4, 7, -14],
+        [-10, 6, 7, -13]
+      ],
+      "props": [
+        {
+          "name": "column-broken",
+          "at": [22, 0.4, 24],
+          "scale": 3
+        },
+        {
+          "name": "anchor",
+          "at": [22, 1, 4],
+          "tilt": 60,
+          "scale": 2.2
+        },
+        {
+          "name": "amphora",
+          "at": [-10, 0.6, 6],
+          "scale": 1.3
+        }
+      ],
+      "chart": [4, 13, 24],
+      "steps": [
+        {
+          "kind": "photo",
+          "at": [22, 0.4, 24],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“I am round and made of stone. The sun rises on my side.”",
+            "full": "“I once held up a roof. Now I lie where the sun rises.”"
+          },
+          "hint": {
+            "easy": "The sun rises in the east.",
+            "full": "The sun rises in the east. Look for E on the compass."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [22, 1, 4],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“I held a ship still. Go north from the stone.”",
+            "full": "“I am heavy, and I kept a ship still. I lie north of the stone.”"
+          },
+          "hint": {
+            "easy": "What holds a ship in place? Go north.",
+            "full": "An anchor holds a ship in place. Swim north and deeper."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [-10, 0.7, 6],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“I have two handles and a neck. I am in square B3.”",
+            "full": "“I have a neck and two handles, but I cannot drink. I lie in square B3 of the chart.”"
+          },
+          "hint": {
+            "easy": "Look for a jar. B is on the left of the chart, and left is west.",
+            "full": "Look for a tall clay jar. Column B is on the left of the chart, which is the west side."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "The best find is a photo. The museum learns more if things stay put.",
+          "full": "Your photographs show exactly where each thing lies. That tells a museum far more than the object could on its own, which is why finds are left in place."
+        },
+        "source": "d-heritage",
+        "fact": true
+      }
+    },
+    {
+      "id": "cold-water-hunt",
+      "name": {
+        "easy": "The cold water hunt",
+        "full": "The cold water hunt"
+      },
+      "about": {
+        "easy": "Find three things in the green Scottish sea.",
+        "full": "A hunt in cool green water, where landmarks matter more than sight."
+      },
+      "site": "scotland",
+      "way": "scuba",
+      "start": [-30, 1.6, 34],
+      "face": 0,
+      "pads": [
+        [-30, 12, 7, -7],
+        [-2, 12, 7, -9],
+        [-2, -6, 7, -19]
+      ],
+      "props": [
+        {
+          "name": "ship-bell",
+          "at": [-30, 0.25, 12],
+          "tilt": 70,
+          "scale": 0.7
+        },
+        {
+          "name": "anchor",
+          "at": [-2, 1.1, 12],
+          "scale": 2.5
+        },
+        {
+          "name": "column-broken",
+          "at": [-2, 0.4, -6],
+          "scale": 2.6
+        }
+      ],
+      "chart": [-16, 14, 24],
+      "steps": [
+        {
+          "kind": "photo",
+          "at": [-30, 0.3, 12],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“Swim to N. I ring, but nobody hears me now.”",
+            "full": "“Swim north from the Boat. I once rang the hours, and nobody hears me now.”"
+          },
+          "hint": {
+            "easy": "It is a bell. Go north.",
+            "full": "Look for a bell, straight to the north."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [-2, 1, 12],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“I have two arms and no hands. I am in square E3.”",
+            "full": "“I have two arms and no hands. Look for me in square E3 of the chart.”"
+          },
+          "hint": {
+            "easy": "It is an anchor. Go east until the chart says E3.",
+            "full": "It is an anchor. Column E is to the east, and row 3 is about the same depth as the bell."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [-2, 0.4, -6],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "“Turn to N and go down. I am three pieces of one thing.”",
+            "full": "“Turn north and go deeper. I was one tall thing, and now I am three.”"
+          },
+          "hint": {
+            "easy": "Go north and down.",
+            "full": "Look for a fallen stone column, north and deeper."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "The best find is a photo. The museum learns more if things stay put.",
+          "full": "Your photographs show exactly where each thing lies. That tells a museum far more than the object could on its own, which is why finds are left in place."
+        },
+        "source": "d-heritage",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "The best find is a photo. The museum learns more if things stay put.",
+        "full": "Your photographs show exactly where each thing lies. That tells a museum far more than the object could on its own, which is why finds are left in place."
+      },
+      "source": "d-heritage",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Nobody may sell things taken from old wrecks under this agreement.",
+        "full": "The international agreement on underwater heritage bans people from trading in what is found on old wrecks."
+      },
+      "source": "d-heritage",
+      "fact": true
+    }
+  ]
+}

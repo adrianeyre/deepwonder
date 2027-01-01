@@ -1,0 +1,186 @@
+{
+  "id": "fangtooth",
+  "name": "Fangtooth",
+  "species": "Anoplogaster cornuta",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.16,
+    "measure": "long",
+    "text": {
+      "easy": "It grows to about 18 cm. It looks scary, but it is no bigger than your shoe.",
+      "full": "It grows to about 18 centimetres long."
+    },
+    "source": "wikipedia-anoplogaster-cornuta"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [600, 2200],
+    "speed": 0.4,
+    "shy": 1.8,
+    "special": ["hunt"]
+  },
+  "look": {
+    "easy": "It is dark brown, with a big bony head and huge teeth.",
+    "full": "A small, dark fish with a very large, bony head and teeth like fangs."
+  },
+  "hint": {
+    "easy": "Shine your lamp in the deep for a small fish with very big teeth.",
+    "full": "In deep water, look for a small, dark fish with a large head and long fangs."
+  },
+  "facts": [
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It has been found 5 kilometres down.",
+        "full": "Adults live between 500 and 5,000 metres down."
+      },
+      "source": "wikipedia-anoplogaster-cornuta"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "Young ones look very different. They are pale, with small teeth and long spines on their heads.",
+        "full": "The young are pale, with long spines on the head and small teeth. They darken and grow fangs as they become adults."
+      },
+      "source": "wikipedia-anoplogaster-cornuta"
+    },
+    {
+      "id": "hunt",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It swims about to find its food. Many deep-sea fish just wait.",
+        "full": "It moves about and hunts actively, unlike many fish of the deep."
+      },
+      "source": "adw-anoplogaster-cornuta"
+    },
+    {
+      "id": "eaten",
+      "text": {
+        "easy": "It is food for tuna and marlin.",
+        "full": "Tuna, marlin and albacore eat it."
+      },
+      "source": "wikipedia-anoplogaster-cornuta"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and shrimps.",
+      "full": "It feeds on other fish, crustaceans and cephalopods such as squid."
+    },
+    "source": "wikipedia-anoplogaster-cornuta"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in nearly every ocean.",
+      "full": "It lives in tropical and temperate oceans all over the world."
+    },
+    "source": "wikipedia-anoplogaster-cornuta"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-anoplogaster-cornuta"
+  },
+  "quiz": [
+    {
+      "id": "size",
+      "ask": {
+        "easy": "How big is a grown-up fangtooth?",
+        "full": "How long is an adult?"
+      },
+      "options": [
+        {
+          "easy": "As long as a shoe",
+          "full": "About 18 centimetres"
+        },
+        {
+          "easy": "As long as a bus",
+          "full": "About 11 metres"
+        },
+        {
+          "easy": "As long as a bed",
+          "full": "About 2 metres"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is smaller than it looks.",
+        "full": "It is smaller than it looks."
+      },
+      "why": {
+        "easy": "It is only about 18 cm long.",
+        "full": "It is only about 18 cm long."
+      },
+      "source": "wikipedia-anoplogaster-cornuta"
+    },
+    {
+      "id": "young",
+      "ask": {
+        "easy": "What do young ones have?",
+        "full": "What do young ones have?"
+      },
+      "options": [
+        {
+          "easy": "Long spines and small teeth",
+          "full": "Long spines and small teeth"
+        },
+        {
+          "easy": "Wings",
+          "full": "Wings"
+        },
+        {
+          "easy": "Bigger teeth",
+          "full": "Bigger teeth"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They do not have fangs yet.",
+        "full": "They do not have fangs yet."
+      },
+      "why": {
+        "easy": "Young ones have long spines on their heads and small teeth.",
+        "full": "Young ones have long spines on their heads and small teeth."
+      },
+      "source": "wikipedia-anoplogaster-cornuta"
+    },
+    {
+      "id": "eaten",
+      "ask": {
+        "easy": "Who eats the fangtooth?",
+        "full": "Who eats the fangtooth?"
+      },
+      "options": [
+        {
+          "easy": "Tuna",
+          "full": "Tuna"
+        },
+        {
+          "easy": "Cows",
+          "full": "Cows"
+        },
+        {
+          "easy": "Crabs on the beach",
+          "full": "Crabs on the beach"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a big, fast fish.",
+        "full": "It is a big, fast fish."
+      },
+      "why": {
+        "easy": "Tuna and marlin eat it.",
+        "full": "Tuna and marlin eat it."
+      },
+      "source": "wikipedia-anoplogaster-cornuta"
+    }
+  ],
+  "eats": ["fish", "squid", "crustaceans"],
+  "traits": ["has fins", "has scales", "smaller than a ruler", "lives in the deep"]
+}

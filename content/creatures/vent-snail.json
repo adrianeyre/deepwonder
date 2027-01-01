@@ -1,0 +1,187 @@
+{
+  "id": "vent-snail",
+  "name": "Emerald vent snail",
+  "species": "Peltospira smaragdina",
+  "site": "vents",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.012,
+    "measure": "long",
+    "text": {
+      "easy": "It is tiny. The biggest is about 12 mm long.",
+      "full": "The largest shell recorded is 12 millimetres long."
+    },
+    "source": "wikipedia-peltospira-smaragdina"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 24,
+    "depth": [3500, 3700],
+    "vent": [0.2, 2],
+    "speed": 0.01,
+    "shy": 0.4,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a tiny snail with a greenish look.",
+    "full": "A tiny sea snail. Groups of them look greenish on the rock."
+  },
+  "hint": {
+    "easy": "Look for a patch of tiny green dots on new rock.",
+    "full": "Look for a greenish patch on the freshest rock. It may be made of tiny shells."
+  },
+  "facts": [
+    {
+      "id": "first",
+      "text": {
+        "easy": "It is one of the first animals to move onto new rock.",
+        "full": "These snails seem to be pioneers. They are among the first animals to settle on newly formed vent rock."
+      },
+      "source": "ifremer-peltospira-pioneers"
+    },
+    {
+      "id": "after",
+      "text": {
+        "easy": "Later, mussels or shrimps take over the space.",
+        "full": "Over time, crowds of mussels or shrimps replace the snails."
+      },
+      "source": "ifremer-peltospira-pioneers"
+    },
+    {
+      "id": "food",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Tiny living things on the new rock are food for it.",
+        "full": "The snails seem to make use of the many microbes that grow on fresh rock in the flowing vent water."
+      },
+      "source": "ifremer-peltospira-pioneers"
+    },
+    {
+      "id": "vents",
+      "text": {
+        "easy": "It lives at many vents along the ridge.",
+        "full": "It has been found at several vent fields on the ridge, including TAG and Snake Pit."
+      },
+      "source": "conservation-biology-vent-gastropods"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats microbes, which are too small to see.",
+      "full": "It feeds on the tiny microbes that grow on fresh rock."
+    },
+    "source": "ifremer-peltospira-pioneers"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by vents in the middle of the Atlantic.",
+      "full": "It lives along the Mid-Atlantic Ridge."
+    },
+    "source": "wikipedia-peltospira-smaragdina"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "It could need help soon, so people are keeping watch.",
+      "full": "Near Threatened on the IUCN Red List."
+    },
+    "source": "gbif-status-peltospira-smaragdina"
+  },
+  "quiz": [
+    {
+      "id": "new",
+      "ask": {
+        "easy": "Where does it like to settle?",
+        "full": "Where are these snails among the first to settle?"
+      },
+      "options": [
+        {
+          "easy": "On ice",
+          "full": "On sea ice"
+        },
+        {
+          "easy": "On new rock",
+          "full": "On newly formed vent rock"
+        },
+        {
+          "easy": "On sand",
+          "full": "On a sandy beach"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "The rock has just been made.",
+        "full": "The rock there is very fresh."
+      },
+      "why": {
+        "easy": "It moves onto new rock early.",
+        "full": "They are among the first animals on fresh vent rock."
+      },
+      "source": "ifremer-peltospira-pioneers"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What do these snails seem to feed on?"
+      },
+      "options": [
+        {
+          "easy": "Microbes",
+          "full": "Tiny microbes"
+        },
+        {
+          "easy": "Fish",
+          "full": "Large fish"
+        },
+        {
+          "easy": "Grass",
+          "full": "Seagrass"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are too small to see.",
+        "full": "You would need a microscope to see them."
+      },
+      "why": {
+        "easy": "It eats tiny microbes.",
+        "full": "Microbes grow well on the fresh rock."
+      },
+      "source": "ifremer-peltospira-pioneers"
+    },
+    {
+      "id": "later",
+      "ask": {
+        "easy": "Who takes over the space later?",
+        "full": "Which animals later replace the snails?"
+      },
+      "options": [
+        {
+          "easy": "Seals or penguins",
+          "full": "Seals or penguins"
+        },
+        {
+          "easy": "Crabs or eels",
+          "full": "Hermit crabs or eels"
+        },
+        {
+          "easy": "Mussels or shrimps",
+          "full": "Mussels or shrimps"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They both live in big crowds here.",
+        "full": "You can find both in crowds at the vents."
+      },
+      "why": {
+        "easy": "Mussels or shrimps move in.",
+        "full": "Crowds of mussels or shrimps take over in time."
+      },
+      "source": "ifremer-peltospira-pioneers"
+    }
+  ],
+  "eats": ["microbes"],
+  "traits": ["has a shell", "lives in deep water", "is tiny", "lives on the bottom", "smaller than your hand"]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "bottlenose-dolphin",
+  "name": "Bottlenose dolphin",
+  "species": "Tursiops aduncus",
+  "site": "reef",
+  "group": "mammal",
+  "size": {
+    "metres": 2.6,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 and a half metres long.",
+      "full": "The Indo-Pacific bottlenose dolphin averages about 2.6 metres in length."
+    },
+    "source": "w-dolphin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 6,
+    "depth": [1, 25],
+    "speed": 2.4,
+    "shy": 3,
+    "breath": 50,
+    "group": true
+  },
+  "look": {
+    "easy": "It is grey with a pale tummy and a long snout.",
+    "full": "A dark grey back, a paler belly that often has spots, and a long, slim snout."
+  },
+  "hint": {
+    "easy": "Look near the top. A group of friends may rush by.",
+    "full": "Watch near the surface for a fast group that keeps coming up together."
+  },
+  "facts": [
+    {
+      "id": "surface",
+      "behaviour": "surface",
+      "text": {
+        "easy": "A dolphin is a mammal, not a fish. It comes up to breathe air.",
+        "full": "Dolphins are mammals with lungs, so they must come up for air. They breathe through a blowhole on top of the head."
+      },
+      "source": "w-bottlenose"
+    },
+    {
+      "id": "group",
+      "text": {
+        "easy": "Dolphins live in groups. There are often 5 to 15 together.",
+        "full": "Groups of 5 to 15 are the most common, but hundreds sometimes gather."
+      },
+      "source": "w-dolphin"
+    },
+    {
+      "id": "sponge",
+      "text": {
+        "easy": "Some dolphins wear a sponge on their nose! It may help them to find fish.",
+        "full": "In Shark Bay, Australia, some dolphins carry a sponge on the snout, apparently to search the seabed for fish. It may be a tool."
+      },
+      "source": "w-dolphin"
+    },
+    {
+      "id": "spots",
+      "text": {
+        "easy": "Grown-ups often have spots on their tummies.",
+        "full": "Adults of this species often have dark spots on the belly, which are very rare in the common bottlenose dolphin."
+      },
+      "source": "w-dolphin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "Many kinds of fish, and also squid and other cephalopods."
+    },
+    "source": "w-dolphin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near coasts in the Indian and Pacific Oceans.",
+      "full": "Coasts around northern Australia, southern China, India, the Red Sea and eastern Africa."
+    },
+    "source": "w-dolphin"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "Fishing nets can hurt them, so people are watching over them.",
+      "full": "Near Threatened. It lives close to the shore, where fishing nets and damage to its habitat can affect it."
+    },
+    "source": "w-dolphin"
+  },
+  "quiz": [
+    {
+      "id": "air",
+      "ask": {
+        "easy": "How does a dolphin breathe?",
+        "full": "How does a dolphin get oxygen?"
+      },
+      "options": [
+        {
+          "easy": "It breathes water",
+          "full": "Through gills"
+        },
+        {
+          "easy": "It comes up for air",
+          "full": "It comes up for air"
+        },
+        {
+          "easy": "It does not breathe",
+          "full": "Through its skin"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a mammal like you.",
+        "full": "It is a mammal, and mammals have lungs."
+      },
+      "why": {
+        "easy": "It breathes air at the top of the water.",
+        "full": "It breathes air through its blowhole."
+      },
+      "source": "w-bottlenose"
+    },
+    {
+      "id": "sponge",
+      "ask": {
+        "easy": "What do some dolphins put on their noses?",
+        "full": "What do some dolphins in Shark Bay carry on their snouts?"
+      },
+      "options": [
+        {
+          "easy": "A shell",
+          "full": "A shell"
+        },
+        {
+          "easy": "A hat",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "A sponge",
+          "full": "A sponge"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You may have one in the bath.",
+        "full": "It is a simple animal that lives on the seabed."
+      },
+      "why": {
+        "easy": "They may use a sponge to look for fish.",
+        "full": "They seem to use it while searching the seabed for fish."
+      },
+      "source": "w-dolphin"
+    },
+    {
+      "id": "group",
+      "ask": {
+        "easy": "How do these dolphins live?",
+        "full": "How do these dolphins usually live?"
+      },
+      "options": [
+        {
+          "easy": "In groups",
+          "full": "In groups"
+        },
+        {
+          "easy": "All alone",
+          "full": "Always alone"
+        },
+        {
+          "easy": "In shells",
+          "full": "In burrows"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They like to be together.",
+        "full": "You will rarely see only one."
+      },
+      "why": {
+        "easy": "They live in groups.",
+        "full": "Groups of 5 to 15 are most common."
+      },
+      "source": "w-dolphin"
+    }
+  ],
+  "eats": ["small fish", "squid"],
+  "traits": ["breathes air", "is a mammal", "lives in a group", "has a blowhole", "lives in warm water"]
+}

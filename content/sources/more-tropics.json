@@ -1,0 +1,122 @@
+{
+  "m-gbif-bimini-reef-shark": {
+    "title": "Caribbean reef shark records round Bimini",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Carcharhinus%20perezii&decimalLatitude=25.5,26&decimalLongitude=-79.5,-79"
+  },
+  "m-lab-sharks": {
+    "title": "Sharks of Bimini",
+    "publisher": "Bimini Biological Field Station",
+    "url": "https://www.biminisharklab.com/sharks-of-bimini-1"
+  },
+  "m-flmnh-reef-shark": {
+    "title": "Caribbean reef shark",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/carcharhinus-perezi/"
+  },
+  "m-fishbase-reef-shark": {
+    "title": "Carcharhinus perezii",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-perezii.html"
+  },
+  "m-gbif-bimini-grouper": {
+    "title": "Nassau grouper records round Bimini",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Epinephelus%20striatus&decimalLatitude=25.5,26&decimalLongitude=-79.5,-79"
+  },
+  "m-flmnh-grouper": {
+    "title": "Nassau grouper",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/epinephelus-striatus/"
+  },
+  "m-noaa-grouper": {
+    "title": "Nassau grouper",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/nassau-grouper"
+  },
+  "m-gbif-bimini-angelfish": {
+    "title": "Queen angelfish records round Bimini",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Holacanthus%20ciliaris&decimalLatitude=25.5,26&decimalLongitude=-79.5,-79"
+  },
+  "m-flmnh-angelfish": {
+    "title": "Queen angelfish",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/queen-angelfish/"
+  },
+  "m-fishbase-angelfish": {
+    "title": "Holacanthus ciliaris",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Holacanthus-ciliaris.html"
+  },
+  "m-fishbase-chain-catshark": {
+    "title": "Scyliorhinus retifer",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Scyliorhinus-retifer.html"
+  },
+  "m-adw-chain-catshark": {
+    "title": "Scyliorhinus retifer (chain cat shark)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Scyliorhinus_retifer/"
+  },
+  "m-eurekalert-catshark": {
+    "title": "Patterns of glowing sharks get clearer with depth",
+    "publisher": "American Museum of Natural History, on EurekAlert",
+    "url": "https://www.eurekalert.org/news-releases/894441"
+  },
+  "m-w-chain-catshark": {
+    "title": "Chain catshark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Chain_catshark"
+  },
+  "m-gbif-ridge-lizardfish": {
+    "title": "Highfin lizardfish records on and near the Mid-Atlantic Ridge",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Bathysaurus%20mollis&decimalLatitude=10,45&decimalLongitude=-50,-20"
+  },
+  "m-fishbase-lizardfish": {
+    "title": "Bathysaurus mollis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Bathysaurus-mollis.html"
+  },
+  "m-fota-lizardfish": {
+    "title": "Highfin lizardfish, Bathysaurus mollis",
+    "publisher": "Fishes of Australia, Museums Victoria",
+    "url": "https://fishesofaustralia.net.au/home/species/5326"
+  },
+  "m-noaa-lizardfish": {
+    "title": "Deep-sea lizardfish",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210107/"
+  },
+  "m-challenger-lobster": {
+    "title": "Report on the Crustacea Macrura, page 164: Willemoesia leptodactyla",
+    "publisher": "Report of the voyage of HMS Challenger, 1888",
+    "url": "https://www.19thcenturyscience.org/HMSC/HMSC-Reports/Zool-52/htm/doc164.html"
+  },
+  "m-challenger-lobster-arms": {
+    "title": "Report on the Crustacea Macrura, page 167: the front legs of Willemoesia leptodactyla",
+    "publisher": "Report of the voyage of HMS Challenger, 1888",
+    "url": "https://www.19thcenturyscience.org/HMSC/HMSC-Reports/Zool-52/htm/doc167.html"
+  },
+  "m-nhm-lobster-type": {
+    "title": "Willemoesia leptodactyla, type specimen from the Mid-Atlantic Ridge",
+    "publisher": "Natural History Museum, London, on GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/1056863617"
+  },
+  "m-gbif-lobster-status": {
+    "title": "IUCN Red List category of Willemoesia leptodactyla",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://api.gbif.org/v1/species/9749215/iucnRedListCategory"
+  },
+  "m-w-polychelidae": {
+    "title": "Polychelidae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Polychelidae"
+  },
+  "m-w-polycheles": {
+    "title": "Polycheles typhlops",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Polycheles_typhlops"
+  }
+}

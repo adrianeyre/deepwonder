@@ -1,0 +1,317 @@
+{
+  "choose": {
+    "easy": "Choose a story",
+    "full": "Choose a story"
+  },
+  "story": {
+    "easy": "A story",
+    "full": "A story"
+  },
+  "from": {
+    "easy": "Told by",
+    "full": "A story told by"
+  },
+  "told": {
+    "easy": "There are many ways to tell this story. This is a short one.",
+    "full": "This is a short retelling of one version. Families and places tell it in their own ways."
+  },
+  "next": {
+    "easy": "And then?",
+    "full": "What happened next?"
+  },
+  "real": {
+    "easy": "And in the real sea",
+    "full": "And in the real sea"
+  },
+  "think": {
+    "easy": "Think about it",
+    "full": "Something to talk about"
+  },
+  "map": {
+    "easy": "A map that shows where the story is told",
+    "full": "A map that shows where the story is told"
+  },
+  "respect": {
+    "easy": "These stories matter to the people who tell them. Some are part of a living religion. We have not yet asked those people to check them.",
+    "full": "These stories belong to the people who tell them, and some are part of a living religion. We have tried to retell them with care, but people from these cultures have not checked them yet."
+  },
+  "src": {
+    "easy": "Read more about this story",
+    "full": "Where we read about this story"
+  },
+  "legends": [
+    {
+      "id": "maui",
+      "name": {
+        "easy": "Māui and the great fish",
+        "full": "Māui and the great fish"
+      },
+      "people": {
+        "easy": "The Māori people of Aotearoa New Zealand",
+        "full": "The Māori people of Aotearoa New Zealand"
+      },
+      "at": [175.5, -38.5],
+      "source": "c-maui",
+      "parts": [
+        {
+          "easy": "Māui had big brothers. They never let him go fishing. So one night he hid in their boat.",
+          "full": "Māui’s older brothers would never take him fishing. So he hid in their canoe, and did not come out until they were far from land."
+        },
+        {
+          "easy": "He had a magic hook, made from the jawbone of his grandmother.",
+          "full": "He had brought a hook made from the jawbone of his grandmother, and it held great power. He let it down, deep into the sea."
+        },
+        {
+          "easy": "He pulled and pulled. Up came a huge fish! It became the North Island of New Zealand.",
+          "full": "Something enormous took the hook. Māui pulled, and up came a fish as large as a land. It is the North Island, and its name is Te Ika-a-Māui, the fish of Māui."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "The biggest real fish is the whale shark.",
+          "full": "The largest living fish is the whale shark. The longest one reliably measured was 18.8 metres."
+        },
+        "fact": true,
+        "source": "wikipedia-whale-shark"
+      },
+      "ask": {
+        "easy": "Would you hide in the boat?",
+        "full": "Why do you think Māui wanted so much to go?"
+      }
+    },
+    {
+      "id": "sedna",
+      "name": {
+        "easy": "The Mother of the Sea",
+        "full": "The Mother of the Sea"
+      },
+      "people": {
+        "easy": "Inuit of the Arctic",
+        "full": "Inuit of the Arctic"
+      },
+      "at": [-68, 66],
+      "source": "c-sedna",
+      "parts": [
+        {
+          "easy": "Sedna lives at the bottom of the sea. She is the mother of all the sea animals.",
+          "full": "At the bottom of the cold sea lives Sedna, mother of the seals, the walruses and the whales. She has other names too, in other places."
+        },
+        {
+          "easy": "When people are not kind, she is sad. She keeps the animals close to her, and people have no food.",
+          "full": "When people forget to respect the sea, she is unhappy. She keeps the animals beside her, and the hunters come home with nothing."
+        },
+        {
+          "easy": "Then a wise person goes to visit her. They comb her long hair and braid it. She feels better, and lets the animals go.",
+          "full": "Then an angakkuq, a person with special powers, makes the journey down to her. They comb the tangles from her hair and braid it, for she cannot do it herself. She grows calm, and lets the animals swim free."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "A walrus has a very thick layer of fat under its skin.",
+          "full": "Beneath its skin, a walrus has a layer of fat called blubber. It can be up to 15 centimetres thick."
+        },
+        "fact": true,
+        "source": "wikipedia-walrus"
+      },
+      "ask": {
+        "easy": "What helps you to feel calm?",
+        "full": "What does this story say about looking after the sea?"
+      }
+    },
+    {
+      "id": "selkie",
+      "name": {
+        "easy": "The seal folk",
+        "full": "The seal folk"
+      },
+      "people": {
+        "easy": "The people of Orkney, in Scotland",
+        "full": "The people of Orkney, in Scotland"
+      },
+      "at": [-2.5, 59.6],
+      "source": "c-selkie",
+      "parts": [
+        {
+          "easy": "Selkies are seals in the sea. On land they take off their skins, and they look like people.",
+          "full": "In the sea, a selkie is a seal. On the shore, it takes off its sealskin and becomes a person."
+        },
+        {
+          "easy": "One day, some selkies lay in the sun. A man took one of the skins and would not give it back. Without it, she could not go home.",
+          "full": "One day a man found some selkies resting in the sun, with their skins beside them. He took one and would not give it back, although its owner wept. Without it, there was no way home to the sea."
+        },
+        {
+          "easy": "She lived on land for years, and had seven children. But she missed the sea. Then her youngest girl told her where the skin was. She kissed her goodbye, and went home to the waves.",
+          "full": "She lived on land for years and had seven children, but there was always a sadness in her. Then her youngest daughter told her where the skin was hidden. She kissed her goodbye, put it on with a cry of joy, and went home to the sea."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "Real seals rest on land. Watch them from far away.",
+          "full": "Real seals come onto beaches to rest. Stay at least 100 metres away, and never make one go back into the sea."
+        },
+        "fact": true,
+        "source": "c-bdmlr"
+      },
+      "ask": {
+        "easy": "Where is your home?",
+        "full": "Was it fair to keep her skin? How do you think she felt?"
+      }
+    },
+    {
+      "id": "urashima",
+      "name": {
+        "easy": "Urashima Tarō",
+        "full": "Urashima Tarō"
+      },
+      "people": {
+        "easy": "The people of Japan",
+        "full": "The people of Japan"
+      },
+      "at": [135.2, 35.7],
+      "source": "c-urashima",
+      "parts": [
+        {
+          "easy": "Tarō saved a little turtle. The next day, a big turtle came to say thank you.",
+          "full": "A fisherman named Urashima Tarō saved a small turtle from some children who were teasing it. The next day a huge turtle came to thank him."
+        },
+        {
+          "easy": "It took him to a palace under the sea. A princess lived there. He stayed for a few happy days.",
+          "full": "It carried him down to the Dragon Palace, where the princess Otohime welcomed him. He stayed for a few happy days, and then he missed his home."
+        },
+        {
+          "easy": "She gave him a box, and said not to open it. At home, hundreds of years had gone by! He opened the box. Out came a white cloud, and he was very old.",
+          "full": "She gave him a jewelled box, and asked him never to open it. When he reached home, hundreds of years had passed. He opened the box. Out came a white cloud, and all those years settled upon him at once."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "Real turtles come up to breathe. A resting turtle can stay down for hours.",
+          "full": "Turtles are reptiles and must come up for air, although they can rest underwater for several hours at a time."
+        },
+        "fact": true,
+        "source": "w-green-turtle"
+      },
+      "ask": {
+        "easy": "Would you open the box?",
+        "full": "What do you think was really inside the box?"
+      }
+    },
+    {
+      "id": "cantre",
+      "name": {
+        "easy": "The bells under the bay",
+        "full": "The bells under the bay"
+      },
+      "people": {
+        "easy": "The people of Wales",
+        "full": "The people of Wales"
+      },
+      "at": [-4.3, 52.4],
+      "source": "c-cantre",
+      "parts": [
+        {
+          "easy": "Long ago there was a city by the sea. Big gates kept the water out.",
+          "full": "Where Cardigan Bay lies now, they say, there was once a city named Cantre’r Gwaelod. Gates all round it kept out the sea, and they had to be shut every night."
+        },
+        {
+          "easy": "One night there was a big feast. The gatekeeper forgot to shut the gates. In came the sea!",
+          "full": "One night there was a grand feast, and the gatekeeper, Seithenyn, forgot to lock the gates. The sea swept in and covered the city."
+        },
+        {
+          "easy": "On a quiet day, people say, you can hear the bells ring under the water.",
+          "full": "On a quiet day at Aberdyfi, some say, you can still hear the bells of the city ring beneath the waves."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "The real sea is very deep. On average, it is more than 3 kilometres deep.",
+          "full": "The ocean is 3,682 metres deep on average. That would cover any bell tower."
+        },
+        "fact": true,
+        "source": "c-depth"
+      },
+      "ask": {
+        "easy": "What would you hear under the sea?",
+        "full": "Why might a story like this be told beside a low coast?"
+      }
+    },
+    {
+      "id": "mazu",
+      "name": {
+        "easy": "Mazu, who watches over sailors",
+        "full": "Mazu, who watches over sailors"
+      },
+      "people": {
+        "easy": "Chinese people, on the coast and across the world",
+        "full": "Chinese people, on the coast and across the world"
+      },
+      "at": [119.1, 25.1],
+      "source": "c-mazu",
+      "parts": [
+        {
+          "easy": "Long ago, a woman lived on an island. She helped everyone there.",
+          "full": "More than a thousand years ago, it is said, a woman lived on Meizhou Island. She spent her life helping her neighbours."
+        },
+        {
+          "easy": "People say that a ship was wrecked, and she was brave and went to help.",
+          "full": "The story says that when a ship was wrecked, she tried to save the people on board, and gave her own life."
+        },
+        {
+          "easy": "Now people call her Mazu, goddess of the sea. Many people still thank her, in temples all over the world.",
+          "full": "The people of the island built a temple for her, and honoured her as Mazu, goddess of the sea. Today there are about 5,000 temples to her around the world."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "Lighthouses help sailors to get home too.",
+          "full": "Sailors have long looked for signs of safety on the shore. Lighthouses have guided ships since ancient times."
+        },
+        "fact": true,
+        "source": "c-lighthouse"
+      },
+      "ask": {
+        "easy": "Who keeps you safe?",
+        "full": "Who are the people who keep sailors safe today?"
+      }
+    },
+    {
+      "id": "yemoja",
+      "name": {
+        "easy": "Yemoja, mother of the waters",
+        "full": "Yemoja, mother of the waters"
+      },
+      "people": {
+        "easy": "The Yoruba people of West Africa, and their families overseas",
+        "full": "The Yoruba people of West Africa, and their families overseas"
+      },
+      "at": [3.4, 7.2],
+      "source": "c-yemoja",
+      "parts": [
+        {
+          "easy": "Yemoja is the mother of the waters. The Ogun River is her home.",
+          "full": "For the Yoruba people, Yemoja is a mother spirit, an orisha. The Ogun River in Nigeria belongs to her."
+        },
+        {
+          "easy": "She loves her children. When they are sad, she washes the sadness away.",
+          "full": "She is strong and caring. She comforts her children, and washes away their sorrow. She is slow to anger, but her anger is like a river in flood."
+        },
+        {
+          "easy": "Some of her people were taken far across the sea. She went with them. Now she is honoured by the ocean in Brazil and Cuba too.",
+          "full": "Long ago, many Yoruba people were taken across the Atlantic against their will. They kept their faith in Yemoja, and today she is honoured beside the ocean in Cuba and Brazil as well."
+        }
+      ],
+      "fact": {
+        "text": {
+          "easy": "A real queen conch can live for 30 years.",
+          "full": "A queen conch can live for up to 30 years. Once it is an adult, its shell stops getting longer, and only the lip grows thicker."
+        },
+        "fact": true,
+        "source": "noaa-queen-conch"
+      },
+      "ask": {
+        "easy": "What makes you feel better when you are sad?",
+        "full": "Why do people carry their stories with them when they move?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "ui": {
+    "name": {
+      "easy": "Its name",
+      "full": "Its name"
+    },
+    "new": {
+      "easy": "New design",
+      "full": "New design"
+    },
+    "save": {
+      "easy": "Keep this design",
+      "full": "Keep this design"
+    },
+    "saved": {
+      "easy": "Your designs",
+      "full": "Your designs"
+    },
+    "kept": {
+      "easy": "Kept with your Profile.",
+      "full": "Kept with your Profile."
+    },
+    "remove": {
+      "easy": "Remove {name}",
+      "full": "Remove {name}"
+    },
+    "picture": {
+      "easy": "Your design: {parts}.",
+      "full": "Your design: {parts}."
+    },
+    "try": {
+      "easy": "Try it in the ocean",
+      "full": "Try it in the ocean"
+    },
+    "zone": {
+      "easy": "Zone",
+      "full": "Zone"
+    },
+    "helped": {
+      "easy": "These parts helped",
+      "full": "These parts helped"
+    },
+    "tricky": {
+      "easy": "These parts made it harder",
+      "full": "These parts made it harder"
+    },
+    "result": {
+      "easy": "In the {zone}, it is {word}.",
+      "full": "In the {zone}, this design is {word}."
+    },
+    "w3": {
+      "easy": "very much at home",
+      "full": "very much at home"
+    },
+    "w2": {
+      "easy": "managing well",
+      "full": "managing well"
+    },
+    "w1": {
+      "easy": "getting by, with a few surprises",
+      "full": "getting by, with a few surprises"
+    },
+    "w0": {
+      "easy": "finding out what does not suit this place",
+      "full": "finding out what does not suit this place"
+    },
+    "change": {
+      "easy": "Change one part, then try again. What happens?",
+      "full": "Every design suits somewhere. Change one part and see what is different."
+    },
+    "unnamed": {
+      "easy": "Mystery creature",
+      "full": "Mystery creature"
+    },
+    "note": {
+      "easy": "This is a simple model. Real animals have many more parts, and sharks and fish do not all follow one rule.",
+      "full": "This is a simple model. Real animals have many more parts, and sharks and fish do not all follow one rule."
+    },
+    "tryAll": {
+      "easy": "Try all four Zones to finish.",
+      "full": "Try all four Zones to finish."
+    },
+    "full": {
+      "easy": "You have kept {n} designs. Remove one below to make room for this one.",
+      "full": "You have kept {n} designs. Remove one below to make room for this one."
+    }
+  },
+  "zones": [
+    {
+      "id": "sunlight",
+      "name": {
+        "easy": "Sunlight Zone",
+        "full": "Sunlight Zone"
+      },
+      "depth": {
+        "easy": "0 to 200 m",
+        "full": "0 to 200 m"
+      }
+    },
+    {
+      "id": "twilight",
+      "name": {
+        "easy": "Twilight Zone",
+        "full": "Twilight Zone"
+      },
+      "depth": {
+        "easy": "200 to 1,000 m",
+        "full": "200 to 1,000 m"
+      }
+    },
+    {
+      "id": "midnight",
+      "name": {
+        "easy": "Midnight Zone",
+        "full": "Midnight Zone"
+      },
+      "depth": {
+        "easy": "1,000 to 4,000 m",
+        "full": "1,000 to 4,000 m"
+      }
+    },
+    {
+      "id": "abyssal",
+      "name": {
+        "easy": "Abyssal seabed",
+        "full": "Abyssal seabed"
+      },
+      "depth": {
+        "easy": "4,000 to 6,000 m",
+        "full": "4,000 to 6,000 m"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "body",
+      "name": {
+        "easy": "Body",
+        "full": "Body"
+      },
+      "options": [
+        {
+          "id": "sleek",
+          "name": {
+            "easy": "Smooth and pointed",
+            "full": "Smooth and pointed"
+          },
+          "good": ["sunlight", "twilight"],
+          "yes": {
+            "easy": "Its smooth shape slips fast through open water.",
+            "full": "A smooth, pointed body slips through the water, which is good for chasing and escaping."
+          },
+          "no": {
+            "easy": "Swimming fast uses lots of food, and there is not much food here.",
+            "full": "Fast swimming uses a lot of energy, and food is scarce this deep."
+          }
+        },
+        {
+          "id": "jelly",
+          "name": {
+            "easy": "Soft and watery",
+            "full": "Soft and watery"
+          },
+          "good": ["twilight", "midnight", "abyssal"],
+          "yes": {
+            "easy": "Its body is mostly water, so the deep sea cannot squash it.",
+            "full": "A soft body with no air spaces is not squashed by deep water."
+          },
+          "no": {
+            "easy": "Soft and slow is hard work in bright water with waves and fast hunters.",
+            "full": "Soft and slow is hard work in bright water with waves and fast hunters."
+          }
+        },
+        {
+          "id": "flat",
+          "name": {
+            "easy": "Flat, for the seabed",
+            "full": "Flat, for the seabed"
+          },
+          "good": ["sunlight", "abyssal"],
+          "yes": {
+            "easy": "It rests flat on the sand and is hard to see.",
+            "full": "Lying flat on the seabed hides it and saves energy."
+          },
+          "no": {
+            "easy": "There is no seabed close by to lie on here.",
+            "full": "In open water there is no seabed to lie on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "eyes",
+      "name": {
+        "easy": "Eyes",
+        "full": "Eyes"
+      },
+      "options": [
+        {
+          "id": "big",
+          "name": {
+            "easy": "Very large eyes",
+            "full": "Very large eyes"
+          },
+          "good": ["twilight", "midnight"],
+          "yes": {
+            "easy": "Big eyes catch the last bits of light.",
+            "full": "Large eyes gather what little light there is, and the glow of other animals."
+          },
+          "no": {
+            "easy": "Big eyes are more than it needs here.",
+            "full": "Such large eyes take a lot of energy, and here they gain very little."
+          }
+        },
+        {
+          "id": "normal",
+          "name": {
+            "easy": "Medium eyes",
+            "full": "Medium eyes"
+          },
+          "good": ["sunlight"],
+          "yes": {
+            "easy": "There is plenty of light, so these see well.",
+            "full": "In bright water, medium eyes see clearly."
+          },
+          "no": {
+            "easy": "It is too dark for these to see much.",
+            "full": "There is too little light here for eyes of this size."
+          }
+        },
+        {
+          "id": "tiny",
+          "name": {
+            "easy": "Tiny eyes and long feelers",
+            "full": "Tiny eyes and long feelers"
+          },
+          "good": ["midnight", "abyssal"],
+          "yes": {
+            "easy": "In the dark it feels its way.",
+            "full": "Where there is almost nothing to see, touch and smell work better."
+          },
+          "no": {
+            "easy": "Hunters can see it before it feels them.",
+            "full": "In lighter water, others will see it long before it can feel them."
+          }
+        }
+      ]
+    },
+    {
+      "id": "colour",
+      "name": {
+        "easy": "Skin colour",
+        "full": "Skin colour"
+      },
+      "options": [
+        {
+          "id": "blue",
+          "name": {
+            "easy": "Blue back and white belly",
+            "full": "Blue back and white belly"
+          },
+          "good": ["sunlight"],
+          "yes": {
+            "easy": "From above it looks like dark water. From below it looks like bright sky.",
+            "full": "Seen from above it matches the dark water, and from below it matches the bright surface."
+          },
+          "no": {
+            "easy": "A pale belly shows up when another animal glows.",
+            "full": "Without sunlight there is nothing to match, and a pale belly shows up in another animal’s glow."
+          }
+        },
+        {
+          "id": "red",
+          "name": {
+            "easy": "Deep red",
+            "full": "Deep red"
+          },
+          "good": ["twilight", "midnight", "abyssal"],
+          "yes": {
+            "easy": "No red light gets this deep, so red looks black.",
+            "full": "Red light does not reach this depth, so a red animal looks black and is hard to see."
+          },
+          "no": {
+            "easy": "Near the top, there is red light, so red is easy to see.",
+            "full": "Near the surface there is still red light, so this colour stands out."
+          }
+        },
+        {
+          "id": "clear",
+          "name": {
+            "easy": "See-through",
+            "full": "See-through"
+          },
+          "good": ["sunlight", "twilight"],
+          "yes": {
+            "easy": "Light goes straight through it, so it is hard to spot.",
+            "full": "Light passes through it, so there is no shadow to give it away."
+          },
+          "no": {
+            "easy": "Being see-through hides nothing here, because it is dark.",
+            "full": "In the dark, being see-through gives little extra help."
+          }
+        }
+      ]
+    },
+    {
+      "id": "float",
+      "name": {
+        "easy": "Floating",
+        "full": "Floating"
+      },
+      "options": [
+        {
+          "id": "gas",
+          "name": {
+            "easy": "A bag of gas",
+            "full": "A bag of gas"
+          },
+          "good": ["sunlight", "twilight"],
+          "yes": {
+            "easy": "A gas bag lets it hover without swimming.",
+            "full": "A swim bladder filled with gas lets it stay at one depth without effort."
+          },
+          "no": {
+            "easy": "Deep water squeezes gas until it is tiny.",
+            "full": "The great pressure squeezes gas, so keeping a gas bag full is very hard work this deep."
+          }
+        },
+        {
+          "id": "oil",
+          "name": {
+            "easy": "Lots of oil",
+            "full": "Lots of oil"
+          },
+          "good": ["twilight", "midnight", "abyssal"],
+          "yes": {
+            "easy": "Oil floats and does not squash.",
+            "full": "Oil is lighter than seawater and is hardly squeezed at all, so it works at any depth."
+          },
+          "no": {
+            "easy": "Oil floats well, but it cannot be changed quickly for moving up and down.",
+            "full": "Oil helps it to float, but it cannot be adjusted quickly in waves near the surface."
+          }
+        },
+        {
+          "id": "heavy",
+          "name": {
+            "easy": "A heavy shell",
+            "full": "A heavy shell"
+          },
+          "good": ["abyssal"],
+          "yes": {
+            "easy": "It is happy to stay on the bottom.",
+            "full": "Its weight keeps it firmly on the seabed, where its food lands."
+          },
+          "no": {
+            "easy": "It keeps sinking, and has to swim hard.",
+            "full": "It sinks unless it swims all the time, and here the seabed is a long way down."
+          }
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "name": {
+        "easy": "Something special",
+        "full": "Something special"
+      },
+      "options": [
+        {
+          "id": "light",
+          "name": {
+            "easy": "A glowing light",
+            "full": "A glowing light"
+          },
+          "good": ["twilight", "midnight"],
+          "yes": {
+            "easy": "It can glow to find a friend, trick a hunter or bring food closer.",
+            "full": "Making light helps it to find a mate, confuse a hunter or attract food."
+          },
+          "no": {
+            "easy": "A small glow is not much use here.",
+            "full": "A small glow makes little difference here."
+          }
+        },
+        {
+          "id": "school",
+          "name": {
+            "easy": "Lots of friends",
+            "full": "Lots of friends"
+          },
+          "good": ["sunlight"],
+          "yes": {
+            "easy": "In a big group, it is hard for a hunter to pick one.",
+            "full": "In a school, a hunter finds it hard to pick out one fish."
+          },
+          "no": {
+            "easy": "There is not enough food here for a crowd.",
+            "full": "There is too little food here to feed a crowd."
+          }
+        },
+        {
+          "id": "mouth",
+          "name": {
+            "easy": "An enormous mouth",
+            "full": "An enormous mouth"
+          },
+          "good": ["midnight", "abyssal"],
+          "yes": {
+            "easy": "Food is hard to find, so it can eat anything it meets.",
+            "full": "Meals are rare, so a huge mouth means that no chance is wasted."
+          },
+          "no": {
+            "easy": "There is plenty of small food here. A huge mouth slows it down.",
+            "full": "Food is easier to find here, and such a large mouth slows it down."
+          }
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "Red light does not reach the deep sea. Red animals look black there.",
+        "full": "Red light does not reach ocean depths, so deep-sea animals that are red appear black and are harder to see."
+      },
+      "fact": true,
+      "source": "d-noaa-red"
+    },
+    {
+      "text": {
+        "easy": "Most animals that live between 200 and 1,000 metres can make light.",
+        "full": "In open water between 200 and 1,000 metres deep, about 80 percent of animals can make their own light."
+      },
+      "fact": true,
+      "source": "d-noaa-biolum"
+    },
+    {
+      "text": {
+        "easy": "Water presses harder the deeper you go.",
+        "full": "The pressure grows by one atmosphere for about every 10 metres you go down."
+      },
+      "fact": true,
+      "source": "d-noaa-pressure"
+    },
+    {
+      "text": {
+        "easy": "Many bony fish have a bag of gas inside, which helps them to float. Sharks do not.",
+        "full": "A swim bladder is a gas-filled organ that lets bony fish stay at one depth without swimming. Sharks and rays do not have one."
+      },
+      "fact": true,
+      "source": "d-w-bladder"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "ui": {
+    "speed": {
+      "easy": "Speed of the water",
+      "full": "Speed of the flow"
+    },
+    "ms": {
+      "easy": "{n} metres a second",
+      "full": "{n} metres a second"
+    },
+    "smooth": {
+      "easy": "Smooth sheet",
+      "full": "Smooth sheet"
+    },
+    "rough": {
+      "easy": "Printed shark skin",
+      "full": "Printed shark skin"
+    },
+    "pic": {
+      "easy": "Two flat sheets in flowing water. The smooth sheet’s drag is 100. The shark skin’s drag is {n}.",
+      "full": "A flow tank with two sheets: one smooth, one covered in tiny printed shark scales. Setting the smooth sheet’s drag at 100, the shark skin’s is {n}."
+    },
+    "drag": {
+      "easy": "Drag: how hard the water pulls",
+      "full": "Drag, with the smooth sheet set at 100"
+    },
+    "less": {
+      "easy": "Shark skin drags less here",
+      "full": "Shark skin has {n}% less drag at this speed"
+    },
+    "more": {
+      "easy": "Shark skin drags more here",
+      "full": "Shark skin has {n}% more drag at this speed"
+    },
+    "same": {
+      "easy": "They are the same here",
+      "full": "There is no difference at this speed"
+    },
+    "log": {
+      "easy": "Record this test",
+      "full": "Record this result"
+    },
+    "table": {
+      "easy": "Your tests",
+      "full": "Your tests"
+    },
+    "col": {
+      "easy": "Speed",
+      "full": "Speed"
+    },
+    "close": {
+      "easy": "Real shark skin, very close up",
+      "full": "Real shark skin, very close up"
+    },
+    "photo": {
+      "easy": "A photograph from a powerful microscope. Rows of small overlapping scales, each with ridges that run along it and a pointed end.",
+      "full": "A photograph from a powerful microscope. Rows of small overlapping scales, each with ridges that run along it and a pointed end."
+    },
+    "credit": {
+      "easy": "Dogfish skin. Photo: Viana and Carvalho, 2020, Zoosystematics and Evolution 96(2), CC BY 4.0. Cropped.",
+      "full": "Dogfish skin. Photo: Viana and Carvalho, 2020, Zoosystematics and Evolution 96(2), CC BY 4.0. Cropped."
+    },
+    "limits": {
+      "easy": "What we do not know yet",
+      "full": "The limits of the evidence"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "Which sheet will the water pull on less?",
+      "full": "Which sheet will have less drag, the smooth one or the one like shark skin?"
+    },
+    "options": [
+      {
+        "easy": "The smooth sheet",
+        "full": "The smooth sheet"
+      },
+      {
+        "easy": "The shark skin",
+        "full": "The shark skin"
+      },
+      {
+        "easy": "It depends on the speed",
+        "full": "It depends on the speed"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "Test some speeds to find out.",
+        "full": "You predicted the smooth sheet. Test slow and fast water."
+      },
+      {
+        "easy": "Test some speeds to find out.",
+        "full": "You predicted the shark skin. Test slow and fast water."
+      },
+      {
+        "easy": "Test some speeds to find out.",
+        "full": "You predicted that it depends. Test slow and fast water."
+      }
+    ]
+  },
+  "data": [
+    [0.129, -8.72],
+    [0.23, -3.5],
+    [0.345, 0],
+    [0.581, 15.1]
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "Scientists printed a sheet like shark skin and put it in flowing water. These are their results.",
+        "full": "In 2014, scientists printed a sheet like the skin of a mako shark, and tested it in a flow tank. The shark skin had 8.7 per cent less drag in slow water, but 15 per cent more in the fastest water."
+      },
+      "source": "a-jeb-shark",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "When a robot made the sheet swim, it went 6.6 per cent faster than a smooth one.",
+        "full": "When a robot made the sheets swim, the shark skin moved 6.6 per cent faster than the smooth one, but only for one way of moving."
+      },
+      "source": "a-nature-shark",
+      "fact": true
+    }
+  ],
+  "limits": [
+    {
+      "text": {
+        "easy": "The printed scales were bigger than real ones.",
+        "full": "The printed scales were larger than real ones, which are only about 0.15 mm long. A printer could not make them that small."
+      },
+      "source": "a-jeb-shark",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The tests were slow. Big sharks can swim much faster.",
+        "full": "The tests used small sheets in slow water. They tell us little about large sharks at high speed."
+      },
+      "source": "a-jeb-shark",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Nobody has measured this on a real, swimming shark. Scientists are still finding out.",
+        "full": "So we cannot say how much a living shark is helped by its skin. Scientists are still working on it."
+      }
+    }
+  ],
+  "between": {
+    "text": {
+      "easy": "The dots on the line were measured. The line between them is a guess.",
+      "full": "Only four speeds are given in the report. Values between them are estimated with straight lines."
+    }
+  }
+}

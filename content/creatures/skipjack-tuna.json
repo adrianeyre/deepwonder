@@ -1,0 +1,203 @@
+{
+  "id": "skipjack-tuna",
+  "name": "Skipjack tuna",
+  "species": "Katsuwonus pelamis",
+  "site": "bluewater",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.8,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 80 cm long. That is about as long as a guitar.",
+      "full": "It is commonly 80 centimetres long, and the longest known was 108 centimetres."
+    },
+    "source": "m-flmnh-skipjack"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 22,
+    "depth": [2, 70],
+    "speed": 2.8,
+    "shy": 2.5,
+    "special": ["feed"],
+    "seasons": ["summer", "autumn"]
+  },
+  "season": {
+    "text": {
+      "easy": "It comes here in summer and autumn, when the sea is warm.",
+      "full": "It follows warm water. Nearly all records round the Azores are from June to October."
+    },
+    "source": "m-gbif-skipjack-tuna"
+  },
+  "look": {
+    "easy": "It is a fat, shiny fish with dark stripes on its tummy.",
+    "full": "A strong, torpedo-shaped fish with a dark blue back, a silver belly and four to six dark stripes along it."
+  },
+  "hint": {
+    "easy": "Look for a fast crowd with stripy tummies.",
+    "full": "Watch the blue for a fast, shining shoal. Count the stripes when it turns."
+  },
+  "facts": [
+    {
+      "id": "school",
+      "behaviour": "school",
+      "text": {
+        "easy": "It swims with lots of friends.",
+        "full": "Skipjack swim in schools. Sometimes they travel along with sharks or whales."
+      },
+      "source": "m-flmnh-skipjack"
+    },
+    {
+      "id": "stripes",
+      "text": {
+        "easy": "Look for dark stripes on its tummy. Other tuna here do not have them.",
+        "full": "The four to six dark lines along its belly tell it apart from other tuna in the same sea."
+      },
+      "source": "m-flmnh-skipjack"
+    },
+    {
+      "id": "feed",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats little fish, squid and shrimps.",
+        "full": "It is not fussy. It chases fish such as herring, and also eats crustaceans and squid."
+      },
+      "source": "m-noaa-skipjack"
+    },
+    {
+      "id": "warm",
+      "text": {
+        "easy": "This fish can keep its body a bit warm.",
+        "full": "Most fish are as cold as the sea. A skipjack has special blood vessels that save heat, so it is partly warm-blooded."
+      },
+      "source": "m-flmnh-skipjack"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "Its eggs hatch in about one day!",
+        "full": "A female can lay up to 2 million eggs in a year. Each one hatches after about a day."
+      },
+      "source": "m-noaa-skipjack"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, squid and shrimps.",
+      "full": "It eats fish, crustaceans, squid and other molluscs."
+    },
+    "source": "m-fishbase-skipjack"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in tropical and warm seas all round the world, and travels a long way."
+    },
+    "source": "m-fishbase-skipjack"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger. Lots of people eat it, so we must not take too many.",
+      "full": "Least Concern. It was last checked in 2021."
+    },
+    "source": "m-fishbase-skipjack"
+  },
+  "quiz": [
+    {
+      "id": "stripes",
+      "ask": {
+        "easy": "Where are its stripes?",
+        "full": "Where does a skipjack have dark stripes?"
+      },
+      "options": [
+        {
+          "easy": "On its eyes",
+          "full": "Round its eyes"
+        },
+        {
+          "easy": "On its tummy",
+          "full": "Along its belly"
+        },
+        {
+          "easy": "It has none",
+          "full": "It has no stripes"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look at it from below.",
+        "full": "Look at the silver part."
+      },
+      "why": {
+        "easy": "It has dark stripes on its tummy.",
+        "full": "Four to six dark lines run along its belly."
+      },
+      "source": "m-flmnh-skipjack"
+    },
+    {
+      "id": "hatch",
+      "ask": {
+        "easy": "How long do its eggs take to hatch?",
+        "full": "How long does a skipjack egg take to hatch?"
+      },
+      "options": [
+        {
+          "easy": "About one day",
+          "full": "About one day"
+        },
+        {
+          "easy": "A whole year",
+          "full": "About a year"
+        },
+        {
+          "easy": "Until you are grown up",
+          "full": "About ten years"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very quick!",
+        "full": "You could nearly wait for it."
+      },
+      "why": {
+        "easy": "The eggs hatch in about one day.",
+        "full": "Each egg hatches after about a day."
+      },
+      "source": "m-noaa-skipjack"
+    },
+    {
+      "id": "warm",
+      "ask": {
+        "easy": "What is special about its body?",
+        "full": "What is unusual about a skipjack’s body?"
+      },
+      "options": [
+        {
+          "easy": "It is made of glass",
+          "full": "You can see through it"
+        },
+        {
+          "easy": "It has no bones",
+          "full": "It has no bones"
+        },
+        {
+          "easy": "It is a bit warm",
+          "full": "It is partly warm-blooded"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Most fish are cold.",
+        "full": "Special blood vessels save something."
+      },
+      "why": {
+        "easy": "It can keep its body a bit warm.",
+        "full": "Special blood vessels save heat."
+      },
+      "source": "m-flmnh-skipjack"
+    }
+  ],
+  "eats": ["small fish", "squid", "crustaceans"],
+  "traits": ["has fins", "has stripes", "swims in groups", "swims fast", "lives in warm water"]
+}

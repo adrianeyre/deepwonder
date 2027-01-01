@@ -1,0 +1,61 @@
+{
+  "packs": {
+    "system": {
+      "download": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+      "sha256": "b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107"
+    },
+    "hair01": {
+      "download": "https://files.makehumancommunity.org/asset_packs/hair01/hair01_cc0.zip",
+      "sha256": "49445d69848a313ec41a9970f6a0fe4bcf925c9f1c6ef40a76f119c2e07940c9"
+    },
+    "hair02": {
+      "download": "https://files.makehumancommunity.org/asset_packs/hair02/hair02_ccby.zip",
+      "sha256": "c681e5efd37df4007a52253a8d071aedbfe3b614f199d8dae4ae76d5bd7d95c9"
+    },
+    "mpfb": {
+      "download": "https://codeload.github.com/makehumancommunity/mpfb2/zip/refs/heads/master"
+    }
+  },
+  "skin": "system/skins/young_caucasian_male/young_lightskinned_male_diffuse.png",
+  "eyes": "system/eyes/materials/brown_eye.png",
+  "brows": "system/eyebrows/eyebrow001/eyebrow001.png",
+  "lashes": "system/eyelashes/eyelashes02/eyelashes02.png",
+  "hair": {
+    "short": { "picture": "system/hair/short02/short02_diffuse.png" },
+    "side": { "picture": "system/hair/short03/short03_diffuse.png" },
+    "back": { "picture": "system/hair/short04/short04_diffuse.png" },
+    "curls": { "picture": "system/hair/afro01/afro_diffuse.png" },
+    "bob": { "picture": "system/hair/bob02/bob02_diffuse.png" },
+    "fringe": {
+      "picture": "hair01/hair/toigo_blunt_bob_with_bangs/AuburnHair.png",
+      "title": "Blunt bob with bangs",
+      "author": "MargaretToigo",
+      "licence": "CC0",
+      "source": "http://www.makehumancommunity.org/node/1681"
+    },
+    "long": { "picture": "system/hair/long01/long01_diffuse.png" },
+    "ponytail": { "picture": "system/hair/ponytail01/ponytail01_diffuse.png" },
+    "braid": { "picture": "system/hair/braid01/braid01_diffuse.png" },
+    "rows": {
+      "picture": "hair02/hair/elvs_braided_rows/mh_cornrowstex1.png",
+      "title": "Braided rows",
+      "author": "Elvaerwyn",
+      "licence": "CC BY",
+      "source": "http://www.makehumancommunity.org/node/1659"
+    },
+    "puffs": {
+      "picture": "hair02/hair/elvs_micky_afro/afrotexture1.png",
+      "title": "Micky afro",
+      "author": "Elvaerwyn",
+      "licence": "CC BY",
+      "source": "http://www.makehumancommunity.org/node/2817"
+    },
+    "curly": {
+      "picture": "hair02/hair/elvs_wavy_bob/black.png",
+      "title": "Wavy bob",
+      "author": "Elvaerwyn",
+      "licence": "CC BY",
+      "source": "http://www.makehumancommunity.org/node/1551"
+    }
+  }
+}

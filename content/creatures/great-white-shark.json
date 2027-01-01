@@ -1,0 +1,187 @@
+{
+  "id": "great-white-shark",
+  "name": "Great white shark",
+  "species": "Carcharodon carcharias",
+  "site": "kelp",
+  "group": "shark or ray",
+  "size": {
+    "metres": 4,
+    "measure": "long",
+    "text": {
+      "easy": "A grown-up female is more than 4.5 metres long. That is longer than a car.",
+      "full": "Adult males are 3.4 to 4 metres long, and adult females 4.6 to 4.9 metres. The longest measured was about 6 metres."
+    },
+    "source": "wikipedia-great-white-shark"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [4, 40],
+    "speed": 1.6,
+    "shy": 4,
+    "rare": true,
+    "special": ["hunt"]
+  },
+  "look": {
+    "easy": "It is grey on top and white below, with black eyes and a pointed nose.",
+    "full": "A heavy shark, grey above and white below, with a cone-shaped snout, black eyes and large triangular teeth."
+  },
+  "hint": {
+    "easy": "It is rare. Look far out past the kelp for a big grey shape with a pointed nose.",
+    "full": "It is a rare sight. Watch the open water beyond the kelp for a large shark that is grey above and white below."
+  },
+  "facts": [
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its teeth can be longer than your finger.",
+        "full": "Its triangular teeth can be 7.5 centimetres long."
+      },
+      "source": "wikipedia-great-white-shark"
+    },
+    {
+      "id": "sprint",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It mostly swims slowly. It can also dash at 24 kilometres an hour.",
+        "full": "It cruises at walking pace, but can sprint at 24 kilometres an hour."
+      },
+      "source": "wikipedia-great-white-shark"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "The babies are more than 1 metre long when they are born.",
+        "full": "The mother gives birth to 2 to 10 live pups, each 1 to 1.6 metres long."
+      },
+      "source": "wikipedia-great-white-shark"
+    },
+    {
+      "id": "orca",
+      "text": {
+        "easy": "Even this shark has to be careful. Orcas hunt it!",
+        "full": "Orcas kill great white sharks. People first saw this near San Francisco in 1997."
+      },
+      "source": "wikipedia-great-white-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, rays, seals and sea lions.",
+      "full": "It eats fish, rays, other sharks, seals, sea lions and dead whales."
+    },
+    "source": "wikipedia-great-white-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near the coast in many parts of the world.",
+      "full": "It lives in coastal waters of all the major oceans."
+    },
+    "source": "wikipedia-great-white-shark"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. People catch too many.",
+      "full": "Vulnerable."
+    },
+    "source": "wikipedia-great-white-shark"
+  },
+  "quiz": [
+    {
+      "id": "hunter",
+      "ask": {
+        "easy": "Which animal hunts the great white shark?",
+        "full": "Which animal hunts the great white shark?"
+      },
+      "options": [
+        {
+          "easy": "The orca",
+          "full": "The orca"
+        },
+        {
+          "easy": "The sea otter",
+          "full": "The sea otter"
+        },
+        {
+          "easy": "The crab",
+          "full": "The crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is black and white.",
+        "full": "It is black and white."
+      },
+      "why": {
+        "easy": "Orcas hunt great white sharks.",
+        "full": "Orcas hunt great white sharks."
+      },
+      "source": "wikipedia-great-white-shark"
+    },
+    {
+      "id": "baby",
+      "ask": {
+        "easy": "How long is a baby great white?",
+        "full": "How long is a baby great white?"
+      },
+      "options": [
+        {
+          "easy": "More than 1 metre",
+          "full": "More than 1 metre"
+        },
+        {
+          "easy": "As small as a pea",
+          "full": "As small as a pea"
+        },
+        {
+          "easy": "10 metres",
+          "full": "10 metres"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is longer than your arm.",
+        "full": "It is longer than your arm."
+      },
+      "why": {
+        "easy": "It is more than 1 metre long when it is born.",
+        "full": "It is more than 1 metre long when it is born."
+      },
+      "source": "wikipedia-great-white-shark"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is its belly?",
+        "full": "What colour is its belly?"
+      },
+      "options": [
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its name.",
+        "full": "Look at its name."
+      },
+      "why": {
+        "easy": "It is white below and grey above.",
+        "full": "Its underside is white and its back is grey."
+      },
+      "source": "wikipedia-great-white-shark"
+    }
+  ],
+  "eats": ["fish", "seal", "sea lion", "dead animals"],
+  "traits": ["has fins", "has live young", "longer than a car", "lives in cool water"]
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en-GB" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>deepwonder: a free ocean exploring game for children aged 7 to 11</title>
+    <meta
+      name="description"
+      content="Explore %SITES% real places in the ocean with Scuba and a Submarine, and meet %CREATURES% sea creatures. A free learning game for ages 7 to 11, with no adverts or accounts."
+    />
+    <link rel="canonical" href="%SITE%" />
+    <meta name="robots" content="%ROBOTS%" />
+    <meta name="author" content="Adrian Eyre" />
+    <meta name="application-name" content="deepwonder" />
+    <meta name="theme-color" content="#062a38" />
+    <meta name="color-scheme" content="light" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+
+    <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="icon" href="./icons/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" sizes="180x180" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="deepwonder" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="deepwonder" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:url" content="%SITE%" />
+    <meta property="og:title" content="deepwonder: explore the real ocean" />
+    <meta
+      property="og:description"
+      content="Dive into %SITES% real places and meet %CREATURES% sea creatures. A free learning game for ages 7 to 11, with no adverts or accounts."
+    />
+    <meta property="og:image" content="%SITE%share.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="A green turtle swims over purple coral, beside the name deepwonder"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="deepwonder: explore the real ocean" />
+    <meta
+      name="twitter:description"
+      content="Dive into %SITES% real places and meet %CREATURES% sea creatures. Free, for ages 7 to 11."
+    />
+    <meta name="twitter:image" content="%SITE%share.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="A green turtle swims over purple coral, beside the name deepwonder"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "%SITE%#website",
+            "url": "%SITE%",
+            "name": "deepwonder",
+            "inLanguage": "en-GB",
+            "publisher": { "@id": "%SITE%#author" }
+          },
+          { "@type": "Person", "@id": "%SITE%#author", "name": "Adrian Eyre" },
+          {
+            "@type": ["VideoGame", "WebApplication", "LearningResource"],
+            "@id": "%SITE%#game",
+            "url": "%SITE%",
+            "name": "deepwonder",
+            "description": "An underwater adventure in which children explore real places in the ocean, scan the animals that live there and learn sourced facts about them.",
+            "image": "%SITE%share.jpg",
+            "inLanguage": "en-GB",
+            "applicationCategory": "GameApplication",
+            "gamePlatform": "Web browser",
+            "operatingSystem": "Any",
+            "browserRequirements": "Needs JavaScript and WebGL 2",
+            "genre": ["Educational", "Exploration"],
+            "playMode": "SinglePlayer",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+            "typicalAgeRange": "7-11",
+            "learningResourceType": "Educational game",
+            "educationalUse": ["Exploration", "Classroom activity"],
+            "about": ["Marine biology", "Oceanography", "Sea creatures"],
+            "accessMode": ["visual", "auditory", "textual"],
+            "accessibilityFeature": [
+              "captions",
+              "audioDescription",
+              "readingOrder",
+              "largePrint",
+              "structuralNavigation"
+            ],
+            "accessibilityHazard": "noFlashingHazard",
+            "accessibilityControl": [
+              "fullKeyboardControl",
+              "fullMouseControl",
+              "fullTouchControl",
+              "fullSwitchControl"
+            ],
+            "license": "https://github.com/adrianeyre/deepwonder/blob/main/LICENSE",
+            "author": { "@id": "%SITE%#author" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- The game replaces everything in here when it starts. Until then, it is an ordinary page. -->
+    <div id="root">
+      <main class="title">
+        <div class="title-card">
+          <h1>deepwonder</h1>
+          <p class="lead">Explore the real ocean, and see what lives there.</p>
+          <p>
+            A free game for children aged 7 to 11. Swim with Scuba, go deep in a Submarine, scan sea creatures
+            and learn facts that you can check. There are no accounts and no adverts.
+          </p>
+          <noscript><p>The game needs JavaScript. You can read these pages without it.</p></noscript>
+          <p class="title-links">
+            <a href="creatures/">All the Creatures</a> <a href="dive-sites/">All the Dive Sites</a>
+          </p>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

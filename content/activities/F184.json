@@ -1,0 +1,251 @@
+{
+  "intro": {
+    "easy": "Every family is different. Pick what works for you.",
+    "full": "Every family has its own budget, needs and time. Nobody has to do everything. Choose anything that suits you, and leave the rest."
+  },
+  "big": {
+    "easy": "This is not a test. Small choices are welcome, and so is doing nothing today.",
+    "full": "Some of these were solved by a law, not by shoppers, so nobody has to fix the sea with a shopping basket. Pick only what you would like to try."
+  },
+  "choose": {
+    "easy": "Choose a part of the shop",
+    "full": "Choose an aisle"
+  },
+  "date": {
+    "easy": "Date of this information",
+    "full": "Date of this information"
+  },
+  "add": {
+    "easy": "We will try this",
+    "full": "Add to our list"
+  },
+  "added": {
+    "easy": "On your list",
+    "full": "On your list"
+  },
+  "list": {
+    "easy": "Our list",
+    "full": "Our family’s list"
+  },
+  "empty": {
+    "easy": "Nothing here yet.",
+    "full": "Your list is empty. Choose anything that you would like to try."
+  },
+  "name": "Ocean-friendly shopping list",
+  "what": {
+    "easy": "What do we know?",
+    "full": "What is known"
+  },
+  "aisles": [
+    {
+      "id": "bath",
+      "icon": "hand",
+      "name": {
+        "easy": "Bathroom",
+        "full": "Bathroom"
+      },
+      "ideas": [
+        {
+          "id": "wipes",
+          "label": {
+            "easy": "Use a cloth, or put wipes in the bin",
+            "full": "Use a washable cloth, or bin every wipe"
+          },
+          "date": "18 November 2025",
+          "note": {
+            "text": {
+              "easy": "Wipes block pipes, and many end up on beaches.",
+              "full": "All wet wipes can block sewers. A survey found an average of 20 on every 100 metres of UK beach, and a law has been passed to end the sale of wipes that contain plastic."
+            },
+            "fact": true,
+            "source": "c-wipes"
+          }
+        },
+        {
+          "id": "buds",
+          "label": {
+            "easy": "Pick cotton buds with paper sticks",
+            "full": "Pick cotton buds with paper sticks"
+          },
+          "date": "1 October 2020",
+          "note": {
+            "text": {
+              "easy": "Shops in England cannot sell plastic ones now.",
+              "full": "England ended the sale of cotton buds with plastic stems in October 2020. Many now have paper stems."
+            },
+            "fact": true,
+            "source": "c-buds"
+          }
+        },
+        {
+          "id": "beads",
+          "label": {
+            "easy": "Face scrubs no longer have plastic beads",
+            "full": "You no longer need to check scrubs for plastic beads"
+          },
+          "date": "19 June 2018",
+          "note": {
+            "text": {
+              "easy": "This one is done! The law stopped them.",
+              "full": "This one is already solved. In 2018, bans on rinse-off products with plastic microbeads began across the UK."
+            },
+            "fact": true,
+            "source": "c-microbeads"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wash",
+      "icon": "shirt",
+      "name": {
+        "easy": "Washing",
+        "full": "Laundry"
+      },
+      "ideas": [
+        {
+          "id": "wear",
+          "label": {
+            "easy": "Wear it again before washing",
+            "full": "Wash clothes only when they need it"
+          },
+          "date": "27 September 2016",
+          "note": {
+            "text": {
+              "easy": "Each wash lets out tiny threads.",
+              "full": "A study found that one wash of synthetic clothes could release more than 700,000 tiny fibres. Fewer washes mean fewer fibres."
+            },
+            "fact": true,
+            "source": "c-fibres"
+          }
+        },
+        {
+          "id": "full",
+          "label": {
+            "easy": "Fill the machine",
+            "full": "Wait for a full load"
+          },
+          "date": "2021",
+          "note": {
+            "text": {
+              "easy": "A full machine lets out fewer threads.",
+              "full": "A study of polyester found that a small load released about five times as many fibres from the same weight of cloth as a full one."
+            },
+            "fact": true,
+            "source": "c-fibres-load"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "icon": "compass",
+      "name": {
+        "easy": "Fish counter",
+        "full": "Fish and seafood"
+      },
+      "ideas": [
+        {
+          "id": "ask",
+          "label": {
+            "easy": "Ask where the fish comes from",
+            "full": "Ask what it is, where it was caught, and how"
+          },
+          "date": "2026",
+          "note": {
+            "text": {
+              "easy": "Good shops are happy to tell you.",
+              "full": "Seafood can come from fisheries that keep fish stocks healthy and protect habitats. You can ask the shop about its fish."
+            },
+            "fact": true,
+            "source": "c-sustainable-seafood"
+          }
+        },
+        {
+          "id": "label",
+          "label": {
+            "easy": "Look for a label that others have checked",
+            "full": "Look for a label that is checked independently"
+          },
+          "date": "2026",
+          "note": {
+            "text": {
+              "easy": "Some labels mean that experts have checked.",
+              "full": "Some labels are given only after an independent group has checked a fishery against set standards. No label is perfect, but it is a useful start."
+            },
+            "fact": true,
+            "source": "c-ecolabel"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "icon": "bin",
+      "name": {
+        "easy": "Lunches and bags",
+        "full": "Packed lunches and bags"
+      },
+      "ideas": [
+        {
+          "id": "bag",
+          "label": {
+            "easy": "Bring the bags that you already have",
+            "full": "Bring the bags that you already have"
+          },
+          "date": "31 July 2023",
+          "note": {
+            "text": {
+              "easy": "Shops in England now give out far fewer bags.",
+              "full": "The number of single-use bags sold by the main shops in England has fallen by more than 98 per cent since 2014. Any bag that is used again and again will do."
+            },
+            "fact": true,
+            "source": "c-bags"
+          }
+        },
+        {
+          "id": "box",
+          "label": {
+            "easy": "Use a lunch box or a bottle again",
+            "full": "Reuse any box or bottle"
+          },
+          "date": "2026",
+          "note": {
+            "text": {
+              "easy": "Food wrappers are often found on beaches.",
+              "full": "Food packaging is one of the most common finds on beach cleans. An old tub works as well as a new lunch box."
+            },
+            "fact": true,
+            "source": "c-noaa-help"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sun",
+      "icon": "light",
+      "name": {
+        "easy": "Sun cream",
+        "full": "Sun protection"
+      },
+      "ideas": [
+        {
+          "id": "cover",
+          "label": {
+            "easy": "Wear a hat and a long top too",
+            "full": "Wear a hat, a long top and shade as well"
+          },
+          "date": "2022",
+          "note": {
+            "text": {
+              "easy": "Always protect your skin. Clothes help, and they do not wash off.",
+              "full": "Always protect your skin first. Some sunscreen chemicals wash off and may harm corals, and scientists are still studying how much. Clothing and shade cut down the amount that you need."
+            },
+            "fact": true,
+            "source": "c-sunscreen"
+          }
+        }
+      ]
+    }
+  ]
+}

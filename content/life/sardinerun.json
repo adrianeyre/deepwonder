@@ -1,0 +1,625 @@
+[
+  {
+    "kind": "animal",
+    "id": "dusky-shark",
+    "name": "Dusky shark",
+    "species": "Carcharhinus obscurus",
+    "site": "sardinerun",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF has 25 records in a box round the Wild Coast, some of them at 8 to 12 metres, most in June and July. The article on the sardine run says that these sharks come closer to the shore during the run.",
+      "source": "l-gbif-wild-coast-dusky-shark"
+    },
+    "size": {
+      "metres": 2.8,
+      "measure": "long",
+      "source": "l-fishbase-carcharhinus-obscurus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/8561593",
+        "checked": "Outline from the side, low first fin on the back, long front fins and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/109191460",
+        "checked": "Rounded snout, place of the eye, gill slits and front fin"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Carcharhinus-obscurus.html",
+        "checked": "Usual length"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [5, 70],
+      "speed": 1.7,
+      "shy": 3,
+      "special": ["hunt"],
+      "hunts": "sardine"
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.65
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "spinner-shark",
+    "name": "Spinner shark",
+    "species": "Carcharhinus brevipinna",
+    "site": "sardinerun",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF has 28 records in a box round the Wild Coast, some at 1 to 12 metres, and some from June to August.",
+      "source": "l-gbif-wild-coast-spinner-shark"
+    },
+    "size": {
+      "metres": 2.2,
+      "measure": "long",
+      "source": "l-fishbase-carcharhinus-brevipinna"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/72097431",
+        "checked": "Whole outline from the side, small first fin set far back, black tips on the fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/82121942",
+        "checked": "Long pointed snout and slender body from below"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Carcharhinus-brevipinna.html",
+        "checked": "Usual length"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [2, 60],
+      "speed": 2,
+      "shy": 3,
+      "special": ["hunt"],
+      "hunts": "sardine"
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ragged-tooth-shark",
+    "name": "Ragged-tooth shark",
+    "species": "Carcharias taurus",
+    "site": "sardinerun",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF has 214 records in a box round the Wild Coast at 6 to 16 metres, most of them from May to August.",
+      "source": "l-gbif-wild-coast-ragged-tooth-shark"
+    },
+    "size": {
+      "metres": 2.5,
+      "measure": "long",
+      "source": "l-fishbase-carcharias-taurus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/416591586",
+        "checked": "Outline from the side: two fins of nearly the same size on the back, set far back, and the long upper lobe of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/217881232",
+        "checked": "Open mouth with long thin teeth, small eye, flat snout"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/112121524",
+        "checked": "Head from the side: the snout, eye, and how the teeth stick out"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [12, 45],
+      "speed": 0.9,
+      "shy": 2,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "indo-pacific-bottlenose-dolphin",
+    "name": "Indo-Pacific bottlenose dolphin",
+    "species": "Tursiops aduncus",
+    "site": "sardinerun",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF has 72 records in a box round the Wild Coast, two of the first three within 15 km of this site.",
+      "source": "l-gbif-wild-coast-indo-pacific-bottlenose-dolphin"
+    },
+    "size": {
+      "metres": 2.4,
+      "measure": "long",
+      "source": "l-wikipedia-indo-pacific-bottlenose-dolphin"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/927755",
+        "checked": "Outline from the side, long beak, curved fin on the back and flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/31249853",
+        "checked": "Shades of grey on the back and sides"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/70501058",
+        "checked": "Pale belly, and the crease between the beak and the forehead"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [1, 40],
+      "speed": 2.4,
+      "shy": 1.5,
+      "breath": 45,
+      "special": ["leap", "hunt"],
+      "hunts": "sardine",
+      "group": true
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "southern-right-whale",
+    "name": "Southern right whale",
+    "species": "Eubalaena australis",
+    "site": "sardinerun",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF has 15 records in a box round the Wild Coast, all with a month from July to November, and two of them within 15 km of this site.",
+      "source": "l-gbif-wild-coast-southern-right-whale"
+    },
+    "size": {
+      "metres": 14,
+      "measure": "long",
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/399482023",
+        "checked": "Whole outline in the water: thick body without a fin on the back, wide flippers and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/26838108",
+        "checked": "Arched mouth line, place of the eye, and the rough patches on the snout, lip and over the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/20988646",
+        "checked": "Bonnet and the row of rough patches along the snout"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [3, 45],
+      "speed": 1.4,
+      "shy": 4,
+      "breath": 70,
+      "special": ["fluke"],
+      "seasons": ["winter", "spring"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.18
+    },
+    "when": {
+      "note": "In winter it travels north to the coasts of South Africa and other countries to have its calves. The dated GBIF records in this box are from July to November.",
+      "source": "l-wikipedia-southern-right-whale"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cape-fur-seal",
+    "name": "Cape fur seal",
+    "species": "Arctocephalus pusillus",
+    "site": "sardinerun",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF has 26 records in a box round the Wild Coast, the first of them near its colonies in Algoa Bay, further south. It is a visitor here, so it does not come ashore.",
+      "source": "l-gbif-wild-coast-cape-fur-seal"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "long",
+      "source": "l-adw-arctocephalus-pusillus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/42439989",
+        "checked": "Shape from above in the water, long front flippers held out and hind flippers together"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/111483685",
+        "checked": "Pointed snout, small ears, whiskers and thick neck"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/23809673",
+        "checked": "Colours of wet fur, and dark bare flippers"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 45],
+      "speed": 2.2,
+      "shy": 1.5,
+      "breath": 45,
+      "special": ["hunt"],
+      "hunts": "sardine"
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cape-cormorant",
+    "name": "Cape cormorant",
+    "species": "Phalacrocorax capensis",
+    "site": "sardinerun",
+    "group": "bird",
+    "lives": {
+      "note": "A regular visitor to the coast of KwaZulu-Natal, mainly from July to November, and usually within 20 km of the land. GBIF has 3,471 records in a box round the Wild Coast.",
+      "source": "l-birdlife-sa-cape-cormorant"
+    },
+    "size": {
+      "metres": 1.09,
+      "measure": "wide",
+      "source": "l-oiseaux-cape-cormorant"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/605984485",
+        "checked": "Bird in flight: neck held out, shape of the wings and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/582390651",
+        "checked": "Head: orange bare skin, turquoise eye and hooked bill"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/703975961",
+        "checked": "Dark glossy feathers and proportions of the body"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 7,
+      "depth": [0, 60],
+      "speed": 9,
+      "shy": 2,
+      "air": [2, 8]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "white-chinned-petrel",
+    "name": "White-chinned petrel",
+    "species": "Procellaria aequinoctialis",
+    "site": "sardinerun",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has 2,088 records in a box round the Wild Coast, most of them from June to October.",
+      "source": "l-gbif-wild-coast-white-chinned-petrel"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "wide",
+      "source": "l-wikipedia-white-chinned-petrel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/210299489",
+        "checked": "Long narrow wings and body in flight, seen from the side"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/17255642",
+        "checked": "Ivory bill with dark lines, hooked tip and tubes, and the white chin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/197932780",
+        "checked": "Wings held bent, and the short tail"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 120],
+      "speed": 9,
+      "shy": 2.5,
+      "air": [1.5, 9]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "shy-albatross",
+    "name": "Shy albatross",
+    "species": "Thalassarche cauta",
+    "site": "sardinerun",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has 227 records in a box round the Wild Coast, most of them from June to October. One of the first is 60 km from this site.",
+      "source": "l-gbif-wild-coast-shy-albatross"
+    },
+    "size": {
+      "metres": 2.4,
+      "measure": "wide",
+      "source": "l-wikipedia-shy-albatross"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Shy_Albatross_with_Mars_bar_0A2A0034.jpg",
+        "checked": "Shape of the wings from the front, and how they bend"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/20008",
+        "checked": "White underwing with a narrow black edge and dark tip"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/165371719",
+        "checked": "Head: grey and yellow bill, dark brow and white crown"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 2,
+      "depth": [0, 120],
+      "speed": 10,
+      "shy": 2.5,
+      "air": [2, 14]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "king-mackerel",
+    "name": "King mackerel",
+    "species": "Scomberomorus commerson",
+    "site": "sardinerun",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 18 records in a box round the Wild Coast, two of them at 20 and 25 metres, eight in June and July. FishBase gives 10 to 70 metres.",
+      "source": "l-gbif-wild-coast-king-mackerel"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "long",
+      "source": "l-fishbase-scomberomorus-commerson"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/218054568",
+        "checked": "Outline from the side, fins, small finlets and wavy bars"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/5608682",
+        "checked": "Head: long jaws and large eye, and how the bars break up"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/218055148",
+        "checked": "Slender body and thin tail lobes"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 4,
+      "depth": [10, 60],
+      "speed": 2.6,
+      "shy": 3,
+      "special": ["hunt"],
+      "hunts": "sardine"
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "garrick",
+    "name": "Garrick",
+    "species": "Lichia amia",
+    "site": "sardinerun",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 89 records in a box round the Wild Coast, one of them at 4 metres. The article on the sardine run says that garrick were caught in the nets with the sardines.",
+      "source": "l-gbif-wild-coast-garrick"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "l-fishbase-lichia-amia"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Carangidae_Lichia_amia_1.1.jpg",
+        "checked": "Outline from the side, tall front lobes of the two long fins, and forked tail"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Lichia_amia.jpg",
+        "checked": "Silver and grey colours, dark fin tips, curved line along the side"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/226174190",
+        "checked": "Head and mouth, and the place of the fins under the body"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 4,
+      "depth": [2, 40],
+      "speed": 2.4,
+      "shy": 2.5,
+      "special": ["hunt"],
+      "hunts": "sardine"
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bluefish",
+    "name": "Bluefish",
+    "species": "Pomatomus saltatrix",
+    "site": "sardinerun",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 309 records in a box round the Wild Coast, 162 of them in May and June. It is called shad or elf in South Africa.",
+      "source": "l-gbif-wild-coast-bluefish"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "l-fishbase-pomatomus-saltatrix"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/7431456",
+        "checked": "Outline from the side, low first fin, tail and dark mark at the front fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/416590842",
+        "checked": "Strong lower jaw, yellow eye and gill cover"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Pomatomus_saltatrix_287704526.jpg",
+        "checked": "Silver and blue-grey colours out of the water"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 18,
+      "depth": [2, 50],
+      "speed": 2,
+      "shy": 2.2,
+      "special": ["hunt"],
+      "hunts": "sardine"
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "geelbek",
+    "name": "Geelbek",
+    "species": "Atractoscion aequidens",
+    "site": "sardinerun",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 289 records in a box round the Wild Coast, most of them from April to June. FishBase gives 15 to 200 metres.",
+      "source": "l-gbif-wild-coast-geelbek"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "long",
+      "source": "l-fishbase-atractoscion-aequidens"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/177100989",
+        "checked": "Whole outline from the side, notched fin on the back, short fin under the tail and hollow tail edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/177823079",
+        "checked": "Coppery back, yellow in the mouth and yellowish tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Atractoscion-aequidens.html",
+        "checked": "Usual length and depth"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 8,
+      "depth": [18, 100],
+      "speed": 1.3,
+      "shy": 2.2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-guitarfish",
+    "name": "Giant guitarfish",
+    "species": "Rhynchobatus djiddensis",
+    "site": "sardinerun",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF has 24 records in a box round the Wild Coast at 4 to 30 metres, one of them 55 km from this site.",
+      "source": "l-gbif-wild-coast-giant-guitarfish"
+    },
+    "size": {
+      "metres": 2.4,
+      "measure": "long",
+      "source": "l-fishbase-rhynchobatus-djiddensis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/625284219",
+        "checked": "Outline from the side and above: pointed head, two tall fins and shark-like tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/377554",
+        "checked": "Shape of the head and front fins from above, rows of white spots, eye and dark spot"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/194845889",
+        "checked": "Rows of spots along the back, and the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [10, 35],
+      "speed": 1,
+      "shy": 2,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "seasons": ["summer"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.55
+    },
+    "when": {
+      "note": "Adults move south down the coast in summer and return to northern KwaZulu-Natal and Mozambique with the onset of winter.",
+      "source": "l-ori-giant-guitarfish"
+    }
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "m-gbif-galapagos-garden-eel": {
+    "title": "Records of Heteroconger klausewitzi round the Galápagos Islands, 1.6 S to 0.8 N and 89 to 92.2 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2403130&decimalLatitude=-1.6,0.8&decimalLongitude=-92.2,-89&limit=5"
+  },
+  "m-gbif-galapagos-pacific-seahorse": {
+    "title": "Records of Hippocampus ingens round the Galápagos Islands, 1.6 S to 0.8 N and 89 to 92.2 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5201050&decimalLatitude=-1.6,0.8&decimalLongitude=-92.2,-89&limit=5"
+  },
+  "m-gbif-cocos-olive-ridley": {
+    "title": "Records of Lepidochelys olivacea round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2442153&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "m-gbif-cocos-guineafowl-puffer": {
+    "title": "Records of Arothron meleagris round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2407418&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "m-gbif-cocos-booby": {
+    "title": "Records of Sula leucogaster, which then included Sula brewsteri, round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2480975&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "m-fb-galapagos-garden-eel": {
+    "title": "Heteroconger klausewitzi, Galapagos garden eel",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Heteroconger-klausewitzi.html"
+  },
+  "m-stri-galapagos-garden-eel": {
+    "title": "Heteroconger klausewitzi",
+    "publisher": "Smithsonian Tropical Research Institute",
+    "url": "https://biogeodb.stri.si.edu/sftep/en/thefishes/species/459"
+  },
+  "m-ga-spotted-garden-eel": {
+    "title": "Spotted garden eel",
+    "publisher": "Georgia Aquarium",
+    "url": "https://www.georgiaaquarium.org/animal/spotted-garden-eel/"
+  },
+  "m-fb-pacific-seahorse": {
+    "title": "Hippocampus ingens, Pacific seahorse",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hippocampus-ingens.html"
+  },
+  "m-adw-pacific-seahorse": {
+    "title": "Hippocampus ingens (giant seahorse)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Hippocampus_ingens/"
+  },
+  "m-gct-nazca-booby": {
+    "title": "Nazca booby",
+    "publisher": "Galapagos Conservation Trust",
+    "url": "https://galapagosconservation.org.uk/species/nazca-booby/"
+  },
+  "m-pmc-nazca-booby": {
+    "title": "Age effects on Nazca booby foraging performance: results from a 5-year study in Galápagos",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10253949/"
+  },
+  "m-gct-swallow-tailed-gull": {
+    "title": "Swallow-tailed gull",
+    "publisher": "Galapagos Conservation Trust",
+    "url": "https://galapagosconservation.org.uk/species/swallow-tailed-gull/"
+  },
+  "m-plos-swallow-tailed-gull": {
+    "title": "At-sea behavior varies with lunar phase in a nocturnal pelagic seabird, the swallow-tailed gull",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3582633/"
+  },
+  "m-mpg-swallow-tailed-gull": {
+    "title": "Lunar cycle determines hunting behaviour of nocturnal gulls",
+    "publisher": "Max Planck Society",
+    "url": "https://www.mpg.de/7061325/swallow-tailed-gulls"
+  },
+  "m-noaa-olive-ridley": {
+    "title": "Olive ridley turtle",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/olive-ridley-turtle"
+  },
+  "m-adw-olive-ridley": {
+    "title": "Lepidochelys olivacea",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Lepidochelys_olivacea/"
+  },
+  "m-fb-guineafowl-puffer": {
+    "title": "Arothron meleagris, Guineafowl puffer",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Arothron-meleagris.html"
+  },
+  "m-sdnhm-guineafowl-puffer": {
+    "title": "Arothron meleagris, guineafowl puffer and golden puffer",
+    "publisher": "San Diego Natural History Museum",
+    "url": "https://www.sdnhm.org/oceanoasis/fieldguide/arot-mel.html"
+  },
+  "m-bow-cocos-booby": {
+    "title": "Cocos Booby, Sula brewsteri",
+    "publisher": "Birds of the World, Cornell Lab of Ornithology",
+    "url": "https://birdsoftheworld.org/bow/species/cocboo1/cur/introduction"
+  },
+  "m-audubon-cocos-booby": {
+    "title": "Bird of the month: Cocos Booby",
+    "publisher": "Eastside Audubon",
+    "url": "https://www.eastsideaudubon.org/corvid-crier/2025/7/cocos-booby"
+  },
+  "m-adw-brown-booby": {
+    "title": "Sula leucogaster (brown booby)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Sula_leucogaster/"
+  }
+}

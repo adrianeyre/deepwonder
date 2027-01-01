@@ -1,0 +1,184 @@
+{
+  "ui": {
+    "day": {
+      "easy": "Where is the Moon?",
+      "full": "Days since new moon"
+    },
+    "dayV": {
+      "easy": "Day {n}",
+      "full": "Day {n}"
+    },
+    "hour": {
+      "easy": "Time of day",
+      "full": "Time of day"
+    },
+    "hourV": {
+      "easy": "{n}",
+      "full": "{n}"
+    },
+    "sun": {
+      "easy": "The Sun pulls too",
+      "full": "Include the pull of the Sun"
+    },
+    "new": {
+      "easy": "New moon",
+      "full": "New moon"
+    },
+    "first": {
+      "easy": "First quarter",
+      "full": "First quarter"
+    },
+    "full": {
+      "easy": "Full moon",
+      "full": "Full moon"
+    },
+    "last": {
+      "easy": "Last quarter",
+      "full": "Last quarter"
+    },
+    "go": {
+      "easy": "Move the Moon to",
+      "full": "Move the Moon to"
+    },
+    "moon": {
+      "easy": "Moon",
+      "full": "Moon"
+    },
+    "earth": {
+      "easy": "Earth",
+      "full": "Earth"
+    },
+    "toSun": {
+      "easy": "To the Sun",
+      "full": "To the Sun"
+    },
+    "shore": {
+      "easy": "Our beach",
+      "full": "Our beach"
+    },
+    "pic": {
+      "easy": "The Earth from above, with the Moon beside it, and a beach. The sea is {h} metres above its middle height.",
+      "full": "Left: the Earth seen from above the North Pole, with sea bulging towards the Moon and away from it. Right: a beach, with the sea {h} metres above or below its middle height, and a line showing the tide through the day."
+    },
+    "high": {
+      "easy": "Highest today",
+      "full": "High tide today"
+    },
+    "low": {
+      "easy": "Lowest today",
+      "full": "Low tide today"
+    },
+    "range": {
+      "easy": "Difference",
+      "full": "Difference between high and low"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "state": {
+      "easy": "This tide is",
+      "full": "This tide is"
+    },
+    "spring": {
+      "easy": "a spring tide",
+      "full": "a spring tide"
+    },
+    "neap": {
+      "easy": "a neap tide",
+      "full": "a neap tide"
+    },
+    "between": {
+      "easy": "in between",
+      "full": "in between"
+    },
+    "today": {
+      "easy": "The tide today",
+      "full": "The tide today"
+    },
+    "notscale": {
+      "easy": "Not to scale",
+      "full": "Not to scale"
+    }
+  },
+  "lead": {
+    "easy": "Move the Moon. Watch the sea on our beach.",
+    "full": "Move the Moon around the Earth, and watch the sea rise and fall on our beach. You can also press on the picture to place the Moon."
+  },
+  "goals": [
+    {
+      "id": "spring",
+      "text": {
+        "easy": "Find the biggest tide, called a spring tide",
+        "full": "Find a spring tide, with the biggest difference between high and low"
+      }
+    },
+    {
+      "id": "neap",
+      "text": {
+        "easy": "Find the smallest tide, called a neap tide",
+        "full": "Find a neap tide, with the smallest difference"
+      }
+    },
+    {
+      "id": "sun",
+      "text": {
+        "easy": "Turn the Sun’s pull off, and move the Moon",
+        "full": "Turn off the Sun’s pull, and see what is different"
+      }
+    },
+    {
+      "id": "day",
+      "text": {
+        "easy": "Move the time through a day",
+        "full": "Move the time, and see two high tides"
+      }
+    }
+  ],
+  "done": {
+    "easy": "Done",
+    "full": "Done"
+  },
+  "hints": [
+    {
+      "easy": "Look at new moon and full moon. Then look at a half moon.",
+      "full": "Compare a new or full moon with the first or last quarter."
+    }
+  ],
+  "win": {
+    "easy": "When Sun and Moon pull in line, tides are big. When they pull sideways, tides are small.",
+    "full": "When the Sun and Moon are in line, their pulls add up, and the tide is big. When they are at right angles, the Sun’s pull partly cancels the Moon’s, and the tide is small."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "The Sun is huge, but far away. Its pull on the tide is less than half of the Moon’s.",
+        "full": "The Sun’s effect on the tides is 46 per cent of the Moon’s. The Sun is far bigger, but it is much farther away."
+      },
+      "source": "a-w-tide",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Spring tides have nothing to do with springtime. They come twice in each moon month.",
+        "full": "Spring tides have nothing to do with the season. They happen twice in every lunar month, all year long."
+      },
+      "source": "a-noaa-spring",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "High tides come about 12 hours and 25 minutes apart.",
+        "full": "High tides come 12 hours and 25 minutes apart. The Moon moves on while the Earth turns, so each day the tide is about 50 minutes later."
+      },
+      "source": "a-noaa-lunar-day",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "Real tides are more tricky. Land gets in the way, and every beach is different.",
+      "full": "This page is simplified. It treats the Earth as covered in deep sea, with the Moon always above the equator. In fact land gets in the way, the shape of each coast changes the tide, and high water often comes hours after the Moon has passed. Our beach’s heights are an example."
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "scene": {
+    "easy": "The Submarine drifts through a jellyfish bloom",
+    "full": "The Submarine drifts through a jellyfish bloom"
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "The Submarine turns off its motor. We drift, so we do not hurt them.",
+        "full": "The Submarine stops its motor and drifts with the current, so that the jellyfish are not harmed."
+      }
+    },
+    {
+      "from": 0.3,
+      "text": {
+        "easy": "So many jellyfish! This is called a bloom.",
+        "full": "A sudden, huge gathering of jellyfish is called a bloom. Currents can sweep jellyfish together, and warm water full of food helps them to multiply."
+      },
+      "source": "d-bloom",
+      "fact": true
+    },
+    {
+      "from": 0.65,
+      "text": {
+        "easy": "They squeeze their bells to swim. The sea carries them too.",
+        "full": "A jellyfish squeezes its bell to push water out behind it. Mostly it goes where the current goes."
+      },
+      "source": "d-jellyfish",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "We are safe inside the Submarine. Do not swim into jellyfish.",
+        "full": "You are safe inside the Submarine. In real life, stay out of the water when there are many jellyfish."
+      }
+    },
+    {
+      "text": {
+        "easy": "Stung at the beach? Tell a grown-up. Ask a lifeguard for help.",
+        "full": "If you are stung on a real beach, tell an adult and ask a lifeguard or someone trained in first aid for help."
+      },
+      "source": "d-nhs-stings",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A grown-up can rinse it with seawater, then use very warm water. Do not use tap water or ice.",
+        "full": "An adult can rinse the sting with seawater, not fresh water, and soak it in very warm water for at least 30 minutes. Do not use ice, and do not wee on it."
+      },
+      "source": "d-nhs-stings",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Do not touch a jellyfish, even on the sand. After a sting, call 999 if someone finds it hard to breathe, feels faint or is very ill.",
+        "full": "Never touch tentacles with bare hands. Trouble with breathing, chest pain, a fit, fainting, vomiting, heavy bleeding or bad swelling is an emergency: call 999 in the UK, or the local emergency number."
+      },
+      "source": "d-nhs-stings",
+      "fact": true
+    }
+  ]
+}

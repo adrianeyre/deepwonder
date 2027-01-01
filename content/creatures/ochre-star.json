@@ -1,0 +1,210 @@
+{
+  "id": "ochre-star",
+  "name": "Ochre star",
+  "species": "Pisaster ochraceus",
+  "site": "kelp",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.25,
+    "measure": "wide",
+    "text": {
+      "easy": "It is about as wide as a dinner plate.",
+      "full": "Most are 10 to 25 centimetres across."
+    },
+    "source": "m-aop-ochre-star"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 6,
+    "depth": [4, 12],
+    "speed": 0.03,
+    "shy": 0.5,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a star with five thick arms. It is purple, with white bumps in lines.",
+    "full": "A star with five thick arms, rough with short white spines that join up like a net. Most are purple, but some are orange or brown."
+  },
+  "hint": {
+    "easy": "Look at the bottom, where the sea is not deep. Can you see a purple star?",
+    "full": "Stay in the shallowest part of the site, and search the bottom for five thick arms."
+  },
+  "facts": [
+    {
+      "id": "feet",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It walks very slowly on lots of tiny feet.",
+        "full": "Under its arms are rows of tube feet with suckers. It uses them to walk, and to hold on when waves crash over it."
+      },
+      "source": "m-aop-ochre-star"
+    },
+    {
+      "id": "mussels",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It pulls shells open with its feet to eat what is inside.",
+        "full": "It eats mostly mussels. It pulls the two halves of the shell apart with its feet and then pushes its own stomach inside."
+      },
+      "source": "m-marine-ochre-star"
+    },
+    {
+      "id": "colours",
+      "text": {
+        "easy": "Most are purple. Some are orange.",
+        "full": "On the open coast, about one in five is orange. Nobody is yet sure why their colours differ."
+      },
+      "source": "m-marine-ochre-star"
+    },
+    {
+      "id": "keystone",
+      "text": {
+        "easy": "It leaves room for other animals to live on the rocks.",
+        "full": "When a scientist took the stars away from some rocks, mussels filled all the space. Because one animal matters so much, he called it a “keystone species”."
+      },
+      "source": "m-aop-ochre-star"
+    },
+    {
+      "id": "arm",
+      "text": {
+        "easy": "It can grow a new arm!",
+        "full": "It can grow back an arm that it has lost, and it may live for 20 years."
+      },
+      "source": "m-marine-ochre-star"
+    },
+    {
+      "id": "brain",
+      "text": {
+        "easy": "It has no brain at all.",
+        "full": "It has no brain. A ring of nerves round its mouth joins the nerves that run along its arms."
+      },
+      "source": "m-adw-ochre-star"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mussels, snails and other small animals with shells.",
+      "full": "It eats mussels, and also barnacles, snails, limpets and chitons."
+    },
+    "source": "m-marine-ochre-star"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on rocky shores from Alaska to Mexico.",
+      "full": "It lives from Alaska to Baja California in Mexico. Most live on rocks between the tides, and some live down to 90 metres."
+    },
+    "source": "m-marine-ochre-star"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Many got sick and died. Now they are coming back.",
+      "full": "Not Evaluated. A disease killed a great many of them from 2013. Their numbers are now starting to recover."
+    },
+    "source": "m-w-ochre-star"
+  },
+  "quiz": [
+    {
+      "id": "walk",
+      "ask": {
+        "easy": "What does it walk on?",
+        "full": "What does an ochre star walk on?"
+      },
+      "options": [
+        {
+          "easy": "Two legs",
+          "full": "Its five sharp spines"
+        },
+        {
+          "easy": "Tiny feet",
+          "full": "Rows of tube feet"
+        },
+        {
+          "easy": "A tail",
+          "full": "One large foot"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "There are lots and lots of them.",
+        "full": "They have suckers and are under its arms."
+      },
+      "why": {
+        "easy": "It has lots of tiny feet.",
+        "full": "It walks on rows of tube feet with suckers."
+      },
+      "source": "m-aop-ochre-star"
+    },
+    {
+      "id": "lost",
+      "ask": {
+        "easy": "What happens if it loses an arm?",
+        "full": "What can it do if it loses an arm?"
+      },
+      "options": [
+        {
+          "easy": "It grows a new one",
+          "full": "Grow a new one"
+        },
+        {
+          "easy": "It gets a shell",
+          "full": "Borrow one from another star"
+        },
+        {
+          "easy": "It learns to fly",
+          "full": "Swim like a fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You can do this with a fingernail.",
+        "full": "Your fingernails do this too."
+      },
+      "why": {
+        "easy": "It can grow a new arm.",
+        "full": "It can grow back an arm that it has lost."
+      },
+      "source": "m-marine-ochre-star"
+    },
+    {
+      "id": "space",
+      "ask": {
+        "easy": "What filled the rocks when the stars were gone?",
+        "full": "What happened when a scientist took the stars away?"
+      },
+      "options": [
+        {
+          "easy": "Flowers",
+          "full": "Kelp grew everywhere"
+        },
+        {
+          "easy": "Ice",
+          "full": "The rocks turned purple"
+        },
+        {
+          "easy": "Mussels",
+          "full": "Mussels filled the space"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The star eats them.",
+        "full": "It is the star’s main food."
+      },
+      "why": {
+        "easy": "Mussels took all the space.",
+        "full": "With no stars to eat them, mussels filled all the space."
+      },
+      "source": "m-aop-ochre-star"
+    }
+  ],
+  "eats": ["mussel", "barnacle", "sea snail", "limpet"],
+  "traits": [
+    "has five arms",
+    "has tube feet",
+    "has no brain",
+    "lives near the bottom",
+    "can grow back an arm"
+  ]
+}

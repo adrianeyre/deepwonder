@@ -1,0 +1,72 @@
+{
+  "id": "vents",
+  "name": "Hydrothermal vents",
+  "place": "Mid-Atlantic Ridge",
+  "release": "1.0",
+  "position": [-44.8, 26.1],
+  "ways": ["submarine"],
+  "needsRating": 4000,
+  "terrain": {
+    "kind": "ridge",
+    "seed": 61,
+    "half": 95,
+    "shallow": 178,
+    "deep": 188
+  },
+  "depthScale": [
+    [20, 200],
+    [80, 2000],
+    [190, 3700]
+  ],
+  "water": {
+    "colour": "#031a2b",
+    "visibility": 48,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "rockdark",
+      "count": 320,
+      "depth": [170, 195]
+    }
+  ],
+  "props": ["vents", "marinesnow"],
+  "sound": "vent",
+  "about": {
+    "easy": "Hot water shoots out of the seabed here. It looks like black smoke.",
+    "full": "Water heated by molten rock pours from chimneys on the seabed. It can be hotter than 400 degrees Celsius. The black smoke is tiny grains of minerals."
+  },
+  "source": "wikipedia-hydrothermal-vent",
+  "facts": [
+    {
+      "id": "smoke",
+      "when": "landmark",
+      "text": {
+        "easy": "That is not real smoke. The hot water is full of tiny bits from the rock. They turn black when they meet the cold sea.",
+        "full": "This is not smoke from a fire. The hot water carries minerals that it dissolved from the rock below. When it meets the cold sea, they turn into tiny dark grains."
+      },
+      "source": "wikipedia-hydrothermal-vent"
+    },
+    {
+      "id": "no-sunlight",
+      "when": "landmark",
+      "text": {
+        "easy": "No sunlight gets down here, so no plants can grow. Tiny bacteria make food from the vent water instead. That food keeps all the other animals alive.",
+        "full": "Sunlight never reaches this place, so nothing here can live as plants do. Instead, bacteria make food with the energy in chemicals from the vent. All the larger animals here depend on them."
+      },
+      "source": "wikipedia-hydrothermal-vent"
+    },
+    {
+      "id": "chimneys",
+      "text": {
+        "easy": "The chimneys are made of minerals from the hot water. They grow bit by bit.",
+        "full": "The chimneys build themselves. Minerals from the hot water settle around the opening and harden, layer upon layer."
+      },
+      "source": "wikipedia-hydrothermal-vent"
+    }
+  ],
+  "whyNotScuba": {
+    "easy": "It is much too deep. The water would press too hard on a diver.",
+    "full": "These vents are over 3,000 metres down, far deeper than any Scuba diver can go."
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "ui": {
+    "how": {
+      "easy": "Each person sees a different map. Share what you find out. Find the right place together.",
+      "full": "Each person looks at a different instrument and marks the squares that fit. Then everybody puts the marks together to find the one right place."
+    },
+    "time": {
+      "easy": "A Mission has three searches. We expect it to take 10 to 20 minutes, and there is no clock.",
+      "full": "A Mission has three searches. We expect it to take 10 to 20 minutes, and there is no clock."
+    },
+    "people": {
+      "easy": "How many people are playing?",
+      "full": "How many people are playing?"
+    },
+    "mission": {
+      "easy": "Choose a Mission",
+      "full": "Choose a Mission"
+    },
+    "begin": {
+      "easy": "Begin the Mission",
+      "full": "Begin the Mission"
+    },
+    "search": {
+      "easy": "Search {n} of 3",
+      "full": "Search {n} of 3"
+    },
+    "pass": {
+      "easy": "Give the device to Person {n}.",
+      "full": "Pass the device to Person {n}. The others look away for a moment."
+    },
+    "ready": {
+      "easy": "I am Person {n}",
+      "full": "I am Person {n}"
+    },
+    "job": {
+      "easy": "Your job",
+      "full": "Your job"
+    },
+    "depth": {
+      "easy": "Depth gauge",
+      "full": "Depth gauge"
+    },
+    "bed": {
+      "easy": "Seabed sampler",
+      "full": "Seabed sampler"
+    },
+    "life": {
+      "easy": "Animal spotter",
+      "full": "Animal spotter"
+    },
+    "temp": {
+      "easy": "Thermometer",
+      "full": "Thermometer"
+    },
+    "depthW": {
+      "easy": "Good for somebody who likes numbers",
+      "full": "Good for somebody who likes numbers"
+    },
+    "bedW": {
+      "easy": "Good for somebody who looks closely",
+      "full": "Good for somebody who looks closely"
+    },
+    "lifeW": {
+      "easy": "Good for the youngest player",
+      "full": "Good for the youngest player"
+    },
+    "tempW": {
+      "easy": "Good for somebody who likes comparing",
+      "full": "Good for somebody who likes comparing"
+    },
+    "tap": {
+      "easy": "Tap every square that fits. Then press done.",
+      "full": "Tap every square that fits your clue. You can use the arrow and Tab keys too. Then press done."
+    },
+    "check": {
+      "easy": "Done",
+      "full": "Done"
+    },
+    "look": {
+      "easy": "Some squares need another look. They have a ring round them.",
+      "full": "Look again at the squares with a ring round them."
+    },
+    "fine": {
+      "easy": "That is right. {n} squares fit your clue.",
+      "full": "That is right. {n} squares fit your clue."
+    },
+    "on": {
+      "easy": "Pass it on",
+      "full": "Pass it on"
+    },
+    "square": {
+      "easy": "Square {id}: {what}",
+      "full": "Square {id}: {what}"
+    },
+    "marked": {
+      "easy": "marked",
+      "full": "marked"
+    },
+    "team": {
+      "easy": "All together",
+      "full": "All together"
+    },
+    "teamN": {
+      "easy": "Each sign shows that one instrument says yes. Find the square with all four signs.",
+      "full": "Each sign means that one instrument fits. Talk about it, then choose the one square with all four signs."
+    },
+    "signs": {
+      "easy": "Square {id}: {what}",
+      "full": "Square {id}: {what}"
+    },
+    "noSign": {
+      "easy": "no signs",
+      "full": "no signs"
+    },
+    "wrong": {
+      "easy": "Not all four signs are there. Which one is missing?",
+      "full": "That square does not have all four signs. Which instrument says no there?"
+    },
+    "found": {
+      "easy": "You found it together!",
+      "full": "You found it together!"
+    },
+    "next": {
+      "easy": "Next search",
+      "full": "Next search"
+    },
+    "last": {
+      "easy": "Finish the Mission",
+      "full": "Finish the Mission"
+    },
+    "finish": {
+      "easy": "You did it, team!",
+      "full": "You did it, team!"
+    },
+    "again": {
+      "easy": "Another Mission",
+      "full": "Another Mission"
+    },
+    "stop": {
+      "easy": "Stop the Mission",
+      "full": "Stop the Mission"
+    },
+    "each": {
+      "easy": "{a} found out something that the others could not see.",
+      "full": "{a} found out something that the others could not see."
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "c": {
+      "easy": "{n} °C",
+      "full": "{n} °C"
+    },
+    "sand": {
+      "easy": "sand",
+      "full": "sand"
+    },
+    "mud": {
+      "easy": "mud",
+      "full": "mud"
+    },
+    "rock": {
+      "easy": "rock",
+      "full": "rock"
+    },
+    "shells": {
+      "easy": "shells",
+      "full": "shells"
+    },
+    "cDepth": {
+      "easy": "It is deeper than {n} metres.",
+      "full": "It is deeper than {n} metres."
+    },
+    "cBed": {
+      "easy": "The seabed there is {x}.",
+      "full": "The seabed there is {x}."
+    },
+    "cLife": {
+      "easy": "There is a {x} nearby.",
+      "full": "There is a {x} nearby."
+    },
+    "cTemp": {
+      "easy": "The water is colder than {n} °C.",
+      "full": "The water is colder than {n} °C."
+    }
+  },
+  "missions": [
+    {
+      "id": "camera",
+      "name": {
+        "easy": "The lost camera",
+        "full": "The lost camera"
+      },
+      "about": {
+        "easy": "A camera fell off the Boat. Where is it?",
+        "full": "The crew lost an underwater camera, which was filming on the seabed. Find where it landed, then the two places that it filmed."
+      },
+      "others": ["octopus", "clownfish", "green-turtle", "seahorse", "parrotfish", "giant-clam", "manta-ray"],
+      "searches": [
+        {
+          "what": {
+            "easy": "Find the camera.",
+            "full": "Find the camera."
+          },
+          "done": {
+            "easy": "There it is, on the sand! It is still filming.",
+            "full": "There it is, on the sand! It is still filming."
+          },
+          "life": "octopus",
+          "bed": "sand",
+          "depth": 20,
+          "temp": 22
+        },
+        {
+          "what": {
+            "easy": "Now find the first place that it filmed.",
+            "full": "Now find the first place that it filmed."
+          },
+          "done": {
+            "easy": "A clownfish swims past its anemone, just as in the film.",
+            "full": "A clownfish swims past its anemone, just as in the film."
+          },
+          "life": "clownfish",
+          "bed": "rock",
+          "depth": 10,
+          "temp": 26
+        },
+        {
+          "what": {
+            "easy": "Now find the last place that it filmed.",
+            "full": "Now find the last place that it filmed."
+          },
+          "done": {
+            "easy": "A green turtle rests here. The film is complete!",
+            "full": "A green turtle rests here. The film is complete!"
+          },
+          "life": "green-turtle",
+          "bed": "shells",
+          "depth": 15,
+          "temp": 24
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "name": {
+        "easy": "The strange song",
+        "full": "The strange song"
+      },
+      "about": {
+        "easy": "A microphone heard a song. Who sang it?",
+        "full": "An underwater microphone recorded a strange song. Follow it through three places to find the singer."
+      },
+      "others": ["grey-seal", "common-dolphin", "humpback-whale", "orca", "basking-shark", "brown-crab"],
+      "searches": [
+        {
+          "what": {
+            "easy": "Find the microphone.",
+            "full": "Find the microphone."
+          },
+          "done": {
+            "easy": "The microphone is safe. The song came from further out.",
+            "full": "The microphone is safe. The song came from further out."
+          },
+          "life": "grey-seal",
+          "bed": "rock",
+          "depth": 30,
+          "temp": 12
+        },
+        {
+          "what": {
+            "easy": "Find where the song was loudest.",
+            "full": "Find where the song was loudest."
+          },
+          "done": {
+            "easy": "It is louder here, and it comes from deeper water.",
+            "full": "It is louder here, and it comes from deeper water."
+          },
+          "life": "common-dolphin",
+          "bed": "mud",
+          "depth": 60,
+          "temp": 10
+        },
+        {
+          "what": {
+            "easy": "Find the singer.",
+            "full": "Find the singer."
+          },
+          "done": {
+            "easy": "It is a humpback whale! Mystery solved.",
+            "full": "It is a humpback whale! Mystery solved."
+          },
+          "life": "humpback-whale",
+          "bed": "sand",
+          "depth": 90,
+          "temp": 8
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "name": {
+        "easy": "The deep garden",
+        "full": "The deep garden"
+      },
+      "about": {
+        "easy": "Scientists need three samples from the cold, deep sea.",
+        "full": "Scientists want to study life in the cold, deep sea. Find the three places where they should collect samples."
+      },
+      "others": [
+        "giant-isopod",
+        "lanternfish",
+        "dumbo-octopus",
+        "anglerfish",
+        "vampire-squid",
+        "giant-squid",
+        "gulper-eel",
+        "sperm-whale"
+      ],
+      "searches": [
+        {
+          "what": {
+            "easy": "Find the place for the mud sample.",
+            "full": "Find the place for the mud sample."
+          },
+          "done": {
+            "easy": "The mud here is soft and full of tiny shells.",
+            "full": "The mud here is soft and full of tiny shells."
+          },
+          "life": "giant-isopod",
+          "bed": "mud",
+          "depth": 400,
+          "temp": 9
+        },
+        {
+          "what": {
+            "easy": "Find the place for the water sample.",
+            "full": "Find the place for the water sample."
+          },
+          "done": {
+            "easy": "The water here is dark, still and very cold.",
+            "full": "The water here is dark, still and very cold."
+          },
+          "life": "lanternfish",
+          "bed": "shells",
+          "depth": 500,
+          "temp": 7
+        },
+        {
+          "what": {
+            "easy": "Find the place for the last picture.",
+            "full": "Find the place for the last picture."
+          },
+          "done": {
+            "easy": "A dumbo octopus drifts past. What a picture!",
+            "full": "A dumbo octopus drifts past. What a picture!"
+          },
+          "life": "dumbo-octopus",
+          "bed": "rock",
+          "depth": 3000,
+          "temp": 5
+        }
+      ]
+    }
+  ]
+}

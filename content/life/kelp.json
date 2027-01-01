@@ -1,0 +1,1069 @@
+[
+  {
+    "kind": "animal",
+    "id": "horn-shark",
+    "name": "Horn shark",
+    "species": "Heterodontus francisci",
+    "site": "kelp",
+    "lives": {
+      "note": "Recorded in Monterey Bay, which is close to the north end of its range. Usually 2 to 11 metres deep, on rock and in kelp.",
+      "source": "kelp-fb-horn-shark"
+    },
+    "size": {
+      "metres": 0.95,
+      "measure": "long",
+      "source": "kelp-fb-horn-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Heterodontus-francisci.html",
+        "checked": "Up to 122 cm. Usual depth, food, active at night."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Horn_shark",
+        "checked": "Usual size about 1 m. Ridge above each eye, blunt head, a spine in front of each back fin."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/102710",
+        "checked": "Photographs: brown body with small black spots, high back fins."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [4, 20],
+      "speed": 0.5,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["hide", "rest"],
+      "night": {
+        "style": "patrol",
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    },
+    "when": {
+      "note": "It rests in caves and cracks by day, and hunts at night.",
+      "source": "kelp-fb-horn-shark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "swell-shark",
+    "name": "Swell shark",
+    "species": "Cephaloscyllium ventriosum",
+    "site": "kelp",
+    "lives": {
+      "note": "Central California to Mexico, usually 5 to 37 metres deep, on rock with seaweed.",
+      "source": "kelp-fb-swell-shark"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "long",
+      "source": "kelp-fb-swell-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Cephaloscyllium-ventriosum.html",
+        "checked": "Up to 110 cm. Depth, home and activity at night."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Swell_shark",
+        "checked": "Usual size about 90 cm. Flat head, wide mouth, both back fins far back."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/59223",
+        "checked": "Photographs: dark saddles and pale and dark spots on a yellow brown body."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [5, 37],
+      "speed": 0.5,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["hide", "rest"],
+      "night": {
+        "style": "patrol",
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    },
+    "when": {
+      "note": "It rests in cracks by day, and swims at night.",
+      "source": "kelp-fb-swell-shark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bat-ray",
+    "name": "Bat ray",
+    "species": "Myliobatis californica",
+    "site": "kelp",
+    "lives": {
+      "note": "Oregon to the Gulf of California, from the shore to 108 metres, in bays and kelp forests.",
+      "source": "kelp-fb-bat-ray"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "wide",
+      "source": "kelp-fb-bat-ray"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Myliobatis-californica.html",
+        "checked": "Common width 100 cm, up to 180 cm. Depth and home."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bat_ray",
+        "checked": "Photographs: pointed wings, raised blunt head, eyes at the sides, thin long tail with a spine."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/51491",
+        "checked": "Photographs: dark brown to black above, white below."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [4, 40],
+      "speed": 1.1,
+      "shy": 2.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "wings",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "pacific-angel-shark",
+    "name": "Pacific angel shark",
+    "species": "Squatina californica",
+    "site": "kelp",
+    "lives": {
+      "note": "Common from Tomales Bay south, usually 3 to 46 metres deep, on sand near rock and kelp.",
+      "source": "kelp-fb-pacific-angel-shark"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "long",
+      "source": "kelp-fb-pacific-angel-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Squatina-californica.html",
+        "checked": "Up to 152 cm. Usual depth, and that it buries itself in sand."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pacific_angelshark",
+        "checked": "Broad fins like wings, mouth at the front of the head, two small back fins on the tail."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/113051",
+        "checked": "Photographs: sand colour with dark and pale spots, outline from above."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [5, 46],
+      "speed": 0.7,
+      "shy": 1.8,
+      "hugsBottom": true,
+      "buries": true,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-sea-bass",
+    "name": "Giant sea bass",
+    "species": "Stereolepis gigas",
+    "site": "kelp",
+    "lives": {
+      "note": "Rare this far north, but it is recorded in Monterey Bay. Rocks and the edge of kelp, 5 to 46 metres.",
+      "source": "kelp-fb-giant-sea-bass"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "long",
+      "source": "kelp-fb-giant-sea-bass"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Stereolepis-gigas.html",
+        "checked": "Up to 250 cm. Depth and range, from Humboldt Bay to Mexico."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Giant_sea_bass",
+        "checked": "Longest measured about 2 m. Huge head and mouth, spiny back fin that folds low."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/52169",
+        "checked": "Photographs: grey brown with large dark spots, small eye, almost square tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [6, 45],
+      "speed": 0.7,
+      "shy": 2,
+      "special": ["clean", "rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.55
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "lingcod",
+    "name": "Lingcod",
+    "species": "Ophiodon elongatus",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to Mexico, on rock and in kelp beds, mostly 10 to 100 metres.",
+      "source": "kelp-fb-lingcod"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "kelp-fb-lingcod"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Ophiodon-elongatus.html",
+        "checked": "Up to 152 cm. Depth and range."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lingcod",
+        "checked": "Long body, large mouth with sharp teeth, one long back fin with a notch."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/52539",
+        "checked": "Photographs: grey brown with dark blotches and copper spots."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [8, 100],
+      "speed": 0.7,
+      "shy": 1.6,
+      "hugsBottom": true,
+      "special": ["rest", "hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cabezon",
+    "name": "Cabezon",
+    "species": "Scorpaenichthys marmoratus",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to Mexico, on rock and in kelp beds, down to 200 metres.",
+      "source": "kelp-fb-cabezon"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "kelp-fb-cabezon"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Scorpaenichthys-marmoratus.html",
+        "checked": "Up to 99 cm. Depth, home and range."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cabezon_(fish)",
+        "checked": "Skin with no scales, broad head, a flap of skin on the snout and one above each eye."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/47638",
+        "checked": "Photographs: mottled red brown and olive, huge round side fins."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [4, 60],
+      "speed": 0.5,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest", "camouflage"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "kelp-bass",
+    "name": "Kelp bass",
+    "species": "Paralabrax clathratus",
+    "site": "kelp",
+    "lives": {
+      "note": "Rare in central California, but recorded at Monterey. In and near kelp, usually 3 to 25 metres.",
+      "source": "kelp-fb-kelp-bass"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "kelp-fb-kelp-bass"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Paralabrax-clathratus.html",
+        "checked": "Up to 72 cm. Usual depth and range."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Paralabrax_clathratus",
+        "checked": "Third to fifth back spines of similar height, deep notch behind them."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/108547",
+        "checked": "Photographs: olive brown back with pale square blotches, yellow edge on fins."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 5,
+      "depth": [4, 25],
+      "speed": 0.9,
+      "shy": 1.6,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "wolf-eel",
+    "name": "Wolf eel",
+    "species": "Anarrhichthys ocellatus",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to southern California, in dens in rock, from 1 to 226 metres.",
+      "source": "kelp-fb-wolf-eel"
+    },
+    "size": {
+      "metres": 1.7,
+      "measure": "long",
+      "source": "kelp-fb-wolf-eel"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Anarrhichthys-ocellatus.html",
+        "checked": "Up to 240 cm. Depth, range and dens."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wolf_eel",
+        "checked": "Blunt heavy head, strong front teeth, long back fin that runs to the point of the tail."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/60635",
+        "checked": "Photographs: grey body with dark eyespots, each with a pale ring."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [10, 80],
+      "speed": 0.5,
+      "shy": 1.4,
+      "hugsBottom": true,
+      "special": ["hide", "rest", "feed"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-rockfish",
+    "name": "Blue rockfish",
+    "species": "Sebastes mystinus",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska or Vancouver to Mexico, in large groups in and above kelp, near the surface and down to 90 metres.",
+      "source": "kelp-fb-blue-rockfish"
+    },
+    "size": {
+      "metres": 0.35,
+      "measure": "long",
+      "source": "kelp-fb-blue-rockfish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Sebastes-mystinus.html",
+        "checked": "Up to 61 cm. Range and schools."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Blue_rockfish",
+        "checked": "Depth, and its other name of Monterey fish. Oval body and small mouth."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/64471",
+        "checked": "Photographs: blue grey with darker mottling, dark bands from the eye."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [4, 60],
+      "speed": 0.9,
+      "shy": 1.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "treefish",
+    "name": "Treefish",
+    "species": "Sebastes serriceps",
+    "site": "kelp",
+    "lives": {
+      "note": "Rare in central California, but recorded at Monterey. San Francisco to Mexico, 5 to 90 metres, in cracks in rock.",
+      "source": "kelp-fb-treefish"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "kelp-fb-treefish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Sebastes-serriceps.html",
+        "checked": "Up to 41 cm. Depth and range."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Treefish",
+        "checked": "Dark bars on a yellow or olive body, large spines on the head."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/317370",
+        "checked": "Photographs: five or six dark bars, pink red lips, round tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [6, 60],
+      "speed": 0.5,
+      "shy": 1.4,
+      "hugsBottom": true,
+      "special": ["hide", "rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-kelpfish",
+    "name": "Giant kelpfish",
+    "species": "Heterostichus rostratus",
+    "site": "kelp",
+    "lives": {
+      "note": "California to Mexico, and recorded at Monterey. Among seaweed on rock, down to 40 metres.",
+      "source": "kelp-fb-giant-kelpfish"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "kelp-fb-giant-kelpfish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Heterostichus-rostratus.html",
+        "checked": "Up to 61 cm. Depth and home."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Giant_kelpfish",
+        "checked": "Long thin body like a blade of kelp, pointed snout, one back fin along the whole back."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/179820",
+        "checked": "Photographs: golden brown and green with pale blotches and a silver line, forked tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [4, 20],
+      "speed": 0.35,
+      "shy": 1.2,
+      "special": ["camouflage", "hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "grey-whale",
+    "name": "Grey whale",
+    "species": "Eschrichtius robustus",
+    "site": "kelp",
+    "lives": {
+      "note": "Passes Monterey Bay twice a year on its journey, close to the shore, and also goes into the kelp. Dives to 150 metres.",
+      "source": "kelp-sm-whale"
+    },
+    "size": {
+      "metres": 12.5,
+      "measure": "long",
+      "source": "c-grey-whale"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/399/Eschrichtius/robustus/gray-whale",
+        "checked": "Migration months, depth and visits to kelp forest."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gray_whale",
+        "checked": "Length 11 to 15 m. No back fin, but a low hump and a row of knuckles."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/41478",
+        "checked": "Photographs: mottled grey skin, patches of barnacles and whale lice, narrow arched head."
+      }
+    ],
+    "group": "mammal",
+    "when": {
+      "note": "Goes south from October to February, and north from February to July.",
+      "source": "kelp-sm-whale"
+    },
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 60],
+      "speed": 1.5,
+      "shy": 4,
+      "breath": 80,
+      "special": ["fluke"],
+      "seasons": ["winter", "spring"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "opalescent-squid",
+    "name": "Opalescent squid",
+    "species": "Doryteuthis opalescens",
+    "site": "kelp",
+    "lives": {
+      "note": "Lives in Monterey Bay, and comes near the shore in large groups to breed. Surface to 250 metres.",
+      "source": "kelp-sm-squid"
+    },
+    "size": {
+      "metres": 0.28,
+      "measure": "long",
+      "source": "kelp-sm-squid"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/154/Doryteuthis/opalescens/market-squid",
+        "checked": "Length 28 cm, depth, and its return to Monterey Bay."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Doryteuthis_opalescens",
+        "checked": "Fins about half as long as the body, eight arms and two long tentacles."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/153981",
+        "checked": "Photographs: clear white body with red brown spots, large eye."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [6, 120],
+      "speed": 0.9,
+      "shy": 2,
+      "special": ["jet"]
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.8,
+      "clear": 0.12
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "california-spiny-lobster",
+    "name": "California spiny lobster",
+    "species": "Panulirus interruptus",
+    "site": "kelp",
+    "lives": {
+      "note": "Now and then recorded in Monterey Bay, north of its usual home. The young drift there in warm years. Rocks, down to 65 metres.",
+      "source": "kelp-w-lobster"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "kelp-w-lobster"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/California_spiny_lobster",
+        "checked": "Body about 30 cm. No claws, two large antennae with spines, horns above the eyes. The size here includes the antennae."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/61371",
+        "checked": "Photographs: brick red to brown shell, orange lines on the legs, records at Monterey."
+      }
+    ],
+    "group": "crustacean",
+    "when": {
+      "note": "It hides in cracks by day, and comes out at night.",
+      "source": "kelp-w-lobster"
+    },
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [5, 40],
+      "speed": 0.25,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["hide"],
+      "night": {
+        "style": "bottom",
+        "special": ["feed"],
+        "hugsBottom": true
+      }
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "red-abalone",
+    "name": "Red abalone",
+    "species": "Haliotis rufescens",
+    "site": "kelp",
+    "lives": {
+      "note": "Kelp forests on the coast of central California, held tight to rock, mostly 6 to 40 metres.",
+      "source": "kelp-sm-abalone"
+    },
+    "size": {
+      "metres": 0.22,
+      "measure": "long",
+      "source": "kelp-w-abalone"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/120/Haliotis/rufescens",
+        "checked": "Home and depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Haliotis_rufescens",
+        "checked": "Up to 31 cm. Brick red shell with three or four open holes, black tentacles round the edge."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/56652",
+        "checked": "Photographs: low oval shell with growth on it, red rim."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "fixed",
+      "count": 4,
+      "depth": [5, 40],
+      "speed": 0,
+      "shy": 1
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sunflower-star",
+    "name": "Sunflower star",
+    "species": "Pycnopodia helianthoides",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to California, and seen in the Monterey Bay sanctuary, down to 435 metres. Very rare since a disease killed most of them in 2013.",
+      "source": "kelp-sm-sunflower"
+    },
+    "size": {
+      "metres": 0.65,
+      "measure": "wide",
+      "source": "kelp-sm-sunflower"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/36/Pycnopodia/helianthoides",
+        "checked": "40 to 65 cm wide, up to 26 arms, depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sunflower_sea_star",
+        "checked": "Soft skin, bundles of small spines, thousands of tube feet."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/47673",
+        "checked": "Photographs: orange, purple and brown, about 20 arms of uneven length."
+      }
+    ],
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [5, 60],
+      "speed": 0.06,
+      "shy": 0.5,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bat-star",
+    "name": "Bat star",
+    "species": "Patiria miniata",
+    "site": "kelp",
+    "lives": {
+      "note": "Very common in kelp forests round Monterey, down to 293 metres.",
+      "source": "kelp-sm-bat-star"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "wide",
+      "source": "kelp-sm-bat-star"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/52/Patiria/miniata/bat-star",
+        "checked": "About 20 cm wide. Home and depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Patiria_miniata",
+        "checked": "Short arms joined by webs, usually five."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/48830",
+        "checked": "Photographs: orange red with a rough skin of small plates, paler edge."
+      }
+    ],
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "fixed",
+      "count": 6,
+      "depth": [4, 45],
+      "speed": 0,
+      "shy": 0.5
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "spanish-shawl",
+    "name": "Spanish shawl",
+    "species": "Flabellinopsis iodinea",
+    "site": "kelp",
+    "lives": {
+      "note": "Common in southern and central California, on rock, down to 40 metres.",
+      "source": "kelp-w-shawl"
+    },
+    "size": {
+      "metres": 0.07,
+      "measure": "long",
+      "source": "kelp-w-shawl"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Flabellinopsis_iodinea",
+        "checked": "Up to 70 mm. Purple body, orange cerata, red rhinophores."
+      },
+      {
+        "url": "https://slugsite.us/bow/nudwk227.htm",
+        "checked": "Common in central California. How it bends its body to swim."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/194495",
+        "checked": "Photographs: cerata in thick rows along the back, two long purple mouth tentacles."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [4, 38],
+      "speed": 0.04,
+      "shy": 0.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "sway",
+      "beat": 0.3
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "giant-green-anemone",
+    "name": "Giant green anemone",
+    "species": "Anthopleura xanthogrammica",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to Panama, on rock with strong water movement, from the tide line to 15 metres.",
+      "source": "kelp-sm-anemone"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "wide",
+      "source": "kelp-sm-anemone"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/64/Anthopleura/xanthogrammica/giant-green-anemone",
+        "checked": "Crown up to 25 cm wide. Depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Anthopleura_xanthogrammica",
+        "checked": "Thick green tentacles in several rings, flat green disc."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/51659",
+        "checked": "Photographs: bright green, short column with bumps."
+      }
+    ],
+    "count": 70,
+    "depth": [2.5, 9],
+    "grows": [0.16, 0.3],
+    "sway": 0.1,
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "bull-kelp",
+    "name": "Bull kelp",
+    "species": "Nereocystis luetkeana",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to San Luis Obispo County in California, at the edges of kelp beds, down to 17 metres.",
+      "source": "kelp-sm-bull"
+    },
+    "size": {
+      "metres": 8.5,
+      "measure": "tall",
+      "source": "kelp-w-bull"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/75/Nereocystis/luetkeana",
+        "checked": "Range, depth and place at the edge of kelp beds."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nereocystis",
+        "checked": "One long stalk, one round float, 30 to 64 thin blades up to 4 m long. It can reach 36 m."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/120499",
+        "checked": "Photographs: blades that hang and stream from the float."
+      }
+    ],
+    "count": 36,
+    "depth": [9, 11],
+    "grows": [7.5, 9],
+    "sway": 0.06,
+    "on": "rock",
+    "tilt": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "feather-boa-kelp",
+    "name": "Feather boa kelp",
+    "species": "Egregia menziesii",
+    "site": "kelp",
+    "lives": {
+      "note": "Alaska to Mexico, on rock from the shore to 20 metres.",
+      "source": "kelp-sm-boa"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "tall",
+      "source": "kelp-sm-boa"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/73/Egregia/menziesii",
+        "checked": "Up to 10 m long, down to 20 m."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Egregia",
+        "checked": "Flat strap with small blades and small floats along both edges."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/67419",
+        "checked": "Photographs: olive brown straps, several from one holdfast."
+      }
+    ],
+    "count": 60,
+    "depth": [3.4, 15],
+    "grows": [1.5, 3],
+    "sway": 0.16,
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "surfgrass",
+    "name": "Surfgrass",
+    "species": "Phyllospadix torreyi",
+    "site": "kelp",
+    "lives": {
+      "note": "British Columbia to Mexico, on wave-beaten rock. In central California it is rarely below 5 metres.",
+      "source": "kelp-sm-surfgrass"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "tall",
+      "source": "kelp-sm-surfgrass"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/563/Phyllospadix/torreyi",
+        "checked": "Length and depth in central California."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Phyllospadix",
+        "checked": "A true grass with thin long leaves, which grows on rock."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/78562",
+        "checked": "Photographs: thick tufts of bright green narrow leaves, bent over by the water."
+      }
+    ],
+    "count": 200,
+    "depth": [2.5, 5],
+    "grows": [0.45, 0.9],
+    "sway": 0.24,
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "squid-egg-cluster",
+    "name": "Squid egg cluster",
+    "species": "Doryteuthis opalescens",
+    "site": "kelp",
+    "lives": {
+      "note": "The eggs of the opalescent squid, stuck to sand 10 to 50 metres deep. Monterey Bay is one of the main places.",
+      "source": "kelp-w-squid"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "wide",
+      "source": "kelp-w-squid"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Doryteuthis_opalescens",
+        "checked": "White egg cases like fingers, stuck to sand in groups, and their depth."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/153981",
+        "checked": "Photographs: soft white capsules that lean together with the water."
+      }
+    ],
+    "count": 60,
+    "depth": [10, 45],
+    "grows": [0.35, 0.6],
+    "sway": 0.05,
+    "on": "sand"
+  },
+  {
+    "kind": "thing",
+    "id": "sea-palm",
+    "name": "Sea palm",
+    "species": "Postelsia palmaeformis",
+    "site": "kelp",
+    "lives": {
+      "note": "British Columbia to San Luis Obispo County. It grows only on rock at the tide line, never under water all the time, so it stands here on top of rocks that reach the surface.",
+      "source": "kelp-sm-sea-palm"
+    },
+    "size": {
+      "metres": 3.7,
+      "measure": "tall",
+      "source": "kelp-sm-sea-palm"
+    },
+    "references": [
+      {
+        "url": "https://sanctuarysimon.org/dbtools/species-database/id/76/Postelsia/palmaeformis",
+        "checked": "Where it grows, and that it is not found below the tide."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Postelsia",
+        "checked": "50 to 75 cm tall. The size here includes the rock below the plants."
+      },
+      {
+        "url": "https://www.inaturalist.org/taxa/1267793",
+        "checked": "Photographs: thick bendy stalk with a crown of narrow grooved blades that hang down."
+      }
+    ],
+    "count": 3,
+    "depth": [2.7, 3.1],
+    "grows": [3.7, 3.7],
+    "sway": 0,
+    "tilt": 0,
+    "on": "rock",
+    "large": true,
+    "solid": {
+      "radius": 0.28,
+      "height": 0.8
+    },
+    "sink": 0.04
+  }
+]

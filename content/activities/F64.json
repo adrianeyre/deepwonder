@@ -1,0 +1,344 @@
+{
+  "choose": {
+    "easy": "Who would you like to visit?",
+    "full": "Who would you like to visit?"
+  },
+  "ask": {
+    "easy": "Ask something",
+    "full": "Ask something"
+  },
+  "captions": {
+    "easy": "The crew speak in captions. If you press the speaker, the Captain reads their words to you.",
+    "full": "The crew speak in captions only. Press the speaker, and the Captain will read their words aloud."
+  },
+  "pretend": {
+    "easy": "The crew are made up. Their jobs are real.",
+    "full": "These people are made up for the game, but their jobs are real."
+  },
+  "tryIt": {
+    "easy": "Lend a hand",
+    "full": "Lend a hand"
+  },
+  "says": {
+    "easy": "says",
+    "full": "says"
+  },
+  "crew": [
+    {
+      "id": "biologist",
+      "name": {
+        "easy": "Tomasz",
+        "full": "Tomasz"
+      },
+      "job": {
+        "easy": "Biologist",
+        "full": "Biologist"
+      },
+      "skin": "#e2b08c",
+      "hair": "#6a4526",
+      "style": "curly",
+      "top": "#1f6b5a",
+      "extra": "glasses",
+      "lines": [
+        {
+          "ask": {
+            "easy": "What do you do all day?",
+            "full": "What do you do all day?"
+          },
+          "say": {
+            "easy": "I find out what lives in the sea, and how it is getting on.",
+            "full": "I count animals, take samples of water, and try to work out how each part of the sea is getting on."
+          }
+        },
+        {
+          "ask": {
+            "easy": "How do you count fish?",
+            "full": "How do you count animals that keep moving?"
+          },
+          "say": {
+            "easy": "I count along a line, then I do it again on another day.",
+            "full": "I swim along a measured line and count what I see on both sides. Then I do it again, many times, because one count can be wrong."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What is the best part?",
+            "full": "What is the best part?"
+          },
+          "say": {
+            "easy": "Seeing something that I cannot name yet.",
+            "full": "Finding something that I cannot name. Then I get to ask questions for weeks."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What is hard about it?",
+            "full": "What is hard about it?"
+          },
+          "say": {
+            "easy": "Waiting! Most days I write numbers in rows.",
+            "full": "Patience. A minute of diving can mean an hour of typing in numbers."
+          }
+        },
+        {
+          "ask": {
+            "easy": "How could I do your job?",
+            "full": "How could I do your job?"
+          },
+          "say": {
+            "easy": "Look closely, draw what you see, and ask why. Later, study science.",
+            "full": "Start by watching closely and writing things down. Many ocean scientists then study for a degree, and get practice on projects."
+          },
+          "source": "c-oceanographer"
+        },
+        {
+          "ask": {
+            "easy": "Have you ever been wrong?",
+            "full": "Have you ever been wrong?"
+          },
+          "say": {
+            "easy": "Lots of times. I say so, and I look again.",
+            "full": "Often. When new evidence turns up, I change my mind and say so. That is how science works."
+          }
+        }
+      ],
+      "play": {
+        "ask": {
+          "easy": "I counted 12, 11, 13 and 45 fish. What should I do?",
+          "full": "My four counts are 12, 11, 13 and 45 fish. What should I do next?"
+        },
+        "options": [
+          {
+            "easy": "Count again, and check the 45",
+            "full": "Count again, and find out about the 45"
+          },
+          {
+            "easy": "Rub out the 45",
+            "full": "Quietly rub out the 45"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "Perhaps a shoal swam past. We need to know.",
+          "full": "A strange number may be a mistake, or something interesting. Hiding it helps nobody."
+        },
+        "why": {
+          "easy": "Right. A strange number is a clue.",
+          "full": "Right. It could be a slip, or a passing shoal. Either way I keep it and check."
+        }
+      }
+    },
+    {
+      "id": "engineer",
+      "name": {
+        "easy": "Adaeze",
+        "full": "Adaeze"
+      },
+      "job": {
+        "easy": "Engineer",
+        "full": "Engineer"
+      },
+      "skin": "#7a4a2c",
+      "hair": "#1d1512",
+      "style": "braids",
+      "top": "#c2571a",
+      "extra": "hearing",
+      "lines": [
+        {
+          "ask": {
+            "easy": "What do you do all day?",
+            "full": "What do you do all day?"
+          },
+          "say": {
+            "easy": "I keep the Boat and the Submarine working.",
+            "full": "I look after the engines, pumps, lights and batteries, on the Boat and in the Submarine."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What does a marine engineer do?",
+            "full": "What do marine engineers build?"
+          },
+          "say": {
+            "easy": "We build boats and submarines, and we mend them.",
+            "full": "Marine engineers build and repair boats, ships, submarines and platforms at sea."
+          },
+          "source": "c-engineer"
+        },
+        {
+          "ask": {
+            "easy": "Why is the Submarine round?",
+            "full": "Why does the cabin of a submarine have to be round?"
+          },
+          "say": {
+            "easy": "Deep water pushes hard. A round shape spreads the push.",
+            "full": "Deep water presses from every side. A round shape shares out that pressure, so no part takes too much."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What is in your pocket?",
+            "full": "What is in your pocket?"
+          },
+          "say": {
+            "easy": "A torch, a cloth and half a biscuit.",
+            "full": "A torch, a cloth, three spare fuses and half a biscuit. The biscuit is for emergencies."
+          }
+        },
+        {
+          "ask": {
+            "easy": "Do you ever get stuck?",
+            "full": "Do you ever get stuck?"
+          },
+          "say": {
+            "easy": "Yes. Then I draw the problem, and ask a friend.",
+            "full": "Yes. I draw the problem, take it apart in my head, and then ask somebody else to look."
+          }
+        },
+        {
+          "ask": {
+            "easy": "How could I do your job?",
+            "full": "How could I do your job?"
+          },
+          "say": {
+            "easy": "Build things, and mend things. Then learn at college, or on the job.",
+            "full": "Build things and take old things apart, with permission. You can then take a degree, or an apprenticeship and learn as you work."
+          },
+          "source": "c-engineer"
+        }
+      ],
+      "play": {
+        "ask": {
+          "easy": "A light on the Submarine will not come on. What shall I test first?",
+          "full": "One light on the Submarine has gone out. The others still work. What should I test first?"
+        },
+        "options": [
+          {
+            "easy": "The bulb",
+            "full": "That light and its own wire"
+          },
+          {
+            "easy": "The big battery",
+            "full": "The main battery"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "The other lights are still on.",
+          "full": "The main battery feeds all the lights, and the rest are fine."
+        },
+        "why": {
+          "easy": "Right. The battery must be fine.",
+          "full": "Right. The others work, so the battery is fine. The fault must be near that one light."
+        }
+      }
+    },
+    {
+      "id": "cook",
+      "name": {
+        "easy": "Idris",
+        "full": "Idris"
+      },
+      "job": {
+        "easy": "Cook",
+        "full": "Cook"
+      },
+      "skin": "#c08a5e",
+      "hair": "#2a2422",
+      "style": "cap",
+      "top": "#4a3f86",
+      "extra": "beard",
+      "lines": [
+        {
+          "ask": {
+            "easy": "What do you do all day?",
+            "full": "What do you do all day?"
+          },
+          "say": {
+            "easy": "I make three meals a day, even in big waves.",
+            "full": "I plan and cook three meals a day for everyone, whatever the weather is doing."
+          }
+        },
+        {
+          "ask": {
+            "easy": "How do you cook in big waves?",
+            "full": "How do you cook in big waves?"
+          },
+          "say": {
+            "easy": "The cooker has rails, so pans cannot slide. And I never fill a pan to the top.",
+            "full": "The cooker has rails to stop the pans from sliding, everything has a latch, and I never fill a pan more than halfway."
+          }
+        },
+        {
+          "ask": {
+            "easy": "How do you know what to buy?",
+            "full": "How do you know what to buy?"
+          },
+          "say": {
+            "easy": "I count the days and the people. Then I add a little more.",
+            "full": "It is all sums: people, multiplied by meals, multiplied by days. Then I add some extra in case we are late home."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What do you do with the leftovers?",
+            "full": "What do you do with the leftovers?"
+          },
+          "say": {
+            "easy": "They turn into soup. Nothing goes over the side.",
+            "full": "Leftovers become soup. Packaging comes home with us, squashed flat. Nothing goes over the side."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What do you eat first on a trip?",
+            "full": "What do you eat first on a trip?"
+          },
+          "say": {
+            "easy": "Soft fruit first. Onions and rice can wait.",
+            "full": "Salad and soft fruit go first. Carrots and onions last for weeks, and rice lasts for months."
+          }
+        },
+        {
+          "ask": {
+            "easy": "What do you like best?",
+            "full": "What do you like best?"
+          },
+          "say": {
+            "easy": "When everyone is at the table together.",
+            "full": "The moment when everyone sits down together and tells me what they saw."
+          }
+        }
+      ],
+      "play": {
+        "ask": {
+          "easy": "4 people need 3 meals a day for 2 days. How many meals?",
+          "full": "Six people need three meals a day for five days. How many meals is that?"
+        },
+        "options": [
+          {
+            "easy": "9",
+            "full": "45"
+          },
+          {
+            "easy": "24",
+            "full": "90"
+          },
+          {
+            "easy": "14",
+            "full": "30"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "easy": "Start with one day: 4 people, 3 meals each.",
+          "full": "Work out one day first: 6 times 3."
+        },
+        "why": {
+          "easy": "Yes, 24. And one more for luck.",
+          "full": "Yes, 90. I will pack enough for 100, in case the wind is against us."
+        }
+      }
+    }
+  ]
+}

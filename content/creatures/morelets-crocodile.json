@@ -1,0 +1,187 @@
+{
+  "id": "morelets-crocodile",
+  "name": "Morelet's crocodile",
+  "species": "Crocodylus moreletii",
+  "site": "cenote",
+  "group": "reptile",
+  "size": {
+    "metres": 2.1,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 metres long. That is as long as a bed.",
+      "full": "The average adult is about 2.1 metres long, and large males reach 3 metres."
+    },
+    "source": "wikipedia-morelets-crocodile"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [0.5, 6],
+    "speed": 0.6,
+    "shy": 1.5,
+    "breath": 60
+  },
+  "look": {
+    "easy": "It is dark, with a wide snout and lots of teeth.",
+    "full": "A dark, medium-sized crocodile with a broad snout."
+  },
+  "hint": {
+    "easy": "Look near the top of the pool for a dark shape with a long tail.",
+    "full": "Look near the surface of the open pool for a dark shape with a long tail."
+  },
+  "facts": [
+    {
+      "id": "nest",
+      "text": {
+        "easy": "It builds a nest like a big hill.",
+        "full": "It builds a mound for a nest, about 3 metres wide and 1 metre high."
+      },
+      "source": "wikipedia-morelets-crocodile"
+    },
+    {
+      "id": "share",
+      "text": {
+        "easy": "Two mothers may share one nest.",
+        "full": "Nests have been found with eggs from more than one female."
+      },
+      "source": "wikipedia-morelets-crocodile"
+    },
+    {
+      "id": "feel",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It can feel tiny moves in the water with its skin.",
+        "full": "Small sense organs on its scales feel pressure and movement in the water."
+      },
+      "source": "adw-crocodylus-moreletii"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "It is also called the Mexican crocodile.",
+        "full": "It is also called the Mexican crocodile or the Belize crocodile."
+      },
+      "source": "wikipedia-morelets-crocodile"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Young ones eat insects and fish. Big ones eat birds and small animals too.",
+      "full": "Young ones eat fish and insects. Adults eat small mammals, birds, reptiles, fish and snails."
+    },
+    "source": "wikipedia-morelets-crocodile"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Mexico, Belize and Guatemala.",
+      "full": "It lives only on the Atlantic side of Mexico, Belize and Guatemala."
+    },
+    "source": "wikipedia-morelets-crocodile"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "People hunted it for its skin. Now the law keeps it safe, and there are more.",
+      "full": "Least Concern. Once it was hunted for its skin. Since the law has protected it, its numbers have risen."
+    },
+    "source": "adw-crocodylus-moreletii"
+  },
+  "quiz": [
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What does its nest look like?",
+        "full": "What does its nest look like?"
+      },
+      "options": [
+        {
+          "easy": "A hill",
+          "full": "A hill"
+        },
+        {
+          "easy": "A cup",
+          "full": "A cup"
+        },
+        {
+          "easy": "A net",
+          "full": "A net"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is 1 metre high.",
+        "full": "It is 1 metre high."
+      },
+      "why": {
+        "easy": "It builds a big mound.",
+        "full": "It builds a big mound."
+      },
+      "source": "wikipedia-morelets-crocodile"
+    },
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "What can its skin do?",
+        "full": "What can its skin do?"
+      },
+      "options": [
+        {
+          "easy": "Feel moves in the water",
+          "full": "Feel moves in the water"
+        },
+        {
+          "easy": "Glow",
+          "full": "Glow"
+        },
+        {
+          "easy": "Change into fur",
+          "full": "Change into fur"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It knows when a fish goes by.",
+        "full": "It knows when a fish goes by."
+      },
+      "why": {
+        "easy": "Its scales can feel movement in the water.",
+        "full": "Its scales can feel movement in the water."
+      },
+      "source": "adw-crocodylus-moreletii"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Which country does it live in?",
+        "full": "Which country does it live in?"
+      },
+      "options": [
+        {
+          "easy": "Mexico",
+          "full": "Mexico"
+        },
+        {
+          "easy": "Iceland",
+          "full": "Iceland"
+        },
+        {
+          "easy": "Japan",
+          "full": "Japan"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You are diving there now.",
+        "full": "You are diving there now."
+      },
+      "why": {
+        "easy": "It lives in Mexico, Belize and Guatemala.",
+        "full": "It lives in Mexico, Belize and Guatemala."
+      },
+      "source": "wikipedia-morelets-crocodile"
+    }
+  ],
+  "eats": ["fish", "snail", "bird"],
+  "traits": ["has scales", "breathes air", "lays eggs", "comes onto land", "lives in fresh water"],
+  "say": "mor-eh-LAYZ crocodile"
+}

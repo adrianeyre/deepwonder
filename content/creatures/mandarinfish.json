@@ -1,0 +1,187 @@
+{
+  "id": "mandarinfish",
+  "name": "Mandarinfish",
+  "species": "Synchiropus splendidus",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.06,
+    "measure": "long",
+    "text": {
+      "easy": "It is only about 6 cm long. It would fit in your hand.",
+      "full": "It is only about 6 centimetres long."
+    },
+    "source": "wikipedia-synchiropus-splendidus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [1, 18],
+    "speed": 0.12,
+    "shy": 0.8,
+    "hugsBottom": true,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is bright blue with wavy orange and green lines.",
+    "full": "A small, bright blue fish covered in swirling orange and green lines, with big eyes."
+  },
+  "hint": {
+    "easy": "Look low down between the corals for a tiny fish like a painting.",
+    "full": "Look close to the seabed, among broken coral, for a tiny fish with swirling colours."
+  },
+  "facts": [
+    {
+      "id": "slime",
+      "text": {
+        "easy": "It has no scales. It has smelly slime instead!",
+        "full": "It has a smelly, bitter slime in place of scales, which may keep away disease and hungry animals."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    },
+    {
+      "id": "peck",
+      "behaviour": "feed",
+      "text": {
+        "easy": "All day long, it pecks at tiny animals on the coral.",
+        "full": "It feeds all day, pecking at small prey on the coral."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    },
+    {
+      "id": "warn",
+      "text": {
+        "easy": "Its bright colours may say: I taste bad!",
+        "full": "Its bright colours may warn other fish that it tastes bad."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    },
+    {
+      "id": "pet",
+      "text": {
+        "easy": "Many die in fish tanks, because they only want to eat live food.",
+        "full": "It is popular for aquariums but hard to keep, because many refuse all but live food."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny shrimps, worms and snails.",
+      "full": "It eats tiny crustaceans, worms, small snails and fish eggs."
+    },
+    "source": "wikipedia-synchiropus-splendidus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on warm reefs in the Pacific, from Japan to Australia.",
+      "full": "It lives in the western Pacific, from the Ryukyu Islands of Japan to Australia."
+    },
+    "source": "wikipedia-synchiropus-splendidus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-synchiropus-splendidus"
+  },
+  "quiz": [
+    {
+      "id": "slime",
+      "ask": {
+        "easy": "What covers its skin?",
+        "full": "What covers its skin?"
+      },
+      "options": [
+        {
+          "easy": "Smelly slime",
+          "full": "Smelly slime"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        },
+        {
+          "easy": "Hard scales",
+          "full": "Hard scales"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Yuck!",
+        "full": "Yuck!"
+      },
+      "why": {
+        "easy": "It is covered with smelly, bitter slime.",
+        "full": "It is covered with smelly, bitter slime."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "How big is it?",
+        "full": "How big is it?"
+      },
+      "options": [
+        {
+          "easy": "Smaller than your hand",
+          "full": "Smaller than your hand"
+        },
+        {
+          "easy": "As big as a dog",
+          "full": "As big as a dog"
+        },
+        {
+          "easy": "As big as a car",
+          "full": "As big as a car"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look very closely to find it.",
+        "full": "Look very closely to find it."
+      },
+      "why": {
+        "easy": "It is only about 6 cm long.",
+        "full": "It is only about 6 cm long."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    },
+    {
+      "id": "day",
+      "ask": {
+        "easy": "What does it do all day?",
+        "full": "What does it do all day?"
+      },
+      "options": [
+        {
+          "easy": "It pecks at food",
+          "full": "It pecks at food"
+        },
+        {
+          "easy": "It sleeps on a rock",
+          "full": "It sleeps on a rock"
+        },
+        {
+          "easy": "It jumps out of the sea",
+          "full": "It jumps out of the sea"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is always hungry.",
+        "full": "It is always hungry."
+      },
+      "why": {
+        "easy": "It pecks at tiny animals on the coral.",
+        "full": "It pecks at tiny animals on the coral."
+      },
+      "source": "wikipedia-synchiropus-splendidus"
+    }
+  ],
+  "eats": ["tiny crustaceans", "worm", "snail"],
+  "traits": ["has fins", "is blue", "has no scales", "smaller than your hand", "lives in warm water"]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "northern-pike",
+  "name": "Northern pike",
+  "species": "Esox lucius",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.7,
+    "measure": "long",
+    "text": {
+      "easy": "Here it is about 70 cm long. That is as long as your arm and more.",
+      "full": "Most are about 40 to 55 centimetres long, but large ones can reach 1.5 metres."
+    },
+    "source": "wikipedia-northern-pike"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [3, 8],
+    "speed": 0.4,
+    "shy": 2
+  },
+  "look": {
+    "easy": "It is long and green with pale spots. Its nose is flat like a duck’s beak.",
+    "full": "A long, olive-green fish with pale spots, a flat snout and its back fin close to its tail."
+  },
+  "hint": {
+    "easy": "Look by the plants for a long, green fish that stays very still.",
+    "full": "Look among the water plants in shallow water for a long, green fish that hangs still."
+  },
+  "facts": [
+    {
+      "id": "still",
+      "text": {
+        "easy": "It waits very still. Then it shoots out to catch a fish.",
+        "full": "It lies in wait, perfectly still, and then strikes with great speed."
+      },
+      "source": "wikipedia-northern-pike"
+    },
+    {
+      "id": "sideways",
+      "text": {
+        "easy": "It catches a fish sideways. Then it turns it and eats it head first.",
+        "full": "It grabs its prey sideways, then turns it and swallows it head first."
+      },
+      "source": "wikipedia-northern-pike"
+    },
+    {
+      "id": "stripes",
+      "text": {
+        "easy": "Young ones have yellow stripes. Later they turn into spots.",
+        "full": "Young pike have yellow stripes, which break up into light spots as they grow."
+      },
+      "source": "wikipedia-northern-pike",
+      "behaviour": "swim"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its sharp teeth point backwards, so a fish cannot get away.",
+        "full": "Its sharp teeth point backwards, which holds its prey tight."
+      },
+      "source": "wikipedia-northern-pike"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and frogs.",
+      "full": "It eats mainly fish and frogs, and now and then a small mammal or a bird."
+    },
+    "source": "wikipedia-northern-pike"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in lakes and rivers in the north of the world.",
+      "full": "It lives in fresh water across the north of Europe, Asia and North America."
+    },
+    "source": "wikipedia-northern-pike"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-northern-pike"
+  },
+  "quiz": [
+    {
+      "id": "hunt",
+      "ask": {
+        "easy": "How does it hunt?",
+        "full": "How does it hunt?"
+      },
+      "options": [
+        {
+          "easy": "It waits very still",
+          "full": "It waits very still"
+        },
+        {
+          "easy": "It sings",
+          "full": "It sings"
+        },
+        {
+          "easy": "It builds a trap",
+          "full": "It builds a trap"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Then it goes very fast!",
+        "full": "Then it goes very fast!"
+      },
+      "why": {
+        "easy": "It waits, and then it shoots out.",
+        "full": "It waits, and then it shoots out."
+      },
+      "source": "wikipedia-northern-pike"
+    },
+    {
+      "id": "young",
+      "ask": {
+        "easy": "What do young ones have?",
+        "full": "What do young ones have?"
+      },
+      "options": [
+        {
+          "easy": "Yellow stripes",
+          "full": "Yellow stripes"
+        },
+        {
+          "easy": "Pink spots",
+          "full": "Pink spots"
+        },
+        {
+          "easy": "Fur",
+          "full": "Fur"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They look like little tigers.",
+        "full": "They look like little tigers."
+      },
+      "why": {
+        "easy": "They have yellow stripes.",
+        "full": "They have yellow stripes."
+      },
+      "source": "wikipedia-northern-pike"
+    },
+    {
+      "id": "way",
+      "ask": {
+        "easy": "Which end of a fish does it swallow first?",
+        "full": "Which end of a fish does it swallow first?"
+      },
+      "options": [
+        {
+          "easy": "The head",
+          "full": "The head"
+        },
+        {
+          "easy": "The tail",
+          "full": "The tail"
+        },
+        {
+          "easy": "The middle",
+          "full": "The middle"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It turns the fish round.",
+        "full": "It turns the fish round."
+      },
+      "why": {
+        "easy": "It swallows it head first.",
+        "full": "It swallows it head first."
+      },
+      "source": "wikipedia-northern-pike"
+    }
+  ],
+  "eats": ["fish", "frog"],
+  "traits": ["has fins", "has scales", "has spots", "lives in fresh water"]
+}

@@ -1,0 +1,249 @@
+{
+  "ui": {
+    "map": {
+      "easy": "Travel by map instead",
+      "full": "Travel by map instead"
+    },
+    "trip": {
+      "easy": "Choose a trip",
+      "full": "Choose a trip"
+    },
+    "scene": {
+      "easy": "The Boat from above. {sail}. Heading {heading}. Speed {speed} knots. The buoy is {far} away, {dir}.",
+      "full": "The Boat from above. {sail}. Heading {heading}. Speed {speed} knots. The buoy is {far} away, {dir}."
+    },
+    "left": {
+      "easy": "Turn left",
+      "full": "Turn left"
+    },
+    "right": {
+      "easy": "Turn right",
+      "full": "Turn right"
+    },
+    "centre": {
+      "easy": "Rudder straight",
+      "full": "Rudder straight"
+    },
+    "go": {
+      "easy": "Sail on",
+      "full": "Sail on"
+    },
+    "hold": {
+      "easy": "Hold still",
+      "full": "Hold still"
+    },
+    "step": {
+      "easy": "Sail for ten seconds",
+      "full": "Sail for ten seconds"
+    },
+    "out": {
+      "easy": "Let the sail out",
+      "full": "Let the sail out"
+    },
+    "in": {
+      "easy": "Pull the sail in",
+      "full": "Pull the sail in"
+    },
+    "sail": {
+      "easy": "Sail: {n}% out",
+      "full": "Sail: {n}% out"
+    },
+    "autoSail": {
+      "easy": "The crew looks after the sail",
+      "full": "The crew looks after the sail"
+    },
+    "tide": {
+      "easy": "The tide is pushing towards the {dir}, at {n} knots.",
+      "full": "The tide is pushing towards the {dir}, at {n} knots."
+    },
+    "noTide": {
+      "easy": "The tide is slack. The water is hardly moving.",
+      "full": "The tide is slack. The water is hardly moving."
+    },
+    "wind": {
+      "easy": "The wind blows from the {dir}.",
+      "full": "The wind blows from the {dir}."
+    },
+    "irons": {
+      "easy": "The Boat points at the wind, so the sail flaps. Turn a little to one side.",
+      "full": "You are pointing into the wind, and the sail only flaps. Turn at least 45 degrees away from it."
+    },
+    "close": {
+      "easy": "Close to the wind: slow but useful",
+      "full": "Close to the wind: slow but useful"
+    },
+    "reach": {
+      "easy": "Wind from the side: the fastest way",
+      "full": "Wind from the side: the fastest way"
+    },
+    "broad": {
+      "easy": "Wind from behind, on one side",
+      "full": "Wind from behind, on one side"
+    },
+    "run": {
+      "easy": "Wind straight behind",
+      "full": "Wind straight behind"
+    },
+    "shallow": {
+      "easy": "It is shallow here. The Boat floats back to deeper water by itself.",
+      "full": "The echo sounder shows shallow water, so the Boat drifts gently back to deeper water. Check the chart."
+    },
+    "arrived": {
+      "easy": "You have arrived. Neatly steered!",
+      "full": "You have arrived. Neatly steered!"
+    },
+    "next": {
+      "easy": "Next trip",
+      "full": "Next trip"
+    },
+    "nextTide": {
+      "easy": "Wait for the tide to turn",
+      "full": "Wait for the tide to turn"
+    },
+    "chart": {
+      "easy": "Pale areas are shallow. Dark areas are deep.",
+      "full": "Pale areas are shallow. Dark areas are deep."
+    },
+    "how": {
+      "easy": "Turn the Boat to reach the yellow buoy. If the buoy is where the wind comes from, zigzag.",
+      "full": "Steer to the yellow buoy. When it lies towards the wind, sail a zigzag, which sailors call tacking."
+    },
+    "dive": {
+      "easy": "Plan a Dive",
+      "full": "Plan a Dive"
+    },
+    "dist": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "speedL": {
+      "easy": "Speed",
+      "full": "Speed"
+    },
+    "knots": {
+      "easy": "{n} knots",
+      "full": "{n} knots"
+    },
+    "N": {
+      "easy": "north",
+      "full": "north"
+    },
+    "NE": {
+      "easy": "north-east",
+      "full": "north-east"
+    },
+    "E": {
+      "easy": "east",
+      "full": "east"
+    },
+    "SE": {
+      "easy": "south-east",
+      "full": "south-east"
+    },
+    "S": {
+      "easy": "south",
+      "full": "south"
+    },
+    "SW": {
+      "easy": "south-west",
+      "full": "south-west"
+    },
+    "W": {
+      "easy": "west",
+      "full": "west"
+    },
+    "NW": {
+      "easy": "north-west",
+      "full": "north-west"
+    },
+    "safe": {
+      "easy": "The Boat cannot sink or tip over here, and nothing can be lost.",
+      "full": "The Boat cannot sink or tip over here, and nothing can be lost."
+    }
+  },
+  "trips": [
+    {
+      "id": "a",
+      "name": {
+        "easy": "1. Across the bay",
+        "full": "1. Across the bay"
+      },
+      "note": {
+        "easy": "The wind comes from the side. That is easy sailing.",
+        "full": "The wind comes from the side, which makes for easy sailing."
+      },
+      "wind": 0,
+      "tide": [0, 0],
+      "from": [-130, 40],
+      "to": [130, 10],
+      "shoals": [
+        [-20, -90, 46],
+        [60, 100, 40]
+      ]
+    },
+    {
+      "id": "b",
+      "name": {
+        "easy": "2. Into the wind",
+        "full": "2. Into the wind"
+      },
+      "note": {
+        "easy": "The buoy is where the wind comes from. Zigzag to get there.",
+        "full": "The buoy lies straight towards the wind, so a zigzag is the only way there."
+      },
+      "wind": 0,
+      "tide": [0, 0],
+      "from": [0, 125],
+      "to": [0, -120],
+      "shoals": [
+        [-105, -20, 38],
+        [112, 30, 34]
+      ]
+    },
+    {
+      "id": "c",
+      "name": {
+        "easy": "3. Across the tide",
+        "full": "3. Across the tide"
+      },
+      "note": {
+        "easy": "The tide pushes you sideways. Aim to one side of the buoy.",
+        "full": "The tide carries the Boat sideways, so aim to one side of the buoy."
+      },
+      "wind": 315,
+      "tide": [0, 1.1],
+      "from": [-130, -20],
+      "to": [128, -30],
+      "shoals": [
+        [10, 20, 44],
+        [-40, -105, 30]
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "A sailing boat cannot go straight into the wind.",
+        "full": "No sailing boat can sail straight into the wind. The no-go zone reaches about 45 degrees on each side of it."
+      },
+      "fact": true,
+      "source": "d-w-sail"
+    },
+    {
+      "text": {
+        "easy": "To get to a place where the wind comes from, sailors zigzag. It is called tacking.",
+        "full": "To reach a place that lies towards the wind, sailors zigzag, turning the front of the boat through the wind each time. It is called tacking."
+      },
+      "fact": true,
+      "source": "d-w-sail"
+    },
+    {
+      "text": {
+        "easy": "The Moon and the Sun pull on the sea. That makes the tides.",
+        "full": "Tides are caused by the pull of gravity from the Moon and the Sun."
+      },
+      "fact": true,
+      "source": "d-noaa-tides"
+    }
+  ]
+}

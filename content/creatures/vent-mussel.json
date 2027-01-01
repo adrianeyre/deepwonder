@@ -1,0 +1,192 @@
+{
+  "id": "vent-mussel",
+  "name": "Vent mussel",
+  "species": "Bathymodiolus puteoserpentis",
+  "site": "vents",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.085,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 8 cm long. Big ones reach 12 cm.",
+      "full": "Mussels measured at one vent field were about 8 centimetres long on average, and the largest was over 12 centimetres."
+    },
+    "source": "ifremer-snake-pit-mussels"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 220,
+    "depth": [3500, 3700],
+    "vent": [0.4, 4],
+    "speed": 0,
+    "shy": 0.5
+  },
+  "look": {
+    "easy": "It has two brown shells, like the mussels at the seaside.",
+    "full": "Two long, brownish shells joined together, much like the mussels at the seaside."
+  },
+  "hint": {
+    "easy": "Look for a thick carpet of shells on the rock.",
+    "full": "Look on the rock a little way from the hottest water, where shells may be packed together."
+  },
+  "facts": [
+    {
+      "id": "carpet",
+      "behaviour": "hold",
+      "text": {
+        "easy": "Lots of them live side by side. They cover the rock.",
+        "full": "At Snake Pit, mussels cover parts of the chimneys in thick layers."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "two",
+      "text": {
+        "easy": "Two kinds of helpful bacteria live in it. They help to feed it.",
+        "full": "Two kinds of bacteria live inside this mussel. One uses sulphur and the other uses methane to make food."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "filter",
+      "text": {
+        "easy": "It can also catch bits of food from the water.",
+        "full": "It can still filter feed, so it also catches small bits of food that sink from above."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "where",
+      "text": {
+        "easy": "It lives at some vents, but not at all of them.",
+        "full": "It lives at vents such as Snake Pit, but has never been seen at TAG, another vent field on the same ridge."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Its helpful bacteria make food. It also catches bits from the water.",
+      "full": "It is fed by the bacteria inside it, and also filters small bits of food from the water."
+    },
+    "source": "ifremer-snake-pit-mussels"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by deep vents in the middle of the Atlantic.",
+      "full": "It lives at deep vents on the Mid-Atlantic Ridge, including Snake Pit at about 3,500 metres."
+    },
+    "source": "ifremer-snake-pit-mussels"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "It is in danger, so it needs care.",
+      "full": "Endangered on the IUCN Red List."
+    },
+    "source": "gbif-status-bathymodiolus-puteoserpentis"
+  },
+  "quiz": [
+    {
+      "id": "help",
+      "ask": {
+        "easy": "Who helps to feed the mussel?",
+        "full": "What lives inside the mussel and helps to feed it?"
+      },
+      "options": [
+        {
+          "easy": "Bacteria",
+          "full": "Two kinds of bacteria"
+        },
+        {
+          "easy": "Birds",
+          "full": "Baby birds"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Friendly crabs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are too small to see.",
+        "full": "You would need a microscope to see them."
+      },
+      "why": {
+        "easy": "Bacteria inside it make food.",
+        "full": "The bacteria make food from sulphur and methane."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "sit",
+      "ask": {
+        "easy": "How do these mussels live?",
+        "full": "How do these mussels live on the chimneys?"
+      },
+      "options": [
+        {
+          "easy": "Alone in the sand",
+          "full": "Alone under the sand"
+        },
+        {
+          "easy": "Up in the waves",
+          "full": "Drifting in the waves"
+        },
+        {
+          "easy": "Side by side",
+          "full": "Packed together in thick layers"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are like a carpet.",
+        "full": "They cover the rock like a carpet."
+      },
+      "why": {
+        "easy": "They cover the rock together.",
+        "full": "They cover parts of the chimneys in thick layers."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "all",
+      "ask": {
+        "easy": "Does it live at every vent?",
+        "full": "Do these mussels live at every vent on the ridge?"
+      },
+      "options": [
+        {
+          "easy": "Yes, at all of them",
+          "full": "Yes, at every one"
+        },
+        {
+          "easy": "No, only at some",
+          "full": "No, only at some of them"
+        },
+        {
+          "easy": "Only on land",
+          "full": "Only on land"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is missing from TAG.",
+        "full": "Think about the vent field called TAG."
+      },
+      "why": {
+        "easy": "It lives at some vents only.",
+        "full": "It lives at Snake Pit, but has never been seen at TAG."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    }
+  ],
+  "eats": ["bacteria", "food scraps"],
+  "traits": [
+    "has two shells",
+    "lives in deep water",
+    "stays in one place",
+    "has helpful bacteria",
+    "lives in a crowd"
+  ]
+}

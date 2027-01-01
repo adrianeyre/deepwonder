@@ -1,0 +1,1117 @@
+[
+  {
+    "kind": "animal",
+    "id": "crabeater-seal",
+    "name": "Crabeater seal",
+    "species": "Lobodon carcinophaga",
+    "site": "antarctic",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 76,464 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-crabeater-seal"
+    },
+    "size": {
+      "metres": 2.3,
+      "measure": "long",
+      "source": "wikipedia-crabeater-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/67263181",
+        "checked": "Whole seal on ice: slender body, pale blond-grey coat"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/105866123",
+        "checked": "Head: long upturned snout like a dog"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/1075040",
+        "checked": "Front flipper: long, pointed and oar-shaped"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/9306292",
+        "checked": "Dark patches near the flippers, and old scars"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [1, 60],
+      "speed": 1.8,
+      "shy": 3,
+      "breath": 100,
+      "haulsOut": true,
+      "ashore": 1,
+      "group": true,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "seal",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "southern-elephant-seal",
+    "name": "Southern elephant seal",
+    "species": "Mirounga leonina",
+    "site": "antarctic",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 163,600 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-southern-elephant-seal"
+    },
+    "size": {
+      "metres": 4.5,
+      "measure": "long",
+      "source": "wikipedia-southern-elephant-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/78169",
+        "checked": "Large male: swollen nose that hangs over the mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/322491999",
+        "checked": "Whole body at rest: very fat, folds of skin on the neck"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/35328192",
+        "checked": "Head from the side: large dark eye, whiskers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/128496625",
+        "checked": "Coat that peels while it moults"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 180],
+      "speed": 1.5,
+      "shy": 3,
+      "breath": 115,
+      "haulsOut": true,
+      "ashore": 1,
+      "special": ["rest"],
+      "seasons": ["summer", "autumn"]
+    },
+    "look": {
+      "motion": "seal",
+      "beat": 0.5
+    },
+    "when": {
+      "note": "They come ashore along the Peninsula to moult from November to June.",
+      "source": "l-marguerite-bay-mammals"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-fur-seal",
+    "name": "Antarctic fur seal",
+    "species": "Arctocephalus gazella",
+    "site": "antarctic",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 15,484 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-fur-seal"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "long",
+      "source": "l-wikipedia-antarctic-fur-seal"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/108543448",
+        "checked": "Male: thick mane, pointed snout, small ears that show"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/334440154",
+        "checked": "Female: slim, grey-brown with a pale throat"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/145797872",
+        "checked": "How it props itself up on long front flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/9413639",
+        "checked": "Long pale whiskers"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 50],
+      "speed": 2.2,
+      "shy": 2.4,
+      "breath": 85,
+      "haulsOut": true,
+      "ashore": 2,
+      "special": ["rest"],
+      "seasons": ["summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.8
+    },
+    "when": {
+      "note": "They are seen here from January to July, most of all in March.",
+      "source": "l-marguerite-bay-mammals"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-minke-whale",
+    "name": "Antarctic minke whale",
+    "species": "Balaenoptera bonaerensis",
+    "site": "antarctic",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 194 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-minke-whale"
+    },
+    "size": {
+      "metres": 8.5,
+      "measure": "long",
+      "source": "l-wikipedia-antarctic-minke-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/3753371",
+        "checked": "Head above water: sharp snout with one ridge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/205756711",
+        "checked": "Back and hooked fin as it dives"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/327189374",
+        "checked": "Side: dark back and paler swirls on the flank"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/262293943",
+        "checked": "From above: shape of the whole whale"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [2, 80],
+      "speed": 1.8,
+      "shy": 4,
+      "breath": 90
+    },
+    "look": {
+      "motion": "whale",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "fin-whale",
+    "name": "Fin whale",
+    "species": "Balaenoptera physalus",
+    "site": "antarctic",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 1,842 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-fin-whale"
+    },
+    "size": {
+      "metres": 21,
+      "measure": "long",
+      "source": "wikipedia-fin-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/82427035",
+        "checked": "Right side of the jaw is white, the left side is dark"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/327701791",
+        "checked": "Long back with a small fin set far back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/74819102",
+        "checked": "Pale lines like a V behind the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/39926039",
+        "checked": "From above: very long thin body"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/269225837",
+        "checked": "Flukes and the ridge before the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [4, 120],
+      "speed": 2.4,
+      "shy": 5,
+      "breath": 115,
+      "rare": true,
+      "seasons": ["summer", "autumn"],
+      "special": ["lunge"]
+    },
+    "look": {
+      "motion": "whale",
+      "beat": 0.3
+    },
+    "when": {
+      "note": "They are seen round the Peninsula from January to June, as they feed on krill.",
+      "source": "l-imma-western-antarctic-peninsula"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "arnouxs-beaked-whale",
+    "name": "Arnoux's beaked whale",
+    "species": "Berardius arnuxii",
+    "site": "antarctic",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 110 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-arnouxs-beaked-whale"
+    },
+    "size": {
+      "metres": 8.8,
+      "measure": "long",
+      "source": "l-wikipedia-arnouxs-beaked-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/252708673",
+        "checked": "Group at the surface: round foreheads and long beaks"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/200295105",
+        "checked": "Long scratches over the back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/418626047",
+        "checked": "Small fin far back on a dark brown body"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/10521070",
+        "checked": "Two front teeth at the tip of the lower jaw"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [10, 195],
+      "speed": 1.4,
+      "shy": 4,
+      "breath": 118,
+      "group": true,
+      "rare": true
+    },
+    "look": {
+      "motion": "whale",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "chinstrap-penguin",
+    "name": "Chinstrap penguin",
+    "species": "Pygoscelis antarcticus",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF holds 11,934 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-chinstrap-penguin"
+    },
+    "size": {
+      "metres": 0.72,
+      "measure": "tall",
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/145318963",
+        "checked": "Thin black line under the chin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/164077",
+        "checked": "Whole bird from the front: white face and chest"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/67933915",
+        "checked": "Black cap and bill"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/9955784",
+        "checked": "Pink feet, flipper with a white edge"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 8,
+      "depth": [1, 60],
+      "speed": 2.3,
+      "shy": 2,
+      "breath": 50,
+      "haulsOut": true,
+      "ashore": 3,
+      "group": true
+    },
+    "look": {
+      "motion": "penguin",
+      "beat": 1.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "gentoo-penguin",
+    "name": "Gentoo penguin",
+    "species": "Pygoscelis papua",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF holds 16,598 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-gentoo-penguin"
+    },
+    "size": {
+      "metres": 0.75,
+      "measure": "tall",
+      "source": "b-gentoo"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/334310562",
+        "checked": "White patch over each eye that joins across the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/152100066",
+        "checked": "Orange-red bill with a dark top edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/420677358",
+        "checked": "Whole bird: long tail, orange feet"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/36618605",
+        "checked": "Swimming: how the flippers beat and the feet trail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 8,
+      "depth": [1, 80],
+      "speed": 2.8,
+      "shy": 1.8,
+      "breath": 60,
+      "haulsOut": true,
+      "ashore": 3,
+      "group": true
+    },
+    "look": {
+      "motion": "penguin",
+      "beat": 1.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "snow-petrel",
+    "name": "Snow petrel",
+    "species": "Pagodroma nivea",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF holds 3,955 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-snow-petrel"
+    },
+    "size": {
+      "metres": 0.36,
+      "measure": "long",
+      "source": "l-wikipedia-snow-petrel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/109187678",
+        "checked": "Flying: all white, with long narrow wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/218255998",
+        "checked": "Small black bill with a tube on top"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/325397021",
+        "checked": "Dark eye with a dark smudge in front"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/150597423",
+        "checked": "Wings from below"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 5,
+      "depth": [0, 1],
+      "air": [3, 8],
+      "speed": 4,
+      "shy": 2,
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-shag",
+    "name": "Antarctic shag",
+    "species": "Leucocarbo bransfieldensis",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF holds 1,000 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-shag"
+    },
+    "size": {
+      "metres": 0.76,
+      "measure": "long",
+      "source": "l-wikipedia-antarctic-shag"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/144544659",
+        "checked": "Head: yellow-orange wart over the bill, blue ring round the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/106017706",
+        "checked": "Flying: long neck held out, white patch on each wing"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/148046030",
+        "checked": "White from chin to belly, black back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/399070620",
+        "checked": "Pink feet"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 1],
+      "air": [2, 5],
+      "speed": 4.5,
+      "shy": 2
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "brown-skua",
+    "name": "Brown skua",
+    "species": "Stercorarius antarcticus",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF holds 7,040 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-brown-skua"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "l-wikipedia-brown-skua"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/108511503",
+        "checked": "Flying: broad brown wings with a white flash"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/244847177",
+        "checked": "Thick dark bill with a hook"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/151469",
+        "checked": "Streaks on the neck and back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/154406165",
+        "checked": "Flash from below"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 2,
+      "depth": [0, 1],
+      "air": [3, 9],
+      "speed": 5,
+      "shy": 2,
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-toothfish",
+    "name": "Antarctic toothfish",
+    "species": "Dissostichus mawsoni",
+    "site": "antarctic",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 107 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-toothfish"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "l-wikipedia-antarctic-toothfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/323569172",
+        "checked": "Whole fish: wide flat head, long body, dark blotches on brown"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/101488696",
+        "checked": "Head: large mouth with the lower jaw in front"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [90, 195],
+      "speed": 0.7,
+      "shy": 2,
+      "hugsBottom": true,
+      "hunts": "antarctic-silverfish",
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "emerald-rockcod",
+    "name": "Emerald rockcod",
+    "species": "Trematomus bernacchii",
+    "site": "antarctic",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 142 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-emerald-rockcod"
+    },
+    "size": {
+      "metres": 0.26,
+      "measure": "long",
+      "source": "l-wikipedia-emerald-rockcod"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/277632961",
+        "checked": "Fish at rest on the seabed: brown blotches with pale gaps, thick lips, broad front fins"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Emerald_rockcod",
+        "checked": "Description only: short first back fin, long second back fin and belly fin, and how large it grows"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 6,
+      "depth": [9, 195],
+      "speed": 0.3,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "colossal-squid",
+    "name": "Colossal squid",
+    "species": "Mesonychoteuthis hamiltoni",
+    "site": "antarctic",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF holds 4 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W. It is seldom seen alive.",
+      "source": "l-gbif-antarctic-colossal-squid"
+    },
+    "size": {
+      "metres": 6,
+      "measure": "long",
+      "source": "wikipedia-colossal-squid"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/144808163",
+        "checked": "Caught animal: wide mantle, large round tail fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/143408752",
+        "checked": "Arms and beak, and the hooks on the clubs"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 1,
+      "depth": [190, 200],
+      "speed": 0.6,
+      "shy": 2.5,
+      "rare": true,
+      "special": ["jet", "hunt"]
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.4
+    },
+    "guess": "Few people have seen a living adult, so its exact colours and how it swims are partly a guess."
+  },
+  {
+    "kind": "animal",
+    "id": "giant-sea-spider",
+    "name": "Giant sea spider",
+    "species": "Colossendeis megalonyx",
+    "site": "antarctic",
+    "group": "sea spider",
+    "lives": {
+      "note": "GBIF holds 554 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-giant-sea-spider"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "wide",
+      "source": "l-mbari-giant-sea-spider"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/124305572",
+        "checked": "Whole animal: tiny body, eight long legs"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/20304249",
+        "checked": "Long thick tube that it feeds with"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/297095202",
+        "checked": "Joints of the legs, and a claw at each end"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/263415732",
+        "checked": "Orange-yellow colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/173747124",
+        "checked": "How it stands on the seabed"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [12, 195],
+      "speed": 0.04,
+      "shy": 0.3,
+      "hugsBottom": true,
+      "special": ["feed", "crawl"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-sun-star",
+    "name": "Antarctic sun star",
+    "species": "Labidiaster annulatus",
+    "site": "antarctic",
+    "group": "echinoderm",
+    "lives": {
+      "note": "GBIF holds 1,083 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-sun-star"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "wide",
+      "source": "l-wikipedia-antarctic-sun-star"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/38834967",
+        "checked": "Whole star: round disc with about forty thin arms"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/263411913",
+        "checked": "Arms lifted to catch krill"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/37600067",
+        "checked": "Rings of small pincers along each arm"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/341996539",
+        "checked": "Red-brown and white bands"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [10, 195],
+      "speed": 0.03,
+      "shy": 0.2,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-giant-isopod",
+    "name": "Antarctic giant isopod",
+    "species": "Glyptonotus antarcticus",
+    "site": "antarctic",
+    "group": "crustacean",
+    "lives": {
+      "note": "GBIF holds 141 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-giant-isopod"
+    },
+    "size": {
+      "metres": 0.12,
+      "measure": "long",
+      "source": "l-wikipedia-antarctic-giant-isopod"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/68882575",
+        "checked": "From above: plates with a ridge down the middle, pointed tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/276824030",
+        "checked": "Legs with spines, held out to the sides"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/110194818",
+        "checked": "Eyes at the sides of the head, and two long feelers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/193296185",
+        "checked": "Brown-yellow colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/335274043",
+        "checked": "Front legs held like claws"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 6,
+      "depth": [9, 195],
+      "speed": 0.08,
+      "shy": 0.5,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-scallop",
+    "name": "Antarctic scallop",
+    "species": "Adamussium colbecki",
+    "site": "antarctic",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF holds 753 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-antarctic-scallop"
+    },
+    "size": {
+      "metres": 0.09,
+      "measure": "wide",
+      "source": "l-wikipedia-antarctic-scallop"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/337681248",
+        "checked": "Shell: thin, round, purple-brown with low ribs"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/275025960",
+        "checked": "Group on soft mud"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/257746149",
+        "checked": "Open edge: short feelers"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 24,
+      "depth": [9, 90],
+      "speed": 0.02,
+      "shy": 0.6,
+      "hugsBottom": true,
+      "special": ["close", "jet"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.3
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "volcano-sponge",
+    "name": "Volcano sponge",
+    "species": "Anoxycalyx joubini",
+    "site": "antarctic",
+    "lives": {
+      "note": "GBIF holds 26 records from the Antarctic Peninsula, 60 to 70 S and 50 to 75 W.",
+      "source": "l-gbif-antarctic-volcano-sponge"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "tall",
+      "source": "l-volcano-sponge-growth"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/4378142",
+        "checked": "Whole sponge beside a diver: a pale barrel as tall as a person"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/257731655",
+        "checked": "Narrow neck and smooth rim"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/337695079",
+        "checked": "Wide mouth with dark pores inside"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/420105421",
+        "checked": "Rough outside with small tufts"
+      }
+    ],
+    "count": 7,
+    "depth": [15, 195],
+    "grows": [0.8, 1.9],
+    "tilt": 0.04,
+    "large": true,
+    "solid": {
+      "radius": 0.36,
+      "height": 0.9
+    },
+    "sink": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "brinicle",
+    "name": "Brinicle",
+    "species": "Sea ice",
+    "site": "antarctic",
+    "lives": {
+      "note": "They grow under sea ice round Antarctica, where very cold salty water drains from the ice. They are 1 to 6 metres long.",
+      "source": "l-brinicle-growth"
+    },
+    "size": {
+      "metres": 2.6,
+      "measure": "tall",
+      "source": "l-brinicle-growth"
+    },
+    "references": [
+      {
+        "url": "https://www.flickr.com/photos/126022582@N08/23128538369",
+        "checked": "Brinicle that has reached the seabed: a pale, half-clear, twisted tube under sea ice"
+      },
+      {
+        "url": "https://tc.copernicus.org/articles/18/2195/2024/",
+        "checked": "Shape and size: hollow tubes, wide at the top, 5 to 25 cm across"
+      }
+    ],
+    "count": 5,
+    "depth": [10, 60],
+    "grows": [1.8, 3.4],
+    "up": "surface",
+    "place": "ice",
+    "tilt": 0
+  },
+  {
+    "kind": "thing",
+    "id": "ice-cave",
+    "name": "Ice cave",
+    "species": "Glacier ice",
+    "site": "antarctic",
+    "lives": {
+      "note": "Waves wear caves and arches into icebergs, such as those that run aground near Pleneau Island on the Peninsula.",
+      "source": "l-pleneau-icebergs"
+    },
+    "size": {
+      "metres": 22,
+      "measure": "wide",
+      "source": "l-pleneau-icebergs"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Closeup_of_ice_cave_Giant_Iceberg_Coral_Princess_Antarctica.jpg",
+        "checked": "Round cave at the water line with blue walls"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Corner_and_caves_Giant_Iceberg_Coral_Princess_Antarctica.jpg",
+        "checked": "Row of caves that waves have cut in a large iceberg"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Grotto_in_an_iceberg_cr.jpg",
+        "checked": "From inside: curved walls, and icicles over the mouth"
+      }
+    ],
+    "count": 1,
+    "depth": [9, 30],
+    "grows": [22, 22],
+    "up": "surface",
+    "rides": 0.8,
+    "at": [[-50, 70, 1.5]],
+    "tilt": 0,
+    "large": true,
+    "solid": {
+      "radius": 0.24,
+      "height": 0.68,
+      "across": 0.9
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "tabular-iceberg",
+    "name": "Tabular iceberg",
+    "species": "Glacier ice",
+    "site": "antarctic",
+    "lives": {
+      "note": "Icebergs with flat tops break off the ice shelves. Most are 400 to 600 metres long and stand 30 to 40 metres out of the water.",
+      "source": "l-antarctic-icebergs"
+    },
+    "size": {
+      "metres": 420,
+      "measure": "wide",
+      "source": "l-antarctic-icebergs"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:00_0444_Table_iceberg,_Antarctica.jpg",
+        "checked": "Flat top, upright cliffs, hollows at the water line"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:AP45_Tabular_Iceberg_(3423746242).jpg",
+        "checked": "Level layers in the cliff, with blue between them"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:00_4461_Tabular_iceberg_in_Antarctica.jpg",
+        "checked": "Deep cracks that run from top to bottom"
+      }
+    ],
+    "count": 1,
+    "depth": [9, 200],
+    "grows": [420, 420],
+    "up": "surface",
+    "rides": 20,
+    "at": [[190, -560, 0.25]],
+    "tilt": 0,
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "glacier-front",
+    "name": "Glacier front",
+    "species": "Glacier ice",
+    "site": "antarctic",
+    "lives": {
+      "note": "Glaciers reach the sea all along the Peninsula. The ice face at Neko Harbour is about 50 metres high.",
+      "source": "l-neko-harbour"
+    },
+    "size": {
+      "metres": 380,
+      "measure": "wide",
+      "source": "l-neko-harbour"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Antarctic,_Neko_Harbour_(js)_37.jpg",
+        "checked": "Cliff close by: upright blocks with deep blue cracks between them"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Neko_Harbor,_Antarctica_(24309836934).jpg",
+        "checked": "River of ice coming down to the sea between dark rocks"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:00_2185_Antarktische_Halbinsel_-_Anvord_Bay.jpg",
+        "checked": "Height of the cliff beside a boat"
+      }
+    ],
+    "count": 1,
+    "depth": [9, 200],
+    "grows": [380, 380],
+    "up": "surface",
+    "rides": 57,
+    "at": [[-260, -480, 0.5]],
+    "tilt": 0,
+    "large": true,
+    "place": "far"
+  },
+  {
+    "kind": "thing",
+    "id": "penguin-pebble-nest",
+    "name": "Penguin pebble nest",
+    "species": "Nests of brush-tailed penguins",
+    "site": "antarctic",
+    "lives": {
+      "note": "Gentoo penguins nest on rocky islands and beaches along the Peninsula. Each nest is a ring of up to 1,700 stones.",
+      "source": "adw-pygoscelis-papua"
+    },
+    "size": {
+      "metres": 12.5,
+      "measure": "wide",
+      "source": "adw-pygoscelis-papua"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Gentoo_penguin_(Pygoscelis_papua)_on_nest.jpg",
+        "checked": "Ring of sharp dark stones on bare rock"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:GENTOO_BABY_PENGUINS_(8376424464).jpg",
+        "checked": "Round white eggs, how large they are beside the stones"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Antarctica_2013_Journey_to_the_Crystal_Desert_(8370625320).jpg",
+        "checked": "Rocky island with many nests, and its pink and brown stain"
+      }
+    ],
+    "count": 1,
+    "depth": [8, 12],
+    "grows": [12.5, 12.5],
+    "up": "surface",
+    "rides": -3.56,
+    "at": [[52, 92, 0.4]],
+    "tilt": 0,
+    "large": true,
+    "solid": {
+      "radius": 0.34,
+      "height": 0.95
+    }
+  }
+]

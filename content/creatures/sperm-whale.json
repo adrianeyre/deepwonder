@@ -1,0 +1,196 @@
+{
+  "id": "sperm-whale",
+  "name": "Sperm whale",
+  "species": "Physeter macrocephalus",
+  "site": "deep",
+  "group": "mammal",
+  "size": {
+    "metres": 16,
+    "measure": "long",
+    "text": {
+      "easy": "A big male is about 16 metres long. That is longer than a bus.",
+      "full": "Adult males average about 16 metres long. Adult females are smaller and reach about 11 metres."
+    },
+    "source": "noaa-sperm-whale"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 950],
+    "speed": 2,
+    "shy": 4,
+    "breath": 120,
+    "special": ["fluke"]
+  },
+  "look": {
+    "easy": "It is dark grey with a huge, square head.",
+    "full": "A dark grey whale with a huge, square head that takes up as much as a third of its length."
+  },
+  "hint": {
+    "easy": "Listen for clicks. Then look for a very big, square head.",
+    "full": "Listen for loud clicks, and look for a wide tail rising as someone begins a deep dive."
+  },
+  "facts": [
+    {
+      "id": "fluke",
+      "behaviour": "fluke",
+      "text": {
+        "easy": "It lifts its tail high in the air. Then it dives down deep.",
+        "full": "A sperm whale lifts its fluke high out of the water as it begins a feeding dive."
+      },
+      "source": "doc-sperm-whale-kaikoura"
+    },
+    {
+      "id": "surface",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe. It rests at the top for about 8 minutes.",
+        "full": "Between dives, a sperm whale breathes at the surface for about eight minutes."
+      },
+      "source": "w-sperm-whale"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It is a super diver. It can hold its breath for a very long time.",
+        "full": "Dives often reach about 600 metres and can last for 45 minutes. The whale is hunting for squid in the dark."
+      },
+      "source": "noaa-sperm-whale"
+    },
+    {
+      "id": "brain",
+      "text": {
+        "easy": "It has the biggest brain of any animal.",
+        "full": "It has the largest brain of any known animal. It weighs about 8 kilograms, more than five times as much as a human brain."
+      },
+      "source": "w-sperm-whale"
+    },
+    {
+      "id": "clicks",
+      "text": {
+        "easy": "It makes loud clicks and listens for the echo. That is how it finds food in the dark.",
+        "full": "It finds food by echolocation, sending out powerful clicks and listening for the echoes. No other animal is as loud."
+      },
+      "source": "noaa-sperm-whale-clicks"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats squid and fish.",
+      "full": "Squid, sharks, skates and other fish from deep water."
+    },
+    "source": "noaa-sperm-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in deep water in every ocean.",
+      "full": "Deep water all around the world, from the equator to the edge of the polar ice."
+    },
+    "source": "noaa-sperm-whale"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "People once hunted sperm whales. Now they are protected.",
+      "full": "Vulnerable. Whale hunting reduced their numbers in the past. They are now protected."
+    },
+    "source": "w-sperm-whale"
+  },
+  "quiz": [
+    {
+      "id": "dark",
+      "ask": {
+        "easy": "How does it find food in the dark?",
+        "full": "How does a sperm whale find food where there is no light?"
+      },
+      "options": [
+        {
+          "easy": "It clicks and listens",
+          "full": "It clicks and listens for echoes"
+        },
+        {
+          "easy": "It uses a torch",
+          "full": "It glows"
+        },
+        {
+          "easy": "It waits for the sun",
+          "full": "It hunts only by day"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its ears are busy.",
+        "full": "It uses sound instead of sight."
+      },
+      "why": {
+        "easy": "The clicks bounce off food and come back.",
+        "full": "Echoes tell it where its food is."
+      },
+      "source": "noaa-sperm-whale-clicks"
+    },
+    {
+      "id": "brain",
+      "ask": {
+        "easy": "What is the biggest in the world?",
+        "full": "Which part of a sperm whale is the largest of any animal?"
+      },
+      "options": [
+        {
+          "easy": "Its ears",
+          "full": "Its ears"
+        },
+        {
+          "easy": "Its toes",
+          "full": "Its toes"
+        },
+        {
+          "easy": "Its brain",
+          "full": "Its brain"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is inside its head, and it helps it to think.",
+        "full": "It is inside that huge head."
+      },
+      "why": {
+        "easy": "No animal has a bigger brain.",
+        "full": "It weighs about 8 kilograms."
+      },
+      "source": "scirep-sperm-whale"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it like to eat?",
+        "full": "Which of these do sperm whales hunt?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Squid",
+          "full": "Squid"
+        },
+        {
+          "easy": "Penguins",
+          "full": "Penguins"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has lots of arms.",
+        "full": "It lives in the deep and has eight arms and two tentacles."
+      },
+      "why": {
+        "easy": "Squid live in deep, dark water.",
+        "full": "Deep dives take the whale to where the squid live."
+      },
+      "source": "noaa-sperm-whale"
+    }
+  ],
+  "eats": ["squid", "giant-squid", "large fish"],
+  "traits": ["breathes air", "is a mammal", "has a blowhole", "dives deep", "longer than a bus"]
+}

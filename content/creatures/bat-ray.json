@@ -1,0 +1,186 @@
+{
+  "id": "bat-ray",
+  "name": "Bat ray",
+  "species": "Myliobatis californica",
+  "site": "kelp",
+  "group": "shark or ray",
+  "size": {
+    "metres": 1,
+    "measure": "wide",
+    "text": {
+      "easy": "It can be 1.8 metres wide. That is wider than your arms can stretch.",
+      "full": "The largest can measure 1.8 metres from wing to wing."
+    },
+    "source": "wikipedia-bat-ray"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 3,
+    "depth": [4, 40],
+    "speed": 1.1,
+    "shy": 2.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is dark with a white belly. It has pointed wings and a tail like a whip.",
+    "full": "A dark brown or black ray with a white belly, wings with blunt points, a raised head and a tail like a whip."
+  },
+  "hint": {
+    "easy": "Look over the sand for dark wings. They may leave big holes.",
+    "full": "Look over sand near the kelp for dark wings, and for the pits that it digs."
+  },
+  "facts": [
+    {
+      "id": "dig",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It flaps its wings to blow away the sand. Then it finds the clams under it.",
+        "full": "It flaps its fins to move the sand, and digs pits with its snout to reach buried clams."
+      },
+      "source": "wikipedia-bat-ray"
+    },
+    {
+      "id": "pits",
+      "text": {
+        "easy": "It digs holes as long as a car.",
+        "full": "The pits that it digs can be 4 metres long and 20 centimetres deep."
+      },
+      "source": "wikipedia-bat-ray"
+    },
+    {
+      "id": "crunch",
+      "text": {
+        "easy": "It crunches a shell, spits out the hard bits and eats the rest.",
+        "full": "It crushes shells with its teeth, spits out the hard parts and swallows the soft ones."
+      },
+      "source": "wikipedia-bat-ray"
+    },
+    {
+      "id": "born",
+      "text": {
+        "easy": "Babies are born tail first, with their wings folded round them.",
+        "full": "Pups are born tail first, with their fins wrapped round their bodies."
+      },
+      "source": "wikipedia-bat-ray"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats clams, crabs, shrimps and worms.",
+      "full": "It eats molluscs, crustaceans, worms and small fish of the seabed."
+    },
+    "source": "wikipedia-bat-ray"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast of the United States and Mexico, in the Pacific Ocean.",
+      "full": "It lives in the eastern Pacific, from Oregon to the Gulf of California."
+    },
+    "source": "wikipedia-bat-ray"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-bat-ray"
+  },
+  "quiz": [
+    {
+      "id": "sand",
+      "ask": {
+        "easy": "How does it move the sand?",
+        "full": "How does it move the sand?"
+      },
+      "options": [
+        {
+          "easy": "It flaps its wings",
+          "full": "It flaps its wings"
+        },
+        {
+          "easy": "It uses a spade",
+          "full": "It uses a spade"
+        },
+        {
+          "easy": "It sneezes",
+          "full": "It sneezes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It makes a wind in the water.",
+        "full": "It makes a wind in the water."
+      },
+      "why": {
+        "easy": "It flaps its wings and the sand blows away.",
+        "full": "It flaps its wings and the sand blows away."
+      },
+      "source": "wikipedia-bat-ray"
+    },
+    {
+      "id": "born",
+      "ask": {
+        "easy": "How are its babies born?",
+        "full": "How are its babies born?"
+      },
+      "options": [
+        {
+          "easy": "Tail first",
+          "full": "Tail first"
+        },
+        {
+          "easy": "In a nest",
+          "full": "In a nest"
+        },
+        {
+          "easy": "From a flower",
+          "full": "From a flower"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Their wings are folded.",
+        "full": "Their wings are folded."
+      },
+      "why": {
+        "easy": "They come out tail first, with folded wings.",
+        "full": "They come out tail first, with folded wings."
+      },
+      "source": "wikipedia-bat-ray"
+    },
+    {
+      "id": "shell",
+      "ask": {
+        "easy": "What does it do with the hard bits of shell?",
+        "full": "What does it do with the hard bits of shell?"
+      },
+      "options": [
+        {
+          "easy": "It spits them out",
+          "full": "It spits them out"
+        },
+        {
+          "easy": "It builds a house",
+          "full": "It builds a house"
+        },
+        {
+          "easy": "It wears them",
+          "full": "It wears them"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are no good to eat.",
+        "full": "They are no good to eat."
+      },
+      "why": {
+        "easy": "It spits out the shell and eats the soft parts.",
+        "full": "It spits out the shell and eats the soft parts."
+      },
+      "source": "wikipedia-bat-ray"
+    }
+  ],
+  "eats": ["clam", "crab", "shrimp", "worm"],
+  "traits": ["has fins", "has a long tail", "has live young", "can sting", "lives in cool water"]
+}

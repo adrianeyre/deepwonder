@@ -1,0 +1,187 @@
+{
+  "id": "humphead-wrasse",
+  "name": "Humphead wrasse",
+  "species": "Cheilinus undulatus",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.5,
+    "measure": "long",
+    "text": {
+      "easy": "Big males can be 2 metres long. That is longer than a bed.",
+      "full": "Most are about 60 centimetres long, but the largest males can be more than 2 metres."
+    },
+    "source": "wikipedia-humphead-wrasse"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [3, 50],
+    "speed": 0.7,
+    "shy": 1.8,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is huge and blue-green, with fat lips and a big bump on its head.",
+    "full": "A massive blue-green fish with thick lips, fine wavy lines on its face and a large hump on its forehead."
+  },
+  "hint": {
+    "easy": "Look by the steep edge of the reef for a giant with a bump on its head.",
+    "full": "Look along steep reef slopes for a very large, blue-green fish with a hump on its forehead."
+  },
+  "facts": [
+    {
+      "id": "big",
+      "text": {
+        "easy": "It is the biggest wrasse in the world.",
+        "full": "It is the largest of the wrasses, a family of more than 600 kinds of fish."
+      },
+      "source": "wikipedia-humphead-wrasse"
+    },
+    {
+      "id": "thorns",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats crown-of-thorns starfish. They are covered in spines, and they eat coral.",
+        "full": "It is one of the few animals that eat the crown-of-thorns starfish, which feeds on coral."
+      },
+      "source": "wikipedia-humphead-wrasse"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "Some females turn into males when they are about 9 years old.",
+        "full": "Some females change into males, at about 9 years old."
+      },
+      "source": "wikipedia-humphead-wrasse"
+    },
+    {
+      "id": "bed",
+      "text": {
+        "easy": "By day it swims over the reef. At night it sleeps in a cave.",
+        "full": "Adults roam the reef by day, and rest in caves and under ledges at night."
+      },
+      "source": "fishbase-cheilinus-undulatus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats shellfish, starfish and other small animals.",
+      "full": "It eats invertebrates, such as shellfish and the crown-of-thorns starfish."
+    },
+    "source": "wikipedia-humphead-wrasse"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on reefs in the Indian and Pacific oceans.",
+      "full": "It lives on coral reefs of the Indo-Pacific region."
+    },
+    "source": "wikipedia-humphead-wrasse"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "It is in danger. People catch too many to eat.",
+      "full": "Endangered. It is caught to be sold alive for food, and grows up slowly."
+    },
+    "source": "wikipedia-humphead-wrasse"
+  },
+  "quiz": [
+    {
+      "id": "bump",
+      "ask": {
+        "easy": "Where is its big bump?",
+        "full": "Where is its big bump?"
+      },
+      "options": [
+        {
+          "easy": "On its head",
+          "full": "On its head"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        },
+        {
+          "easy": "On its belly",
+          "full": "On its belly"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its name.",
+        "full": "Look at its name."
+      },
+      "why": {
+        "easy": "It has a big bump on its forehead.",
+        "full": "It has a big bump on its forehead."
+      },
+      "source": "wikipedia-humphead-wrasse"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Which spiny animal does it eat?",
+        "full": "Which spiny animal does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Crown-of-thorns starfish",
+          "full": "Crown-of-thorns starfish"
+        },
+        {
+          "easy": "Hedgehog",
+          "full": "Hedgehog"
+        },
+        {
+          "easy": "Cactus",
+          "full": "Cactus"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It eats coral, and it has lots of arms.",
+        "full": "It eats coral, and it has lots of arms."
+      },
+      "why": {
+        "easy": "It eats the starfish that eat coral.",
+        "full": "It eats the crown-of-thorns starfish, which feeds on coral."
+      },
+      "source": "wikipedia-humphead-wrasse"
+    },
+    {
+      "id": "sleep",
+      "ask": {
+        "easy": "Where does it sleep?",
+        "full": "Where does it sleep?"
+      },
+      "options": [
+        {
+          "easy": "In a cave",
+          "full": "In a cave"
+        },
+        {
+          "easy": "On the beach",
+          "full": "On the beach"
+        },
+        {
+          "easy": "In a nest",
+          "full": "In a nest"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a safe, dark place in the reef.",
+        "full": "It is a safe, dark place in the reef."
+      },
+      "why": {
+        "easy": "It rests in caves and under ledges at night.",
+        "full": "It rests in caves and under ledges at night."
+      },
+      "source": "fishbase-cheilinus-undulatus"
+    }
+  ],
+  "eats": ["shellfish", "starfish"],
+  "traits": ["has fins", "has scales", "longer than a grown-up", "is blue", "lives in warm water"],
+  "say": "HUMP-head RASS"
+}

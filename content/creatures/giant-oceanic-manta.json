@@ -1,0 +1,186 @@
+{
+  "id": "giant-oceanic-manta",
+  "name": "Giant oceanic manta ray",
+  "species": "Mobula birostris",
+  "site": "seamount",
+  "group": "shark or ray",
+  "size": {
+    "metres": 4.5,
+    "measure": "wide",
+    "text": {
+      "easy": "It is usually about 4.5 metres wide. The biggest are 7 metres wide, as wide as two cars.",
+      "full": "It is typically 4.5 metres across, and can reach 7 metres."
+    },
+    "source": "d-oceanic-manta"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [24, 90],
+    "speed": 1.5,
+    "shy": 3.5,
+    "special": ["feed", "clean"]
+  },
+  "look": {
+    "easy": "It is black on top and white below, with wings like a bird.",
+    "full": "A vast, flat ray, black above and mostly white below, with pointed wings and two fins like horns on its head."
+  },
+  "hint": {
+    "easy": "Look up! A huge shadow with wings may glide over you.",
+    "full": "Watch the open water round the seamount for a huge pair of black wings."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest ray in the world.",
+        "full": "It is the largest ray in the world."
+      },
+      "source": "d-oceanic-manta"
+    },
+    {
+      "id": "feed",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It hunts tiny animals with its mouth open. It eats fish in the deep too.",
+        "full": "It filters tiny animals from the water, but most of its food comes from deep water and includes fish."
+      },
+      "source": "d-oceanic-manta"
+    },
+    {
+      "id": "pup",
+      "text": {
+        "easy": "A baby is more than 1 metre wide when it is born.",
+        "full": "A newborn pup is about 1.4 metres across, and looks like a small adult."
+      },
+      "source": "d-oceanic-manta"
+    },
+    {
+      "id": "scars",
+      "text": {
+        "easy": "Many have a bite mark from a shark. They get better and swim on.",
+        "full": "Most adults have scars from at least one shark bite."
+      },
+      "source": "d-oceanic-manta"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats plankton and small fish.",
+      "full": "It eats plankton such as krill and shrimps, and small fish from deep water."
+    },
+    "source": "d-oceanic-manta"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all around the world.",
+      "full": "It lives in tropical and subtropical oceans all around the world."
+    },
+    "source": "d-oceanic-manta"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "It is in danger. Nets catch too many.",
+      "full": "Endangered."
+    },
+    "source": "d-oceanic-manta"
+  },
+  "quiz": [
+    {
+      "id": "record",
+      "ask": {
+        "easy": "Which record does it hold?",
+        "full": "Which record does it hold?"
+      },
+      "options": [
+        {
+          "easy": "The biggest ray",
+          "full": "The biggest ray"
+        },
+        {
+          "easy": "The fastest fish",
+          "full": "The fastest fish"
+        },
+        {
+          "easy": "The longest tail",
+          "full": "The longest tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of its size.",
+        "full": "Think of its size."
+      },
+      "why": {
+        "easy": "No other ray is as big.",
+        "full": "No other ray is as big."
+      },
+      "source": "d-oceanic-manta"
+    },
+    {
+      "id": "pup",
+      "ask": {
+        "easy": "How wide is a new baby?",
+        "full": "How wide is a new baby?"
+      },
+      "options": [
+        {
+          "easy": "More than 1 metre",
+          "full": "More than 1 metre"
+        },
+        {
+          "easy": "As wide as a coin",
+          "full": "As wide as a coin"
+        },
+        {
+          "easy": "As wide as a bus is long",
+          "full": "As wide as a bus is long"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is bigger than you may think.",
+        "full": "It is bigger than you may think."
+      },
+      "why": {
+        "easy": "A baby is about 1.4 metres wide.",
+        "full": "A baby is about 1.4 metres wide."
+      },
+      "source": "d-oceanic-manta"
+    },
+    {
+      "id": "move",
+      "ask": {
+        "easy": "What do its fins look like?",
+        "full": "What do its fins look like?"
+      },
+      "options": [
+        {
+          "easy": "Wings",
+          "full": "Wings"
+        },
+        {
+          "easy": "Oars",
+          "full": "Oars"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It seems to fly.",
+        "full": "It seems to fly."
+      },
+      "why": {
+        "easy": "Its big side fins look like wings.",
+        "full": "Its big side fins look like wings."
+      },
+      "source": "d-oceanic-manta"
+    }
+  ],
+  "eats": ["plankton", "krill", "small fish"],
+  "traits": ["has fins", "is black and white", "has live young", "is very big", "lives in warm water"]
+}

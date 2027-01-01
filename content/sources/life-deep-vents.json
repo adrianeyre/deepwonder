@@ -1,0 +1,157 @@
+{
+  "l-vent-fauna-handbook": {
+    "title": "Census of Marine Life: Handbook of deep-sea hydrothermal vent fauna",
+    "publisher": "Zenodo (Denisia 18, Biologiezentrum Linz)",
+    "url": "https://zenodo.org/records/13322540"
+  },
+  "l-obis-tag-ghost-shark": {
+    "title": "Records of Hydrolagus pallidus on the Mid-Atlantic Ridge near 26 degrees north",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Hydrolagus%20pallidus&geometry=POLYGON((-47%2022,-42%2022,-42%2030,-47%2030,-47%2022))"
+  },
+  "l-obis-tag-cutthroat-eel": {
+    "title": "Records of Synaphobranchus kaupii on the Mid-Atlantic Ridge near 26 degrees north",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Synaphobranchus%20kaupii&geometry=POLYGON((-47%2022,-42%2022,-42%2030,-47%2030,-47%2022))"
+  },
+  "l-fishbase-synaphobranchus-kaupii": {
+    "title": "Synaphobranchus kaupii, Kaup's arrowtooth eel",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Synaphobranchus-kaupii.html"
+  },
+  "l-munidopsis-exuta": {
+    "title": "Zootaxa 5213, pages 301 to 335: squat lobsters, with Munidopsis exuta",
+    "publisher": "Zootaxa, copy at the Flanders Marine Institute",
+    "url": "https://www.vliz.be/imisdocs/publications/385770.pdf"
+  },
+  "l-obis-tag-brittle-star": {
+    "title": "Records of Ophioctenella acies on the Mid-Atlantic Ridge near 26 degrees north",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Ophioctenella%20acies&geometry=POLYGON((-47%2022,-42%2022,-42%2030,-47%2030,-47%2022))"
+  },
+  "l-ophioctenella-thesis": {
+    "title": "Population dynamics and reproduction of vent ophiuroids",
+    "publisher": "University of Liege",
+    "url": "https://matheo.uliege.be/bitstream/2268.2/23915/4/Master's%20Thesis%20Oceane%20Rosenberg.pdf"
+  },
+  "l-mclean-pseudorimula": {
+    "title": "A new species of Pseudorimula from hydrothermal vents of the Mid-Atlantic Ridge",
+    "publisher": "The Nautilus, copy at the Natural History Museum of Los Angeles County",
+    "url": "https://decapoda.nhm.org/pdfs/32465/32465.pdf"
+  },
+  "l-obis-tag-scale-worm": {
+    "title": "Records of Branchipolynoe seepensis on the Mid-Atlantic Ridge near 26 degrees north",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Branchipolynoe%20seepensis&geometry=POLYGON((-47%2022,-42%2022,-42%2030,-47%2030,-47%2022))"
+  },
+  "l-obis-tag-mirocaris": {
+    "title": "Records of Mirocaris fortunata on the Mid-Atlantic Ridge near 26 degrees north",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Mirocaris%20fortunata&geometry=POLYGON((-47%2022,-42%2022,-42%2030,-47%2030,-47%2022))"
+  },
+  "l-wikipedia-mirocaris": {
+    "title": "Mirocaris",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mirocaris"
+  },
+  "l-obis-tag-whelk": {
+    "title": "Records of Phymorhynchus moskalevi on the Mid-Atlantic Ridge near 26 degrees north",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Phymorhynchus%20moskalevi&geometry=POLYGON((-47%2022,-42%2022,-42%2030,-47%2030,-47%2022))"
+  },
+  "l-wikipedia-phymorhynchus-moskalevi": {
+    "title": "Phymorhynchus moskalevi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Phymorhynchus_moskalevi"
+  },
+  "l-odp-158-chimneys": {
+    "title": "Comparison of the TAG mound and stockwork complex with Cyprus-type massive sulfide deposits. Proceedings of the Ocean Drilling Program 158, chapter 28",
+    "publisher": "Ocean Drilling Program",
+    "url": "https://www-odp.tamu.edu/publications/158_SR/VOLUME/CHAP_28.PDF"
+  },
+  "l-odp-158-introduction": {
+    "title": "Petrology of hydrothermal mineralization: a vertical section through the TAG mound. Proceedings of the Ocean Drilling Program 158, chapter 1",
+    "publisher": "Ocean Drilling Program",
+    "url": "https://www-odp.tamu.edu/publications/158_SR/VOLUME/CHAP_01.PDF"
+  },
+  "l-tag-kremlin-chimneys": {
+    "title": "Iron isotopes constrain sub-seafloor hydrothermal processes at the Trans-Atlantic Geotraverse (TAG) active sulfide mound",
+    "publisher": "Communications Earth and Environment",
+    "url": "https://www.nature.com/articles/s43247-022-00518-2"
+  },
+  "l-plos-iron-mats": {
+    "title": "Microbial iron mats at the Mid-Atlantic Ridge and evidence that Zetaproteobacteria may be restricted to iron-oxidizing marine systems",
+    "publisher": "PLoS ONE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0119284"
+  },
+  "l-wikipedia-pillow-lava": {
+    "title": "Pillow lava",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pillow_lava"
+  },
+  "l-falkor-mariana-2014": {
+    "title": "Studying the biology and geology of the Mariana Trench: cruise report FK141109",
+    "publisher": "Schmidt Ocean Institute and BCO-DMO",
+    "url": "https://datadocs.bco-dmo.org/d3/data_docs/Mariana_Perspectives/FK141109_Cruise_Report_JDC_2015-01-12.pdf"
+  },
+  "l-alicella-distribution": {
+    "title": "The supergiant amphipod Alicella gigantea may inhabit over half of the world's oceans",
+    "publisher": "Royal Society Open Science, through Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12092127/fullTextXML"
+  },
+  "l-linley-hadal-fish-2017": {
+    "title": "Bait attending fishes of the abyssal zone and hadal boundary: community structure, functional groups and species distribution in the Kermadec, New Hebrides and Mariana trenches",
+    "publisher": "Newcastle University, figshare",
+    "url": "https://ndownloader.figshare.com/files/69817716"
+  },
+  "l-linley-hadal-fish-2016": {
+    "title": "Fishes of the hadal zone including new species, in situ observations and depth records of Liparidae",
+    "publisher": "Newcastle University, figshare",
+    "url": "https://ndownloader.figshare.com/files/69817500"
+  },
+  "l-fishbase-bassozetus-levistomatus": {
+    "title": "Bassozetus levistomatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Bassozetus-levistomatus.html"
+  },
+  "l-fishbase-coryphaenoides-yaquinae": {
+    "title": "Coryphaenoides yaquinae",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Coryphaenoides-yaquinae.html"
+  },
+  "l-obis-galatheanthemum": {
+    "title": "Records of Galatheanthemum profundale",
+    "publisher": "Ocean Biodiversity Information System",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Galatheanthemum%20profundale"
+  },
+  "l-galatheanthemum-mt-2020": {
+    "title": "Mitochondrial genome of the hadal sea anemone Galatheanthemum sp. MT-2020 from the Mariana Trench",
+    "publisher": "Frontiers in Genetics, through Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9213748/fullTextXML"
+  },
+  "l-scripps-giant-amoebas": {
+    "title": "Scientists ID giant amoebas in the extreme deep",
+    "publisher": "Scripps Institution of Oceanography",
+    "url": "https://scripps.ucsd.edu/news/scientists-id-giant-amoebas-extreme-deep"
+  },
+  "l-worms-euplectella-crassistellata": {
+    "title": "Distribution record of Euplectella crassistellata",
+    "publisher": "World Register of Marine Species",
+    "url": "https://www.marinespecies.org/aphia.php?p=distributiondetails&id=444563"
+  },
+  "l-wikipedia-venus-flower-basket": {
+    "title": "Venus' flower basket",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Venus'_flower_basket"
+  },
+  "l-hadal-scale-worms": {
+    "title": "Scale worm diversity in abyssal and hadal environments (Aphroditiformia, Annelida)",
+    "publisher": "Deep Sea Research Part I, 2025",
+    "url": "https://doi.org/10.1016/j.dsr.2025.104490"
+  },
+  "l-hadal-trench-life": {
+    "title": "Flourishing chemosynthetic life at the greatest depths of hadal trenches",
+    "publisher": "Nature, 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12443634/"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "cushion-star",
+  "name": "Cushion star",
+  "species": "Asterina gibbosa",
+  "site": "rockpools",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.045,
+    "measure": "wide",
+    "text": {
+      "easy": "It is about 5 cm wide. It would fit in your hand.",
+      "full": "It grows to about 5 centimetres across."
+    },
+    "source": "wikipedia-asterina-gibbosa"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 4,
+    "depth": [0.5, 5],
+    "speed": 0.02,
+    "shy": 0.3,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a fat little star with very short arms.",
+    "full": "A small, puffy, five-sided starfish with short, blunt arms."
+  },
+  "hint": {
+    "easy": "Turn your eyes to the undersides of the rocks. Look for a tiny puffy star.",
+    "full": "Look under stones and ledges for a small, puffy star with five short arms."
+  },
+  "facts": [
+    {
+      "id": "tummy",
+      "behaviour": "feed",
+      "text": {
+        "easy": "To eat, it pushes its tummy out of its mouth!",
+        "full": "It feeds by turning its stomach out through its mouth, on to the rock."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "They all start as males. When they are older, they turn into females.",
+        "full": "It is born a male, and changes into a female later in life."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    },
+    {
+      "id": "film",
+      "text": {
+        "easy": "It eats the slimy film on rocks. That helps to keep the pool clean.",
+        "full": "Most of its food is the film of bacteria and tiny algae on the surface of rocks."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    },
+    {
+      "id": "glue",
+      "text": {
+        "easy": "Its eggs are like jelly. They stick to the rock.",
+        "full": "Its eggs have a coat like jelly, which glues them to the rock."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats the slimy film on rocks, and bits of dead animals.",
+      "full": "It eats the film of microbes on rocks, and scavenges dead animals and seaweed."
+    },
+    "source": "wikipedia-asterina-gibbosa"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast, from Scotland to the Mediterranean Sea.",
+      "full": "It lives in the north-east Atlantic and the Mediterranean Sea."
+    },
+    "source": "wikipedia-asterina-gibbosa"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "adw-asterina-gibbosa"
+  },
+  "quiz": [
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "How does it eat?",
+        "full": "How does it eat?"
+      },
+      "options": [
+        {
+          "easy": "It pushes its tummy out",
+          "full": "It pushes its tummy out"
+        },
+        {
+          "easy": "With a spoon",
+          "full": "With a spoon"
+        },
+        {
+          "easy": "With sharp teeth",
+          "full": "With sharp teeth"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a bit yucky!",
+        "full": "It is a bit yucky!"
+      },
+      "why": {
+        "easy": "It pushes its stomach out of its mouth, on to its food.",
+        "full": "It pushes its stomach out of its mouth, on to its food."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    },
+    {
+      "id": "arms",
+      "ask": {
+        "easy": "How many arms does it have?",
+        "full": "How many arms does it have?"
+      },
+      "options": [
+        {
+          "easy": "Five",
+          "full": "Five"
+        },
+        {
+          "easy": "Eight",
+          "full": "Eight"
+        },
+        {
+          "easy": "Twenty",
+          "full": "Twenty"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Count the points.",
+        "full": "Count the points."
+      },
+      "why": {
+        "easy": "It has five short arms.",
+        "full": "It has five short arms."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    },
+    {
+      "id": "change",
+      "ask": {
+        "easy": "What happens as it grows up?",
+        "full": "What happens as it grows up?"
+      },
+      "options": [
+        {
+          "easy": "Males turn into females",
+          "full": "Males turn into females"
+        },
+        {
+          "easy": "It grows wings",
+          "full": "It grows wings"
+        },
+        {
+          "easy": "It turns into a fish",
+          "full": "It turns into a fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It starts as one and becomes the other.",
+        "full": "It starts as one and becomes the other."
+      },
+      "why": {
+        "easy": "They all start as males and later become females.",
+        "full": "They all start as males and later become females."
+      },
+      "source": "wikipedia-asterina-gibbosa"
+    }
+  ],
+  "eats": ["bacteria", "algae", "dead animals"],
+  "traits": ["has tube feet", "smaller than your hand", "lives on the shore"]
+}

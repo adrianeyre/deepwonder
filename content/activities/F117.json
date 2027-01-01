@@ -1,0 +1,64 @@
+{
+  "scene": {
+    "easy": "A colony of garden eels sways above the sand",
+    "full": "A colony of garden eels sways above the sand"
+  },
+  "how": {
+    "easy": "Get closer. Choose how fast you go.",
+    "full": "Drift towards the eels. Choose your speed and watch how they react."
+  },
+  "stop": {
+    "easy": "Stop",
+    "full": "Stop"
+  },
+  "slow": {
+    "easy": "Drift slowly",
+    "full": "Drift slowly"
+  },
+  "fast": {
+    "easy": "Swim fast",
+    "full": "Swim fast"
+  },
+  "far": {
+    "easy": "Distance: {n} metres",
+    "full": "Distance: {n} metres"
+  },
+  "hid": {
+    "easy": "You came too fast. They are safe in their burrows. Stop and wait, and they will come back.",
+    "full": "Too fast! They have sunk into their burrows, and they are quite safe. Keep still and they will come back out."
+  },
+  "calm": {
+    "easy": "The eels are calm.",
+    "full": "The eels are calm, and still feeding."
+  },
+  "there": {
+    "easy": "You are close, and they are still feeding. Lovely, slow swimming!",
+    "full": "You are as close as a careful diver should go, and the eels are still feeding."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Garden eels live in holes in the sand. They look like plants in a garden.",
+        "full": "Garden eels live in burrows and lean out of them. From a distance a colony looks like grass waving in a garden."
+      },
+      "source": "d-garden-eel",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "They face the moving water and eat tiny food that drifts by.",
+        "full": "They face into the current and pick out tiny drifting animals called plankton."
+      },
+      "source": "d-garden-eel",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "They hardly ever leave their holes.",
+        "full": "Most of the body stays hidden. An eel sinks back into its burrow when something alarms it."
+      },
+      "source": "d-garden-eel",
+      "fact": true
+    }
+  ]
+}

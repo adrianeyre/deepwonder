@@ -1,0 +1,117 @@
+[
+  {
+    "id": "vents-hot-water",
+    "site": "vents",
+    "title": {
+      "easy": "Life at the hot vents",
+      "full": "Life at the hot vents"
+    },
+    "brief": {
+      "easy": "No sunlight comes here, but it is full of life. Let us go and see.",
+      "full": "Sunlight never reaches this place, yet crowds of animals live here. Take the Submarine down to meet them."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "vent-shrimp",
+        "way": "submarine",
+        "text": {
+          "easy": "Scan the shrimps by the hot chimneys.",
+          "full": "Scan the blind vent shrimps near a chimney."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "vent-crab",
+        "way": "submarine",
+        "text": {
+          "easy": "Scan a pale crab.",
+          "full": "Scan an Atlantic vent crab."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Wow! You found life in the deep, dark sea.",
+      "full": "Well done. These animals live without any sunlight at all."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "vents-tiny-helpers",
+    "site": "vents",
+    "title": {
+      "easy": "Tiny helpers",
+      "full": "Tiny helpers"
+    },
+    "brief": {
+      "easy": "Some animals here have tiny helpers. The helpers make food for them.",
+      "full": "Some vent animals carry bacteria that make food from chemicals in the water. Find two of them."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "vent-shrimp",
+        "behaviour": "school",
+        "way": "submarine",
+        "text": {
+          "easy": "See the shrimps in a big crowd.",
+          "full": "Watch the vent shrimps gather in a crowd."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "vent-mussel",
+        "way": "submarine",
+        "text": {
+          "easy": "Scan the mussels.",
+          "full": "Scan the vent mussels on the rock."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Now you know about the tiny helpers.",
+      "full": "Excellent. Bacteria make food for both of these animals."
+    },
+    "reward": 2,
+    "after": ["vents-hot-water"]
+  },
+  {
+    "id": "vents-edge",
+    "site": "vents",
+    "title": {
+      "easy": "Around the edge",
+      "full": "Around the edge"
+    },
+    "brief": {
+      "easy": "Not every animal wants to be near the hottest water.",
+      "full": "Different animals live at different distances from the chimneys. Explore a little further out."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "vent-anemone",
+        "way": "submarine",
+        "text": {
+          "easy": "Scan a pale anemone.",
+          "full": "Scan a vent anemone. They live in a ring around the chimneys."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "vent-eelpout",
+        "way": "submarine",
+        "text": {
+          "easy": "Scan a long, thin fish.",
+          "full": "Scan a vent eelpout."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Great exploring! You looked all around.",
+      "full": "Good exploring. Each animal has its own place around the vent."
+    },
+    "reward": 1,
+    "after": ["vents-hot-water"]
+  }
+]

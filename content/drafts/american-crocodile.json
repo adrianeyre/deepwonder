@@ -1,0 +1,196 @@
+{
+  "id": "american-crocodile",
+  "name": "American crocodile",
+  "species": "Crocodylus acutus",
+  "site": "mangrove",
+  "group": "reptile",
+  "size": {
+    "metres": 3.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is often 3 metres long or more. That is nearly as long as a small car.",
+      "full": "Adult males are usually 2.9 to 4.1 metres long, and females are smaller."
+    },
+    "source": "wikipedia-american-crocodile"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [0.5, 4],
+    "speed": 0.7,
+    "shy": 2.5,
+    "breath": 80,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It is grey, with a long thin snout and lots of teeth.",
+    "full": "A pale grey crocodile with a long, narrow snout and a bump in front of its eyes."
+  },
+  "hint": {
+    "easy": "Look by the mangrove roots for a log with eyes.",
+    "full": "Look at the edge of the mangroves for two eyes and a long snout at the surface."
+  },
+  "facts": [
+    {
+      "id": "salt",
+      "text": {
+        "easy": "It can live in the sea. Most crocodiles cannot.",
+        "full": "It is one of only two crocodiles that often live in salt water."
+      },
+      "source": "wikipedia-american-crocodile"
+    },
+    {
+      "id": "gape",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It sits in the sun with its mouth wide open. That keeps it from getting too hot.",
+        "full": "As it lies in the sun it holds its mouth open, which stops it from getting too warm."
+      },
+      "source": "wikipedia-american-crocodile"
+    },
+    {
+      "id": "carry",
+      "text": {
+        "easy": "The mother carries her babies to the water in her mouth.",
+        "full": "When the young hatch, the mother scoops them up in her mouth and carries them to the water."
+      },
+      "source": "wikipedia-american-crocodile"
+    },
+    {
+      "id": "guard",
+      "text": {
+        "easy": "The parents guard the nest for about 11 weeks.",
+        "full": "The parents guard the nest for the 75 to 80 days until the eggs hatch."
+      },
+      "source": "wikipedia-american-crocodile"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, crabs, birds and turtles.",
+      "full": "Young ones eat insects, crabs and fish. Adults eat fish, birds, turtles and mammals."
+    },
+    "source": "wikipedia-american-crocodile"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by warm coasts, from Florida to Peru.",
+      "full": "It lives by coasts and rivers from southern Florida and the Caribbean to Peru and Venezuela."
+    },
+    "source": "wikipedia-american-crocodile"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are not enough of them. People used to hunt them.",
+      "full": "Vulnerable. It was widely hunted until the 1970s."
+    },
+    "source": "wikipedia-american-crocodile"
+  },
+  "quiz": [
+    {
+      "id": "baby",
+      "ask": {
+        "easy": "How does the mother move her babies?",
+        "full": "How does the mother move her babies?"
+      },
+      "options": [
+        {
+          "easy": "In her mouth",
+          "full": "In her mouth"
+        },
+        {
+          "easy": "On a bus",
+          "full": "On a bus"
+        },
+        {
+          "easy": "On her tail",
+          "full": "On her tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She is very gentle with her teeth!",
+        "full": "She is very gentle with her teeth!"
+      },
+      "why": {
+        "easy": "She carries them to the water in her mouth.",
+        "full": "She carries them to the water in her mouth."
+      },
+      "source": "wikipedia-american-crocodile"
+    },
+    {
+      "id": "mouth",
+      "ask": {
+        "easy": "Why does it sit with its mouth open?",
+        "full": "Why does it sit with its mouth open?"
+      },
+      "options": [
+        {
+          "easy": "To stay cool",
+          "full": "To stay cool"
+        },
+        {
+          "easy": "To sing",
+          "full": "To sing"
+        },
+        {
+          "easy": "To catch flies",
+          "full": "To catch flies"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The sun is hot.",
+        "full": "The sun is hot."
+      },
+      "why": {
+        "easy": "An open mouth stops it from getting too warm.",
+        "full": "An open mouth stops it from getting too warm."
+      },
+      "source": "wikipedia-american-crocodile"
+    },
+    {
+      "id": "salt",
+      "ask": {
+        "easy": "Where can it live that most crocodiles cannot?",
+        "full": "Where can it live that most crocodiles cannot?"
+      },
+      "options": [
+        {
+          "easy": "In the sea",
+          "full": "In the sea"
+        },
+        {
+          "easy": "In the snow",
+          "full": "In the snow"
+        },
+        {
+          "easy": "In the sky",
+          "full": "In the sky"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The water tastes salty.",
+        "full": "The water tastes salty."
+      },
+      "why": {
+        "easy": "It can live in salt water.",
+        "full": "It can live in salt water."
+      },
+      "source": "wikipedia-american-crocodile"
+    }
+  ],
+  "eats": ["fish", "crab", "turtle"],
+  "traits": [
+    "has scales",
+    "breathes air",
+    "lays eggs",
+    "comes onto land",
+    "longer than a grown-up",
+    "lives in warm water"
+  ]
+}

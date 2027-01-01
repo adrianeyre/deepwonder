@@ -1,0 +1,244 @@
+{
+  "ui": {
+    "name": {
+      "easy": "Name of your station",
+      "full": "Name of your station"
+    },
+    "crew": {
+      "easy": "Crew",
+      "full": "Crew"
+    },
+    "crewN": {
+      "easy": "{n} people",
+      "full": "{n} people"
+    },
+    "days": {
+      "easy": "Days under water",
+      "full": "Days under water"
+    },
+    "daysN": {
+      "easy": "{n} days",
+      "full": "{n} days"
+    },
+    "parts": {
+      "easy": "Choose a part, then a place",
+      "full": "Choose a part, then a place"
+    },
+    "place": {
+      "easy": "Place {n}: {what}",
+      "full": "Place {n}: {what}"
+    },
+    "empty": {
+      "easy": "Empty",
+      "full": "Empty"
+    },
+    "clear": {
+      "easy": "Take a part away",
+      "full": "Take a part away"
+    },
+    "canvas": {
+      "easy": "Your station: {what}",
+      "full": "Your station: {what}"
+    },
+    "bunk": {
+      "easy": "Bunk room",
+      "full": "Bunk room"
+    },
+    "air": {
+      "easy": "Oxygen store",
+      "full": "Oxygen store"
+    },
+    "scrub": {
+      "easy": "Air cleaner",
+      "full": "Air cleaner"
+    },
+    "cable": {
+      "easy": "Power cable to the shore",
+      "full": "Power cable to the shore"
+    },
+    "batt": {
+      "easy": "Battery room",
+      "full": "Battery room"
+    },
+    "lab": {
+      "easy": "Laboratory",
+      "full": "Laboratory"
+    },
+    "galley": {
+      "easy": "Kitchen",
+      "full": "Kitchen"
+    },
+    "porch": {
+      "easy": "Wet porch",
+      "full": "Wet porch"
+    },
+    "bunkN": {
+      "easy": "Beds for 3",
+      "full": "Beds for 3"
+    },
+    "airN": {
+      "easy": "60 kg of oxygen",
+      "full": "60 kg of oxygen"
+    },
+    "scrubN": {
+      "easy": "Cleans air for 4 people",
+      "full": "Cleans air for 4 people"
+    },
+    "cableN": {
+      "easy": "Gives 12 kW",
+      "full": "Gives 12 kW"
+    },
+    "battN": {
+      "easy": "Gives 4 kW",
+      "full": "Gives 4 kW"
+    },
+    "labN": {
+      "easy": "Uses 3 kW",
+      "full": "Uses 3 kW"
+    },
+    "galleyN": {
+      "easy": "Uses 3 kW",
+      "full": "Uses 3 kW"
+    },
+    "porchN": {
+      "easy": "The way in and out. Uses 1 kW",
+      "full": "The way in and out. Uses 1 kW"
+    },
+    "beds": {
+      "easy": "Beds",
+      "full": "Beds"
+    },
+    "bedsS": {
+      "easy": "{a} beds for {b} people",
+      "full": "{a} beds for {b} people"
+    },
+    "oxygen": {
+      "easy": "Oxygen",
+      "full": "Oxygen"
+    },
+    "oxygenS": {
+      "easy": "{a} kg, and the crew needs {b} kg",
+      "full": "{a} kg, and the crew needs {b} kg"
+    },
+    "clean": {
+      "easy": "Clean air",
+      "full": "Clean air"
+    },
+    "cleanS": {
+      "easy": "cleans air for {a} of {b} people",
+      "full": "cleans air for {a} of {b} people"
+    },
+    "power": {
+      "easy": "Power",
+      "full": "Power"
+    },
+    "powerS": {
+      "easy": "{a} kW made, {b} kW used",
+      "full": "{a} kW made, {b} kW used"
+    },
+    "ok": {
+      "easy": "Enough",
+      "full": "Enough"
+    },
+    "short": {
+      "easy": "Not enough yet",
+      "full": "Not enough yet"
+    },
+    "fBeds": {
+      "easy": "Some people have no bed. Add a bunk room, or bring fewer people.",
+      "full": "There are too few beds. Add a bunk room, or take a smaller crew."
+    },
+    "fAir": {
+      "easy": "The oxygen would run out. Add an oxygen store, or stay fewer days.",
+      "full": "The oxygen would run out before the end. Add a store, stay for fewer days or take a smaller crew."
+    },
+    "fScrub": {
+      "easy": "People breathe out carbon dioxide. Add an air cleaner to take it away.",
+      "full": "Everyone breathes out about a kilogram of carbon dioxide a day, and it must be taken out of the air. Add an air cleaner."
+    },
+    "fPower": {
+      "easy": "There is not enough power. Add a cable or a battery room.",
+      "full": "The station uses more power than it has. Add a cable or a battery room, or leave something out."
+    },
+    "fPorch": {
+      "easy": "The divers need a way in and out. Add a wet porch.",
+      "full": "Divers need a way in and out. In a wet porch the air pressure holds the sea back, so the floor can stay open to the water."
+    },
+    "fGalley": {
+      "easy": "Nobody can cook. Add a kitchen.",
+      "full": "A crew that stays for days needs somewhere to eat. Add a kitchen."
+    },
+    "fLab": {
+      "easy": "There is nowhere to do science. Add a laboratory.",
+      "full": "This is a research station, so it needs a laboratory."
+    },
+    "good": {
+      "easy": "Your station works! The crew can move in.",
+      "full": "Your station has enough of everything. The crew can move in and start work."
+    },
+    "problems": {
+      "easy": "What to change",
+      "full": "What to change"
+    },
+    "real": {
+      "easy": "Real stations",
+      "full": "Real stations"
+    },
+    "simple": {
+      "easy": "Real stations are much harder to plan. These numbers are simple ones.",
+      "full": "This is a simple plan. The oxygen for each person is a real figure, but the sizes and power of the parts are made up for the game."
+    },
+    "saved": {
+      "easy": "Your station is saved on this device.",
+      "full": "Your station is saved on this device."
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Each person needs less than one kilogram of oxygen a day.",
+        "full": "A person uses about 0.84 kilograms of oxygen a day, and breathes out about 1 kilogram of carbon dioxide."
+      },
+      "fact": true,
+      "source": "d-w-life"
+    }
+  ],
+  "real": [
+    {
+      "name": "Aquarius",
+      "art": "aquarius",
+      "note": {
+        "text": {
+          "easy": "Aquarius sits near a reef in Florida, USA. Six people can live there for about ten days.",
+          "full": "Aquarius stands at Conch Reef, off Key Largo in Florida. Crews of six usually stay for about ten days."
+        },
+        "fact": true,
+        "source": "d-w-aquarius"
+      }
+    },
+    {
+      "name": "Tektite",
+      "art": "tektite",
+      "note": {
+        "text": {
+          "easy": "Tektite was two tall tanks joined by a tunnel. Four people lived in it for 58 days in 1969.",
+          "full": "Tektite was two upright cylinders joined together, each 3.8 metres across and 5.5 metres high. In 1969, four scientists lived in it for 58 days."
+        },
+        "fact": true,
+        "source": "d-w-tektite"
+      }
+    },
+    {
+      "name": "Conshelf Two",
+      "art": "conshelf",
+      "note": {
+        "text": {
+          "easy": "Conshelf Two stood on the floor of the Red Sea in 1963. People lived there for 30 days.",
+          "full": "Conshelf Two stood 10 metres down in the Red Sea in 1963, where a crew lived for 30 days. Its air and power came from the surface."
+        },
+        "fact": true,
+        "source": "d-w-conshelf"
+      }
+    }
+  ]
+}

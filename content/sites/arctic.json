@@ -1,0 +1,92 @@
+{
+  "id": "arctic",
+  "name": "Arctic sea ice",
+  "place": "Lancaster Sound, Canada",
+  "release": "1.0",
+  "position": [-83, 74.2],
+  "ways": ["scuba", "submarine"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "shelf",
+    "seed": 101,
+    "half": 120,
+    "shallow": 10,
+    "deep": 66
+  },
+  "depthScale": [
+    [30, 30],
+    [66, 400]
+  ],
+  "water": {
+    "colour": "#157284",
+    "visibility": 55,
+    "sky": "polar"
+  },
+  "flora": [
+    {
+      "kind": "kelpcold",
+      "count": 120,
+      "depth": [10, 30]
+    },
+    {
+      "kind": "rock",
+      "count": 140,
+      "depth": [10, 66]
+    },
+    {
+      "kind": "spongecold",
+      "count": 60,
+      "depth": [20, 66]
+    }
+  ],
+  "props": ["ice", "floes", "holes", "pack"],
+  "sound": "ice",
+  "about": {
+    "easy": "Far in the north, the sea freezes. Whales with tusks live here.",
+    "full": "Sea ice in the far north of Canada. Narwhals, belugas and walruses live around its edges."
+  },
+  "facts": [
+    {
+      "id": "no-penguins",
+      "when": "arrive",
+      "text": {
+        "easy": "No penguins live here. They cannot fly over the wide, warm seas from the south. Bears and foxes would hunt them too.",
+        "full": "There are no wild penguins in the Arctic. Almost all of them live in the southern half of the world. They cannot fly, so they would have to swim across wide, warm seas where food is harder to find, and foxes, wolves and polar bears hunt on northern shores."
+      },
+      "source": "bbc-penguins-arctic"
+    },
+    {
+      "id": "sea-with-land",
+      "text": {
+        "easy": "The Arctic is a sea with land around it. The Antarctic is land with sea around it.",
+        "full": "The Arctic is an ocean with land around it. The Antarctic is the other way round: land with an ocean around it."
+      },
+      "source": "wikipedia-arctic-ocean"
+    },
+    {
+      "id": "old-ice",
+      "text": {
+        "easy": "The ice is frozen sea. Some of it lasts all summer. That old ice is thicker than new ice.",
+        "full": "This ice is frozen seawater. Ice that survives more than one summer grows thicker, and there is much more of it in the Arctic than in the Antarctic."
+      },
+      "source": "wikipedia-sea-ice"
+    },
+    {
+      "id": "melt-ponds",
+      "text": {
+        "easy": "In summer, blue pools lie on top of the ice. They are melted ice and snow.",
+        "full": "In the warmer months, pools of meltwater form on top of the ice. They are darker than the ice, so they soak up more sunshine."
+      },
+      "source": "wikipedia-melt-pond"
+    },
+    {
+      "id": "ice-algae",
+      "text": {
+        "easy": "Look under the ice. Tiny algae grow there. Some hang down in long strings. They are food for sea animals.",
+        "full": "Look up at the underside of the ice. Algae grow there, and one kind hangs down in strings up to a metre long. It is important food for the animals here."
+      },
+      "source": "wikipedia-ice-algae"
+    }
+  ],
+  "source": "wikipedia-lancaster-sound"
+}

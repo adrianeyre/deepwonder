@@ -1,0 +1,387 @@
+{
+  "warn": {
+    "easy": "This game does not take the place of swimming lessons, or of a grown-up who watches you.",
+    "full": "This page does not replace swimming lessons or supervision. Always go to the water with a responsible adult."
+  },
+  "checkedOn": "2026-12-31",
+  "checked": {
+    "easy": "Checked on 31 December 2026.",
+    "full": "Advice last checked on 31 December 2026, against RNLI advice published by the Met Office, and HM Coastguard."
+  },
+  "tabs": {
+    "flags": {
+      "easy": "Flags",
+      "full": "Flags"
+    },
+    "rip": {
+      "easy": "Currents",
+      "full": "Rip currents"
+    },
+    "call": {
+      "easy": "Call for help",
+      "full": "Call for help"
+    },
+    "rules": {
+      "easy": "Before you go",
+      "full": "Before you go"
+    }
+  },
+  "scene": {
+    "easy": "A beach with safety flags along the sand",
+    "full": "A beach with safety flags along the sand"
+  },
+  "flagAsk": {
+    "easy": "Tap a flag. What does it mean?",
+    "full": "Choose a flag to see what it means."
+  },
+  "quiz": {
+    "easy": "Which flag?",
+    "full": "Which flag do you look for?"
+  },
+  "flags": [
+    {
+      "id": "redyellow",
+      "name": {
+        "easy": "Red and yellow",
+        "full": "Red and yellow"
+      },
+      "say": {
+        "text": {
+          "easy": "A lifeguard is watching. This is the safest place to swim.",
+          "full": "Lifeguards are watching here. It is the safest place to swim or bodyboard, so stay between the two flags."
+        },
+        "fact": true,
+        "source": "c-rnli-met"
+      }
+    },
+    {
+      "id": "chequered",
+      "name": {
+        "easy": "Black and white",
+        "full": "Black and white"
+      },
+      "say": {
+        "text": {
+          "easy": "This part is for surfboards and paddleboards. Do not swim here.",
+          "full": "This area is for surfboards, paddleboards and kayaks. Never swim or bodyboard here."
+        },
+        "fact": true,
+        "source": "c-rnli-met"
+      }
+    },
+    {
+      "id": "red",
+      "name": {
+        "easy": "Red",
+        "full": "Red"
+      },
+      "say": {
+        "text": {
+          "easy": "Danger! Do not go in the water.",
+          "full": "Danger. Never go in the water when the red flag is flying, whatever the reason."
+        },
+        "fact": true,
+        "source": "c-rnli-met"
+      }
+    },
+    {
+      "id": "sock",
+      "name": {
+        "easy": "Orange windsock",
+        "full": "Orange windsock"
+      },
+      "say": {
+        "text": {
+          "easy": "The wind could blow you out to sea. No blow-up toys.",
+          "full": "The wind is strong or is blowing out to sea. Never use an inflatable."
+        },
+        "fact": true,
+        "source": "c-rnli-met"
+      }
+    }
+  ],
+  "asks": [
+    {
+      "ask": {
+        "easy": "You want to swim. Where do you go?",
+        "full": "You would like a swim. Which flags do you look for?"
+      },
+      "answer": "redyellow"
+    },
+    {
+      "ask": {
+        "easy": "Which flag means: stay out of the water?",
+        "full": "Which flag means: stay out of the water?"
+      },
+      "answer": "red"
+    },
+    {
+      "ask": {
+        "easy": "Which one means: the wind could blow you out to sea?",
+        "full": "Which one warns you about a strong wind, or a wind that blows out to sea?"
+      },
+      "answer": "sock"
+    }
+  ],
+  "yes": {
+    "easy": "Yes. That is the one.",
+    "full": "Yes. That is the one."
+  },
+  "look": {
+    "easy": "Not that one. Read what each flag means.",
+    "full": "Not that one. Look at the meanings again."
+  },
+  "ripScene": {
+    "easy": "A beach from above. A narrow current runs out to sea between the waves, with a swimmer in it.",
+    "full": "A beach from above. A narrow current runs out to sea between the waves, with a swimmer in it."
+  },
+  "ripIntro": {
+    "easy": "A rip is a river in the sea. It pulls out from the beach. Try each thing and see what works.",
+    "full": "A rip current is a strong, narrow flow running out to sea. This swimmer has been caught in one. Try each choice, and see what the water does."
+  },
+  "ripTry": {
+    "easy": "What should the swimmer do?",
+    "full": "What should the swimmer do?"
+  },
+  "ripAgain": {
+    "easy": "Try again",
+    "full": "Put the swimmer back"
+  },
+  "ripDist": {
+    "easy": "From the beach",
+    "full": "Distance from the beach"
+  },
+  "raise": {
+    "easy": "Hand up. A lifeguard has seen you.",
+    "full": "Hand raised. The lifeguard has seen you."
+  },
+  "ripDo": {
+    "shore": {
+      "easy": "Swim straight back",
+      "full": "Swim straight back to the beach"
+    },
+    "along": {
+      "easy": "Swim along the beach",
+      "full": "Swim along, level with the beach"
+    },
+    "float": {
+      "easy": "Float on your back",
+      "full": "Float, and signal for help"
+    }
+  },
+  "ripSay": {
+    "start": {
+      "easy": "The current is pulling. Choose what to do.",
+      "full": "The current is flowing out. Choose what to do."
+    },
+    "shore": {
+      "easy": "You swim hard, but the water is faster. This only makes you tired.",
+      "full": "The current is faster than any swimmer here. This only makes you tired."
+    },
+    "along": {
+      "easy": "Good! You are leaving the current.",
+      "full": "This works. The current is narrow, so you soon reach still water."
+    },
+    "free": {
+      "easy": "You are out of the current. Now swim to the beach.",
+      "full": "You are clear of the current. The waves help you in."
+    },
+    "float": {
+      "easy": "Good! You can breathe and wave. The lifeguard is coming.",
+      "full": "This works too. You save your strength while the lifeguard comes."
+    },
+    "home": {
+      "easy": "Safe on the beach.",
+      "full": "Safely back on the beach."
+    }
+  },
+  "ripModel": {
+    "easy": "This is a simple model. Real rips change shape.",
+    "full": "In this simple model the rip flows at 1 metre a second, and the swimmer swims at 0.6. Real rips vary, and can be faster."
+  },
+  "ripNotes": [
+    {
+      "text": {
+        "easy": "Do not swim against it. If you can stand, walk.",
+        "full": "Do not swim against it. If you can stand, wade instead of swimming."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "text": {
+        "easy": "If you can, swim along the beach until you are free, then go in. If you cannot, float.",
+        "full": "If you can, swim parallel to the shore until you are free, then head in."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "text": {
+        "easy": "Put your hand up and shout for help.",
+        "full": "Raise your hand and shout for help."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "text": {
+        "easy": "Any time you are in trouble: lie back, spread your arms and legs, and float. Move them gently if you need to.",
+        "full": "In any trouble in the water, float first. Lean back with your ears in the water, and spread your arms and legs. Move them gently if you need to. When your breathing is steady, call for help or swim to safety."
+      },
+      "fact": true,
+      "source": "c-hmcg"
+    },
+    {
+      "text": {
+        "easy": "A rip pulls you out, not down.",
+        "full": "A rip current carries you out. It does not pull you under."
+      },
+      "fact": true,
+      "source": "c-rip"
+    }
+  ],
+  "callIntro": {
+    "easy": "You see someone who needs help in the sea. Stay on the beach. What do you do?",
+    "full": "You see someone in trouble in the water. Do not go in after them. What do you do?"
+  },
+  "call": [
+    {
+      "ask": {
+        "easy": "There is no lifeguard. Which number do you call?",
+        "full": "No lifeguard is on duty. Which number do you call in the UK?"
+      },
+      "options": [
+        {
+          "easy": "999",
+          "full": "999 or 112"
+        },
+        {
+          "easy": "123",
+          "full": "123"
+        },
+        {
+          "easy": "The café",
+          "full": "The café"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has the same number three times.",
+        "full": "It is the emergency number for the whole of the UK."
+      },
+      "why": {
+        "easy": "Yes. Call 999. A grown-up can help you.",
+        "full": "Yes. Call 999 or 112. Any phone will do."
+      },
+      "source": "c-rnli-met",
+      "fact": true
+    },
+    {
+      "ask": {
+        "easy": "Who do you ask for?",
+        "full": "Who do you ask for?"
+      },
+      "options": [
+        {
+          "easy": "The police",
+          "full": "The police"
+        },
+        {
+          "easy": "The Coastguard",
+          "full": "The Coastguard"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They look after the coast.",
+        "full": "They look after the coast."
+      },
+      "why": {
+        "easy": "Yes. Ask for the Coastguard.",
+        "full": "Yes. Ask for the Coastguard. They will send the right help."
+      },
+      "source": "c-rnli-met",
+      "fact": true
+    },
+    {
+      "ask": {
+        "easy": "What do they need to know?",
+        "full": "What will they need to know first?"
+      },
+      "options": [
+        {
+          "easy": "Where you are, and what is wrong",
+          "full": "Where you are, and what has happened"
+        },
+        {
+          "easy": "What you had for lunch",
+          "full": "What you had for lunch"
+        },
+        {
+          "easy": "Your favourite fish",
+          "full": "Your favourite fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They have to find you.",
+        "full": "They have to find you."
+      },
+      "why": {
+        "easy": "Yes. Look for signs that tell you where you are.",
+        "full": "Yes. Name the beach, and anything that you can see nearby. Stay on the line."
+      }
+    }
+  ],
+  "callEnd": {
+    "easy": "Well done. If a lifeguard is there, tell the lifeguard first.",
+    "full": "Well done. If there is a lifeguard, tell them first. Never go into the water to rescue someone."
+  },
+  "rules": [
+    {
+      "text": {
+        "easy": "Always swim with a grown-up near.",
+        "full": "Never swim alone. Go with a responsible adult who is watching you."
+      },
+      "fact": true,
+      "source": "c-hmcg"
+    },
+    {
+      "text": {
+        "easy": "Pick a beach with a lifeguard.",
+        "full": "Choose a beach with lifeguards, and swim between the red and yellow flags."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "text": {
+        "easy": "Do not use blow-up toys in the sea.",
+        "full": "Never use inflatables in the sea. The wind can carry them out quickly."
+      },
+      "fact": true,
+      "source": "c-hmcg"
+    },
+    {
+      "text": {
+        "easy": "Ask a grown-up to check the tide times.",
+        "full": "Check the weather and the tide times. The sea can come in faster than you expect."
+      },
+      "fact": true,
+      "source": "c-rnli-met"
+    },
+    {
+      "text": {
+        "easy": "Choose a place to meet if you get lost.",
+        "full": "Agree on a meeting point, in case anyone gets separated."
+      },
+      "fact": true,
+      "source": "c-hmcg"
+    }
+  ],
+  "ready": {
+    "easy": "We are ready",
+    "full": "Tick each one before a beach day"
+  }
+}

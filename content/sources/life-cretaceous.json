@@ -1,0 +1,187 @@
+{
+  "l-pbdb-platecarpus": {
+    "title": "Platecarpus: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Platecarpus&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-platecarpus": {
+    "title": "Platecarpus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Platecarpus"
+  },
+  "l-pbdb-platecarpus-range": {
+    "title": "Platecarpus tympaniticus: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Platecarpus%20tympaniticus&show=app"
+  },
+  "l-pbdb-clidastes": {
+    "title": "Clidastes: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Clidastes&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-clidastes": {
+    "title": "Clidastes",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Clidastes"
+  },
+  "l-pbdb-clidastes-range": {
+    "title": "Clidastes propython: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Clidastes%20propython&show=app"
+  },
+  "l-pbdb-dolichorhynchops": {
+    "title": "Dolichorhynchops: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Dolichorhynchops&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-dolichorhynchops": {
+    "title": "Dolichorhynchops",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dolichorhynchops"
+  },
+  "l-pbdb-dolichorhynchops-range": {
+    "title": "Dolichorhynchops osborni: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Dolichorhynchops%20osborni&show=app"
+  },
+  "l-pbdb-xiphactinus": {
+    "title": "Xiphactinus: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Xiphactinus&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-xiphactinus": {
+    "title": "Xiphactinus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xiphactinus"
+  },
+  "l-pbdb-xiphactinus-range": {
+    "title": "Xiphactinus audax: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Xiphactinus%20audax&show=app"
+  },
+  "l-pbdb-cretoxyrhina": {
+    "title": "Cretoxyrhina: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Cretoxyrhina&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-cretoxyrhina": {
+    "title": "Cretoxyrhina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cretoxyrhina"
+  },
+  "l-pbdb-squalicorax": {
+    "title": "Squalicorax: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Squalicorax&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-squalicorax": {
+    "title": "Squalicorax",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Squalicorax"
+  },
+  "l-pbdb-squalicorax-range": {
+    "title": "Squalicorax kaupi: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Squalicorax%20kaupi&show=app"
+  },
+  "l-pbdb-ptychodus": {
+    "title": "Ptychodus: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Ptychodus&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-ptychodus": {
+    "title": "Ptychodus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ptychodus"
+  },
+  "l-pbdb-enchodus": {
+    "title": "Enchodus: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Enchodus&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-enchodus": {
+    "title": "Enchodus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Enchodus"
+  },
+  "l-pbdb-enchodus-range": {
+    "title": "Enchodus petrosus: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Enchodus%20petrosus&show=app"
+  },
+  "l-pbdb-protosphyraena": {
+    "title": "Protosphyraena: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Protosphyraena&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-protosphyraena": {
+    "title": "Protosphyraena",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Protosphyraena"
+  },
+  "l-pbdb-protosphyraena-range": {
+    "title": "Protosphyraena: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Protosphyraena&show=app"
+  },
+  "l-pbdb-protostega": {
+    "title": "Protostega: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Protostega&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-protostega": {
+    "title": "Protostega",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Protostega"
+  },
+  "l-pbdb-hesperornis": {
+    "title": "Hesperornis: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Hesperornis&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-hesperornis": {
+    "title": "Hesperornis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hesperornis"
+  },
+  "l-pbdb-ichthyornis": {
+    "title": "Ichthyornis: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Ichthyornis&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-ichthyornis": {
+    "title": "Ichthyornis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ichthyornis"
+  },
+  "l-pbdb-ichthyornis-range": {
+    "title": "Ichthyornis dispar: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Ichthyornis%20dispar&show=app"
+  },
+  "l-pbdb-pteranodon": {
+    "title": "Pteranodon: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Pteranodon&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-pteranodon": {
+    "title": "Pteranodon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pteranodon"
+  },
+  "l-pbdb-baculites": {
+    "title": "Baculites: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Baculites&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "l-wikipedia-baculites": {
+    "title": "Baculites",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baculites"
+  },
+  "l-pbdb-baculites-range": {
+    "title": "Baculites obtusus: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Baculites%20obtusus&show=app"
+  }
+}

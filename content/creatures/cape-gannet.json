@@ -1,0 +1,196 @@
+{
+  "id": "cape-gannet",
+  "name": "Cape gannet",
+  "species": "Morus capensis",
+  "site": "sardinerun",
+  "group": "bird",
+  "size": {
+    "metres": 0.9,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 90 cm long. Its open wings are much wider.",
+      "full": "It is 84 to 94 centimetres long, and its wings stretch to about 1.8 metres."
+    },
+    "source": "wikipedia-cape-gannet"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 9,
+    "depth": [1, 14],
+    "speed": 2.4,
+    "shy": 2,
+    "breath": 40,
+    "special": ["hunt"],
+    "hunts": "sardine"
+  },
+  "look": {
+    "easy": "It is a big white bird with a yellow head and black wing tips.",
+    "full": "A large white seabird with a yellow head and neck, black edges to its wings, and a pale blue bill."
+  },
+  "hint": {
+    "easy": "Listen for a splash. Someone with wings has come down from the sky.",
+    "full": "Watch just under the surface for trails of bubbles. Someone may have dived in from the sky."
+  },
+  "facts": [
+    {
+      "id": "dive",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It dives from high in the air to catch fish.",
+        "full": "It dives from about 20 metres up and plunges into the sea to catch fish."
+      },
+      "source": "adw-morus-capensis"
+    },
+    {
+      "id": "fast",
+      "text": {
+        "easy": "It hits the water very fast.",
+        "full": "It can hit the water at 40 to 86 kilometres an hour."
+      },
+      "source": "wikipedia-cape-gannet"
+    },
+    {
+      "id": "bubbles",
+      "text": {
+        "easy": "Air under its skin works like bubble wrap.",
+        "full": "Gannets have air sacs under the skin of the face and chest. These cushion the splash, a bit like bubble wrap."
+      },
+      "source": "wikipedia-gannet"
+    },
+    {
+      "id": "nose",
+      "text": {
+        "easy": "It has no holes on the outside of its beak, so water stays out.",
+        "full": "Its beak has no outside nostrils, so water is not forced in when it dives."
+      },
+      "source": "wikipedia-cape-gannet"
+    },
+    {
+      "id": "sign",
+      "text": {
+        "easy": "When people see gannets, they know the sardines have come.",
+        "full": "The Cape gannet is the most useful sign that a sardine run is happening."
+      },
+      "source": "wikipedia-sardine-run"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, mostly sardines.",
+      "full": "It eats shoaling fish. Sardines can make up as much as 90 per cent of its food."
+    },
+    "source": "adw-morus-capensis"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast of southern Africa.",
+      "full": "It nests on just six islands, three off Namibia and three off South Africa."
+    },
+    "source": "wikipedia-cape-gannet"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are fewer than before. They need lots of fish to eat.",
+      "full": "Endangered. Numbers on the Namibian islands fell by 84 per cent in less than 50 years."
+    },
+    "source": "wikipedia-cape-gannet"
+  },
+  "quiz": [
+    {
+      "id": "catch",
+      "ask": {
+        "easy": "How does it catch fish?",
+        "full": "How does a Cape gannet catch fish?"
+      },
+      "options": [
+        {
+          "easy": "With a net",
+          "full": "With its feet"
+        },
+        {
+          "easy": "It dives from the air",
+          "full": "It plunges in from the air"
+        },
+        {
+          "easy": "It waits on a rock",
+          "full": "It waits on the seabed"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It starts high up in the sky.",
+        "full": "It begins about 20 metres up."
+      },
+      "why": {
+        "easy": "It dives into the sea.",
+        "full": "It dives from high in the air into the sea."
+      },
+      "source": "adw-morus-capensis"
+    },
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "What is under its skin to help it splash down?",
+        "full": "What cushions a gannet when it hits the water?"
+      },
+      "options": [
+        {
+          "easy": "Air",
+          "full": "Air sacs under its skin"
+        },
+        {
+          "easy": "Stones",
+          "full": "Heavy bones"
+        },
+        {
+          "easy": "Water",
+          "full": "A layer of ice"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is like bubble wrap.",
+        "full": "Balloons are full of the same thing."
+      },
+      "why": {
+        "easy": "Air makes the splash softer.",
+        "full": "Air sacs in its face and chest soften the splash."
+      },
+      "source": "wikipedia-gannet"
+    },
+    {
+      "id": "sign",
+      "ask": {
+        "easy": "What are gannets a sign of?",
+        "full": "What does a crowd of gannets tell people on the coast?"
+      },
+      "options": [
+        {
+          "easy": "Snow",
+          "full": "Snow is coming"
+        },
+        {
+          "easy": "Night time",
+          "full": "The tide is out"
+        },
+        {
+          "easy": "Sardines",
+          "full": "The sardines have arrived"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is their favourite food.",
+        "full": "Think about what they eat."
+      },
+      "why": {
+        "easy": "Gannets go where the sardines are.",
+        "full": "Gannets are the best sign of the sardine run."
+      },
+      "source": "wikipedia-sardine-run"
+    }
+  ],
+  "eats": ["sardine", "fish"],
+  "traits": ["has wings", "has feathers", "breathes air", "lays eggs", "dives from the sky"]
+}

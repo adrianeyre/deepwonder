@@ -1,0 +1,216 @@
+{
+  "id": "pacific-electric-ray",
+  "name": "Pacific electric ray",
+  "species": "Tetronarce californica",
+  "site": "kelp",
+  "group": "shark or ray",
+  "size": {
+    "metres": 0.91,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 90 cm long. Big ones are longer than most children are tall.",
+      "full": "Most are about 90 centimetres long. The longest on record was 140 centimetres."
+    },
+    "source": "m-fishbase-electric-ray"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 2,
+    "depth": [5, 45],
+    "speed": 0.5,
+    "shy": 1.6,
+    "hugsBottom": true,
+    "buries": true,
+    "special": ["hide"],
+    "night": {
+      "special": ["hunt"]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "In the day it rests in the sand. At night it swims and looks for food.",
+      "full": "By day it rests in the sand. At night it drifts above the seabed and looks for fish."
+    },
+    "source": "m-mba-electric-ray"
+  },
+  "look": {
+    "easy": "It is round, flat and grey, with black spots. Its eyes are tiny.",
+    "full": "A thick, round, flat body, blue-grey with black spots above and white below, with tiny eyes and a big tail fin."
+  },
+  "hint": {
+    "easy": "Look at the sand. Can you see a round shape with a tail?",
+    "full": "Search the sandy gaps between the rocks. A round shape with a big tail fin may be resting there."
+  },
+  "facts": [
+    {
+      "id": "shock",
+      "text": {
+        "easy": "It can make electricity in its body!",
+        "full": "It makes electricity in its own body. The shock can reach 45 volts, which is strong enough to stun a fish."
+      },
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "sand",
+      "behaviour": "hide",
+      "text": {
+        "easy": "In the day it rests under the sand.",
+        "full": "By day it rests tucked into sand or mud, and waits for a fish to swim close."
+      },
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "night",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "At night it floats over the sand and looks for fish.",
+        "full": "At night it drifts less than a metre above the sand or the reef. When it finds a fish, it wraps its round body around it."
+      },
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "organs",
+      "text": {
+        "easy": "Two big parts in its head make the electricity.",
+        "full": "Two kidney-shaped organs beside its head make the electricity. Together they are one sixth of its weight."
+      },
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "dark",
+      "text": {
+        "easy": "It can find fish in the dark. It feels the tiny bit of electricity that fish make.",
+        "full": "Its eyes are little help in the dark. Instead it senses the faint electricity that other animals give off."
+      },
+      "source": "m-w-electric-ray"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "It can have up to 20 babies at once.",
+        "full": "A mother gives birth to 17 to 20 pups at a time. Each one is about 20 centimetres long."
+      },
+      "source": "m-w-electric-ray"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats fish such as herring, anchovies, kelp bass and halibut, and swallows them whole."
+    },
+    "source": "m-mba-electric-ray"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives along the west coast of North America.",
+      "full": "It lives from British Columbia in Canada to Baja California in Mexico, on sand and around rocky reefs and kelp."
+    },
+    "source": "m-mba-electric-ray"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that there are plenty of them.",
+      "full": "Least Concern. Very few people fish for it."
+    },
+    "source": "m-w-electric-ray"
+  },
+  "quiz": [
+    {
+      "id": "what",
+      "ask": {
+        "easy": "What can this ray make?",
+        "full": "What does this ray use to stun a fish?"
+      },
+      "options": [
+        {
+          "easy": "Ink",
+          "full": "Ink"
+        },
+        {
+          "easy": "Bubbles",
+          "full": "A sharp spine"
+        },
+        {
+          "easy": "Electricity",
+          "full": "Electricity"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "A torch needs it too.",
+        "full": "A torch gets it from a battery."
+      },
+      "why": {
+        "easy": "It makes electricity in its body.",
+        "full": "It makes up to 45 volts in its own body."
+      },
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "day",
+      "ask": {
+        "easy": "Where does it rest in the day?",
+        "full": "Where does it usually rest by day?"
+      },
+      "options": [
+        {
+          "easy": "Under the sand",
+          "full": "Tucked into sand or mud"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In the tops of the kelp"
+        },
+        {
+          "easy": "On a boat",
+          "full": "At the surface"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You could build a castle with it.",
+        "full": "Look down, and not up."
+      },
+      "why": {
+        "easy": "It rests in the sand.",
+        "full": "By day it rests in sand or mud."
+      },
+      "source": "m-mba-electric-ray"
+    },
+    {
+      "id": "find",
+      "ask": {
+        "easy": "How does it find fish in the dark?",
+        "full": "How does it find a fish at night?"
+      },
+      "options": [
+        {
+          "easy": "With a lamp",
+          "full": "It has a glowing lure"
+        },
+        {
+          "easy": "It feels their electricity",
+          "full": "It senses their faint electricity"
+        },
+        {
+          "easy": "It asks a crab",
+          "full": "It listens for their songs"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is good at making this, too.",
+        "full": "It can make this and also feel it."
+      },
+      "why": {
+        "easy": "It feels the electricity of other animals.",
+        "full": "It senses the faint electricity that other animals give off."
+      },
+      "source": "m-w-electric-ray"
+    }
+  ],
+  "eats": ["kelp-bass", "fish"],
+  "traits": ["has fins", "is flat", "makes electricity", "lives near the bottom", "is busy at night"],
+  "hides": true
+}

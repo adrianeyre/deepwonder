@@ -1,0 +1,197 @@
+{
+  "id": "ammonite",
+  "name": "Ammonite",
+  "species": "Ammonitida",
+  "say": "AM-uh-nite",
+  "site": "cretaceous",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.3,
+    "measure": "wide",
+    "text": {
+      "easy": "Some were tiny. Some were bigger than you. This one is 30 cm wide.",
+      "full": "Ammonites ranged from a few millimetres to more than 1.8 metres across. The ones here are shown at 30 centimetres."
+    },
+    "source": "nhm-ammonite"
+  },
+  "lived": { "ago": [201, 66], "source": "wikipedia-ammonoidea" },
+  "behaviour": {
+    "style": "drift",
+    "count": 14,
+    "depth": [10, 160],
+    "speed": 0.5,
+    "shy": 1.5
+  },
+  "look": {
+    "easy": "It had a curly shell and soft arms.",
+    "full": "A coiled shell with soft arms at the opening. Arms have never been found as fossils, so they are a careful guess."
+  },
+  "hint": {
+    "easy": "Look for a floating spiral.",
+    "full": "Look for a coiled shell drifting in the open water."
+  },
+  "facts": [
+    {
+      "id": "group",
+      "text": {
+        "easy": "It was a cousin of the octopus and the squid.",
+        "full": "Ammonites were molluscs. Scientists think that they were more closely related to octopuses and squid than to the nautilus."
+      },
+      "source": "nhm-ammonite"
+    },
+    {
+      "id": "rooms",
+      "text": {
+        "easy": "Its shell had lots of rooms. It lived in the biggest one.",
+        "full": "The shell was divided into chambers, and the animal lived in the last and largest one."
+      },
+      "source": "wikipedia-ammonoidea"
+    },
+    {
+      "id": "float",
+      "behaviour": "swim",
+      "text": {
+        "easy": "Gas in the empty rooms helped it to float.",
+        "full": "The older chambers held gas, which kept the ammonite from sinking."
+      },
+      "source": "wikipedia-ammonoidea",
+      "interpretation": true
+    },
+    {
+      "id": "arms",
+      "text": {
+        "easy": "No one has found its arms. Scientists think it had eight.",
+        "full": "Its arms have never been found as fossils. Some scientists think that it had eight, like an octopus."
+      },
+      "source": "nhm-ammonite",
+      "interpretation": true
+    },
+    {
+      "id": "snake",
+      "text": {
+        "easy": "Long ago, people thought the fossils were snakes made of stone.",
+        "full": "Ammonite fossils were once called snakestones, because people thought they were coiled snakes turned to stone."
+      },
+      "source": "nhm-ammonite"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It probably ate small sea animals.",
+      "full": "Ammonites probably ate animals such as crustaceans, shellfish and fish. Small ones probably ate plankton."
+    },
+    "source": "nhm-ammonite"
+  },
+  "range": {
+    "text": {
+      "easy": "Ammonites lived here in Kansas long ago, when it was under the sea.",
+      "full": "Ammonites lived in the Western Interior Seaway, a sea that once covered the middle of North America."
+    },
+    "source": "wikipedia-western-interior-seaway"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "They all died out about 66 million years ago.",
+      "full": "Extinct. The last ammonites died out about 66 million years ago."
+    },
+    "source": "nhm-ammonite"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where in its shell did it live?",
+        "full": "Which part of its shell did an ammonite live in?"
+      },
+      "options": [
+        {
+          "easy": "The biggest room",
+          "full": "The last and largest chamber"
+        },
+        {
+          "easy": "The smallest room",
+          "full": "The smallest chamber"
+        },
+        {
+          "easy": "On the roof",
+          "full": "Outside the shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It needed lots of space.",
+        "full": "It needed the most space."
+      },
+      "why": {
+        "easy": "It lived in the biggest room.",
+        "full": "It lived in the last chamber and sealed off the older ones."
+      },
+      "source": "wikipedia-ammonoidea"
+    },
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which of these is its closest cousin?",
+        "full": "Which living animals were ammonites most closely related to?"
+      },
+      "options": [
+        {
+          "easy": "The snake",
+          "full": "Snakes"
+        },
+        {
+          "easy": "The snail",
+          "full": "Garden snails"
+        },
+        {
+          "easy": "The octopus",
+          "full": "Octopuses and squid"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It has eight arms.",
+        "full": "They have many arms."
+      },
+      "why": {
+        "easy": "Octopuses and squid are its cousins.",
+        "full": "They were closer to octopuses and squid than to the nautilus."
+      },
+      "source": "nhm-ammonite"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What did people once think the fossils were?",
+        "full": "What did people once believe that ammonite fossils were?"
+      },
+      "options": [
+        {
+          "easy": "Old wheels",
+          "full": "Broken wheels"
+        },
+        {
+          "easy": "Stone snakes",
+          "full": "Snakes turned to stone"
+        },
+        {
+          "easy": "Buns",
+          "full": "Giant sea snails"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is curled up and has no legs.",
+        "full": "Think of a curled-up animal without legs."
+      },
+      "why": {
+        "easy": "They look like curled-up snakes.",
+        "full": "That is why they were called snakestones."
+      },
+      "source": "nhm-ammonite"
+    }
+  ],
+  "eats": ["plankton", "crustacean", "fish"],
+  "traits": ["is extinct", "has a shell", "has arms", "has a spiral shape", "floats"]
+}

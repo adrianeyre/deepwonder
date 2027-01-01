@@ -1,0 +1,202 @@
+{
+  "ui": {
+    "animal": {
+      "easy": "Which animal?",
+      "full": "Choose an animal"
+    },
+    "water": {
+      "easy": "How cold is the water?",
+      "full": "Water temperature"
+    },
+    "c": {
+      "easy": "{n} °C",
+      "full": "{n} °C"
+    },
+    "with": {
+      "easy": "With {what}",
+      "full": "With {what}"
+    },
+    "without": {
+      "easy": "Without",
+      "full": "Without"
+    },
+    "loss": {
+      "easy": "Heat lost",
+      "full": "Heat lost through each square metre"
+    },
+    "w": {
+      "easy": "{n} watts",
+      "full": "{n} watts"
+    },
+    "inside": {
+      "easy": "Inside: 37 °C",
+      "full": "Inside: 37 °C"
+    },
+    "pic": {
+      "easy": "Two slices of an animal’s side. Heat dots pass out quickly on one side, and slowly through the {what}.",
+      "full": "Two slices through an animal’s side, in water at {t} °C. Without its {what} it loses {a} watts through each square metre. With it, {b} watts."
+    },
+    "times": {
+      "easy": "It loses {n} times less heat with it.",
+      "full": "The {what} cuts the heat lost to 1/{n} of what it would be."
+    },
+    "thick": {
+      "easy": "Thickness",
+      "full": "Thickness"
+    },
+    "mm": {
+      "easy": "{n} mm",
+      "full": "{n} mm"
+    },
+    "table": {
+      "easy": "Animals you have tested",
+      "full": "Animals you have tested"
+    },
+    "name": {
+      "easy": "Animal",
+      "full": "Animal"
+    },
+    "body": {
+      "easy": "Body",
+      "full": "Body"
+    },
+    "cold": {
+      "easy": "Sea",
+      "full": "Sea"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "Two seals are in cold water. One has thick fat, called blubber. One has none. Which loses more heat?",
+      "full": "Blubber is a thick layer of fat under the skin. Two animals are in icy water, one with blubber and one without. How much more heat does the one without lose?"
+    },
+    "options": [
+      {
+        "easy": "They lose the same",
+        "full": "They lose the same"
+      },
+      {
+        "easy": "A little more",
+        "full": "About twice as much"
+      },
+      {
+        "easy": "Lots more",
+        "full": "More than four times as much"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "Let us see if they are the same.",
+        "full": "Let us see if they are the same."
+      },
+      {
+        "easy": "Let us test it.",
+        "full": "Compare the animals to see who is closest to twice."
+      },
+      {
+        "easy": "Let us test it.",
+        "full": "Compare the animals. Some are far beyond four times."
+      }
+    ]
+  },
+  "animals": [
+    {
+      "id": "bottlenose-dolphin",
+      "name": {
+        "easy": "Bottlenose dolphin",
+        "full": "Bottlenose dolphin"
+      },
+      "what": {
+        "easy": "blubber",
+        "full": "blubber"
+      },
+      "mm": 16,
+      "k": 0.147,
+      "source": "a-iop",
+      "note": {
+        "easy": "Its blubber is about as thick as your finger.",
+        "full": "Its blubber was measured at 16 mm thick."
+      }
+    },
+    {
+      "id": "harp",
+      "pic": "grey-seal",
+      "name": {
+        "easy": "Harp seal",
+        "full": "Harp seal"
+      },
+      "what": {
+        "easy": "blubber",
+        "full": "blubber"
+      },
+      "mm": 51,
+      "k": 0.195,
+      "source": "a-iop",
+      "note": {
+        "easy": "It lives beside the ice, in thick blubber.",
+        "full": "It lives near the ice. Its blubber was measured at 36 to 66 mm thick, and this test uses the middle."
+      }
+    },
+    {
+      "id": "bowhead-whale",
+      "name": {
+        "easy": "Bowhead whale",
+        "full": "Bowhead whale"
+      },
+      "what": {
+        "easy": "blubber",
+        "full": "blubber"
+      },
+      "mm": 300,
+      "k": 0.195,
+      "source": "a-w-blubber",
+      "note": {
+        "easy": "Its blubber is as thick as a ruler is long.",
+        "full": "Its blubber can be more than 30 cm thick. This test uses the harp seal’s figure for how well blubber holds heat."
+      }
+    },
+    {
+      "id": "adelie-penguin",
+      "name": {
+        "easy": "Adélie penguin",
+        "full": "Adélie penguin"
+      },
+      "what": {
+        "easy": "feathers",
+        "full": "feathers"
+      },
+      "mm": 18,
+      "k": 0.036,
+      "source": "a-iop",
+      "note": {
+        "easy": "Its thick feathers hold air, and that keeps it warm.",
+        "full": "A penguin has blubber too, but this test is of its feathers. They hold a layer of still air."
+      }
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "Blubber lets heat through slowly. Muscle lets it through about three times as fast.",
+        "full": "Blubber lets heat through at about a third of the rate of muscle. That makes it a good insulator."
+      },
+      "source": "a-iop",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "In cold water, less blood flows through the blubber. That keeps even more heat in.",
+        "full": "When a whale dives into cold water, the blood vessels in its blubber narrow, so even less heat escapes."
+      },
+      "source": "a-w-blubber",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "Real animals are round, and they move. This test is a simple one.",
+      "full": "This is a simple model: a flat slice of skin and muscle in moving water. The figures for muscle, blubber and feathers are measured ones. How fast the water carries heat away is our own round figure, and it changes the results very little. Real animals are rounded and can change their blood flow."
+    },
+    "source": "a-iop"
+  }
+}

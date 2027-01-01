@@ -1,0 +1,290 @@
+[
+  {
+    "id": "F32",
+    "group": "games",
+    "title": {
+      "easy": "Food web puzzle",
+      "full": "Food web puzzle"
+    },
+    "about": {
+      "easy": "Work out who eats who. Then see what changes when one is gone.",
+      "full": "Link the animals of one Dive Site into a food web, then remove one and see what changes."
+    }
+  },
+  {
+    "id": "F33",
+    "group": "games",
+    "title": {
+      "easy": "Sorting game",
+      "full": "Sorting game"
+    },
+    "about": {
+      "easy": "Is it a fish, a mammal, a bird or something else?",
+      "full": "Sort Creatures into animal groups. Some of them may surprise you."
+    }
+  },
+  {
+    "id": "F35",
+    "group": "games",
+    "title": {
+      "easy": "Sound matching",
+      "full": "Sound matching"
+    },
+    "about": {
+      "easy": "Listen to a real animal. Who is it?",
+      "full": "Match real recordings to the Creatures that made them."
+    }
+  },
+  {
+    "id": "F69",
+    "group": "ocean",
+    "title": {
+      "easy": "Partners in the sea",
+      "full": "Partners in the sea"
+    },
+    "about": {
+      "easy": "Find animals that help each other.",
+      "full": "Find the partners that live together, and learn who gains from it."
+    }
+  },
+  {
+    "id": "F70",
+    "group": "games",
+    "title": {
+      "easy": "Whose tail is it?",
+      "full": "Whose tail is it?"
+    },
+    "about": {
+      "easy": "Every humpback has its own tail. Can you match them?",
+      "full": "Recognise individual humpback whales by the patterns on their tails."
+    }
+  },
+  {
+    "id": "F72",
+    "group": "games",
+    "title": {
+      "easy": "Octopus puzzle",
+      "full": "Octopus puzzle"
+    },
+    "about": {
+      "easy": "Watch an octopus open a jar. Then try it yourself.",
+      "full": "Watch an octopus open a jar, then solve lids and locks of your own."
+    }
+  },
+  {
+    "id": "F77",
+    "group": "body",
+    "title": {
+      "easy": "Creature athletics",
+      "full": "Creature athletics"
+    },
+    "about": {
+      "easy": "Who is the fastest? Who dives the deepest? Who jumps the highest?",
+      "full": "Compare real speeds, dives and jumps, with a person in every event."
+    }
+  },
+  {
+    "id": "F83",
+    "group": "games",
+    "title": {
+      "easy": "Guess who?",
+      "full": "Guess who?"
+    },
+    "about": {
+      "easy": "Ask questions to find the mystery animal.",
+      "full": "Find the mystery Creature by asking about its features."
+    }
+  },
+  {
+    "id": "F85",
+    "group": "make",
+    "title": {
+      "easy": "Sea music",
+      "full": "Sea music"
+    },
+    "about": {
+      "easy": "Make music with real sounds from the sea.",
+      "full": "Compose a tune from whale song, clicks, crackles and ice."
+    }
+  },
+  {
+    "id": "F86",
+    "group": "body",
+    "title": {
+      "easy": "X-ray view",
+      "full": "X-ray view"
+    },
+    "about": {
+      "easy": "See the bones inside a whale, a turtle and more.",
+      "full": "Scan a Creature to see its skeleton and organs."
+    }
+  },
+  {
+    "id": "F87",
+    "group": "stories",
+    "title": {
+      "easy": "Myth or fact",
+      "full": "Myth or fact"
+    },
+    "about": {
+      "easy": "Meet some sea monsters, and the real animals behind them.",
+      "full": "Match old legends of the sea to the real animals and events behind them."
+    }
+  },
+  {
+    "id": "F89",
+    "group": "games",
+    "title": {
+      "easy": "Maths missions",
+      "full": "Maths missions"
+    },
+    "about": {
+      "easy": "Use numbers to help the crew.",
+      "full": "Help the crew with sums about depth, distance and counting surveys."
+    }
+  },
+  {
+    "id": "F142",
+    "group": "boat",
+    "title": {
+      "easy": "Hydrophone post",
+      "full": "Hydrophone post"
+    },
+    "about": {
+      "easy": "Turn the underwater microphone. Who is out there?",
+      "full": "Turn an underwater microphone towards each call, and work out who is nearby."
+    }
+  },
+  {
+    "id": "F150",
+    "group": "boat",
+    "title": {
+      "easy": "Signal flags and Morse",
+      "full": "Signal flags and Morse"
+    },
+    "about": {
+      "easy": "Send a message to another boat with flags or beeps.",
+      "full": "Send messages to boats in the game with signal flags and Morse code."
+    }
+  },
+  {
+    "id": "F151",
+    "group": "games",
+    "title": {
+      "easy": "Tracks in the sand",
+      "full": "Tracks in the sand"
+    },
+    "about": {
+      "easy": "Who left these marks on the beach?",
+      "full": "Work out who made each trail in the sand, and how."
+    }
+  },
+  {
+    "id": "F152",
+    "group": "games",
+    "title": {
+      "easy": "Whose egg?",
+      "full": "Whose egg?"
+    },
+    "about": {
+      "easy": "Match each egg case to its parent.",
+      "full": "Match the egg cases found on beaches to the animals that laid them."
+    }
+  },
+  {
+    "id": "F153",
+    "group": "games",
+    "title": {
+      "easy": "Shadow match",
+      "full": "Shadow match"
+    },
+    "about": {
+      "easy": "Who does this shadow belong to?",
+      "full": "Identify Creatures from nothing but their outline."
+    }
+  },
+  {
+    "id": "F154",
+    "group": "games",
+    "title": {
+      "easy": "Zoomed in",
+      "full": "Zoomed in"
+    },
+    "about": {
+      "easy": "Look very closely. Who is it?",
+      "full": "Start very close to a Creature’s skin, and guess who it is as the view zooms out."
+    }
+  },
+  {
+    "id": "F155",
+    "group": "games",
+    "title": {
+      "easy": "Odd one out",
+      "full": "Odd one out"
+    },
+    "about": {
+      "easy": "One of these is different. Which one?",
+      "full": "Choose the odd one out. There may be more than one good answer."
+    }
+  },
+  {
+    "id": "F156",
+    "group": "make",
+    "title": {
+      "easy": "Photo jigsaws",
+      "full": "Photo jigsaws"
+    },
+    "about": {
+      "easy": "Turn one of your photos into a jigsaw.",
+      "full": "Turn any of your own photos into a jigsaw."
+    }
+  },
+  {
+    "id": "F157",
+    "group": "print",
+    "title": {
+      "easy": "Word puzzles",
+      "full": "Word puzzles"
+    },
+    "about": {
+      "easy": "Find your collected words in a puzzle.",
+      "full": "Word searches and crosswords made from the words you have collected."
+    }
+  },
+  {
+    "id": "F158",
+    "group": "games",
+    "title": {
+      "easy": "Code the robot",
+      "full": "Code the robot"
+    },
+    "about": {
+      "easy": "Tell the robot where to go, one block at a time.",
+      "full": "Plan the robot’s route with blocks, run it, and correct it."
+    }
+  },
+  {
+    "id": "F160",
+    "group": "games",
+    "title": {
+      "easy": "Call memory",
+      "full": "Call memory"
+    },
+    "about": {
+      "easy": "Find two calls that are the same.",
+      "full": "Find the matching pairs of real animal calls."
+    }
+  },
+  {
+    "id": "F179",
+    "group": "make",
+    "title": {
+      "easy": "Sing with whales",
+      "full": "Sing with whales"
+    },
+    "about": {
+      "easy": "Sing a note and see its shape beside a whale’s.",
+      "full": "Turn your voice into a pattern and compare it with a whale’s."
+    }
+  }
+]

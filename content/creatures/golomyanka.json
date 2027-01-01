@@ -1,0 +1,188 @@
+{
+  "id": "golomyanka",
+  "name": "Golomyanka",
+  "species": "Comephorus baikalensis",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.18,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a pencil.",
+      "full": "The big golomyanka can reach 21 centimetres long."
+    },
+    "source": "wikipedia-comephorus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 24,
+    "depth": [100, 1500],
+    "speed": 0.5,
+    "shy": 1.2,
+    "special": ["feed"],
+    "night": {
+      "depth": [10, 500]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "In the day it stays deep. At night it swims up to eat.",
+      "full": "By day it mostly stays below 100 metres. At night it rises to feed, sometimes to within 10 metres of the surface."
+    },
+    "source": "wikipedia-comephorus"
+  },
+  "look": {
+    "easy": "You can almost see through it. It has no scales.",
+    "full": "A pale, see-through fish with no scales, a large mouth and long side fins."
+  },
+  "hint": {
+    "easy": "Go down deep. Look for a fish that you can almost see through.",
+    "full": "Take the Submarine below 100 metres and look for a pale fish that lets the light through."
+  },
+  "facts": [
+    {
+      "id": "oil",
+      "text": {
+        "easy": "Its body is full of oil. This helps it to float.",
+        "full": "More than a third of its body weight is oil, which helps it to hover without a swim bladder."
+      },
+      "source": "wikipedia-comephorus"
+    },
+    {
+      "id": "babies",
+      "text": {
+        "easy": "It does not lay eggs. Its babies are born swimming.",
+        "full": "Unlike most fish it does not lay eggs. It gives birth to 2,000 to 3,000 tiny larvae."
+      },
+      "source": "wikipedia-comephorus"
+    },
+    {
+      "id": "night",
+      "behaviour": "feed",
+      "text": {
+        "easy": "At night it swims up to eat.",
+        "full": "It mostly stays below 100 metres in the day. At night it rises to feed, sometimes to within 10 metres of the surface."
+      },
+      "source": "wikipedia-comephorus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals.",
+      "full": "It eats tiny crustaceans and the young of sculpins, including its own kind."
+    },
+    "source": "wikipedia-comephorus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in Lake Baikal.",
+      "full": "It lives only in Lake Baikal, from near the surface to about 1,600 metres down."
+    },
+    "source": "wikipedia-comephorus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots and lots of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-comephorus-baikalensis"
+  },
+  "quiz": [
+    {
+      "id": "oil",
+      "ask": {
+        "easy": "What fills its body?",
+        "full": "What makes up more than a third of its body weight?"
+      },
+      "options": [
+        {
+          "easy": "Oil",
+          "full": "Oil"
+        },
+        {
+          "easy": "Sand",
+          "full": "Sand"
+        },
+        {
+          "easy": "Air",
+          "full": "Bone"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It helps the fish to float.",
+        "full": "It is lighter than water."
+      },
+      "why": {
+        "easy": "Oil helps it to float.",
+        "full": "The oil helps it to hover in the water."
+      },
+      "source": "wikipedia-comephorus"
+    },
+    {
+      "id": "birth",
+      "ask": {
+        "easy": "How are its babies born?",
+        "full": "How does a golomyanka have its young?"
+      },
+      "options": [
+        {
+          "easy": "From eggs in a nest",
+          "full": "It lays eggs in a nest"
+        },
+        {
+          "easy": "They are born swimming",
+          "full": "It gives birth to larvae"
+        },
+        {
+          "easy": "They grow on plants",
+          "full": "It lays eggs on plants"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "This is unusual for a fish.",
+        "full": "This is unusual for a fish."
+      },
+      "why": {
+        "easy": "It does not lay eggs.",
+        "full": "It gives birth to thousands of larvae."
+      },
+      "source": "wikipedia-comephorus"
+    },
+    {
+      "id": "hunter",
+      "ask": {
+        "easy": "Who eats lots of golomyankas?",
+        "full": "Which animal depends on golomyankas for food?"
+      },
+      "options": [
+        {
+          "easy": "The puffin",
+          "full": "The puffin"
+        },
+        {
+          "easy": "The whale shark",
+          "full": "The whale shark"
+        },
+        {
+          "easy": "The Baikal seal",
+          "full": "The Baikal seal"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It lives in this lake and has whiskers.",
+        "full": "It lives in this lake and has whiskers."
+      },
+      "why": {
+        "easy": "They are the seal's main food.",
+        "full": "They make up most of the diet of the Baikal seal."
+      },
+      "source": "wikipedia-comephorus"
+    }
+  ],
+  "eats": ["tiny crustaceans", "young fish"],
+  "traits": ["has fins", "lives in fresh water", "lives in cold water", "is see-through", "has no scales"]
+}

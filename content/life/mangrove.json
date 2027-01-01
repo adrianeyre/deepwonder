@@ -1,0 +1,1065 @@
+[
+  {
+    "kind": "animal",
+    "id": "nurse-shark",
+    "name": "Nurse shark",
+    "species": "Ginglymostoma cirratum",
+    "site": "mangrove",
+    "lives": {
+      "note": "Young nurse sharks are found at Bimini in most months, in the lagoon, on seagrass and by the mangroves. It lives from the shore down.",
+      "source": "mangrove-isra"
+    },
+    "size": {
+      "metres": 2.2,
+      "measure": "long",
+      "source": "mangrove-fb-nurse"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/49964",
+        "checked": "Broad flat head, two barbels, two rounded fins far back, long low tail, sandy brown"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Ginglymostoma-cirratum.html",
+        "checked": "Length, colour and habit of lying on the bottom"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1, 6],
+      "speed": 0.6,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "patrol",
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    },
+    "when": {
+      "note": "It lies on the bottom by day. It is nocturnal and feeds on animals of the seabed.",
+      "source": "mangrove-fb-nurse"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "great-hammerhead",
+    "name": "Great hammerhead",
+    "species": "Sphyrna mokarran",
+    "site": "mangrove",
+    "lives": {
+      "note": "Comes into shallow seagrass beds and sand flats at Bimini, and chases prey in water less than 2 m deep.",
+      "source": "mangrove-sos"
+    },
+    "size": {
+      "metres": 3.2,
+      "measure": "long",
+      "source": "mangrove-fb-hammerhead"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/56766",
+        "checked": "Almost straight front of the hammer with a notch, very tall curved fin"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Sphyrna-mokarran.html",
+        "checked": "Length, height of the first fin and colour"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [1.5, 8],
+      "speed": 1.4,
+      "shy": 2,
+      "seasons": ["autumn", "winter", "spring"],
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    },
+    "when": {
+      "note": "Great hammerheads gather at Bimini from October to April.",
+      "source": "mangrove-isra"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bull-shark",
+    "name": "Bull shark",
+    "species": "Carcharhinus leucas",
+    "site": "mangrove",
+    "lives": {
+      "note": "Seen at Bimini all year, in an area that takes in the lagoon, sand and seagrass from the shore down.",
+      "source": "mangrove-isra"
+    },
+    "size": {
+      "metres": 2.4,
+      "measure": "long",
+      "source": "mangrove-fb-bull"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/84996",
+        "checked": "Stout body, short blunt snout, small eyes, broad upright fin"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Carcharhinus-leucas.html",
+        "checked": "Usual length, plain fins and shallow habitat"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [1.5, 8],
+      "speed": 1.1,
+      "shy": 2.2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "smalltooth-sawfish",
+    "name": "Smalltooth sawfish",
+    "species": "Pristis pectinata",
+    "site": "mangrove",
+    "lives": {
+      "note": "Fish followed with tags at Bimini stayed in water less than 3 m deep, often beside mangroves. All were longer than 2.25 m.",
+      "source": "mangrove-sawfish"
+    },
+    "size": {
+      "metres": 3.4,
+      "measure": "long",
+      "source": "mangrove-sawfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/110379",
+        "checked": "Saw with 25 teeth on each side, flat head, first fin right above the belly fins"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Pristis-pectinata.html",
+        "checked": "Number of teeth, shape of the fins and colour"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [1, 4],
+      "speed": 0.7,
+      "shy": 2.5,
+      "hugsBottom": true,
+      "special": ["rest", "feed"],
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "yellow-stingray",
+    "name": "Yellow stingray",
+    "species": "Urobatis jamaicensis",
+    "site": "mangrove",
+    "lives": {
+      "note": "Lives on sand and seagrass of the Bahamas at 1 to 25 m. GBIF holds more than 20 records from Bimini.",
+      "source": "mangrove-fb-stingray"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "mangrove-fb-stingray"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/49199",
+        "checked": "Round disc, net of dark lines on yellow, stout tail with a leaf-shaped fin"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Urobatis-jamaicensis.html",
+        "checked": "Shape of disc and tail, length and spine"
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [1, 7],
+      "speed": 0.7,
+      "shy": 1.6,
+      "hugsBottom": true,
+      "buries": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 1.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-spotted-dolphin",
+    "name": "Atlantic spotted dolphin",
+    "species": "Stenella frontalis",
+    "site": "mangrove",
+    "lives": {
+      "note": "Watched off Bimini over white sand, 6 to 12 m deep. The Shark Lab at Bimini says that they are believed to live there all their lives.",
+      "source": "mangrove-dolphin-study"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "long",
+      "source": "mangrove-shark-lab"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/41503",
+        "checked": "Grown animal: pale spots on the dark back, dark spots on the pale belly, white tip of the beak"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Atlantic_spotted_dolphin",
+        "checked": "Spots of adults and calves, slender beak and tall curved fin"
+      },
+      {
+        "url": "https://www.biminisharklab.com/fauna-of-bimini",
+        "checked": "Length, and spots that spread with age"
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [2, 8],
+      "speed": 2.4,
+      "shy": 2.5,
+      "breath": 50,
+      "group": true
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bonefish",
+    "name": "Bonefish",
+    "species": "Albula vulpes",
+    "site": "mangrove",
+    "lives": {
+      "note": "Swims in schools at Bimini over tidal flats and beside mangroves, and follows the tide in and out.",
+      "source": "mangrove-shark-lab"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "mangrove-fb-bonefish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/63718",
+        "checked": "Silver body, snout that hangs over the mouth, faint bars on the back, forked tail"
+      },
+      {
+        "url": "https://www.biminisharklab.com/fauna-of-bimini",
+        "checked": "Snout, mouth, tail and length"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 8,
+      "depth": [0.8, 4],
+      "speed": 1.3,
+      "shy": 3,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "tarpon",
+    "name": "Tarpon",
+    "species": "Megalops atlanticus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Lives in lagoons lined with mangroves, from the surface to 40 m. GBIF holds records from Bimini.",
+      "source": "mangrove-fb-tarpon"
+    },
+    "size": {
+      "metres": 1.3,
+      "measure": "long",
+      "source": "mangrove-fb-tarpon"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/51402",
+        "checked": "Very large silver scales, upturned mouth, long last ray of the back fin"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Megalops-atlanticus.html",
+        "checked": "Usual length, scales, habitat and that it breathes air"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [0.8, 6],
+      "speed": 1.3,
+      "shy": 2.5,
+      "breath": 90,
+      "shelters": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "great-barracuda",
+    "name": "Great barracuda",
+    "species": "Sphyraena barracuda",
+    "site": "mangrove",
+    "lives": {
+      "note": "Young ones live among mangroves and in sheltered shallows, mostly near the surface. GBIF holds 82 records from Bimini.",
+      "source": "mangrove-fb-barracuda"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "mangrove-fb-barracuda"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/47251",
+        "checked": "Long jaw with fangs, two back fins far apart, dark blotches on the side"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Sphyraena-barracuda.html",
+        "checked": "Length, blotches, and life among mangroves"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [0.8, 7],
+      "speed": 1.2,
+      "shy": 1.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "checkered-puffer",
+    "name": "Checkered puffer",
+    "species": "Sphoeroides testudineus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Common on seagrass beds, in tidal creeks and among mangroves of the Bahamas, at 1 to 12 m.",
+      "source": "mangrove-w-puffer"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "long",
+      "source": "mangrove-fb-puffer"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/317382",
+        "checked": "Pale net over a dark back, spots on the side, beak and high eyes"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Sphoeroides-testudineus.html",
+        "checked": "Usual length and habitat"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [0.8, 5],
+      "speed": 0.4,
+      "shy": 1.5,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "schoolmaster-snapper",
+    "name": "Schoolmaster",
+    "species": "Lutjanus apodus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Young ones live over seagrass and among mangroves in lagoons. GBIF holds 30 records from Bimini.",
+      "source": "mangrove-fb-schoolmaster"
+    },
+    "size": {
+      "metres": 0.22,
+      "measure": "long",
+      "source": "mangrove-fb-schoolmaster"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/81989",
+        "checked": "Yellow fins, pale bars, long snout and blue line under the eye"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Lutjanus-apodus.html",
+        "checked": "Length, bars, fins and habitat of the young"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 8,
+      "depth": [0.8, 6],
+      "speed": 0.9,
+      "shy": 1.8,
+      "shelters": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bluestriped-grunt",
+    "name": "Bluestriped grunt",
+    "species": "Haemulon sciurus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Young ones are common in turtle grass and among mangroves, from the shore to 30 m. GBIF holds 19 records from Bimini.",
+      "source": "mangrove-fb-grunt"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "long",
+      "source": "mangrove-fb-grunt"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/49262",
+        "checked": "Blue stripes on yellow, dark back half of the back fin and tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Haemulon-sciurus.html",
+        "checked": "Usual length, stripes and habitat"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [0.8, 6],
+      "speed": 0.8,
+      "shy": 1.5,
+      "shelters": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sergeant-major",
+    "name": "Sergeant major",
+    "species": "Abudefduf saxatilis",
+    "site": "mangrove",
+    "lives": {
+      "note": "Young ones live among mangroves, and adults over shallow bottoms down to 20 m. GBIF holds 29 records from Bimini.",
+      "source": "mangrove-fb-sergeant"
+    },
+    "size": {
+      "metres": 0.14,
+      "measure": "long",
+      "source": "mangrove-fb-sergeant"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/49402",
+        "checked": "Five dark bars, yellow back, deep body and forked tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Abudefduf-saxatilis.html",
+        "checked": "Usual length, bars and habitat"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 8,
+      "depth": [0.8, 6],
+      "speed": 0.7,
+      "shy": 1.2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "foureye-butterflyfish",
+    "name": "Foureye butterflyfish",
+    "species": "Chaetodon capistratus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Lives alone or in pairs on shallow reefs of the Bahamas at 2 to 20 m. GBIF holds 12 records from Bimini.",
+      "source": "mangrove-fb-foureye"
+    },
+    "size": {
+      "metres": 0.1,
+      "measure": "long",
+      "source": "mangrove-fb-foureye"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/52956",
+        "checked": "Large black spot with a white ring, dark bar through the eye, fine slanting lines"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Chaetodon-capistratus.html",
+        "checked": "Length, pairs and depth"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 7],
+      "speed": 0.5,
+      "shy": 1.3,
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "lined-seahorse",
+    "name": "Lined seahorse",
+    "species": "Hippocampus erectus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Holds on to seagrass in shallow water. GBIF holds one old record from Bimini, from 1948.",
+      "source": "mangrove-fb-seahorse"
+    },
+    "size": {
+      "metres": 0.15,
+      "measure": "tall",
+      "source": "mangrove-fb-seahorse"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/54540",
+        "checked": "Pale lines along the neck, deep chest, crown and curled tail"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lined_seahorse",
+        "checked": "Height, lines and body rings"
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "fixed",
+      "count": 3,
+      "depth": [1, 6],
+      "speed": 0.1,
+      "shy": 1,
+      "side": 0.6,
+      "holds": "seagrass"
+    },
+    "look": {
+      "motion": "hold",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "caribbean-reef-squid",
+    "name": "Caribbean reef squid",
+    "species": "Sepioteuthis sepioidea",
+    "site": "mangrove",
+    "lives": {
+      "note": "Swims in small schools at Bimini, over seagrass and reef, in water no deeper than 20 m.",
+      "source": "mangrove-sos"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "long",
+      "source": "mangrove-w-squid"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/49440",
+        "checked": "Fins along the whole body, very large eyes, arms held in a point"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Caribbean_reef_squid",
+        "checked": "Length, fins and colour"
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "school",
+      "count": 5,
+      "depth": [1, 6],
+      "speed": 0.7,
+      "shy": 2,
+      "special": ["jet"]
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "caribbean-spiny-lobster",
+    "name": "Caribbean spiny lobster",
+    "species": "Panulirus argus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Found at Bimini from 1 m down. The young ones live in seagrass.",
+      "source": "mangrove-shark-lab"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "mangrove-shark-lab"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/47299",
+        "checked": "Two horns, long thick feelers, no claws, pale spots on the tail"
+      },
+      {
+        "url": "https://www.biminisharklab.com/fauna-of-bimini",
+        "checked": "Body about 20 cm long. The size here takes in the feelers"
+      }
+    ],
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [1, 6],
+      "speed": 0.2,
+      "shy": 1.6,
+      "hugsBottom": true,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "brown-pelican",
+    "name": "Brown pelican",
+    "species": "Pelecanus occidentalis",
+    "site": "mangrove",
+    "lives": {
+      "note": "Seen at Bimini on docks and in trees, and feeds in the shallow sea around it.",
+      "source": "mangrove-shark-lab"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "long",
+      "source": "mangrove-w-pelican"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/4328",
+        "checked": "Long bill with a pouch, white head, brown nape, dark belly and long wing tips"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Brown_pelican",
+        "checked": "Length, width of the wings and colours"
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "fly",
+      "count": 2,
+      "depth": [0, 1],
+      "speed": 2.6,
+      "shy": 2,
+      "air": [3, 9],
+      "special": ["plunge", "glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "elkhorn-coral",
+    "name": "Elkhorn coral",
+    "species": "Acropora palmata",
+    "site": "mangrove",
+    "lives": {
+      "note": "Grows in clear, shallow water throughout the Bahamas, mostly at 1 to 5 m.",
+      "source": "mangrove-w-elkhorn"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "wide",
+      "source": "mangrove-coral-cards"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/93312",
+        "checked": "Thick stem, broad flat branches like antlers, white growing edges"
+      },
+      {
+        "url": "https://npshistory.com/publications/viis/coral-id-cards-en.pdf",
+        "checked": "Wide flat branches, golden colour with pale edges, 0.5 to 12 m"
+      }
+    ],
+    "count": 3,
+    "depth": [3, 5.5],
+    "grows": [1, 1.7],
+    "on": "rock",
+    "large": true,
+    "solid": {
+      "radius": 0.3,
+      "height": 0.35
+    },
+    "tilt": 0.05
+  },
+  {
+    "kind": "thing",
+    "id": "pillar-coral",
+    "name": "Pillar coral",
+    "species": "Dendrogyra cylindrus",
+    "site": "mangrove",
+    "lives": {
+      "note": "Plentiful around some islands of the Bahamas, at 1 to 20 m. GBIF holds a record from Bimini.",
+      "source": "mangrove-w-pillar"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "tall",
+      "source": "mangrove-w-pillar"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/99196",
+        "checked": "Round-topped pillars on one crust, furry with open polyps"
+      },
+      {
+        "url": "https://npshistory.com/publications/viis/coral-id-cards-en.pdf",
+        "checked": "Heavy pillars, tan colour, wide base"
+      }
+    ],
+    "count": 2,
+    "depth": [3.5, 6],
+    "grows": [1.1, 1.6],
+    "on": "rock",
+    "large": true,
+    "solid": {
+      "radius": 0.34,
+      "height": 0.7
+    },
+    "tilt": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "lettuce-coral",
+    "name": "Lettuce coral",
+    "species": "Agaricia agaricites",
+    "site": "mangrove",
+    "lives": {
+      "note": "Native to the Bahamas, in lagoons and seagrass meadows as well as on reefs. GBIF holds a record from Bimini.",
+      "source": "mangrove-w-lettuce"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "wide",
+      "source": "mangrove-coral-cards"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/93523",
+        "checked": "Thin upright plates with pale rims and fine ridges beside the edge"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Agaricia_agaricites",
+        "checked": "Upright plates, ridges and colours"
+      }
+    ],
+    "count": 60,
+    "depth": [2, 6],
+    "grows": [0.18, 0.4],
+    "on": "rock",
+    "tint": ["#ffffff", "#f3e2c0", "#e6d2c0"]
+  },
+  {
+    "kind": "thing",
+    "id": "yellow-tube-sponge",
+    "name": "Yellow tube sponge",
+    "species": "Aplysina fistularis",
+    "site": "mangrove",
+    "lives": {
+      "note": "Grows in the Bahamas from 5 to 30 m, so here only in the deepest part.",
+      "source": "mangrove-rg-tube"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "tall",
+      "source": "mangrove-rg-tube"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/131705",
+        "checked": "Bunch of hollow yellow tubes with rough sides and wide holes"
+      },
+      {
+        "url": "https://reefguide.org/carib/yellowtube.html",
+        "checked": "Height, colour and shape of the tubes"
+      }
+    ],
+    "count": 24,
+    "depth": [4.5, 6],
+    "grows": [0.3, 0.6],
+    "on": "rock",
+    "tint": ["#ffffff", "#fff0c8"]
+  },
+  {
+    "kind": "thing",
+    "id": "golden-zoanthid",
+    "name": "Golden zoanthid",
+    "species": "Parazoanthus swiftii",
+    "site": "mangrove",
+    "lives": {
+      "note": "Lives on sponges around the Bahamas, mostly at 10 to 20 m and sometimes shallower. GBIF holds a record from Bimini from 2025.",
+      "source": "mangrove-w-zoanthid"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "tall",
+      "source": "mangrove-w-zoanthid"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/128176",
+        "checked": "Rows of golden polyps with a ring of tentacles on a branching sponge"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Parazoanthus_swiftii",
+        "checked": "Colour, winding rows and the sponges that it lives on"
+      }
+    ],
+    "count": 40,
+    "depth": [4, 6],
+    "grows": [0.12, 0.24],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "mermaids-wineglass",
+    "name": "Mermaid's wineglass",
+    "species": "Acetabularia crenulata",
+    "site": "mangrove",
+    "lives": {
+      "note": "Acetabularia grows in the North Sound of Bimini. This species is found in the Bahamas at 1 to 6 m.",
+      "source": "mangrove-rg-wineglass"
+    },
+    "size": {
+      "metres": 0.05,
+      "measure": "tall",
+      "source": "mangrove-w-wineglass"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/59706",
+        "checked": "White stalks, ribbed green cups with a toothed rim, close clusters"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4053571/",
+        "checked": "Grows in the North Sound of Bimini"
+      },
+      {
+        "url": "https://reefguide.org/keys/whitemermaidswineglass.html",
+        "checked": "Shape of the cup, size and depth"
+      }
+    ],
+    "count": 160,
+    "depth": [1, 4],
+    "grows": [0.04, 0.08],
+    "sway": 0.05
+  },
+  {
+    "kind": "thing",
+    "id": "turtle-grass",
+    "name": "Turtle grass",
+    "species": "Thalassia testudinum",
+    "site": "mangrove",
+    "lives": {
+      "note": "The main seagrass of the lagoon at Bimini, counted in both nursery areas.",
+      "source": "mangrove-nursery"
+    },
+    "size": {
+      "metres": 0.26,
+      "measure": "tall",
+      "source": "mangrove-w-turtle-grass"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/118509",
+        "checked": "Flat blades with round tips, brown old ends, 3 to 5 in a shoot"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Thalassia_testudinum",
+        "checked": "Length of the leaves, shoots and depth"
+      }
+    ],
+    "count": 220,
+    "depth": [1, 6],
+    "grows": [0.18, 0.34],
+    "on": "sand",
+    "sway": 0.28
+  },
+  {
+    "kind": "thing",
+    "id": "manatee-grass",
+    "name": "Manatee grass",
+    "species": "Syringodium filiforme",
+    "site": "mangrove",
+    "lives": {
+      "note": "Measured with turtle grass at a station near Bimini, 5.2 m deep.",
+      "source": "mangrove-bank-seagrass"
+    },
+    "size": {
+      "metres": 0.32,
+      "measure": "tall",
+      "source": "mangrove-w-manatee-grass"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/133337",
+        "checked": "Leaves as thin and round as string, in loose tufts"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Syringodium_filiforme",
+        "checked": "Round leaves, shoots and depth"
+      }
+    ],
+    "count": 200,
+    "depth": [3, 6],
+    "grows": [0.22, 0.45],
+    "on": "sand",
+    "sway": 0.3
+  },
+  {
+    "kind": "thing",
+    "id": "black-mangrove",
+    "name": "Black mangrove",
+    "species": "Avicennia germinans",
+    "site": "mangrove",
+    "lives": {
+      "note": "One of the four kinds of mangrove at Bimini. It stands in salt water at the edge of the land.",
+      "source": "mangrove-lab-trees"
+    },
+    "size": {
+      "metres": 4.8,
+      "measure": "tall",
+      "source": "mangrove-w-black"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/62853",
+        "checked": "Pencil-like breathing roots, dark trunk, narrow grey-green leaves"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Avicennia_germinans",
+        "checked": "Height, breathing roots and leaves"
+      }
+    ],
+    "count": 3,
+    "depth": [1.2, 2],
+    "grows": [4, 5.6],
+    "on": "sand",
+    "large": true,
+    "tilt": 0,
+    "solid": {
+      "radius": 0.045,
+      "height": 0.45
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "white-mangrove",
+    "name": "White mangrove",
+    "species": "Laguncularia racemosa",
+    "site": "mangrove",
+    "lives": {
+      "note": "One of the four kinds of mangrove at Bimini. It stands in salt water at the edge of the land.",
+      "source": "mangrove-lab-trees"
+    },
+    "size": {
+      "metres": 4.2,
+      "measure": "tall",
+      "source": "mangrove-w-white"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/taxa/62854",
+        "checked": "Leaves round at both ends on red stalks, yellow-green crown"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Laguncularia_racemosa",
+        "checked": "Height, bark, leaves and few breathing roots"
+      }
+    ],
+    "count": 3,
+    "depth": [1.2, 2],
+    "grows": [3.4, 5],
+    "on": "sand",
+    "large": true,
+    "tilt": 0,
+    "solid": {
+      "radius": 0.04,
+      "height": 0.4
+    }
+  }
+]

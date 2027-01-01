@@ -1,0 +1,1031 @@
+[
+  {
+    "kind": "animal",
+    "id": "minke-whale",
+    "name": "Minke whale",
+    "species": "Balaenoptera acutorostrata",
+    "site": "scotland",
+    "lives": {
+      "note": "Seen often in coastal and inshore waters around the Hebrides, from April to October.",
+      "source": "scotland-hwdt-minke"
+    },
+    "size": {
+      "metres": 8,
+      "measure": "long",
+      "source": "scotland-hwdt-minke"
+    },
+    "references": [
+      {
+        "url": "https://hwdt.org/minke-whale",
+        "checked": "Narrow pointed head, dark back, white belly, white band on the flipper, fin two thirds of the way back, 7 to 10 m."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Common_minke_whale",
+        "checked": "Photograph of a breaching whale: throat grooves, pale swirls on the side, single ridge on the snout."
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [2, 32],
+      "speed": 1.8,
+      "shy": 4,
+      "breath": 80,
+      "rare": true,
+      "seasons": ["spring", "summer", "autumn"],
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 1.1
+    },
+    "when": {
+      "note": "Here from April to October, and thought to spend the winter in warmer seas.",
+      "source": "scotland-hwdt-minke"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "harbour-porpoise",
+    "name": "Harbour porpoise",
+    "species": "Phocoena phocoena",
+    "site": "scotland",
+    "lives": {
+      "note": "Common in inshore Hebridean waters all year, in groups of two to five.",
+      "source": "scotland-hwdt-porpoise"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "scotland-hwdt-porpoise"
+    },
+    "references": [
+      {
+        "url": "https://hwdt.org/harbour-porpoise",
+        "checked": "Blunt head, stocky body, triangular fin at the middle of the back, light grey sides, white throat, 1.4 to 1.9 m."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Harbour_porpoise",
+        "checked": "Underwater photograph from the front: no beak, dark lips, dark flippers and the line to the mouth."
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 30],
+      "speed": 1.8,
+      "shy": 4,
+      "breath": 50,
+      "group": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 2.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "white-beaked-dolphin",
+    "name": "White-beaked dolphin",
+    "species": "Lagenorhynchus albirostris",
+    "site": "scotland",
+    "lives": {
+      "note": "Seen all year in the Hebrides, mostly in open water, in groups of 5 to 20.",
+      "source": "scotland-hwdt-white-beaked"
+    },
+    "size": {
+      "metres": 2.7,
+      "measure": "long",
+      "source": "scotland-hwdt-white-beaked"
+    },
+    "references": [
+      {
+        "url": "https://hwdt.org/whitebeaked-dolphin",
+        "checked": "Short white beak, stout body, tall hooked fin, pale flashes on the side and pale patch behind the fin, up to 3.1 m."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/White-beaked_dolphin",
+        "checked": "Photograph of dolphins at a bow: the pale beak, the hooked fin and the grey patches."
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [1, 30],
+      "speed": 2.6,
+      "shy": 2.5,
+      "breath": 55,
+      "group": true,
+      "rare": true
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "rissos-dolphin",
+    "name": "Risso's dolphin",
+    "species": "Grampus griseus",
+    "site": "scotland",
+    "lives": {
+      "note": "Seen all year in the Hebrides, usually in deeper water and at times near the coast.",
+      "source": "scotland-hwdt-rissos"
+    },
+    "size": {
+      "metres": 3.2,
+      "measure": "long",
+      "source": "scotland-hwdt-rissos"
+    },
+    "references": [
+      {
+        "url": "https://hwdt.org/rissos-dolphin",
+        "checked": "Blunt round forehead with a crease, no beak, tall hooked fin, many scars, 2.6 to 3.8 m."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Risso's_dolphin",
+        "checked": "Photograph of a leaping adult: square head, tail darker than the head, white scars, long pointed flippers."
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [3, 36],
+      "speed": 1.6,
+      "shy": 3.5,
+      "breath": 70,
+      "group": true,
+      "rare": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 1.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "eurasian-otter",
+    "name": "Eurasian otter",
+    "species": "Lutra lutra",
+    "site": "scotland",
+    "lives": {
+      "note": "The coasts and islands of western Scotland are very important for it. It feeds in the shallows.",
+      "source": "scotland-marlin-otter"
+    },
+    "size": {
+      "metres": 1.3,
+      "measure": "long",
+      "source": "scotland-swt-otter"
+    },
+    "references": [
+      {
+        "url": "https://scottishwildlifetrust.org.uk/species/otter",
+        "checked": "Broad snout, pale chest and throat, webbed feet, body 90 cm with a tail of 45 cm."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Eurasian_otter",
+        "checked": "Photograph of an adult on a rock: small ears, thick whiskers, rough brown coat, tail thick at its root."
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [0.5, 10],
+      "speed": 1.3,
+      "shy": 4,
+      "breath": 45,
+      "haulsOut": true,
+      "ashore": true,
+      "side": 1,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 2.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "flapper-skate",
+    "name": "Flapper skate",
+    "species": "Dipturus intermedius",
+    "site": "scotland",
+    "lives": {
+      "note": "The common skate lives off west Scotland, on sand and mud from 10 m. The large northern form is now called the flapper skate.",
+      "source": "scotland-marlin-skate"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "scotland-fishbase-skate"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Dipturus-intermedius.html",
+        "checked": "Long pointed snout, hollow front edge, thorns along the middle of the tail, two close fins near its tip."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Flapper_skate",
+        "checked": "Photograph from above: outline of the wings, tail as long as the body, brown skin with pale spots."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [18, 40],
+      "speed": 0.6,
+      "shy": 2.5,
+      "hugsBottom": true,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "small-spotted-catshark",
+    "name": "Small-spotted catshark",
+    "species": "Scyliorhinus canicula",
+    "site": "scotland",
+    "lives": {
+      "note": "Common on all British coasts, on sand and mud and among rocks, down to 100 m.",
+      "source": "scotland-marlin-catshark"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "scotland-marlin-catshark"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1493",
+        "checked": "Blunt head, rounded snout, five gill slits with the last ones over the pectoral fin, dark spots, pale belly."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Small-spotted_catshark",
+        "checked": "Photograph of the whole animal: both back fins far behind, slit pupils, long low tail."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [8, 40],
+      "speed": 0.5,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "spurdog",
+    "name": "Spurdog",
+    "species": "Squalus acanthias",
+    "site": "scotland",
+    "lives": {
+      "note": "All round British coasts, both inshore and offshore, near the seabed and above it.",
+      "source": "scotland-marlin-spurdog"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "scotland-fishbase-spurdog"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Squalus-acanthias.html",
+        "checked": "Slender body, long snout, first fin behind the pectorals, a spine before each back fin, no anal fin."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Spiny_dogfish",
+        "checked": "Photograph over the seabed: white spots, large green eye, tail with a long upper lobe and no notch."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [14, 38],
+      "speed": 1.1,
+      "shy": 2.5,
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-cod",
+    "name": "Atlantic cod",
+    "species": "Gadus morhua",
+    "site": "scotland",
+    "lives": {
+      "note": "All round the British coast, from the shoreline down to 600 m.",
+      "source": "scotland-marlin-cod"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "long",
+      "source": "scotland-fishbase-cod"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Gadus-morhua.html",
+        "checked": "Upper jaw longer than the lower, chin barbel, pale line curved above the pectoral fin, body depth a fifth of the length."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Atlantic_cod",
+        "checked": "Aquarium photograph: three back fins, two belly fins, brown spots, square tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 7,
+      "depth": [12, 38],
+      "speed": 0.8,
+      "shy": 2,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "pollack",
+    "name": "Pollack",
+    "species": "Pollachius pollachius",
+    "site": "scotland",
+    "lives": {
+      "note": "Off all British coasts, round rocks, wrecks and kelp forests.",
+      "source": "scotland-marlin-pollack"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "scotland-fishbase-pollack"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Pollachius-pollachius.html",
+        "checked": "Lower jaw longer than the upper, no barbel, dark line that curves over the pectoral fin, yellow streaks."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pollachius_pollachius",
+        "checked": "Aquarium photograph: large eye, dark back against a brassy side, three back fins and two belly fins."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 9,
+      "depth": [6, 30],
+      "speed": 1.1,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ballan-wrasse",
+    "name": "Ballan wrasse",
+    "species": "Labrus bergylta",
+    "site": "scotland",
+    "lives": {
+      "note": "Common off all British coasts, among weed and rocks from 5 to 30 m.",
+      "source": "scotland-marlin-wrasse"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "scotland-fishbase-wrasse"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1739",
+        "checked": "Heavy body, small mouth, thick lips, red-brown or green with many white spots."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ballan_wrasse",
+        "checked": "Underwater photograph: net of pale spots on dark brown, orange eye, one long back fin, rounded tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [4, 25],
+      "speed": 0.7,
+      "shy": 1.8,
+      "grazes": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-wolffish",
+    "name": "Atlantic wolffish",
+    "species": "Anarhichas lupus",
+    "site": "scotland",
+    "lives": {
+      "note": "Off the north coasts of Scotland, in holes in rock. Most live deeper, and the young at 10 to 30 m.",
+      "source": "scotland-marlin-wolffish"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "scotland-fishbase-wolffish"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1747",
+        "checked": "Blue-grey, dark upright bars that reach the back fin, large head, front teeth that show."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Atlantic_wolffish",
+        "checked": "Aquarium photograph: blunt wrinkled head, broad round pectoral fins, one fin along the whole back, tiny tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [24, 40],
+      "speed": 0.3,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "lumpsucker",
+    "name": "Lumpsucker",
+    "species": "Cyclopterus lumpus",
+    "site": "scotland",
+    "lives": {
+      "note": "Known to spawn in Scottish waters, when it leaves the deep and comes into the shallows.",
+      "source": "scotland-marlin-lumpsucker"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "scotland-marlin-lumpsucker"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Cyclopterus-lumpus.html",
+        "checked": "High ridge on the back in place of the first fin, three rows of bony bumps on each side, sucker under the throat."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cyclopterus",
+        "checked": "Photograph of a female: dark blue-grey back, pale belly, crest with bumps, short back fin close to the tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [4, 22],
+      "speed": 0.25,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "seasons": ["spring", "summer"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2
+    },
+    "when": {
+      "note": "It moves to the coast in spring to breed, and spawns into the summer.",
+      "source": "scotland-w-cyclopterus"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "john-dory",
+    "name": "John Dory",
+    "species": "Zeus faber",
+    "site": "scotland",
+    "lives": {
+      "note": "All British coasts, in midwater or near the seabed.",
+      "source": "scotland-marlin-dory"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "scotland-fishbase-dory"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Zeus-faber.html",
+        "checked": "Very thin deep body, 9 to 11 back spines, large dark spot with a pale ring."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/John_Dory",
+        "checked": "Underwater photograph: long streamers on the spines, wavy pale lines, long pelvic fins, mouth that points up."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [14, 38],
+      "speed": 0.4,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "conger-eel",
+    "name": "Conger eel",
+    "species": "Conger conger",
+    "site": "scotland",
+    "lives": {
+      "note": "Mostly on south and west coasts, with Scotland among them, in holes, on rock and in wrecks.",
+      "source": "scotland-marlin-conger"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "scotland-fishbase-conger"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/2126",
+        "checked": "Smooth grey skin, pale belly, joined fins, back fin that starts just behind the tip of the pectoral fin."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/European_conger",
+        "checked": "Photograph of the head in a hole: broad blunt snout, thick lips, large pale-rimmed eyes, tube nostrils."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [10, 40],
+      "speed": 0.4,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 1.6
+    },
+    "when": {
+      "note": "It rests in a hole by day, and comes out to hunt at night.",
+      "source": "scotland-marlin-conger"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "curled-octopus",
+    "name": "Curled octopus",
+    "species": "Eledone cirrhosa",
+    "site": "scotland",
+    "lives": {
+      "note": "All British coasts, on rock from the lower shore down.",
+      "source": "scotland-marlin-octopus"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "scotland-marlin-octopus"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1116",
+        "checked": "Wide oval body, one horn over each eye, fine warts, slender arms with one row of suckers, red-brown above and white below."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Curled_octopus",
+        "checked": "Painting by Merculiano: arms that curl up at the tips, egg-shaped body, pale underside."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [6, 38],
+      "speed": 0.3,
+      "shy": 2,
+      "hugsBottom": true,
+      "special": ["jet", "rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "king-scallop",
+    "name": "King scallop",
+    "species": "Pecten maximus",
+    "site": "scotland",
+    "lives": {
+      "note": "Most British coasts, in hollows in sand and fine gravel from 10 to 110 m.",
+      "source": "scotland-marlin-scallop"
+    },
+    "size": {
+      "metres": 0.13,
+      "measure": "long",
+      "source": "scotland-marlin-scallop"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1398",
+        "checked": "Deep lower shell, flat red-brown upper shell, 15 to 17 ribs, an ear on each side, up to 15 cm."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pecten_maximus",
+        "checked": "Photograph of both shells: round ribs, fine growth lines, equal ears, bands of colour."
+      }
+    ],
+    "group": "mollusc",
+    "behaviour": {
+      "style": "bottom",
+      "count": 10,
+      "depth": [10, 38],
+      "speed": 0.12,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "common-guillemot",
+    "name": "Common guillemot",
+    "species": "Uria aalge",
+    "site": "scotland",
+    "lives": {
+      "note": "A seabird that comes to Scottish coasts to breed in summer, and dives from the surface for fish.",
+      "source": "scotland-swt-guillemot"
+    },
+    "size": {
+      "metres": 0.42,
+      "measure": "long",
+      "source": "scotland-w-common-murre"
+    },
+    "references": [
+      {
+        "url": "https://scottishwildlifetrust.org.uk/species/guillemot",
+        "checked": "Brown head and back, white below, long slender black bill, dark line behind the eye, streaks on the flank."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Common_murre",
+        "checked": "Photographs at the colony: straight dagger bill, short tail, white bar on the wing, dark feet."
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [1, 34],
+      "speed": 1.6,
+      "shy": 2.5,
+      "breath": 60,
+      "special": ["feed"],
+      "seasons": ["spring", "summer"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2.6
+    },
+    "when": {
+      "note": "It comes to land to breed in summer. Most spend the winter out at sea.",
+      "source": "scotland-swt-guillemot"
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "dead-mans-fingers",
+    "name": "Dead man's fingers",
+    "species": "Alcyonium digitatum",
+    "site": "scotland",
+    "lives": {
+      "note": "On rock and shells on all British coasts, down to 50 m, in shade and strong currents.",
+      "source": "scotland-marlin-fingers"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "tall",
+      "source": "scotland-marlin-fingers"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1187",
+        "checked": "Thick fleshy lobes like fingers, white or orange, up to 20 cm high and wide."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Alcyonium_digitatum",
+        "checked": "Photograph of two colonies: orange flesh under a fur of white polyps, blunt round tips."
+      }
+    ],
+    "count": 120,
+    "depth": [10, 38],
+    "grows": [0.08, 0.2],
+    "on": "rock",
+    "sway": 0.02,
+    "tint": ["#ffffff", "#ffe9d6", "#fff6ea"]
+  },
+  {
+    "kind": "thing",
+    "id": "devonshire-cup-coral",
+    "name": "Devonshire cup coral",
+    "species": "Caryophyllia smithii",
+    "site": "scotland",
+    "lives": {
+      "note": "Found off north-western Scotland, on rock below the shore to at least 200 m.",
+      "source": "scotland-marlin-cup"
+    },
+    "size": {
+      "metres": 0.028,
+      "measure": "wide",
+      "source": "scotland-marlin-cup"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1668",
+        "checked": "Single cup up to 2.5 cm across, smooth-edged walls that stand out, zigzag ring, clear tentacles with a small knob."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Caryophyllia_smithii",
+        "checked": "Close photograph: pink and white walls like a star, oval cup, brown disc."
+      }
+    ],
+    "count": 90,
+    "depth": [8, 38],
+    "grows": [0.018, 0.032],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "plumose-anemone",
+    "name": "Plumose anemone",
+    "species": "Metridium senile",
+    "site": "scotland",
+    "lives": {
+      "note": "All British coasts, on rock faces and under overhangs to at least 100 m.",
+      "source": "scotland-marlin-plumose"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "tall",
+      "source": "scotland-marlin-plumose"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1185",
+        "checked": "Smooth column with a collar, wide foot, plume of many fine tentacles, white, orange or brown, up to 30 cm."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Metridium_senile",
+        "checked": "Photograph of a group: tall pale trunks and feathery crowns with folded lobes."
+      }
+    ],
+    "count": 70,
+    "depth": [8, 38],
+    "grows": [0.12, 0.3],
+    "on": "rock",
+    "sway": 0.05,
+    "tint": ["#ffffff", "#ffd9b8", "#fff1e0"]
+  },
+  {
+    "kind": "thing",
+    "id": "northern-sea-fan",
+    "name": "Northern sea fan",
+    "species": "Swiftia pallida",
+    "site": "scotland",
+    "lives": {
+      "note": "West coast of Scotland, on rocks and boulders from 15 to 60 m, most often below 20 m.",
+      "source": "scotland-marlin-fan"
+    },
+    "size": {
+      "metres": 0.1,
+      "measure": "tall",
+      "source": "scotland-marlin-fan"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1276",
+        "checked": "Slender colony with little branching, white or greyish with a pink tinge, polyps on opposite sides, 7 to 20 cm."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Swiftia_pallida",
+        "checked": "Description: one main stem from a narrow base, sparse branches, polyps that alternate along the stem."
+      }
+    ],
+    "count": 80,
+    "depth": [18, 40],
+    "grows": [0.13, 0.2],
+    "on": "rock",
+    "sway": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "oarweed",
+    "name": "Oarweed",
+    "species": "Laminaria digitata",
+    "site": "scotland",
+    "lives": {
+      "note": "Most British coasts, on rock from low water down to 20 m.",
+      "source": "scotland-marlin-oarweed"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "tall",
+      "source": "scotland-marlin-oarweed"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1386",
+        "checked": "Smooth bending oval stalk, dome of branched roots, broad glossy brown blade split into fingers, up to 2 m."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Laminaria_digitata",
+        "checked": "Photograph at low tide: long flat straps from one stalk, dark brown and shiny."
+      }
+    ],
+    "count": 150,
+    "depth": [3, 10],
+    "grows": [1, 2],
+    "on": "rock",
+    "sway": 0.22
+  },
+  {
+    "kind": "thing",
+    "id": "sugar-kelp",
+    "name": "Sugar kelp",
+    "species": "Saccharina latissima",
+    "site": "scotland",
+    "lives": {
+      "note": "All British coasts, below the shore and down to 30 m, in sheltered places.",
+      "source": "scotland-marlin-sugar"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "tall",
+      "source": "scotland-marlin-sugar"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1375",
+        "checked": "One long undivided blade with a wrinkled middle and wavy edges, short stalk, small branched root, yellow-brown."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Saccharina_latissima",
+        "checked": "Photograph of a plant on rock: two rows of dimples along the middle, paler frilled edge."
+      }
+    ],
+    "count": 90,
+    "depth": [4, 18],
+    "grows": [0.9, 2],
+    "sway": 0.24
+  },
+  {
+    "kind": "thing",
+    "id": "maerl",
+    "name": "Maerl",
+    "species": "Phymatolithon calcareum",
+    "site": "scotland",
+    "lives": {
+      "note": "Abundant around the west coast, in loose beds on sand, mud or gravel at 1 to 30 m.",
+      "source": "scotland-marlin-maerl"
+    },
+    "size": {
+      "metres": 0.32,
+      "measure": "wide",
+      "source": "scotland-marlin-maerl"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1210",
+        "checked": "Loose branched pieces like antlers, up to 7 cm each, branches up to 6 mm thick, pink to mauve."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Maerl",
+        "checked": "Photograph from Arran: knobbly pink branches with pale tips, lying loose in a layer."
+      }
+    ],
+    "count": 140,
+    "depth": [6, 20],
+    "grows": [0.24, 0.42],
+    "on": "sand"
+  },
+  {
+    "kind": "thing",
+    "id": "eelgrass",
+    "name": "Eelgrass",
+    "species": "Zostera marina",
+    "site": "scotland",
+    "lives": {
+      "note": "Western Scotland, in beds on sheltered sand and fine gravel at 0 to 5 m.",
+      "source": "scotland-marlin-eelgrass"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "tall",
+      "source": "scotland-marlin-eelgrass"
+    },
+    "references": [
+      {
+        "url": "https://www.marlin.ac.uk/species/detail/1282",
+        "checked": "Long ribbon leaves with round tips, 20 to 50 cm and at times 2 m long, from a creeping root."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Zostera_marina",
+        "checked": "Photograph of a museum specimen: tufts of green leaves, white leaf bases, thin root."
+      }
+    ],
+    "count": 180,
+    "depth": [3, 6],
+    "grows": [0.35, 0.75],
+    "on": "sand",
+    "sway": 0.25
+  },
+  {
+    "kind": "thing",
+    "id": "basalt-columns",
+    "name": "Basalt columns",
+    "species": "Columnar basalt",
+    "site": "scotland",
+    "lives": {
+      "note": "Staffa, in the Inner Hebrides, is built of these columns, and some rocks beside it show only at low tide.",
+      "source": "scotland-w-staffa"
+    },
+    "size": {
+      "metres": 6,
+      "measure": "tall",
+      "source": "scotland-w-staffa"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Staffa",
+        "checked": "Columns with three to eight sides, mostly six, with joints across them."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fingal's_Cave",
+        "checked": "Photograph of the cave: packed upright columns, broken off at steps of different height beside the sea."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Basalt_columns,_Staffa_-_geograph.org.uk_-_2452237.jpg",
+        "checked": "Close photograph: shape of the broken tops, cracks across the columns and their colour."
+      }
+    ],
+    "count": 3,
+    "depth": [8, 24],
+    "grows": [5, 7.5],
+    "large": true,
+    "solid": {
+      "radius": 0.4,
+      "height": 0.55
+    },
+    "sink": 0.04
+  }
+]

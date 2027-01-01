@@ -1,0 +1,394 @@
+{
+  "tabs": [
+    {
+      "easy": "Chart",
+      "full": "Chart"
+    },
+    {
+      "easy": "Flags",
+      "full": "Flags"
+    },
+    {
+      "easy": "Morse code",
+      "full": "Morse code"
+    }
+  ],
+  "safe": {
+    "easy": "These boats are part of the game. Your message does not go to real people.",
+    "full": "These boats are only in the game. Nothing that you send leaves this device."
+  },
+  "boat": {
+    "easy": "Which boat?",
+    "full": "Send it to"
+  },
+  "boats": [
+    {
+      "easy": "The Curlew",
+      "full": "The Curlew"
+    },
+    {
+      "easy": "The Pip",
+      "full": "The Pip"
+    },
+    {
+      "easy": "The North Star",
+      "full": "The North Star"
+    }
+  ],
+  "msg": {
+    "easy": "What will you say?",
+    "full": "Choose a message"
+  },
+  "list": [
+    {
+      "text": "HELLO",
+      "name": {
+        "easy": "Hello",
+        "full": "Hello"
+      }
+    },
+    {
+      "text": "WHALE",
+      "name": {
+        "easy": "Whale",
+        "full": "Whale"
+      }
+    },
+    {
+      "text": "SEALS",
+      "name": {
+        "easy": "Seals",
+        "full": "Seals"
+      }
+    },
+    {
+      "text": "ALL WELL",
+      "name": {
+        "easy": "All well",
+        "full": "All well"
+      }
+    },
+    {
+      "text": "COME AND SEE",
+      "name": {
+        "easy": "Come and see",
+        "full": "Come and see"
+      }
+    },
+    {
+      "text": "THANK YOU",
+      "name": {
+        "easy": "Thank you",
+        "full": "Thank you"
+      }
+    }
+  ],
+  "reply": [
+    {
+      "easy": "The crew waves. They write: “Hello to you!”",
+      "full": "The crew waves back: “Hello to you.”"
+    },
+    {
+      "easy": "They write: “Where? We will slow down.”",
+      "full": "They reply: “Where? We will slow down and keep our distance.”"
+    },
+    {
+      "easy": "They write: “We will be quiet.”",
+      "full": "They reply: “We will pass quietly, so that we do not scare them.”"
+    },
+    {
+      "easy": "They write: “Good! All well here too.”",
+      "full": "They reply: “Good news. All well here too.”"
+    },
+    {
+      "easy": "They write: “On our way!”",
+      "full": "They reply: “On our way.”"
+    },
+    {
+      "easy": "They write: “You are welcome!”",
+      "full": "They reply: “You are very welcome.”"
+    }
+  ],
+  "flagHow": {
+    "easy": "Find the flag for each letter. The first one goes at the top.",
+    "full": "Raise a flag for each letter, in order. Use the chart if you need it."
+  },
+  "next": {
+    "easy": "Next letter",
+    "full": "Next letter"
+  },
+  "wrongFlag": {
+    "easy": "That flag is for a different letter. It stands for",
+    "full": "That flag stands for"
+  },
+  "hoist": {
+    "easy": "Your flags",
+    "full": "Your flags"
+  },
+  "locker": {
+    "easy": "Flag locker",
+    "full": "Flag locker"
+  },
+  "show": {
+    "easy": "Show me",
+    "full": "Show me the answer"
+  },
+  "sent": {
+    "easy": "Sent!",
+    "full": "Message sent."
+  },
+  "morseHow": {
+    "easy": "A dot is short. A dash is long. Send each letter.",
+    "full": "Each letter is a pattern of short dots and long dashes. Copy the pattern for each letter."
+  },
+  "dot": {
+    "easy": "Dot",
+    "full": "Dot"
+  },
+  "dash": {
+    "easy": "Dash",
+    "full": "Dash"
+  },
+  "undo": {
+    "easy": "Rub out",
+    "full": "Start this letter again"
+  },
+  "wrongMorse": {
+    "easy": "Not quite. Look at the pattern and start this letter again.",
+    "full": "Not quite. Look at the pattern, and start this letter again."
+  },
+  "via": {
+    "easy": "How to send it",
+    "full": "Send it by"
+  },
+  "ways": [
+    {
+      "easy": "Sound",
+      "full": "Sound"
+    },
+    {
+      "easy": "Buzz",
+      "full": "Touch"
+    },
+    {
+      "easy": "Slow light",
+      "full": "Slow light"
+    }
+  ],
+  "viaNote": [
+    {
+      "easy": "You will hear a soft beep.",
+      "full": "You will hear a soft tone."
+    },
+    {
+      "easy": "A phone or tablet may buzz. If yours cannot, watch the bar.",
+      "full": "Some phones and tablets can buzz. If yours cannot, the bar moves instead."
+    },
+    {
+      "easy": "The lamp gets brighter and dimmer, slowly. It never flashes.",
+      "full": "The lamp brightens and dims slowly. It never flashes."
+    }
+  ],
+  "playIt": {
+    "easy": "Play the whole word",
+    "full": "Play the whole message"
+  },
+  "lamp": {
+    "easy": "Lamp",
+    "full": "Signal lamp"
+  },
+  "chart": {
+    "easy": "Press a letter to try it.",
+    "full": "Press a letter to see its flag and Morse pattern."
+  },
+  "meanings": {
+    "A": {
+      "easy": "I have a diver in the water. Stay away and go slowly.",
+      "full": "I have a diver down. Keep well clear at slow speed."
+    },
+    "C": {
+      "easy": "Yes.",
+      "full": "Yes (affirmative)."
+    },
+    "D": {
+      "easy": "Keep clear of me. I am hard to steer.",
+      "full": "Keep clear of me. I am manoeuvring with difficulty."
+    },
+    "G": {
+      "easy": "I need a pilot to guide me in.",
+      "full": "I require a pilot."
+    },
+    "H": {
+      "easy": "I have a pilot on board.",
+      "full": "I have a pilot on board."
+    },
+    "K": {
+      "easy": "I want to talk to you.",
+      "full": "I wish to communicate with you."
+    },
+    "L": {
+      "easy": "Stop at once.",
+      "full": "Stop your vessel instantly."
+    },
+    "N": {
+      "easy": "No.",
+      "full": "No (negative)."
+    },
+    "O": {
+      "easy": "Someone is in the water.",
+      "full": "Man overboard."
+    },
+    "P": {
+      "easy": "Everyone come aboard. We are leaving.",
+      "full": "In harbour: everyone should come aboard, because the ship is about to sail."
+    },
+    "U": {
+      "easy": "You are heading for danger.",
+      "full": "You are running into danger."
+    },
+    "V": {
+      "easy": "I need help.",
+      "full": "I require assistance."
+    },
+    "W": {
+      "easy": "I need a doctor.",
+      "full": "I require medical assistance."
+    }
+  },
+  "alone": {
+    "easy": "Flown alone, this flag means",
+    "full": "Flown alone, this flag means"
+  },
+  "only": {
+    "easy": "Look at the shapes on the flag to remember it.",
+    "full": "Study its shapes and colours to remember it."
+  },
+  "looks": {
+    "A": {
+      "easy": "White and blue, with a V cut out of the end.",
+      "full": "White and blue, with a V cut out of the end."
+    },
+    "B": {
+      "easy": "Red, with a V cut out of the end.",
+      "full": "Red, with a V cut out of the end."
+    },
+    "C": {
+      "easy": "Stripes across: blue, white, red, white, blue.",
+      "full": "Stripes across: blue, white, red, white, blue."
+    },
+    "D": {
+      "easy": "Stripes across: yellow, a wide blue one, yellow.",
+      "full": "Stripes across: yellow, a wide blue one, yellow."
+    },
+    "E": {
+      "easy": "Blue on top, red below.",
+      "full": "Blue on top, red below."
+    },
+    "F": {
+      "easy": "White, with a red diamond.",
+      "full": "White, with a red diamond."
+    },
+    "G": {
+      "easy": "Six stripes going down, yellow and blue.",
+      "full": "Six stripes going down, yellow and blue."
+    },
+    "H": {
+      "easy": "White on the left, red on the right.",
+      "full": "White on the left, red on the right."
+    },
+    "I": {
+      "easy": "Yellow, with a black circle.",
+      "full": "Yellow, with a black circle."
+    },
+    "J": {
+      "easy": "Stripes across: blue, white, blue.",
+      "full": "Stripes across: blue, white, blue."
+    },
+    "K": {
+      "easy": "Yellow on the left, blue on the right.",
+      "full": "Yellow on the left, blue on the right."
+    },
+    "L": {
+      "easy": "Four squares, yellow and black.",
+      "full": "Four squares, yellow and black."
+    },
+    "M": {
+      "easy": "Blue, with a white X.",
+      "full": "Blue, with a white X."
+    },
+    "N": {
+      "easy": "A blue and white chessboard.",
+      "full": "A blue and white chessboard."
+    },
+    "O": {
+      "easy": "Cut from corner to corner, red and yellow.",
+      "full": "Cut from corner to corner, red and yellow."
+    },
+    "P": {
+      "easy": "Blue, with a white square in the middle.",
+      "full": "Blue, with a white square in the middle."
+    },
+    "Q": {
+      "easy": "Yellow all over.",
+      "full": "Yellow all over."
+    },
+    "R": {
+      "easy": "Red, with a yellow plus sign.",
+      "full": "Red, with a yellow plus sign."
+    },
+    "S": {
+      "easy": "White, with a blue square in the middle.",
+      "full": "White, with a blue square in the middle."
+    },
+    "T": {
+      "easy": "Stripes going down: red, white, blue.",
+      "full": "Stripes going down: red, white, blue."
+    },
+    "U": {
+      "easy": "Four squares, red and white.",
+      "full": "Four squares, red and white."
+    },
+    "V": {
+      "easy": "White, with a red X.",
+      "full": "White, with a red X."
+    },
+    "W": {
+      "easy": "A red square in a white square in a blue square.",
+      "full": "A red square in a white square in a blue square."
+    },
+    "X": {
+      "easy": "White, with a blue plus sign.",
+      "full": "White, with a blue plus sign."
+    },
+    "Y": {
+      "easy": "Slanting stripes, yellow and red.",
+      "full": "Slanting stripes, yellow and red."
+    },
+    "Z": {
+      "easy": "Four triangles: black, yellow, blue and red.",
+      "full": "Four triangles: black, yellow, blue and red."
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Ships all over the world use the same flags. Each flag is a letter, and most have a meaning too.",
+        "full": "Ships of every country use the same set of flags. Each stands for a letter, and most also have a meaning of their own."
+      },
+      "source": "b-signal-flags",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A dash is as long as three dots.",
+        "full": "In Morse code, a dash lasts as long as three dots. The commonest letters have the shortest patterns."
+      },
+      "source": "b-morse",
+      "fact": true
+    }
+  ],
+  "flagOf": {
+    "easy": "Flag",
+    "full": "Flag"
+  }
+}

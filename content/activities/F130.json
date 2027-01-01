@@ -1,0 +1,230 @@
+{
+  "ui": {
+    "light": {
+      "easy": "How much light?",
+      "full": "Light in the water"
+    },
+    "l0": {
+      "easy": "Sunny water",
+      "full": "Bright, near the surface"
+    },
+    "l1": {
+      "easy": "Blue-grey dusk",
+      "full": "Dim, like dusk"
+    },
+    "l2": {
+      "easy": "Very dim",
+      "full": "Very dim"
+    },
+    "l3": {
+      "easy": "Almost dark",
+      "full": "Almost dark"
+    },
+    "what": {
+      "easy": "Our idea of what this eye sees",
+      "full": "An interpretation, not a photograph"
+    },
+    "pic": {
+      "easy": "{name}. {what}",
+      "full": "{name}. An interpretation of its view: {what}"
+    },
+    "clear": {
+      "easy": "The fish and the rock are easy to see.",
+      "full": "The fish and the rock are easy to see."
+    },
+    "dim": {
+      "easy": "The fish is only a faint shape.",
+      "full": "The fish is only a faint shape."
+    },
+    "black": {
+      "easy": "It is too dark to see anything but a glow.",
+      "full": "Too dark to see anything except a small glow."
+    },
+    "glow": {
+      "easy": "There is only a patch of light, with no picture.",
+      "full": "There is only a patch of light, with no picture."
+    },
+    "none": {
+      "easy": "It is dark.",
+      "full": "It is dark."
+    },
+    "size": {
+      "easy": "Light let in",
+      "full": "Light that gets in, compared with your eye"
+    },
+    "x": {
+      "easy": "{n} times",
+      "full": "{n} times"
+    },
+    "opens": {
+      "easy": "Pupil in the dark",
+      "full": "Pupil in the dark"
+    },
+    "mm": {
+      "easy": "about {n} mm",
+      "full": "about {n} mm across"
+    },
+    "na": {
+      "easy": "No pupil",
+      "full": "No pupil"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "It is nearly dark. Whose eye will still see the fish?",
+      "full": "The water is almost dark. Which of these will still see the fish?"
+    },
+    "options": [
+      {
+        "easy": "A person",
+        "full": "A person"
+      },
+      {
+        "easy": "A giant squid",
+        "full": "A giant squid"
+      },
+      {
+        "easy": "A vent shrimp",
+        "full": "A vent shrimp"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said a person. Make it darker and look.",
+        "full": "You predicted a person. Turn the light down, and compare."
+      },
+      {
+        "easy": "You said a giant squid. Make it darker and look.",
+        "full": "You predicted the giant squid. Turn the light down, and compare."
+      },
+      {
+        "easy": "You said a vent shrimp. Make it darker and look.",
+        "full": "You predicted the vent shrimp. Turn the light down, and compare."
+      }
+    ]
+  },
+  "eyes": [
+    {
+      "id": "person",
+      "creature": null,
+      "name": {
+        "easy": "Person",
+        "full": "Person"
+      },
+      "gain": 1,
+      "blur": 0,
+      "grey": 0,
+      "note": {
+        "easy": "Your pupil opens wide in the dark, to about 7 millimetres.",
+        "full": "In the dark, a person’s pupil opens to between about 3 and 8 millimetres. This page uses 7."
+      },
+      "source": "a-w-pupil",
+      "size": 7
+    },
+    {
+      "id": "squid",
+      "creature": "giant-squid",
+      "name": {
+        "easy": "Giant squid",
+        "full": "Giant squid"
+      },
+      "gain": 165,
+      "blur": 0,
+      "grey": 1,
+      "note": {
+        "easy": "Its pupil can be 9 centimetres wide. That lets in a lot of light.",
+        "full": "Its eye can be 27 centimetres across, with a pupil of 9 centimetres. A pupil that size lets in about 165 times as much light as yours."
+      },
+      "source": "a-w-squid",
+      "size": 90
+    },
+    {
+      "id": "shark",
+      "creature": "lemon-shark",
+      "name": {
+        "easy": "Lemon shark",
+        "full": "Lemon shark"
+      },
+      "gain": 2,
+      "blur": 1.5,
+      "grey": 0,
+      "note": {
+        "easy": "A mirror at the back of a shark’s eye gives it a second chance to use the light.",
+        "full": "Sharks have a mirror-like layer behind the retina. It sends light back through the eye for a second chance, but blurs the picture slightly."
+      },
+      "source": "a-w-tapetum",
+      "size": 7
+    },
+    {
+      "id": "octopus",
+      "creature": "octopus",
+      "name": {
+        "easy": "Octopus",
+        "full": "Octopus"
+      },
+      "gain": 1,
+      "blur": 0,
+      "grey": 1,
+      "note": {
+        "easy": "The common octopus probably sees no colours.",
+        "full": "An octopus has an eye with a lens, like ours. The common octopus does not seem to see colour."
+      },
+      "source": "a-w-octopus",
+      "size": 7
+    },
+    {
+      "id": "gulper",
+      "creature": "gulper-eel",
+      "name": {
+        "easy": "Gulper eel",
+        "full": "Gulper eel"
+      },
+      "gain": 1.5,
+      "blur": 16,
+      "grey": 1,
+      "note": {
+        "easy": "Its tiny eyes notice faint light, but do not make clear pictures.",
+        "full": "Its tiny eyes probably notice faint light, but do not make clear pictures."
+      },
+      "source": "w-pelican-eel",
+      "size": 3
+    },
+    {
+      "id": "shrimp",
+      "creature": "vent-shrimp",
+      "name": {
+        "easy": "Vent shrimp",
+        "full": "Vent shrimp"
+      },
+      "gain": 40,
+      "blur": 60,
+      "grey": 1,
+      "note": {
+        "easy": "It has no eyes on its head. A patch on its back notices faint light.",
+        "full": "It has no ordinary eyes. A patch on its back is very sensitive to dim light, but cannot make a picture."
+      },
+      "source": "wikipedia-rimicaris-exoculata",
+      "size": 0
+    }
+  ],
+  "win": {
+    "easy": "A big pupil lets in more light. In the deep sea, that can mean seeing when others cannot.",
+    "full": "A wide pupil gathers more light. Twice the width lets in four times as much. That is how a giant squid can see in water that looks black to us."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "A giant squid has some of the biggest eyes of any living animal.",
+        "full": "A giant squid has some of the largest eyes of any living animal."
+      },
+      "source": "w-giant-squid",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "Nobody can see through another animal’s eyes. These pictures are our best idea.",
+      "full": "Nobody can see through another animal’s eyes. These views are worked out from pupil size and from what is known about each eye. Where a pupil has not been measured, for the shark, the octopus, the eel and the shrimp, the amount of light is our estimate."
+    }
+  }
+}

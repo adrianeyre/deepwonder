@@ -1,0 +1,111 @@
+[
+  {
+    "id": "cretaceous-back-in-time",
+    "site": "cretaceous",
+    "title": {
+      "easy": "Back in time",
+      "full": "Back in time"
+    },
+    "brief": {
+      "easy": "We are in a sea from long ago. Who lived here?",
+      "full": "This Dive goes back about 80 million years. Scientists worked out how these animals looked from fossils."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "ammonite",
+        "text": {
+          "easy": "Scan a curly shell that floats.",
+          "full": "Scan an ammonite, a cousin of the octopus."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "archelon",
+        "text": {
+          "easy": "Scan a giant turtle.",
+          "full": "Scan Archelon, the largest turtle ever found."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Amazing! You met two animals from long ago.",
+      "full": "Well done. Everything that we know about these animals comes from fossils."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "cretaceous-not-dinosaurs",
+    "site": "cretaceous",
+    "title": {
+      "easy": "Not a dinosaur!",
+      "full": "Not a dinosaur!"
+    },
+    "brief": {
+      "easy": "Two big animals here look like dinosaurs, but they are not.",
+      "full": "Two huge reptiles swam in this sea. Neither of them was a dinosaur. Find out what they were."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "elasmosaur",
+        "text": {
+          "easy": "Scan the one with a very long neck.",
+          "full": "Scan an elasmosaur. Look for its very long neck."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "mosasaur",
+        "text": {
+          "easy": "Scan the one with a long, strong tail.",
+          "full": "Scan a mosasaur. Look for its long, strong tail."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Now you know. They were sea reptiles!",
+      "full": "Excellent. They were marine reptiles, not dinosaurs."
+    },
+    "reward": 2,
+    "after": ["cretaceous-back-in-time"]
+  },
+  {
+    "id": "cretaceous-breath",
+    "site": "cretaceous",
+    "title": {
+      "easy": "A breath of old air",
+      "full": "A breath of old air"
+    },
+    "brief": {
+      "easy": "Sea reptiles had to breathe air. Watch one go up.",
+      "full": "These marine reptiles had lungs, so they had to visit the surface. Watch for it."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "mosasaur",
+        "behaviour": "surface",
+        "text": {
+          "easy": "See a mosasaur go up for air.",
+          "full": "Watch a mosasaur rise to breathe."
+        }
+      },
+      {
+        "kind": "photo",
+        "creature": "archelon",
+        "text": {
+          "easy": "Take a photo of the giant turtle.",
+          "full": "Take a photo of Archelon."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Well watched! They breathed air, like you.",
+      "full": "Good observing. They breathed air, just as whales and turtles do today."
+    },
+    "reward": 1,
+    "after": ["cretaceous-back-in-time"]
+  }
+]

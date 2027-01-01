@@ -1,0 +1,197 @@
+{
+  "id": "atlantic-puffin",
+  "name": "Atlantic puffin",
+  "species": "Fratercula arctica",
+  "site": "scotland",
+  "group": "bird",
+  "size": {
+    "metres": 0.29,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 30 cm long. That is as long as a ruler.",
+      "full": "It is 28 to 30 centimetres long and stands about 20 centimetres high."
+    },
+    "source": "wikipedia-atlantic-puffin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 8,
+    "depth": [1, 20],
+    "speed": 1.2,
+    "shy": 1.5,
+    "breath": 45,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"],
+    "seasons": ["spring", "summer"]
+  },
+  "season": {
+    "text": {
+      "easy": "It comes to the coast in spring and summer. Then it goes far out to sea.",
+      "full": "It comes to the coast in spring to breed. It spends autumn and winter far out in the open ocean."
+    },
+    "source": "wikipedia-atlantic-puffin"
+  },
+  "look": {
+    "easy": "It is black and white. Its beak is orange, yellow and grey.",
+    "full": "A black and white bird with orange legs and a tall, colourful beak in the breeding season."
+  },
+  "hint": {
+    "easy": "Look near the top for a small bird that flies under water.",
+    "full": "Watch the shallows for a small bird with a colourful beak, beating its wings under water."
+  },
+  "facts": [
+    {
+      "id": "wings",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It flaps its wings to swim under water.",
+        "full": "It uses its wings to push itself along under water when it dives for food."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    },
+    {
+      "id": "beak",
+      "text": {
+        "easy": "It can hold lots of little fish in its beak.",
+        "full": "It holds fish in place with its tongue, so it can catch several in one dive."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    },
+    {
+      "id": "burrow",
+      "text": {
+        "easy": "It digs a hole in the ground for its egg.",
+        "full": "It nests in a burrow on a clifftop, and lays a single white egg."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    },
+    {
+      "id": "sea",
+      "text": {
+        "easy": "It spends most of the year out at sea.",
+        "full": "It spends most of the year far from land, and comes to the coast only to breed."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, such as sandeels.",
+      "full": "It eats mostly small fish. Around the UK, sandeels are its main food."
+    },
+    "source": "rspb-puffin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the North Atlantic. Many nest on Scottish islands.",
+      "full": "It lives across the North Atlantic, from Maine and Iceland to Norway and Britain."
+    },
+    "source": "wikipedia-atlantic-puffin"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. They need lots of small fish.",
+      "full": "Vulnerable. Climate change and a shortage of food have harmed some colonies."
+    },
+    "source": "wikipedia-atlantic-puffin"
+  },
+  "quiz": [
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "Where does a puffin lay its egg?",
+        "full": "Where does a puffin lay its egg?"
+      },
+      "options": [
+        {
+          "easy": "In a burrow",
+          "full": "In a burrow"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a tree"
+        },
+        {
+          "easy": "On an iceberg",
+          "full": "On an iceberg"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It digs with its feet and beak.",
+        "full": "It is under the ground."
+      },
+      "why": {
+        "easy": "It digs a hole.",
+        "full": "It nests in a burrow, often on a clifftop."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    },
+    {
+      "id": "swim",
+      "ask": {
+        "easy": "How does it swim under water?",
+        "full": "How does it swim under water?"
+      },
+      "options": [
+        {
+          "easy": "It wiggles its tail",
+          "full": "It wiggles its tail"
+        },
+        {
+          "easy": "It flaps its wings",
+          "full": "It flaps its wings"
+        },
+        {
+          "easy": "It walks",
+          "full": "It walks"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It looks as if it is flying.",
+        "full": "It looks as if it is flying."
+      },
+      "why": {
+        "easy": "It uses its wings to swim.",
+        "full": "Its wings push it through the water."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What do puffins in the UK eat most?",
+        "full": "What is the main food of puffins around the UK?"
+      },
+      "options": [
+        {
+          "easy": "Berries",
+          "full": "Berries"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Sandeels",
+          "full": "Sandeels"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are small, thin fish.",
+        "full": "They are small, thin fish."
+      },
+      "why": {
+        "easy": "They catch lots of sandeels.",
+        "full": "Sandeels are their staple food."
+      },
+      "source": "rspb-puffin"
+    }
+  ],
+  "eats": ["small fish", "zooplankton"],
+  "traits": ["has feathers", "breathes air", "is black and white", "lays eggs", "lives in cool water"]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "ocean-sunfish",
+  "name": "Ocean sunfish",
+  "species": "Mola mola",
+  "site": "bluewater",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.8,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a grown-up is tall.",
+      "full": "Adults average 1.8 metres long, and 2.5 metres from the tip of one tall fin to the other."
+    },
+    "source": "wikipedia-ocean-sunfish"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 2,
+    "depth": [1, 70],
+    "speed": 0.5,
+    "shy": 3,
+    "special": ["clean", "rest", "feed"]
+  },
+  "look": {
+    "easy": "It is round and flat. It looks like a giant head with fins.",
+    "full": "A huge, flat, grey fish that looks like a head with fins. It has no true tail."
+  },
+  "hint": {
+    "easy": "Look for something big and round that seems to have no tail.",
+    "full": "Watch near the surface for a big, flat disc lying on its side."
+  },
+  "facts": [
+    {
+      "id": "tail",
+      "text": {
+        "easy": "It does not have a real tail.",
+        "full": "Instead of a tail it has a rounded, lumpy flap, which it uses as a rudder."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    },
+    {
+      "id": "sun",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It lies on its side at the top of the water.",
+        "full": "It often lies on its side at the surface. Seabirds then pick parasites off its skin."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    },
+    {
+      "id": "clean",
+      "behaviour": "clean",
+      "text": {
+        "easy": "Small fish clean its skin.",
+        "full": "More than 40 kinds of parasite can live on it, so it lets smaller fish pick them off."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mum can make millions and millions of eggs.",
+        "full": "A female can produce up to 300 million eggs at a time, more than any other known animal with a backbone."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, squid and jellyfish.",
+      "full": "It eats mostly small fish, fish larvae, squid and crustaceans. Jellyfish are only a small part of its diet."
+    },
+    "source": "wikipedia-ocean-sunfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm and mild seas all over the world.",
+      "full": "It lives in warm and mild oceans around the world."
+    },
+    "source": "wikipedia-ocean-sunfish"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "Many are caught in fishing nets by mistake.",
+      "full": "Vulnerable. Many are caught by accident in fishing nets."
+    },
+    "source": "wikipedia-ocean-sunfish"
+  },
+  "quiz": [
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "What is missing from this fish?",
+        "full": "Which part does a sunfish not have?"
+      },
+      "options": [
+        {
+          "easy": "A real tail",
+          "full": "A true tail"
+        },
+        {
+          "easy": "A mouth",
+          "full": "A mouth"
+        },
+        {
+          "easy": "Eyes",
+          "full": "Eyes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at the back end.",
+        "full": "Look at the back end."
+      },
+      "why": {
+        "easy": "It looks like a big head.",
+        "full": "It has a rounded flap instead of a tail."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    },
+    {
+      "id": "side",
+      "ask": {
+        "easy": "Why might it lie on its side?",
+        "full": "Who picks parasites off it when it lies at the surface?"
+      },
+      "options": [
+        {
+          "easy": "To look at the stars",
+          "full": "Penguins"
+        },
+        {
+          "easy": "So that birds can clean it",
+          "full": "Seabirds"
+        },
+        {
+          "easy": "To read",
+          "full": "Crabs"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It needs help with its skin.",
+        "full": "They fly."
+      },
+      "why": {
+        "easy": "Birds pick things off its skin.",
+        "full": "Seabirds feed on its parasites."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "How many eggs can a mum make?",
+        "full": "How many eggs can a female produce at a time?"
+      },
+      "options": [
+        {
+          "easy": "Two",
+          "full": "About 2"
+        },
+        {
+          "easy": "Ten",
+          "full": "About 100"
+        },
+        {
+          "easy": "Millions",
+          "full": "Up to 300 million"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a very big number.",
+        "full": "It is a very big number."
+      },
+      "why": {
+        "easy": "It is more than any other fish.",
+        "full": "No other animal with a backbone is known to make more."
+      },
+      "source": "wikipedia-ocean-sunfish"
+    }
+  ],
+  "eats": ["small fish", "squid", "crustaceans", "jellyfish"],
+  "traits": ["has fins", "has no real tail", "is round and flat", "is very big"]
+}

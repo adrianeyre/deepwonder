@@ -1,0 +1,204 @@
+{
+  "id": "piraiba",
+  "name": "Piraíba catfish",
+  "species": "Brachyplatystoma filamentosum",
+  "say": "pee-rah-EE-bah",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.8,
+    "measure": "long",
+    "text": {
+      "easy": "This one is 1 m 80 cm long. That is as long as a tall grown-up.",
+      "full": "It often grows to 1.8 metres or more, and can weigh 100 kilograms. The longest known was about 3.6 metres."
+    },
+    "source": "m-amazon-waters-piraiba"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [4, 9],
+    "speed": 0.9,
+    "shy": 1.8,
+    "hugsBottom": true,
+    "special": ["rest", "hunt"],
+    "hunts": "tambaqui"
+  },
+  "look": {
+    "easy": "It is a huge grey fish with a flat head. It has very long whiskers.",
+    "full": "A huge grey catfish, pale below, with a broad flat head, very long whiskers and a forked tail."
+  },
+  "hint": {
+    "easy": "Look deep down for a big grey fish with long whiskers.",
+    "full": "Search the deepest water, close to the river bed, for a very large grey fish with long whiskers."
+  },
+  "facts": [
+    {
+      "id": "big",
+      "text": {
+        "easy": "It is one of the biggest fish in the river.",
+        "full": "It is one of the largest catfish in the Amazon. Many are at least 1.8 metres long and weigh 100 kilograms."
+      },
+      "source": "m-amazon-waters-piraiba"
+    },
+    {
+      "id": "whiskers",
+      "text": {
+        "easy": "It has six whiskers round its mouth. Two of them are very long.",
+        "full": "It has three pairs of whiskers, called barbels. The top pair reaches back past the fin on its back."
+      },
+      "source": "m-wikipedia-piraiba"
+    },
+    {
+      "id": "hunt",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It eats other fish.",
+        "full": "It feeds almost only on fish. It often follows shoals of other catfish as they travel."
+      },
+      "source": "m-amazon-waters-piraiba"
+    },
+    {
+      "id": "bottom",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It lives near the soft bottom of big rivers.",
+        "full": "It lives close to the bottom of large rivers, where the ground is soft."
+      },
+      "source": "m-fishbase-piraiba"
+    },
+    {
+      "id": "young",
+      "text": {
+        "easy": "The babies float down the river, a very long way. They grow up near the sea.",
+        "full": "The young drift down the river, and grow up where it meets the sea. Later they swim back up the river."
+      },
+      "source": "m-wikipedia-piraiba"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mostly fish, including tambaqui and other catfish."
+    },
+    "source": "m-wikipedia-piraiba"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in big rivers in South America.",
+      "full": "It lives in the large rivers of the Amazon and the Orinoco, in South America."
+    },
+    "source": "m-wikipedia-piraiba"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still many, but people catch a lot of them.",
+      "full": "Least Concern. People fish for it a great deal, and catching too many could harm it."
+    },
+    "source": "m-fishbase-piraiba"
+  },
+  "quiz": [
+    {
+      "id": "whiskers",
+      "ask": {
+        "easy": "What does it have round its mouth?",
+        "full": "What are the barbels of a catfish?"
+      },
+      "options": [
+        {
+          "easy": "Whiskers",
+          "full": "Long whiskers round its mouth"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers on its back"
+        },
+        {
+          "easy": "Shells",
+          "full": "Shells on its belly"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "A cat has them too.",
+        "full": "They give catfish their name."
+      },
+      "why": {
+        "easy": "It has six whiskers.",
+        "full": "It has three pairs, and the top pair is the longest."
+      },
+      "source": "m-wikipedia-piraiba"
+    },
+    {
+      "id": "babies",
+      "ask": {
+        "easy": "Where do the babies grow up?",
+        "full": "Where do the young grow up?"
+      },
+      "options": [
+        {
+          "easy": "In a tree",
+          "full": "In a nest in a tree"
+        },
+        {
+          "easy": "In a cave",
+          "full": "In a cave under the river"
+        },
+        {
+          "easy": "Near the sea",
+          "full": "Where the river meets the sea"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The river carries them there.",
+        "full": "Think where a river ends."
+      },
+      "why": {
+        "easy": "The river carries them down to the sea.",
+        "full": "They drift down the river, and swim back up when they are older."
+      },
+      "source": "m-wikipedia-piraiba"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat most of all?"
+      },
+      "options": [
+        {
+          "easy": "Leaves",
+          "full": "Leaves"
+        },
+        {
+          "easy": "Fish",
+          "full": "Other fish"
+        },
+        {
+          "easy": "Stones",
+          "full": "Stones"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They swim in the river too.",
+        "full": "It follows shoals of them."
+      },
+      "why": {
+        "easy": "It eats other fish.",
+        "full": "It feeds almost only on fish."
+      },
+      "source": "m-amazon-waters-piraiba"
+    }
+  ],
+  "eats": ["fish", "tambaqui"],
+  "traits": [
+    "has fins",
+    "has no scales",
+    "lives in fresh water",
+    "lives near the bottom",
+    "longer than a grown-up"
+  ]
+}

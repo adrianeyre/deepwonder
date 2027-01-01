@@ -1,0 +1,605 @@
+{
+  "choose": {
+    "easy": "Which call will you answer?",
+    "full": "Which call will you answer?"
+  },
+  "calmOn": {
+    "easy": "Calm Mode is on, so these are gentle visits.",
+    "full": "Calm Mode is on, so these are the gentle versions. The animals only need a check."
+  },
+  "job": {
+    "easy": "Your job",
+    "full": "Your job"
+  },
+  "team": {
+    "easy": "What the team does",
+    "full": "What the team does"
+  },
+  "advice": {
+    "easy": "If this happens for real",
+    "full": "If this happens for real"
+  },
+  "next": {
+    "easy": "What next?",
+    "full": "Next step"
+  },
+  "another": {
+    "easy": "Answer another call",
+    "full": "Answer another call"
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Keep back. Keep dogs and other people back too.",
+        "full": "Keep well back, and keep dogs and other people back. For a seal, that means at least 100 metres."
+      },
+      "fact": true,
+      "source": "c-bdmlr"
+    },
+    {
+      "text": {
+        "easy": "Never touch the animal, and never push it into the sea.",
+        "full": "Do not touch, feed or move the animal, and never put it back in the sea."
+      },
+      "fact": true,
+      "source": "c-bdmlr"
+    },
+    {
+      "text": {
+        "easy": "Ask a grown-up to call the rescue team: 01825 765546.",
+        "full": "Ask a Grown-up to call British Divers Marine Life Rescue on 01825 765546. They will send trained people."
+      },
+      "fact": true,
+      "source": "c-bdmlr"
+    }
+  ],
+  "calls": [
+    {
+      "id": "grey-seal",
+      "name": {
+        "easy": "A seal pup on the beach",
+        "full": "A seal pup on the beach"
+      },
+      "start": {
+        "easy": "A seal pup has a small cut on its flipper. The team is on the way.",
+        "full": "A young seal is alone on the beach, with a cut on one flipper. A trained team is on its way."
+      },
+      "calm": {
+        "easy": "A seal is having a nap on the beach. The team will check that it is well.",
+        "full": "A seal is asleep on the beach. The team is coming to check that all is well."
+      },
+      "steps": [
+        {
+          "play": {
+            "ask": {
+              "easy": "What will you do first?",
+              "full": "What will you do first?"
+            },
+            "options": [
+              {
+                "easy": "Go closer for a photo",
+                "full": "Go closer for a photo"
+              },
+              {
+                "easy": "Stay back, and ask others to stay back",
+                "full": "Stay back, and ask other people to do the same"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Its mum may be watching from the sea.",
+              "full": "If people come near, its mother may not return."
+            },
+            "why": {
+              "easy": "Yes. Seals need lots of space.",
+              "full": "Yes. Stay at least 100 metres away. The mother may be close by."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The team thanks you, and puts up signs.",
+            "full": "The team thanks you, and puts up signs."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "The team is on the phone. What do they need to know?",
+              "full": "The hotline is on the phone. What will help the team most?"
+            },
+            "options": [
+              {
+                "easy": "Where the seal is and what it looks like",
+                "full": "Exactly where it is, and what it looks like"
+              },
+              {
+                "easy": "A good name for the seal",
+                "full": "A good name for the seal"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "easy": "They have to find it quickly.",
+              "full": "They have to find it quickly."
+            },
+            "why": {
+              "easy": "Yes. Now they can find it.",
+              "full": "Yes. A clear place and description save time."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "A trained medic looks at the seal through binoculars.",
+            "full": "A trained Marine Mammal Medic checks its breathing from a distance."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "A dog runs up. What helps?",
+              "full": "A dog is coming along the beach. How can you help?"
+            },
+            "options": [
+              {
+                "easy": "Ask the owner to put it on a lead",
+                "full": "Ask the owner, politely, to use a lead"
+              },
+              {
+                "easy": "Shout and run at it",
+                "full": "Shout and run at it"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "easy": "Loud noises frighten seals.",
+              "full": "Seals are easily startled. Stay calm and quiet."
+            },
+            "why": {
+              "easy": "Yes. Calm and quiet is best.",
+              "full": "Yes. Calm and quiet is best."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The medics lift the seal into a carrier. It will rest until it is well.",
+            "full": "The medics move the seal in a carrier. It will be cared for until it is strong enough to go home."
+          }
+        }
+      ],
+      "gentle": [
+        {
+          "play": {
+            "ask": {
+              "easy": "What will you do first?",
+              "full": "What will you do first?"
+            },
+            "options": [
+              {
+                "easy": "Go closer for a photo",
+                "full": "Go closer for a photo"
+              },
+              {
+                "easy": "Stay back, and ask others to stay back",
+                "full": "Stay back, and ask other people to do the same"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "It is asleep. Do not wake it.",
+              "full": "A seal that looks at you has stopped resting."
+            },
+            "why": {
+              "easy": "Yes. Seals need lots of space.",
+              "full": "Yes. Stay at least 100 metres away, so that it can sleep."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The team thanks you, and puts up signs.",
+            "full": "The team thanks you, and puts up signs."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "How will you watch the seal?",
+              "full": "How will you watch the seal?"
+            },
+            "options": [
+              {
+                "easy": "Sit still and be quiet",
+                "full": "Sit quietly, a long way off"
+              },
+              {
+                "easy": "Look through binoculars",
+                "full": "Look through binoculars"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Good. It does not even know you are there.",
+                "full": "Good choice. It does not even know that you are there."
+              },
+              {
+                "easy": "Good. You can see its whiskers from here.",
+                "full": "Good choice. You can see its whiskers from a long way off."
+              }
+            ]
+          },
+          "team": {
+            "easy": "The medic smiles. This seal is just resting. Everyone goes quietly away.",
+            "full": "The medic smiles. This seal is well, and only needed a sleep. Everyone leaves quietly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "common-dolphin",
+      "name": {
+        "easy": "A dolphin in the shallows",
+        "full": "A stranded dolphin"
+      },
+      "start": {
+        "easy": "A dolphin is stuck on the sand. The team is on the way.",
+        "full": "A dolphin has come ashore, and cannot get back. A trained team is coming."
+      },
+      "calm": {
+        "easy": "A dolphin is swimming very close to the beach. The team will watch it.",
+        "full": "A dolphin is swimming close to the beach. The team is coming to watch it for a while."
+      },
+      "steps": [
+        {
+          "play": {
+            "ask": {
+              "easy": "Someone wants to push it back. What do you say?",
+              "full": "A visitor wants to push the dolphin into the sea. What do you say?"
+            },
+            "options": [
+              {
+                "easy": "Good idea, push!",
+                "full": "Good idea, everyone push"
+              },
+              {
+                "easy": "Please wait for the team",
+                "full": "Please wait for the team"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "It may be too tired to swim.",
+              "full": "It may be ill or tired, and need care first."
+            },
+            "why": {
+              "easy": "Yes. It may need to rest first.",
+              "full": "Yes. It may need treatment or rest before it can swim strongly."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The medics arrive with gloves and masks.",
+            "full": "The medics arrive, wearing gloves and masks."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "What can you do for the dolphin now?",
+              "full": "How can you make things calmer for the dolphin?"
+            },
+            "options": [
+              {
+                "easy": "Ask people to be quiet and stand back",
+                "full": "Keep the crowd small, quiet and well back"
+              },
+              {
+                "easy": "Sing to it, very loudly",
+                "full": "Play it loud music"
+              }
+            ],
+            "answer": 0,
+            "hint": {
+              "easy": "Loud noise can upset it.",
+              "full": "Loud noise can upset it."
+            },
+            "why": {
+              "easy": "Yes. Quiet helps it to stay calm.",
+              "full": "Yes. Fewer people and less noise mean less stress."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "A medic pours water on its skin, but never on its blowhole.",
+            "full": "The medics keep its skin wet, and take great care to keep water out of its blowhole."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "The team needs a helper. What would you like to do?",
+              "full": "The team needs a helper. What would you like to do?"
+            },
+            "options": [
+              {
+                "easy": "Write down the time of each breath",
+                "full": "Write down the time of every breath"
+              },
+              {
+                "easy": "Fill buckets with sea water",
+                "full": "Fill buckets with sea water, up the beach"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Great. That tells the vet how it feels.",
+                "full": "Good work. The vet can see that its breathing is steady."
+              },
+              {
+                "easy": "Great. The medics always need more water.",
+                "full": "Good work. The medics can now keep its skin wet."
+              }
+            ]
+          },
+          "team": {
+            "easy": "The vet says that it is ready. The medics help it into the sea, and it swims away.",
+            "full": "The vet decides that it is ready. The medics carry it out on a special mat, and it swims away."
+          }
+        }
+      ],
+      "gentle": [
+        {
+          "play": {
+            "ask": {
+              "easy": "Lots of people want to see. What do you say?",
+              "full": "People are gathering to look. What do you say?"
+            },
+            "options": [
+              {
+                "easy": "Let us all swim out to it!",
+                "full": "Let us all swim out to it"
+              },
+              {
+                "easy": "Let us watch quietly from the beach",
+                "full": "Let us watch quietly from the beach"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Loud noise can upset it.",
+              "full": "Loud noise can upset it."
+            },
+            "why": {
+              "easy": "Yes. Fewer people and less noise help it to stay calm.",
+              "full": "Yes. Fewer people and less noise mean less stress."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The team watches from the beach too, and writes notes.",
+            "full": "The team watches from the beach too, and writes down what it does."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "The team needs a helper. What would you like to do?",
+              "full": "The team needs a helper. What would you like to do?"
+            },
+            "options": [
+              {
+                "easy": "Count its breaths",
+                "full": "Count how often it comes up to breathe"
+              },
+              {
+                "easy": "Draw the shape of its fin",
+                "full": "Draw the shape of its fin"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Great. It is breathing well.",
+                "full": "Good work. The vet can see that its breathing is steady."
+              },
+              {
+                "easy": "Great. Now the team can spot it next time.",
+                "full": "Good work. The team may know it by its fin next time."
+              }
+            ]
+          },
+          "team": {
+            "easy": "The dolphin turns round and swims out to its friends.",
+            "full": "The dolphin turns round, joins its group and swims out to sea."
+          }
+        }
+      ]
+    },
+    {
+      "id": "loggerhead-turtle",
+      "name": {
+        "easy": "A turtle far from home",
+        "full": "A turtle washed ashore"
+      },
+      "start": {
+        "easy": "A small turtle has washed up on a cold beach. It needs warm water.",
+        "full": "After a storm, a small turtle from warm seas has washed up on a British beach. It is very cold."
+      },
+      "calm": {
+        "easy": "A turtle is staying at the rescue centre. You can help on the day it goes home.",
+        "full": "A turtle has been resting at a rescue centre. You are here to help on the day it is ready to travel."
+      },
+      "steps": [
+        {
+          "play": {
+            "ask": {
+              "easy": "Should the turtle go back in the sea here?",
+              "full": "Someone says that turtles belong in the sea. What do you think?"
+            },
+            "options": [
+              {
+                "easy": "Yes, straight away",
+                "full": "Yes, put it back at once"
+              },
+              {
+                "easy": "No, the water is too cold",
+                "full": "No, the water is too cold"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "It comes from a warm sea.",
+              "full": "Think about where this turtle normally lives."
+            },
+            "why": {
+              "easy": "Yes. It needs special care first.",
+              "full": "Yes. British seas are too cold for it, so it must not go back in here."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The team wraps the turtle in a dry towel.",
+            "full": "The team wraps the turtle in a dry towel and takes photographs."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "How should a cold turtle be warmed?",
+              "full": "How should a cold turtle be warmed?"
+            },
+            "options": [
+              {
+                "easy": "Quickly, by a hot fire",
+                "full": "Quickly, beside a heater"
+              },
+              {
+                "easy": "Slowly, by experts",
+                "full": "Slowly, by experts at a rescue centre"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Fast changes are hard for its body.",
+              "full": "A sudden change is hard on a reptile’s body."
+            },
+            "why": {
+              "easy": "Yes. Slow and gentle is best.",
+              "full": "Yes. Cold turtles must be warmed slowly, in a special centre."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The vets warm it, a little each day.",
+            "full": "The vets raise the temperature a little at a time."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "What will you put on its travel box?",
+              "full": "The turtle is strong again. What will you write on its travel box?"
+            },
+            "options": [
+              {
+                "easy": "This way up",
+                "full": "This way up"
+              },
+              {
+                "easy": "Turtle inside. Quiet, please",
+                "full": "Turtle inside. Quiet, please"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Very useful!",
+                "full": "Very useful. Everyone will carry it safely."
+              },
+              {
+                "easy": "Very kind!",
+                "full": "Very thoughtful. Quiet makes the journey easier."
+              }
+            ]
+          },
+          "team": {
+            "easy": "The turtle flies to a warm place and swims away.",
+            "full": "The turtle travels to a warm sea, where the team lets it go."
+          }
+        }
+      ],
+      "gentle": [
+        {
+          "play": {
+            "ask": {
+              "easy": "The turtle comes from a warm sea. Where should it go?",
+              "full": "The turtle comes from warm seas. Where should it be set free?"
+            },
+            "options": [
+              {
+                "easy": "In the cold sea outside",
+                "full": "In the sea outside, today"
+              },
+              {
+                "easy": "In a warm sea",
+                "full": "In a warm sea"
+              }
+            ],
+            "answer": 1,
+            "hint": {
+              "easy": "Think about where it lives.",
+              "full": "Think about where this turtle normally lives."
+            },
+            "why": {
+              "easy": "Yes. The sea here is too cold for it.",
+              "full": "Yes. British seas are too cold for this kind of turtle."
+            },
+            "source": "c-bdmlr",
+            "fact": true
+          },
+          "team": {
+            "easy": "The team gets a big box ready for the trip.",
+            "full": "The team gets its travel box ready."
+          }
+        },
+        {
+          "play": {
+            "ask": {
+              "easy": "What will you put on its travel box?",
+              "full": "What will you write on its travel box?"
+            },
+            "options": [
+              {
+                "easy": "This way up",
+                "full": "This way up"
+              },
+              {
+                "easy": "Turtle inside. Quiet, please",
+                "full": "Turtle inside. Quiet, please"
+              }
+            ],
+            "replies": [
+              {
+                "easy": "Very useful!",
+                "full": "Very useful. Everyone will carry it safely."
+              },
+              {
+                "easy": "Very kind!",
+                "full": "Very thoughtful. Quiet makes the journey easier."
+              }
+            ]
+          },
+          "team": {
+            "easy": "The turtle flies to a warm place and swims away.",
+            "full": "The turtle travels to a warm sea, where the team lets it go."
+          }
+        }
+      ]
+    }
+  ]
+}

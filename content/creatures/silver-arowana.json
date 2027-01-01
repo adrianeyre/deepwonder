@@ -1,0 +1,178 @@
+{
+  "id": "silver-arowana",
+  "name": "Silver arowana",
+  "species": "Osteoglossum bicirrhosum",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.8,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 90 cm long. That is almost as long as a cricket bat.",
+      "full": "It usually grows to no more than 90 centimetres."
+    },
+    "source": "wikipedia-silver-arowana"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [0.5, 3],
+    "speed": 0.7,
+    "shy": 1.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is long and silver with big scales. Two small feelers hang from its chin.",
+    "full": "A long, silver fish with very large scales, a steep mouth and two feelers on its chin."
+  },
+  "hint": {
+    "easy": "Look near the top of the water for a long, shiny fish.",
+    "full": "Look just below the surface for a long, silver fish waiting quietly."
+  },
+  "facts": [
+    {
+      "id": "jump",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can jump out of the water to catch insects.",
+        "full": "It can leap out of the water to catch insects and other small animals, so some people call it the water monkey."
+      },
+      "source": "wikipedia-silver-arowana"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The dad keeps the babies safe in his mouth.",
+        "full": "The male carries the eggs and then the young in his mouth for nearly six weeks."
+      },
+      "source": "fishbase-osteoglossum-bicirrhosum"
+    },
+    {
+      "id": "mouth",
+      "text": {
+        "easy": "Its mouth points up. This helps it to catch food at the top.",
+        "full": "Its mouth opens upwards like a drawbridge, which suits an animal that feeds at the surface."
+      },
+      "source": "wikipedia-silver-arowana"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats insects, spiders, snails and small fish.",
+      "full": "It eats insects, spiders, snails, crabs and small fish, mostly from the surface."
+    },
+    "source": "wikipedia-silver-arowana"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers in South America.",
+      "full": "It lives in the Amazon, Essequibo and Oyapock river basins of South America."
+    },
+    "source": "wikipedia-silver-arowana"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them. They need healthy forests.",
+      "full": "Least Concern, although losing forests and wetlands can harm it."
+    },
+    "source": "wikipedia-silver-arowana"
+  },
+  "quiz": [
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Where does the dad keep his babies?",
+        "full": "Where does the male carry his young?"
+      },
+      "options": [
+        {
+          "easy": "In his mouth",
+          "full": "In his mouth"
+        },
+        {
+          "easy": "On his tail",
+          "full": "On his tail"
+        },
+        {
+          "easy": "In a shell",
+          "full": "In a shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a safe place.",
+        "full": "They are safe behind his lips."
+      },
+      "why": {
+        "easy": "They stay safe in there.",
+        "full": "He carries them there for nearly six weeks."
+      },
+      "source": "fishbase-osteoglossum-bicirrhosum"
+    },
+    {
+      "id": "jump",
+      "ask": {
+        "easy": "Why does it jump?",
+        "full": "Why does an arowana leap out of the water?"
+      },
+      "options": [
+        {
+          "easy": "To see the sun",
+          "full": "To see the sun"
+        },
+        {
+          "easy": "To catch food",
+          "full": "To catch food"
+        },
+        {
+          "easy": "To get dry",
+          "full": "To get dry"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is hungry.",
+        "full": "Insects sit on branches above."
+      },
+      "why": {
+        "easy": "It catches insects.",
+        "full": "It leaps up to catch small animals."
+      },
+      "source": "wikipedia-silver-arowana"
+    },
+    {
+      "id": "chin",
+      "ask": {
+        "easy": "What hangs from its chin?",
+        "full": "What can you see on its chin?"
+      },
+      "options": [
+        {
+          "easy": "A beard of hair",
+          "full": "A beard of hair"
+        },
+        {
+          "easy": "A shell",
+          "full": "A shell"
+        },
+        {
+          "easy": "Two feelers",
+          "full": "Two feelers"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are thin.",
+        "full": "Its scientific name means two of these."
+      },
+      "why": {
+        "easy": "They are called barbels.",
+        "full": "It has two feelers, called barbels."
+      },
+      "source": "fishbase-osteoglossum-bicirrhosum"
+    }
+  ],
+  "eats": ["insects", "spiders", "snails", "small fish"],
+  "traits": ["has fins", "has scales", "is silver", "lives in fresh water", "lives in warm water"]
+}

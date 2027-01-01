@@ -1,0 +1,175 @@
+{
+  "ui": {
+    "choose": {
+      "easy": "Choose up to eight ideas",
+      "full": "Choose up to eight ideas"
+    },
+    "chosen": {
+      "easy": "{n} chosen",
+      "full": "{n} chosen"
+    },
+    "card": {
+      "easy": "I will try to…",
+      "full": "I will try to…"
+    },
+    "help": {
+      "easy": "Ask a Grown-up to help",
+      "full": "Ask a Grown-up to help"
+    },
+    "never": {
+      "easy": "Do as much or as little as you like. The game never asks if you did it.",
+      "full": "These are ideas, not homework. The game never asks whether you did them."
+    },
+    "print": {
+      "easy": "Print your cards",
+      "full": "Print your cards"
+    },
+    "cut": {
+      "easy": "Cut along the dashed lines.",
+      "full": "Cut along the dashed lines."
+    },
+    "sheet": {
+      "easy": "Pledge cards",
+      "full": "Pledge cards"
+    },
+    "full": {
+      "easy": "That is eight cards, which fills two pages.",
+      "full": "That is eight cards, which fills two pages."
+    },
+    "none": {
+      "easy": "Choose an idea to make a card.",
+      "full": "Choose an idea to make a card."
+    },
+    "own": {
+      "easy": "Leave one card empty for my own idea",
+      "full": "Leave one card empty for my own idea"
+    },
+    "ownText": {
+      "easy": "My own idea:",
+      "full": "My own idea:"
+    }
+  },
+  "ideas": [
+    {
+      "id": "bag",
+      "text": {
+        "easy": "Take a bag we already have when we go shopping.",
+        "full": "Take a bag we already have when we go shopping."
+      },
+      "icon": "bag",
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "tap",
+      "text": {
+        "easy": "Turn off the tap while I brush my teeth.",
+        "full": "Turn off the tap while I brush my teeth."
+      },
+      "icon": "tap",
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "light",
+      "text": {
+        "easy": "Turn off the light when I leave a room.",
+        "full": "Turn off the light when I leave a room."
+      },
+      "icon": "light",
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "bottle",
+      "text": {
+        "easy": "Use a bottle I can fill again.",
+        "full": "Use a bottle I can fill again."
+      },
+      "icon": "bottle",
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "reuse",
+      "text": {
+        "easy": "Make something new from something old before it is thrown away.",
+        "full": "Make something new from something old before it is thrown away."
+      },
+      "icon": "reuse",
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "walk",
+      "text": {
+        "easy": "Walk or cycle a short trip with a Grown-up instead of going by car.",
+        "full": "Walk or cycle a short trip with a Grown-up instead of going by car."
+      },
+      "icon": "walk",
+      "help": true,
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "litter",
+      "text": {
+        "easy": "Take my own litter home.",
+        "full": "Take my own litter home."
+      },
+      "icon": "bin",
+      "source": "d-sussex"
+    },
+    {
+      "id": "tell",
+      "text": {
+        "easy": "Tell someone one thing I found out about the sea.",
+        "full": "Tell someone one thing I found out about the sea."
+      },
+      "icon": "tell",
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "plant",
+      "text": {
+        "easy": "Plant a seed or a tree with a Grown-up.",
+        "full": "Plant a seed or a tree with a Grown-up."
+      },
+      "icon": "plant",
+      "help": true,
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "sort",
+      "text": {
+        "easy": "Help to sort the recycling, but leave sharp things to a Grown-up.",
+        "full": "Help to sort the recycling, but leave sharp things to a Grown-up."
+      },
+      "icon": "sort",
+      "help": true,
+      "source": "d-noaa-ten"
+    },
+    {
+      "id": "shore",
+      "text": {
+        "easy": "Put stones back just as I found them at the beach.",
+        "full": "Put stones back just as I found them at the beach."
+      },
+      "icon": "shore",
+      "source": "d-sussex"
+    },
+    {
+      "id": "lunch",
+      "text": {
+        "easy": "Pack a lunch in a box, with nothing to throw away.",
+        "full": "Pack a lunch in a box, with nothing to throw away."
+      },
+      "icon": "lunch",
+      "source": "d-noaa-ten"
+    }
+  ],
+  "why": [
+    {
+      "text": {
+        "easy": "Using less water means less dirty water runs into the sea.",
+        "full": "The less water we use, the less waste water ends up in the ocean."
+      },
+      "fact": true,
+      "source": "d-noaa-ten"
+    }
+  ]
+}

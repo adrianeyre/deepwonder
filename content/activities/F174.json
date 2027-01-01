@@ -1,0 +1,110 @@
+{
+  "ui": {
+    "pick": {
+      "easy": "Choose a photo",
+      "full": "Choose a photo"
+    },
+    "practice": {
+      "easy": "Practice photo",
+      "full": "Practice photo"
+    },
+    "practiceNote": {
+      "easy": "You have no photos yet. Try this practice picture.",
+      "full": "You have no photos yet, so here is a practice picture that shows a clownfish as it would look at 15 metres."
+    },
+    "strength": {
+      "easy": "Bring back lost colours",
+      "full": "Bring back lost colours"
+    },
+    "bright": {
+      "easy": "Brightness",
+      "full": "Brightness"
+    },
+    "warm": {
+      "easy": "Extra red",
+      "full": "Extra red"
+    },
+    "pct": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "wipe": {
+      "easy": "Move the line to compare",
+      "full": "Move the line to compare"
+    },
+    "canvas": {
+      "easy": "Photo taken at {d} m. The left {n}% shows the edited photo and the rest shows the original.",
+      "full": "Photo taken at {d} m. The left {n}% shows the edited photo and the rest shows the original."
+    },
+    "before": {
+      "easy": "Original",
+      "full": "Original"
+    },
+    "after": {
+      "easy": "Edited",
+      "full": "Edited"
+    },
+    "auto": {
+      "easy": "Set it for {d} m",
+      "full": "Set it for {d} m"
+    },
+    "reset": {
+      "easy": "Back to the original",
+      "full": "Back to the original"
+    },
+    "save": {
+      "easy": "Save as a new photo",
+      "full": "Save as a new photo"
+    },
+    "saved": {
+      "easy": "Saved as a new photo. The original has not changed.",
+      "full": "Saved as a new photo. The original has not changed."
+    },
+    "keep": {
+      "easy": "The original photo is always kept.",
+      "full": "The original photo is always kept."
+    },
+    "why": {
+      "easy": "Why photos look blue",
+      "full": "Why photos look blue"
+    },
+    "left": {
+      "easy": "Light left at {d} m",
+      "full": "Light left at {d} m"
+    },
+    "red": {
+      "easy": "Red",
+      "full": "Red"
+    },
+    "green": {
+      "easy": "Green",
+      "full": "Green"
+    },
+    "blue": {
+      "easy": "Blue",
+      "full": "Blue"
+    },
+    "explain": {
+      "easy": "Water takes away red light first. At {d} metres, only {r}% of the red is left. The editor makes the red stronger again.",
+      "full": "Water soaks up red light first and blue light last. In this game, {r}% of the red light and {b}% of the blue light is left at {d} metres. The editor makes each colour stronger to match what was lost."
+    },
+    "limit": {
+      "easy": "If all the red has gone, no editor can bring it back.",
+      "full": "An editor can only make stronger what is still there. When all of the red light has gone, divers bring a lamp instead."
+    },
+    "full": {
+      "easy": "There is no room for another photo. Delete one from Photos first.",
+      "full": "There is no room for another photo. Delete one from Photos first."
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Red light does not reach far into the sea. That is why deep places look blue.",
+        "full": "Red light is quickly filtered out by water, so red things look dark at depth."
+      },
+      "fact": true,
+      "source": "d-noaa-red"
+    }
+  ]
+}

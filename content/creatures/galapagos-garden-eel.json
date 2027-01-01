@@ -1,0 +1,203 @@
+{
+  "id": "galapagos-garden-eel",
+  "name": "Galápagos garden eel",
+  "species": "Heteroconger klausewitzi",
+  "site": "galapagos",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.7,
+    "measure": "tall",
+    "text": {
+      "easy": "It can be 70 cm long. That is as long as your arm and your hand, and more.",
+      "full": "It grows to 70 centimetres long. Part of it nearly always stays down in the sand."
+    },
+    "source": "m-fb-galapagos-garden-eel"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 24,
+    "depth": [10, 30],
+    "speed": 0,
+    "shy": 1,
+    "special": ["hide"],
+    "group": true
+  },
+  "look": {
+    "easy": "It is long, thin and brown, with pale spots. It stands up in the sand.",
+    "full": "A very thin brown eel with pale blotches, a row of white dots along its side and large eyes. It stands up out of the sand like a walking stick."
+  },
+  "hint": {
+    "easy": "Look at the sand. Is that grass, or is it looking at you?",
+    "full": "Search the open sand for what looks like a patch of tall, thin grass. Stay back, or it will vanish."
+  },
+  "facts": [
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "If you come too close, it slides down into the sand.",
+        "full": "Garden eels are easily disturbed. They slide back into their burrows, tail first."
+      },
+      "source": "m-ga-spotted-garden-eel"
+    },
+    {
+      "id": "colony",
+      "text": {
+        "easy": "Many eels live side by side, like plants in a garden.",
+        "full": "It lives in large colonies on clean sand. Together the eels look like a garden of thin plants."
+      },
+      "source": "m-fb-galapagos-garden-eel"
+    },
+    {
+      "id": "burrow",
+      "text": {
+        "easy": "It digs its own hole with its tail.",
+        "full": "A garden eel digs with its tail. It then coats the walls of its burrow with slime, so that the sand does not fall in."
+      },
+      "source": "m-ga-spotted-garden-eel"
+    },
+    {
+      "id": "face",
+      "behaviour": "hold",
+      "text": {
+        "easy": "They all look the same way, to catch food that floats by.",
+        "full": "The whole colony faces the current, and each eel picks its food out of the moving water."
+      },
+      "source": "m-ga-spotted-garden-eel"
+    },
+    {
+      "id": "dots",
+      "text": {
+        "easy": "It has a row of white dots and a black patch behind its head.",
+        "full": "It has white dots along its side, and its gill opening sits in a black patch."
+      },
+      "source": "m-stri-galapagos-garden-eel"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals that float in the water.",
+      "full": "It eats zooplankton, which are tiny animals that drift in the water."
+    },
+    "source": "m-stri-galapagos-garden-eel"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the warm Pacific Ocean, near the Galápagos Islands and Central America.",
+      "full": "It lives from Costa Rica to Colombia, and round Cocos Island, Malpelo and the Galápagos Islands."
+    },
+    "source": "m-stri-galapagos-garden-eel"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that there are plenty of them.",
+      "full": "Least Concern. It is not thought to be in danger."
+    },
+    "source": "m-stri-galapagos-garden-eel"
+  },
+  "quiz": [
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Where is most of its home?",
+        "full": "Where does a garden eel live?"
+      },
+      "options": [
+        {
+          "easy": "In a shell",
+          "full": "In an empty shell"
+        },
+        {
+          "easy": "In the sand",
+          "full": "In a burrow in the sand"
+        },
+        {
+          "easy": "In a tree",
+          "full": "Between the roots of a mangrove"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You can dig in it on a beach.",
+        "full": "It digs its home with its tail."
+      },
+      "why": {
+        "easy": "It lives in a hole in the sand.",
+        "full": "It digs a burrow in the sand with its tail."
+      },
+      "source": "m-ga-spotted-garden-eel"
+    },
+    {
+      "id": "close",
+      "ask": {
+        "easy": "What does it do if you come close?",
+        "full": "What happens if a diver swims too close?"
+      },
+      "options": [
+        {
+          "easy": "It slides down into the sand",
+          "full": "It slides into its burrow"
+        },
+        {
+          "easy": "It sings a song",
+          "full": "It sings to warn the others"
+        },
+        {
+          "easy": "It turns blue",
+          "full": "It changes from brown to bright blue"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It wants to hide.",
+        "full": "It does not need to go far."
+      },
+      "why": {
+        "easy": "It slides down into its hole.",
+        "full": "It is easily disturbed, and slides back into its burrow."
+      },
+      "source": "m-ga-spotted-garden-eel"
+    },
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "How does it get its food?"
+      },
+      "options": [
+        {
+          "easy": "Big sharks",
+          "full": "It chases large fish"
+        },
+        {
+          "easy": "Sand",
+          "full": "It swallows mouthfuls of sand"
+        },
+        {
+          "easy": "Tiny floating animals",
+          "full": "It picks tiny animals out of the moving water"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its food is very, very small.",
+        "full": "The whole colony faces the current for a reason."
+      },
+      "why": {
+        "easy": "It eats tiny animals that float by.",
+        "full": "It faces the current and picks out zooplankton as they drift past."
+      },
+      "source": "m-stri-galapagos-garden-eel"
+    }
+  ],
+  "eats": ["plankton"],
+  "traits": [
+    "has fins",
+    "is long and thin",
+    "lives in a burrow",
+    "lives in a group",
+    "lives near the bottom"
+  ],
+  "hides": true
+}

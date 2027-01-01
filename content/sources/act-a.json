@@ -1,0 +1,472 @@
+{
+  "a-w-boyle": {
+    "title": "Boyle’s law",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Boyle%27s_law"
+  },
+  "a-w-buoyancy": {
+    "title": "Buoyancy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buoyancy"
+  },
+  "a-w-swim": {
+    "title": "Swim bladder",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Swim_bladder"
+  },
+  "a-w-shark": {
+    "title": "Shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shark"
+  },
+  "a-w-density": {
+    "title": "Density",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Density"
+  },
+  "a-w-ice": {
+    "title": "Ice",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ice"
+  },
+  "a-w-dead": {
+    "title": "Dead Sea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea"
+  },
+  "a-w-seawater": {
+    "title": "Seawater",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Seawater"
+  },
+  "a-w-blubber": {
+    "title": "Blubber",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blubber"
+  },
+  "a-w-heart-rate": {
+    "title": "Heart rate",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Heart_rate"
+  },
+  "a-w-diving-reflex": {
+    "title": "Diving reflex",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diving_reflex"
+  },
+  "a-w-copepod": {
+    "title": "Copepod",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Copepod"
+  },
+  "a-w-foram": {
+    "title": "Foraminifera",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Foraminifera"
+  },
+  "a-w-noctiluca": {
+    "title": "Noctiluca scintillans",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Noctiluca_scintillans"
+  },
+  "a-w-limacina": {
+    "title": "Limacina helicina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Limacina_helicina"
+  },
+  "a-w-diatom": {
+    "title": "Diatom",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diatom"
+  },
+  "a-w-dino": {
+    "title": "Dinoflagellate",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dinoflagellate"
+  },
+  "a-w-radio": {
+    "title": "Radiolaria",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Radiolaria"
+  },
+  "a-w-tintinnid": {
+    "title": "Tintinnid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tintinnid"
+  },
+  "a-w-cocco": {
+    "title": "Coccolithophore",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coccolithophore"
+  },
+  "a-w-dvm": {
+    "title": "Diel vertical migration",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diel_vertical_migration"
+  },
+  "a-w-eiffel": {
+    "title": "Eiffel Tower",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+  },
+  "a-w-burj": {
+    "title": "Burj Khalifa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  "a-w-nevis": {
+    "title": "Ben Nevis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ben_Nevis"
+  },
+  "a-w-everest": {
+    "title": "Mount Everest",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest"
+  },
+  "a-w-scuba": {
+    "title": "Scuba diving",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scuba_diving"
+  },
+  "a-w-cuvier": {
+    "title": "Cuvier’s beaked whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cuvier%27s_beaked_whale"
+  },
+  "a-w-titanic": {
+    "title": "Wreck of the Titanic",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wreck_of_the_Titanic"
+  },
+  "a-w-gill": {
+    "title": "Fish gill",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fish_gill"
+  },
+  "a-w-lung": {
+    "title": "Lung",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lung"
+  },
+  "a-w-counter": {
+    "title": "Countershading",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Countershading"
+  },
+  "a-w-otolith": {
+    "title": "Otolith",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Otolith"
+  },
+  "a-w-baleen": {
+    "title": "Baleen",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baleen"
+  },
+  "a-w-squid": {
+    "title": "Giant squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_squid"
+  },
+  "a-w-pupil": {
+    "title": "Pupil",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pupil"
+  },
+  "a-w-tapetum": {
+    "title": "Tapetum lucidum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tapetum_lucidum"
+  },
+  "a-w-rimicaris": {
+    "title": "Rimicaris exoculata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rimicaris_exoculata"
+  },
+  "a-w-octopus": {
+    "title": "Octopus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Octopus"
+  },
+  "a-w-tide": {
+    "title": "Tide",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tide"
+  },
+  "a-w-surtsey": {
+    "title": "Surtsey",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Surtsey"
+  },
+  "a-w-mar": {
+    "title": "Mid-Atlantic Ridge",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mid-Atlantic_Ridge"
+  },
+  "a-w-plates": {
+    "title": "Plate tectonics",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plate_tectonics"
+  },
+  "a-w-mariana": {
+    "title": "Mariana Trench",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mariana_Trench"
+  },
+  "a-w-marine-snow": {
+    "title": "Marine snow",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marine_snow"
+  },
+  "a-w-martin": {
+    "title": "Martin curve",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Martin_curve"
+  },
+  "a-w-sound": {
+    "title": "Speed of sound",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound"
+  },
+  "a-w-gdp": {
+    "title": "Global Drifter Program",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Global_Drifter_Program"
+  },
+  "a-w-gears": {
+    "title": "Gear train",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gear_train"
+  },
+  "a-w-circuits": {
+    "title": "Series and parallel circuits",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits"
+  },
+  "a-w-windwave": {
+    "title": "Wind wave",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wind_wave"
+  },
+  "a-w-leopard-seal": {
+    "title": "Leopard seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopard_seal"
+  },
+  "a-w-conductor": {
+    "title": "Electrical conductor",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Electrical_conductor"
+  },
+  "a-w-snow": {
+    "title": "Marine snow",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marine_snow"
+  },
+  "a-w-parrotfish": {
+    "title": "Parrotfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parrotfish"
+  },
+  "a-w-sperm-whale": {
+    "title": "Sperm whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sperm_whale"
+  },
+  "a-nautilus-cups": {
+    "title": "Compressed Styrofoam cups teaching graphic",
+    "publisher": "Nautilus Live, Ocean Exploration Trust",
+    "url": "https://nautiluslive.org/resource/compressed-styrofoam-cups-teaching-graphic"
+  },
+  "a-moffitt": {
+    "title": "Roy Moffitt: Measuring ocean properties with the CTD",
+    "publisher": "NOAA Teacher at Sea",
+    "url": "https://noaateacheratsea.blog/2018/08/22/roy-moffitt-measuring-ocean-properties-with-the-ctd-august-19-2018/"
+  },
+  "a-webb-light": {
+    "title": "Introduction to Oceanography, 6.5 Light",
+    "publisher": "Paul Webb, Roger Williams University",
+    "url": "https://rwu.pressbooks.pub/webboceanography/chapter/6-5-light/"
+  },
+  "a-webb-waves": {
+    "title": "Introduction to Oceanography, 10.3 Waves on the shore",
+    "publisher": "Paul Webb, Roger Williams University",
+    "url": "https://rwu.pressbooks.pub/webboceanography/chapter/10-3-waves-on-the-shore/"
+  },
+  "a-webb-sound": {
+    "title": "Introduction to Oceanography, 6.4 Sound",
+    "publisher": "Paul Webb, Roger Williams University",
+    "url": "https://rwu.pressbooks.pub/webboceanography/chapter/6-4-sound/"
+  },
+  "a-webb-acid": {
+    "title": "Introduction to Oceanography, 5.5 Carbon dioxide, pH and ocean acidification",
+    "publisher": "Paul Webb, Roger Williams University",
+    "url": "https://rwu.pressbooks.pub/webboceanography/chapter/5-5-dissolved-gases-carbon-dioxide-ph-and-ocean-acidification/"
+  },
+  "a-pope": {
+    "title": "Pope and Fry (1997), Absorption spectrum of pure water",
+    "publisher": "Oregon Medical Laser Center",
+    "url": "https://omlc.org/spectra/water/data/pope97.txt"
+  },
+  "a-noaa-red": {
+    "title": "Why are so many deep-sea animals red in color?",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/ocean-fact/red-color/"
+  },
+  "a-openstax": {
+    "title": "College Physics 2e, 11.7 Archimedes’ principle",
+    "publisher": "OpenStax",
+    "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle"
+  },
+  "a-iop": {
+    "title": "Animal thermoregulation: a review of insulation, physiology and behaviour",
+    "publisher": "Bioinspiration & Biomimetics, IOP Publishing",
+    "url": "https://iopscience.iop.org/article/10.1088/1748-3190/aa9a12"
+  },
+  "a-stanford-heart": {
+    "title": "Extreme bradycardia and tachycardia in the world’s largest animal",
+    "publisher": "Stanford Digital Repository",
+    "url": "https://purl.stanford.edu/zp260dk8787"
+  },
+  "a-noaa-oxygen": {
+    "title": "How much oxygen comes from the ocean?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  },
+  "a-noaa-plankton": {
+    "title": "What are plankton?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/plankton.html"
+  },
+  "a-noaa-light": {
+    "title": "How far does light travel in the ocean?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+  },
+  "a-noaa-depth": {
+    "title": "How deep is the ocean?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+  },
+  "a-noaa-snow": {
+    "title": "What is marine snow?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/marinesnow.html"
+  },
+  "a-noaa-spring": {
+    "title": "What are spring and neap tides?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/springtide.html"
+  },
+  "a-noaa-tide-sun": {
+    "title": "Tidal variations: the influence of position and distance",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides06_variations.html"
+  },
+  "a-noaa-lunar-day": {
+    "title": "Frequency of tides: the lunar day",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides05_lunarday.html"
+  },
+  "a-noaa-ridge": {
+    "title": "What is a mid-ocean ridge?",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/facts/mid-ocean-ridge.html"
+  },
+  "a-noaa-waves": {
+    "title": "Currents tutorial: waves",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_currents/03coastal1.html"
+  },
+  "a-noaa-acid": {
+    "title": "What is ocean acidification?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/acidification.html"
+  },
+  "a-noaa-eco-acid": {
+    "title": "Ocean chemistry and marine building blocks",
+    "publisher": "NOAA National Marine Ecosystem Status",
+    "url": "https://ecowatch.noaa.gov/highlights/oceanacidification"
+  },
+  "a-noaa-fish-acid": {
+    "title": "Understanding ocean acidification",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/insight/understanding-ocean-acidification"
+  },
+  "a-noaa-noise": {
+    "title": "What is ocean noise?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/ocean-noise.html"
+  },
+  "a-noaa-sound": {
+    "title": "How far does sound travel in the ocean?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/sound.html"
+  },
+  "a-noaa-otolith": {
+    "title": "Age and growth",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/national/science-data/age-and-growth"
+  },
+  "a-nws-thunder": {
+    "title": "Understanding lightning: thunder",
+    "publisher": "US National Weather Service",
+    "url": "https://www.weather.gov/safety/lightning-science-thunder"
+  },
+  "a-noaa-currents": {
+    "title": "Near real time geostrophic currents (dataset miamicurrents)",
+    "publisher": "NOAA AOML, through the NOAA ERDDAP data server",
+    "url": "https://upwell.pfeg.noaa.gov/erddap/info/miamicurrents/index.html"
+  },
+  "a-usgs-plates": {
+    "title": "This Dynamic Earth: understanding plate motions",
+    "publisher": "US Geological Survey",
+    "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+  },
+  "a-usgs-hawaii": {
+    "title": "This Dynamic Earth: the long trail of the Hawaiian hotspot",
+    "publisher": "US Geological Survey",
+    "url": "https://pubs.usgs.gov/gip/dynamic/Hawaiian.html"
+  },
+  "a-whoi-pump": {
+    "title": "Biological carbon pump",
+    "publisher": "Woods Hole Oceanographic Institution",
+    "url": "https://www.whoi.edu/ocean-learning-hub/ocean-topics/how-the-ocean-works/cycles/biological-carbon-pump/"
+  },
+  "a-met-water": {
+    "title": "The water cycle",
+    "publisher": "Met Office",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/how-weather-works/water-cycle"
+  },
+  "a-ks2": {
+    "title": "National curriculum in England: science programmes of study",
+    "publisher": "Department for Education",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+  },
+  "a-bal-breath": {
+    "title": "Respiratory system of whales",
+    "publisher": "Baleines en direct",
+    "url": "https://baleinesendirect.org/en/discover/life-of-whales/physiology/respiratory-system/"
+  },
+  "a-bal-krill": {
+    "title": "How much food does a blue whale eat?",
+    "publisher": "Baleines en direct",
+    "url": "https://baleinesendirect.org/en/how-much-food-does-a-blue-whale-eat/"
+  },
+  "a-jeb-shark": {
+    "title": "Biomimetic shark skin: design, fabrication and hydrodynamic function",
+    "publisher": "Journal of Experimental Biology",
+    "url": "https://journals.biologists.com/jeb/article/217/10/1656/13926/Biomimetic-shark-skin-design-fabrication-and"
+  },
+  "a-nature-shark": {
+    "title": "Fast swimming with fake shark skin",
+    "publisher": "Nature",
+    "url": "https://www.nature.com/articles/509402a"
+  },
+  "a-bmc-eyes": {
+    "title": "The giant eyes of giant squid are indeed unexpectedly large",
+    "publisher": "BMC Evolutionary Biology",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3854791/"
+  }
+}

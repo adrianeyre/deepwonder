@@ -1,0 +1,118 @@
+{
+  "ui": {
+    "start": {
+      "easy": "Begin the drift",
+      "full": "Begin the drift"
+    },
+    "about": {
+      "easy": "It lasts about four minutes. The light gets softer. Then it stops.",
+      "full": "The drift lasts about four minutes. The screen slowly dims, and then it stops. There is nothing to do and nothing to find."
+    },
+    "scene": {
+      "easy": "A calm, dark sea in soft moonlight. {what}",
+      "full": "A calm, dark sea in soft moonlight. {what}"
+    },
+    "end": {
+      "easy": "Goodnight",
+      "full": "Goodnight"
+    },
+    "endText": {
+      "easy": "The sea is asleep now. Goodnight.",
+      "full": "The sea is quiet now. Goodnight, and sleep well."
+    },
+    "stop": {
+      "easy": "Stop here",
+      "full": "Stop here"
+    },
+    "calm": {
+      "easy": "You can close this at any time.",
+      "full": "You can close this at any time."
+    }
+  },
+  "lines": [
+    {
+      "show": "moon",
+      "text": {
+        "easy": "It is night. The sea is calm. You are floating, and you are safe and warm.",
+        "full": "It is night, and the sea is calm. You are floating in warm, still water, and there is nothing that you need to do."
+      }
+    },
+    {
+      "show": "moon",
+      "text": {
+        "easy": "The Moon shines down. Its light moves slowly on the water above you.",
+        "full": "Moonlight comes down through the water in long, pale ribbons. They sway very slowly, from side to side."
+      }
+    },
+    {
+      "show": "breath",
+      "text": {
+        "easy": "Breathe in, slowly. Breathe out, slowly. The sea goes up and down with you.",
+        "full": "Breathe in slowly, and out slowly. The whole sea seems to rise and fall with you."
+      }
+    },
+    {
+      "show": "turtle",
+      "text": {
+        "easy": "A turtle swims by. She is not in a hurry.",
+        "full": "A turtle glides past, moving her long flippers as if she had all the time in the world."
+      }
+    },
+    {
+      "show": "weed",
+      "text": {
+        "easy": "Below you, soft seaweed rocks to and fro.",
+        "full": "Far below, the seaweed leans one way, and then the other, like grass in a gentle wind."
+      }
+    },
+    {
+      "show": "fish",
+      "text": {
+        "easy": "The little fish have stopped swimming. They rest in the seaweed until morning.",
+        "full": "Small fish have tucked themselves in among the leaves, and will stay there until the morning."
+      }
+    },
+    {
+      "show": "jelly",
+      "text": {
+        "easy": "A jellyfish opens and closes, very slowly. Open. And close.",
+        "full": "A jellyfish drifts by, opening and closing, as slowly as a sleepy breath."
+      }
+    },
+    {
+      "show": "glow",
+      "text": {
+        "easy": "Tiny lights float in the dark. They are like stars under the sea.",
+        "full": "Tiny lights blink softly in the dark water, one here and one there, like stars that have come down to rest."
+      }
+    },
+    {
+      "show": "whale",
+      "text": {
+        "easy": "Far away, a whale is resting. The water holds her up.",
+        "full": "A long way off, a great whale rests just under the surface, and the water holds her up."
+      }
+    },
+    {
+      "show": "dark",
+      "text": {
+        "easy": "It is getting darker now. Your arms feel heavy. Your legs feel heavy.",
+        "full": "The light is growing softer now. Your arms feel heavy, and your legs feel heavy, and the water carries them for you."
+      }
+    },
+    {
+      "show": "dark",
+      "text": {
+        "easy": "The sea looks after everyone who sleeps in it tonight.",
+        "full": "Everything in the sea has found its place for the night, and so have you."
+      }
+    },
+    {
+      "show": "dark",
+      "text": {
+        "easy": "Shhh. Goodnight, sea.",
+        "full": "The waves are only a whisper now. Goodnight, turtle. Goodnight, whale. Goodnight, sea."
+      }
+    }
+  ]
+}

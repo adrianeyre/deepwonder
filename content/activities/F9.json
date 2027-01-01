@@ -1,0 +1,328 @@
+{
+  "first": {
+    "easy": "These ships are made up. We invented them for this game.",
+    "full": "Both of these ships are invented. No real wreck looks exactly like this, and nobody was hurt."
+  },
+  "courses": [
+    {
+      "id": "merry-petrel",
+      "name": {
+        "easy": "The Merry Petrel",
+        "full": "The Merry Petrel"
+      },
+      "about": {
+        "easy": "An old wooden ship. Fish live in it now.",
+        "full": "A wooden sailing ship that has turned into a reef. You can swim right through its ribs."
+      },
+      "label": {
+        "easy": "An invented wreck",
+        "full": "An invented wreck"
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [-26, 9, 0],
+      "face": 90,
+      "pads": [[0, -4, 17, -20]],
+      "props": [
+        {
+          "name": "wreck-wood",
+          "at": [0, 3.3, -4],
+          "turn": 90,
+          "scale": 25,
+          "solid": "wreck"
+        },
+        {
+          "name": "anchor",
+          "at": [16, 0.9, 2],
+          "turn": 30,
+          "tilt": 70,
+          "scale": 2.4
+        },
+        {
+          "name": "ship-bell",
+          "at": [-15, 0.25, 1],
+          "turn": 10,
+          "tilt": 80,
+          "scale": 0.6
+        },
+        {
+          "name": "flora-table",
+          "at": [6, 0.6, 5],
+          "scale": 3
+        },
+        {
+          "name": "coral-staghorn",
+          "at": [-6, 0.6, 3.4],
+          "scale": 1.8
+        },
+        {
+          "name": "flora-fan",
+          "at": [-2, 1.6, 0.2],
+          "scale": 1.8
+        },
+        {
+          "name": "flora-fan",
+          "at": [7, 1.5, -8],
+          "turn": 60,
+          "scale": 2.2
+        },
+        {
+          "name": "coral-brain",
+          "at": [11, 0.5, -9],
+          "scale": 1.6
+        },
+        {
+          "name": "flora-soft",
+          "at": [2, 1, 1],
+          "scale": 1.1
+        },
+        {
+          "name": "flora-soft",
+          "at": [-8, 1.1, -8],
+          "scale": 1.2
+        },
+        {
+          "name": "flora-sponge",
+          "at": [4, 0.6, 1.8],
+          "scale": 1
+        }
+      ],
+      "visitors": [
+        {
+          "creature": "parrotfish",
+          "at": [2, 4, -4],
+          "radius": 8
+        },
+        {
+          "creature": "clownfish",
+          "at": [-6, 1, 3.4],
+          "count": 3
+        },
+        {
+          "creature": "green-turtle",
+          "at": [8, 5, 2],
+          "count": 1,
+          "radius": 12
+        },
+        {
+          "creature": "blacktip-reef-shark",
+          "at": [0, 7, 0],
+          "count": 2,
+          "radius": 22
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-16, 4.5, -4],
+          "text": {
+            "easy": "Swim to the front of the ship.",
+            "full": "Swim towards the front of the ship. Look for the long spar at its bow."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [-7, 3.6, -4],
+          "text": {
+            "easy": "Go in between the ribs. The top is open, so you can always swim up and out.",
+            "full": "Drift in between the ribs. The deck has gone, so there is always open water above you and a way out at both ends."
+          },
+          "radius": 3,
+          "done": {
+            "text": {
+              "easy": "A wreck is a time capsule. It shows how people lived.",
+              "full": "A wreck is like a time capsule. It shows what people carried, how they built and how they travelled."
+            },
+            "source": "d-heritage",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [4, 3.4, -4],
+          "text": {
+            "easy": "Look how many animals live here.",
+            "full": "Stop in the middle of the ship. Count how many kinds of animal have made it their home."
+          },
+          "radius": 3
+        },
+        {
+          "kind": "go",
+          "at": [15, 4.5, -4],
+          "text": {
+            "easy": "Swim out at the back.",
+            "full": "Follow the keel and swim out past the stern."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "photo",
+          "at": [-15, 0.4, 1],
+          "radius": 8,
+          "text": {
+            "easy": "Take a photo of the bell. Leave it where it is.",
+            "full": "A ship’s bell often carries its name. Photograph this one for the museum, and leave it where it lies."
+          },
+          "hint": {
+            "easy": "It lies on the sand near the front.",
+            "full": "The bell lies on the sand close to the bow."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real wrecks are left where they lie. Moving old things can ruin the story they tell.",
+          "full": "Real wrecks belong to history, and some are graves. An international agreement says that leaving finds where they lie should always be the first choice, because objects lose much of their meaning once they are moved."
+        },
+        "source": "d-heritage",
+        "fact": true
+      }
+    },
+    {
+      "id": "copper-kettle",
+      "name": {
+        "easy": "The Copper Kettle",
+        "full": "The Copper Kettle"
+      },
+      "about": {
+        "easy": "A rusty steamship in cold green water.",
+        "full": "A small steel steamship in colder, greener water. Its deck is open from end to end."
+      },
+      "label": {
+        "easy": "An invented wreck",
+        "full": "An invented wreck"
+      },
+      "site": "scotland",
+      "way": "scuba",
+      "start": [20, 7, 18],
+      "face": 0,
+      "pads": [[20, -4, 18, -19]],
+      "water": {
+        "visibility": 24
+      },
+      "props": [
+        {
+          "name": "wreck-steel",
+          "at": [20, 3.6, -4],
+          "turn": 90,
+          "scale": 27,
+          "solid": "wreck"
+        },
+        {
+          "name": "flora-soft",
+          "at": [14, 1, 1.5],
+          "scale": 1.2
+        },
+        {
+          "name": "flora-soft",
+          "at": [26, 1, -9.6],
+          "scale": 1.3
+        },
+        {
+          "name": "common-starfish",
+          "at": [12, 0.2, 4],
+          "scale": 0.4
+        },
+        {
+          "name": "purple-sea-urchin",
+          "at": [17, 0.2, 5],
+          "scale": 0.2
+        },
+        {
+          "name": "flora-sponge",
+          "at": [30, 0.7, 1.5],
+          "scale": 1
+        }
+      ],
+      "visitors": [
+        {
+          "creature": "cuckoo-wrasse",
+          "at": [20, 4, -4],
+          "radius": 9
+        },
+        {
+          "creature": "grey-seal",
+          "at": [14, 8, 2],
+          "count": 2,
+          "radius": 16
+        },
+        {
+          "creature": "brown-crab",
+          "at": [18, 0.2, 3],
+          "count": 4
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [33, 5.4, -4],
+          "text": {
+            "easy": "Swim to the front of the ship.",
+            "full": "Swim to the bow, where the hull rises highest."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [16.4, 8.2, -4],
+          "text": {
+            "easy": "Look at the wheelhouse. There are no doors or glass, so you can swim through.",
+            "full": "This was the wheelhouse, where the ship was steered. The doors and glass have gone, so there is a way through on every side."
+          },
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [10, 6, -4],
+          "text": {
+            "easy": "Find the round boiler. It made the steam.",
+            "full": "Look down into the hull for the boiler, a large metal drum. It made the steam that turned the propeller."
+          },
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [4, 3, -4],
+          "text": {
+            "easy": "See the propeller at the back.",
+            "full": "Finish at the stern, and look for the propeller."
+          },
+          "radius": 4
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real wrecks are left where they lie. Moving old things can ruin the story they tell.",
+          "full": "Real wrecks belong to history, and some are graves. An international agreement says that leaving finds where they lie should always be the first choice, because objects lose much of their meaning once they are moved."
+        },
+        "source": "d-heritage",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Real wrecks are left where they lie. Moving old things can ruin the story they tell.",
+        "full": "Real wrecks belong to history, and some are graves. An international agreement says that leaving finds where they lie should always be the first choice, because objects lose much of their meaning once they are moved."
+      },
+      "source": "d-heritage",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Shipwrecks can become homes for sea life.",
+        "full": "Hard surfaces are rare on much of the seabed. Shipwrecks have given animals somewhere to settle, even in the deep sea."
+      },
+      "source": "d-whale-fall",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Never go inside a real wreck. It needs special training.",
+        "full": "Going inside a real wreck needs special training. Lines snag, sand clouds the water and doors close. Ours are open so that they are safe to explore here."
+      }
+    }
+  ]
+}

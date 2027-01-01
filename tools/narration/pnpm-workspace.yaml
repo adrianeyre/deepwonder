@@ -1,0 +1,5 @@
+# Nothing here needs an install script: the packages already contain what this tool uses.
+allowBuilds:
+  onnxruntime-node: false
+  protobufjs: false
+  sharp: false
