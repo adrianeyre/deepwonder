@@ -21,6 +21,7 @@ import {
   openPanel,
   prefersLessMotion,
   profile,
+  shownProfile,
   recordActivity,
   recordFact,
   recordScan,
@@ -158,6 +159,7 @@ export function startDive() {
   const { plan, settings } = useGame.getState();
   const pool = plan.extra === 'pool';
   const p = profile();
+  const able = shownProfile();
   if (!p && !pool) return;
   setPractice(pool);
   if (!plan.extra?.startsWith('F')) session.course = null;
@@ -177,8 +179,8 @@ export function startDive() {
       saved: navigator.onLine ? undefined : savedAnimals.get(plan.site),
     },
     scanned: pool ? [] : (p?.scanned ?? []),
-    rating: Math.max(p ? depthRating(p) : 200, course ? 200 : 0, lessonRating(siteOf(plan.site))),
-    sonar: p ? sonarLevel(p) : 0,
+    rating: Math.max(able ? depthRating(able) : 200, course ? 200 : 0, lessonRating(siteOf(plan.site))),
+    sonar: able ? sonarLevel(able) : 0,
     ...comfort(course, pool),
     litterDone: p?.litter[plan.site] ?? 0,
     density: settings.quality === 'low' ? 0.6 : 1,
