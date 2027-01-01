@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/adrianeyre/deepwonder/compare/v1.0.0...v1.1.0) (2027-01-01)
+
+### Features
+
+* Shift and ` unlock everything, and lock it again ([0d9bad4](https://github.com/adrianeyre/deepwonder/commit/0d9bad4a9dafffe048213f430f77b7cbb2b8496b))
+
 ## 1.0.0 (2027-01-01)
 
 ### Features
