@@ -1,0 +1,359 @@
+[
+  {
+    "kind": "animal",
+    "id": "wilsons-storm-petrel",
+    "name": "Wilson's storm petrel",
+    "species": "Oceanites oceanicus",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has more than 8,000 records from the sea and shores here, nearly all from November to March. It breeds on the South Shetland Islands and islands nearby.",
+      "source": "m-gbif-wilsons-storm-petrel"
+    },
+    "size": {
+      "metres": 0.18,
+      "measure": "long",
+      "source": "m-aad-wilsons-storm-petrel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/130958872",
+        "checked": "Dark brown body, white rump that wraps round the sides, pale wing bar, square tail, hooked bill with a tube"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/117360753",
+        "checked": "Long thin legs that hang down to the water, and the shape of the wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/110036440",
+        "checked": "How it feeds: wings held high and feet on the water"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/239177520",
+        "checked": "Black feet with yellow webs between the toes"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 5,
+      "depth": [0, 1],
+      "air": [3, 6],
+      "speed": 4,
+      "shy": 2,
+      "special": ["feed"],
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2.2
+    },
+    "when": {
+      "note": "It goes back to its colonies in November and December, leaves in April and May, and spends the winter north of the Equator.",
+      "source": "m-aad-wilsons-storm-petrel"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "southern-giant-petrel",
+    "name": "Southern giant petrel",
+    "species": "Macronectes giganteus",
+    "site": "antarctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has more than 6,000 records from this part of the Peninsula, in every month of the year. Some birds stay near their colonies all year, with the fewest in the middle of winter.",
+      "source": "m-acap-southern-giant-petrel"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "long",
+      "source": "m-wikipedia-southern-giant-petrel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/212434217",
+        "checked": "Outline in flight, hunched back, pale head that runs into a scaly brown body, narrow wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/205754019",
+        "checked": "Heavy bill with long tubes on top, pale hooked tip, mottled head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/148471596",
+        "checked": "How pale the head is, and the darker body and wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/141476921",
+        "checked": "Bill plates, tubes and the pale eye"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 1],
+      "air": [3, 8],
+      "speed": 6,
+      "shy": 3,
+      "special": ["glide", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "antarctic-silverfish",
+    "name": "Antarctic silverfish",
+    "species": "Pleuragramma antarctica",
+    "site": "antarctic",
+    "group": "bony fish",
+    "lives": {
+      "note": "FishBase lists the Antarctic Peninsula and a depth of 0 to 1,000 m. GBIF has almost 300 records from here. It has become rare along the north-west side of the Peninsula.",
+      "source": "m-fishbase-silverfish"
+    },
+    "size": {
+      "metres": 0.15,
+      "measure": "long",
+      "source": "m-fishbase-silverfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/323569201",
+        "checked": "Slim outline, pointed head, size of the eye, small forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/152880877",
+        "checked": "Lower jaw that sticks out, silver cheek, and length beside a ruler"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/337982065",
+        "checked": "Tiny dark dots on the head and back, clear fins and the large eye"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Pleuragramma-antarctica.html",
+        "checked": "Colour in life: pink with a silvery hue, pale clear fins, rays in each fin, length"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 24,
+      "depth": [14, 160],
+      "speed": 0.8,
+      "shy": 2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ivory-gull",
+    "name": "Ivory gull",
+    "species": "Pagophila eburnea",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "Gulls with trackers flew west through Lancaster Sound to their nests and came back to it in autumn.",
+      "source": "m-ivory-gull-tracking"
+    },
+    "size": {
+      "metres": 0.42,
+      "measure": "long",
+      "source": "m-wikipedia-ivory-gull"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/343062261",
+        "checked": "Wings and fan-shaped tail from above, and how white it is"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/50436326",
+        "checked": "Shape in flight with its black legs hanging down"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/261009635",
+        "checked": "Round head, dark eye with a dark red ring, blue-grey bill with an orange tip"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/167923878",
+        "checked": "Plump body like a pigeon, and short black legs"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [0, 1],
+      "air": [3, 7],
+      "speed": 5,
+      "shy": 2,
+      "special": ["feed"],
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.3
+    },
+    "when": {
+      "note": "Trackers show that it arrives through Lancaster Sound before it breeds, and leaves through it in the autumn for Davis Strait and the Labrador Sea.",
+      "source": "m-ivory-gull-tracking"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "long-tailed-duck",
+    "name": "Long-tailed duck",
+    "species": "Clangula hyemalis",
+    "site": "arctic",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has more than 100 records from Lancaster Sound, nearly all from June to September.",
+      "source": "m-gbif-long-tailed-duck"
+    },
+    "size": {
+      "metres": 0.53,
+      "measure": "long",
+      "source": "m-adw-long-tailed-duck"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/135368785",
+        "checked": "Build, bill with a pink band, chestnut edges on the long back feathers, white flanks, and the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/43664131",
+        "checked": "Male and female afloat in June, how low it sits and how its tail trails"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/127039748",
+        "checked": "Dark crown with a pale patch on the face in July"
+      },
+      {
+        "url": "https://www.audubon.org/field-guide/bird/long-tailed-duck",
+        "checked": "Photographs of males in summer: dark head, pale face, length"
+      }
+    ],
+    "behaviour": {
+      "style": "float",
+      "count": 5,
+      "depth": [3, 11],
+      "speed": 0.8,
+      "shy": 3,
+      "special": ["plunge"],
+      "seasons": ["summer"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.7
+    },
+    "when": {
+      "note": "The records here are from June to September. It flies south from early September.",
+      "source": "m-gbif-long-tailed-duck"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "burbot",
+    "name": "Burbot",
+    "species": "Lota lota",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "The Baikal atlas says that burbot (which it calls “lawyer”), omul and cisco live on the slopes of the lake down to 350 m.",
+      "source": "m-baikal-atlas-fish"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "m-fishbase-burbot"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/106650821",
+        "checked": "Dark wavy pattern on yellow, short first fin, and long second fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/265350075",
+        "checked": "Outline from head to tail, colours of the fins and the round tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/417426790",
+        "checked": "Broad head from the front, tube-like nostrils, one barbel and narrow belly fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/229535533",
+        "checked": "A living one that rests on the bottom, seen by a diver"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 5,
+      "depth": [6, 60],
+      "speed": 0.35,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "roam",
+        "special": ["feed"],
+        "hugsBottom": true
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    },
+    "when": {
+      "note": "FishBase says that it is active at dusk and at night, and shelters by day.",
+      "source": "m-fishbase-burbot"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "eurasian-perch",
+    "name": "Eurasian perch",
+    "species": "Perca fluviatilis",
+    "site": "baikal",
+    "group": "bony fish",
+    "lives": {
+      "note": "The Baikal atlas says that perch live in all the bays of the lake, down to 10 to 50 m. Museum records come from Chivyrkuy Bay.",
+      "source": "m-baikal-atlas-fish"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "long",
+      "source": "m-fishbase-perch"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/4480026",
+        "checked": "Deep body with a hump, dark bars, tall spiny fin with a black spot, and red fins, seen under water"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/4480055",
+        "checked": "How the bars fork, colour of the belly and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/112147191",
+        "checked": "Rays and spines of both back fins, orange belly fin and tail"
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Perca-fluviatilis.html",
+        "checked": "Number and shape of the bars, fin colours, spines and length"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 9,
+      "depth": [4, 12],
+      "speed": 0.7,
+      "shy": 1.8,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  }
+]

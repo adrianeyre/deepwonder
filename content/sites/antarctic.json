@@ -1,0 +1,55 @@
+{
+  "id": "antarctic",
+  "name": "Antarctic Peninsula",
+  "place": "Antarctica",
+  "release": "1.0",
+  "position": [-62.5, -64.8],
+  "ways": ["scuba", "submarine"],
+  "cast": 22,
+  "needsRating": 0,
+  "terrain": {
+    "kind": "shelf",
+    "seed": 23,
+    "half": 120,
+    "shallow": 9,
+    "deep": 66
+  },
+  "depthScale": [
+    [30, 30],
+    [66, 200]
+  ],
+  "water": {
+    "colour": "#1179a0",
+    "visibility": 62,
+    "sky": "polar"
+  },
+  "flora": [
+    {
+      "kind": "kelpcold",
+      "count": 60,
+      "depth": [9, 24]
+    },
+    {
+      "kind": "spongecold",
+      "count": 160,
+      "depth": [14, 66]
+    },
+    {
+      "kind": "rock",
+      "count": 120,
+      "depth": [9, 66]
+    },
+    {
+      "kind": "starfishbed",
+      "count": 80,
+      "depth": [9, 50]
+    }
+  ],
+  "props": ["ice", "floes", "holes"],
+  "sound": "ice",
+  "about": {
+    "easy": "The sea here is freezing cold. You need a dry suit and warm gloves.",
+    "full": "Water close to minus two degrees Celsius. Divers wear a sealed dry suit with thick layers underneath. In this game, the way up through the ice is always marked."
+  },
+  "source": "wikipedia-antarctic-peninsula"
+}

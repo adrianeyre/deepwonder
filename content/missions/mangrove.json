@@ -1,0 +1,112 @@
+[
+  {
+    "id": "mangrove-nursery",
+    "site": "mangrove",
+    "title": {
+      "easy": "The sea nursery",
+      "full": "The sea nursery"
+    },
+    "brief": {
+      "easy": "Baby animals grow up in this safe place. Let us say hello.",
+      "full": "Young animals shelter among the mangrove roots until they are bigger. See who is growing up here."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "lemon-shark",
+        "text": {
+          "easy": "Scan a young lemon shark.",
+          "full": "Scan a young lemon shark near the roots."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "grey-snapper",
+        "text": {
+          "easy": "Scan a fish with a dark eye stripe.",
+          "full": "Scan a grey snapper. Look for the dark stripe through its eye."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Lovely! They will grow up big and strong.",
+      "full": "Well done. The roots give these young animals food and shelter."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "mangrove-seagrass",
+    "site": "mangrove",
+    "title": {
+      "easy": "In the seagrass",
+      "full": "In the seagrass"
+    },
+    "brief": {
+      "easy": "The seagrass is like a meadow. Who lives there?",
+      "full": "Seagrass makes a meadow under the sea. A gentle giant and a hopping snail both live there."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "west-indian-manatee",
+        "behaviour": "feed",
+        "text": {
+          "easy": "See a manatee eat.",
+          "full": "Watch a manatee feed."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "queen-conch",
+        "text": {
+          "easy": "Scan a big sea snail.",
+          "full": "Scan a queen conch."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Great! You met a big one and a small one.",
+      "full": "Excellent. The seagrass meadow helps to feed them both."
+    },
+    "reward": 2,
+    "after": ["mangrove-nursery"]
+  },
+  {
+    "id": "mangrove-look-down",
+    "site": "mangrove",
+    "title": {
+      "easy": "Look down",
+      "full": "Look down"
+    },
+    "brief": {
+      "easy": "Some animals here hide on the sand. Look very carefully.",
+      "full": "Two animals here are easy to miss, because they rest on the seabed. Look carefully, and do not touch."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "upside-down-jellyfish",
+        "text": {
+          "easy": "Scan an upside-down jellyfish.",
+          "full": "Scan an upside-down jellyfish. It may look like a plant."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "southern-stingray",
+        "behaviour": "hide",
+        "text": {
+          "easy": "See a stingray hide in the sand.",
+          "full": "Watch a southern stingray settle into the sand."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Well spotted! They are hard to see.",
+      "full": "Sharp eyes! You looked carefully and kept your distance."
+    },
+    "reward": 1,
+    "after": []
+  }
+]

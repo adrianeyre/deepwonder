@@ -1,0 +1,187 @@
+{
+  "id": "brown-pelican",
+  "name": "Brown pelican",
+  "species": "Pelecanus occidentalis",
+  "site": "mangrove",
+  "group": "bird",
+  "size": {
+    "metres": 1.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is more than 1 metre long. Its wings are more than 2 metres wide.",
+      "full": "It measures 1 to 1.5 metres long, with wings 2 to 2.3 metres across."
+    },
+    "source": "mangrove-w-pelican"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 2,
+    "depth": [0, 1],
+    "speed": 2.6,
+    "shy": 2,
+    "air": [3, 9],
+    "special": ["plunge", "glide"]
+  },
+  "look": {
+    "easy": "It is brown, with a very long beak and a stretchy bag under it.",
+    "full": "A large brown bird with a pale head, a very long bill and a big pouch of skin below it."
+  },
+  "hint": {
+    "easy": "Look up for a big bird with a very long beak.",
+    "full": "Look up for a large, heavy bird with a very long bill, which may suddenly dive."
+  },
+  "facts": [
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It dives into the sea with its beak first. Most pelicans do not dive.",
+        "full": "It dives into the water bill first. Only one other kind of pelican, the Peruvian, does that."
+      },
+      "source": "mangrove-w-pelican",
+      "behaviour": "plunge"
+    },
+    {
+      "id": "bag",
+      "text": {
+        "easy": "Its bag holds 11 litres of water. That is more than a bucket.",
+        "full": "Its throat pouch can hold about 11 litres, which is three times as much as its stomach."
+      },
+      "source": "adw-pelecanus-occidentalis"
+    },
+    {
+      "id": "feet",
+      "text": {
+        "easy": "It keeps its eggs warm with its feet!",
+        "full": "Both parents keep the eggs warm with their webbed feet."
+      },
+      "source": "mangrove-w-pelican"
+    },
+    {
+      "id": "small",
+      "text": {
+        "easy": "It is the smallest pelican, but it is still a very big bird.",
+        "full": "It is the smallest of the eight kinds of pelican."
+      },
+      "source": "mangrove-w-pelican"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mainly fish, and sometimes prawns."
+    },
+    "source": "mangrove-w-pelican"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the warm coasts of America.",
+      "full": "It lives on both coasts of the Americas, from British Columbia and New Jersey to Peru and the Amazon."
+    },
+    "source": "mangrove-w-pelican"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty now. A poison called DDT once killed many, until people stopped using it.",
+      "full": "Least Concern. Pesticides such as DDT once threatened it in the United States."
+    },
+    "source": "mangrove-w-pelican"
+  },
+  "quiz": [
+    {
+      "id": "bag",
+      "ask": {
+        "easy": "What is under its beak?",
+        "full": "What is under its beak?"
+      },
+      "options": [
+        {
+          "easy": "A stretchy bag",
+          "full": "A stretchy bag"
+        },
+        {
+          "easy": "A bell",
+          "full": "A bell"
+        },
+        {
+          "easy": "A beard",
+          "full": "A beard"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It scoops up fish and water.",
+        "full": "It scoops up fish and water."
+      },
+      "why": {
+        "easy": "It has a big pouch of skin.",
+        "full": "It has a big pouch of skin."
+      },
+      "source": "mangrove-w-pelican"
+    },
+    {
+      "id": "feet",
+      "ask": {
+        "easy": "How does it keep its eggs warm?",
+        "full": "How does it keep its eggs warm?"
+      },
+      "options": [
+        {
+          "easy": "With its feet",
+          "full": "With its feet"
+        },
+        {
+          "easy": "With a blanket",
+          "full": "With a blanket"
+        },
+        {
+          "easy": "With hot stones",
+          "full": "With hot stones"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look down.",
+        "full": "Look down."
+      },
+      "why": {
+        "easy": "It puts its webbed feet on them.",
+        "full": "It puts its webbed feet on them."
+      },
+      "source": "mangrove-w-pelican"
+    },
+    {
+      "id": "dive",
+      "ask": {
+        "easy": "How does it catch fish?",
+        "full": "How does it catch fish?"
+      },
+      "options": [
+        {
+          "easy": "It dives in",
+          "full": "It dives in"
+        },
+        {
+          "easy": "It uses a net",
+          "full": "It uses a net"
+        },
+        {
+          "easy": "It asks a seal",
+          "full": "It asks a seal"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Splash!",
+        "full": "Splash!"
+      },
+      "why": {
+        "easy": "It dives into the water bill first.",
+        "full": "It dives into the water bill first."
+      },
+      "source": "mangrove-w-pelican"
+    }
+  ],
+  "eats": ["fish", "prawn"],
+  "traits": ["has feathers", "can fly", "breathes air", "lays eggs", "has webbed feet", "lives in warm water"]
+}

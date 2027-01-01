@@ -1,0 +1,191 @@
+{
+  "clownfish": {
+    "src": "clownfish",
+    "head": "-Y",
+    "drop": ["transparent"]
+  },
+  "seahorse": {
+    "src": "seahorse",
+    "head": "+X",
+    "unit": "z"
+  },
+  "green-turtle": {
+    "src": "turtle",
+    "head": "-Y",
+    "paint": "greenturtle",
+    "rough": 0.55,
+    "flat": true,
+    "eye": [0.461, -0.004, 0.0125, "#40331d"]
+  },
+  "archelon": {
+    "src": "turtle",
+    "head": "-Y",
+    "paint": "archelon",
+    "stretch": [1.25, 1, 0.9],
+    "rough": 0.6
+  },
+  "emperor-penguin": {
+    "rough": 0.72,
+    "src": "emperor",
+    "head": "-X",
+    "stand": true,
+    "keep": [-0.5, 0.5, -0.43, 0.6, -0.5, 0.5]
+  },
+  "african-penguin": {
+    "src": "africanpenguin",
+    "head": "-Y",
+    "stand": true,
+    "pitch": 28
+  },
+  "galapagos-penguin": {
+    "src": "africanpenguin",
+    "head": "-Y",
+    "stand": true,
+    "stretch": [0.95, 1, 0.95],
+    "pitch": 28
+  },
+  "baikal-seal": {
+    "src": "seal",
+    "head": "-Y",
+    "tris": 30000
+  },
+  "orca": {
+    "src": "orca",
+    "head": "-Y",
+    "subdivide": 1
+  },
+  "humpback-whale": {
+    "src": "humpback",
+    "head": "-Y",
+    "flippers": [0.1, 0.6, 0.35],
+    "subdivide": 1
+  },
+  "krill": {
+    "src": "krill",
+    "head": "-Y",
+    "recolour": "clear"
+  },
+  "sperm-whale": {
+    "src": "spermwhale",
+    "head": "-Y",
+    "paint": "spermwhale",
+    "cage": 0.003,
+    "low": { "triangles": 2600, "error": 0.012 },
+    "subdivide": 1,
+    "rough": 0.45
+  },
+  "giant-squid": {
+    "src": "squid",
+    "head": "+Y",
+    "paint": "squid",
+    "low": { "triangles": 2600, "error": 0.012 },
+    "rough": 0.35
+  },
+  "anglerfish": {
+    "src": "angler",
+    "head": "-X",
+    "recolour": "black",
+    "low": { "triangles": 2600, "error": 0.02 },
+    "rough": 0.45
+  },
+  "giant-isopod": {
+    "src": "isopod",
+    "head": "+X",
+    "dye": "#a48fbe",
+    "rough": 0.42
+  },
+  "bottlenose-dolphin": {
+    "src": "dolphin",
+    "head": "-Y"
+  },
+  "mosasaur": {
+    "src": "mosasaur",
+    "head": "-X",
+    "unbend": [
+      {
+        "end": "tail",
+        "share": 0.62
+      }
+    ],
+    "dark": 1.35,
+    "subdivide": 1
+  },
+  "elasmosaur": {
+    "src": "elasmosaur",
+    "head": "-Y",
+    "unbend": [
+      {
+        "end": "head",
+        "share": 0.45,
+        "stretch": 1.9
+      }
+    ]
+  },
+  "sardine": {
+    "src": "sardine",
+    "head": "-Y",
+    "subdivide": 1
+  },
+  "yellowfin-tuna": {
+    "src": "tuna",
+    "head": "-Y",
+    "subdivide": 1
+  },
+  "narwhal": {
+    "src": "narwhal",
+    "head": "-Y"
+  },
+  "gull": {
+    "src": "gull",
+    "head": "-X",
+    "unit": "x"
+  },
+  "boat": {
+    "src": "boat",
+    "head": "+X",
+    "tris": 12000
+  },
+  "coral-staghorn": {
+    "src": "staghorn",
+    "unit": "max",
+    "tris": 16000,
+    "less": [2200, 600]
+  },
+  "coral-pavona": {
+    "src": "pavona",
+    "unit": "max",
+    "tris": 16000,
+    "less": [2200, 600]
+  },
+  "coral-brain": {
+    "src": "braincoral",
+    "unit": "max",
+    "tris": 14000
+  },
+  "coral-organpipe": {
+    "src": "organpipe",
+    "unit": "max",
+    "tris": 14000,
+    "less": [2200, 1150],
+    "low": { "triangles": 1150, "error": 0.02 }
+  },
+  "coral-deep": {
+    "src": "deepcoral",
+    "unit": "max",
+    "tris": 16000,
+    "less": [2200, 1150],
+    "low": { "triangles": 1150, "error": 0.02 }
+  },
+  "iceberg": {
+    "src": "iceberg",
+    "unit": "x",
+    "tris": 20000,
+    "keep": [-0.5, 0.5, -0.5, 0.5, 0.075, 0.6],
+    "stretch": [1, 1, 3]
+  },
+  "king-crab": {
+    "src": "kingcrab",
+    "head": "+X",
+    "unit": "x"
+  }
+}

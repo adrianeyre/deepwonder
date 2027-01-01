@@ -1,0 +1,190 @@
+{
+  "id": "galapagos-sea-lion",
+  "name": "Galápagos sea lion",
+  "species": "Zalophus wollebaeki",
+  "site": "galapagos",
+  "group": "mammal",
+  "size": {
+    "metres": 2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long. That is as long as a bed.",
+      "full": "Galápagos sea lions measure between 1.5 and 2.5 metres. Males are usually larger than females."
+    },
+    "source": "wikipedia-galapagos-sea-lion"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [1, 40],
+    "speed": 2,
+    "shy": 2,
+    "breath": 80,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is brown, with whiskers and strong flippers.",
+    "full": "A brown, streamlined animal with a pointed, whiskered nose and strong flippers. It looks darker when it is wet."
+  },
+  "hint": {
+    "easy": "Look for a fast swimmer with whiskers. It may twist and turn.",
+    "full": "Look for a quick, whiskered swimmer that turns easily. It must come up to breathe."
+  },
+  "facts": [
+    {
+      "id": "turn",
+      "text": {
+        "easy": "It can move each flipper on its own. This helps it to turn.",
+        "full": "It can control its flippers separately, so it changes direction with ease."
+      },
+      "source": "wikipedia-galapagos-sea-lion"
+    },
+    {
+      "id": "shore",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It rests on the beach with its family group.",
+        "full": "Sea lions rest on the shore in colonies. Pups stay together in a nursery area called a rookery."
+      },
+      "source": "wikipedia-galapagos-sea-lion"
+    },
+    {
+      "id": "voice",
+      "text": {
+        "easy": "A mum knows the sound of her own pup.",
+        "full": "A mother can pick out the bark of her own pup from a crowd of 30 or more sea lions."
+      },
+      "source": "wikipedia-galapagos-sea-lion"
+    },
+    {
+      "id": "deep",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It mostly looks for food in shallow water.",
+        "full": "It usually looks for food at shallow depths, and catches fish, squid and octopus."
+      },
+      "source": "adw-galapagos-sea-lion"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and octopus.",
+      "full": "It feeds mostly on sardines, and also eats other fish, squid, octopus and crustaceans."
+    },
+    "source": "wikipedia-galapagos-sea-lion"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Galápagos Islands.",
+      "full": "It can be found on all of the main islands of the Galápagos."
+    },
+    "source": "wikipedia-galapagos-sea-lion"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are fewer than there used to be. Some years there is not enough fish.",
+      "full": "Endangered. When El Niño warms the sea, sardines become scarce and many sea lions go hungry."
+    },
+    "source": "wikipedia-galapagos-sea-lion"
+  },
+  "quiz": [
+    {
+      "id": "pup",
+      "ask": {
+        "easy": "How does a mum find her pup?",
+        "full": "How does a mother recognise her pup in a crowd?"
+      },
+      "options": [
+        {
+          "easy": "By its bark",
+          "full": "By its bark"
+        },
+        {
+          "easy": "By its hat",
+          "full": "By its hat"
+        },
+        {
+          "easy": "By its spots",
+          "full": "By its spots"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She listens.",
+        "full": "She uses her ears."
+      },
+      "why": {
+        "easy": "Each pup sounds different.",
+        "full": "She can pick out its bark from 30 or more others."
+      },
+      "source": "wikipedia-galapagos-sea-lion"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "Which food does it eat most often?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Sardines",
+          "full": "Sardines"
+        },
+        {
+          "easy": "Turtles",
+          "full": "Turtles"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are small and silver.",
+        "full": "They are small fish that swim in shoals."
+      },
+      "why": {
+        "easy": "Sardines are its main food.",
+        "full": "It feeds mostly on sardines."
+      },
+      "source": "wikipedia-galapagos-sea-lion"
+    },
+    {
+      "id": "rest",
+      "ask": {
+        "easy": "Where does it rest?",
+        "full": "Where do sea lions gather to rest?"
+      },
+      "options": [
+        {
+          "easy": "On the deep seabed",
+          "full": "On the deep seabed"
+        },
+        {
+          "easy": "Up in the trees",
+          "full": "Up in the trees"
+        },
+        {
+          "easy": "On the shore",
+          "full": "On the shore"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It needs air to breathe.",
+        "full": "It climbs out of the water."
+      },
+      "why": {
+        "easy": "It climbs out to rest.",
+        "full": "They rest on the shore in colonies."
+      },
+      "source": "wikipedia-galapagos-sea-lion"
+    }
+  ],
+  "eats": ["fish", "squid", "octopus"],
+  "traits": ["has fur", "has whiskers", "breathes air", "has flippers", "lives in warm water"]
+}

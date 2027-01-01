@@ -1,0 +1,197 @@
+{
+  "id": "oystercatcher",
+  "name": "Oystercatcher",
+  "species": "Haematopus ostralegus",
+  "site": "rockpools",
+  "group": "bird",
+  "size": {
+    "metres": 0.42,
+    "measure": "long",
+    "text": {
+      "easy": "It is a bit longer than a big ruler.",
+      "full": "It is 40 to 45 centimetres long, and a lot of that is beak."
+    },
+    "source": "m-cwt-oystercatcher"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [-0.9, 0.12],
+    "speed": 0.3,
+    "shy": 2,
+    "tide": "low",
+    "wades": true,
+    "special": ["feed", "rest"]
+  },
+  "look": {
+    "easy": "It is a black and white bird with a long orange beak and pink legs.",
+    "full": "A black and white wading bird with a long, straight, orange-red bill, red eyes and pink legs."
+  },
+  "hint": {
+    "easy": "When the tide is low, look at the edge of the sea.",
+    "full": "Come at low tide, and lift your head above the water. Look along the edge for a bright orange bill."
+  },
+  "facts": [
+    {
+      "id": "open",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It opens shells with its strong beak.",
+        "full": "It opens cockles and mussels with its strong, flat bill. Some birds prise them open, and others hammer."
+      },
+      "source": "m-cwt-oystercatcher"
+    },
+    {
+      "id": "learn",
+      "text": {
+        "easy": "Young ones learn how to open shells from mum and dad.",
+        "full": "Young birds learn from their parents whether to prise shells open or to hammer them."
+      },
+      "source": "m-w-oystercatcher"
+    },
+    {
+      "id": "call",
+      "text": {
+        "easy": "It is noisy. It calls 'peep, peep'.",
+        "full": "It is very noisy. Its loud 'peep' is a well-known sound of the seashore."
+      },
+      "source": "m-cwt-oystercatcher"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "It does not eat many oysters.",
+        "full": "In spite of its name, oysters are not a large part of its food."
+      },
+      "source": "m-w-oystercatcher"
+    },
+    {
+      "id": "shore",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It looks for food on rocky and muddy shores.",
+        "full": "It walks over rocky and muddy shores to look for shellfish."
+      },
+      "source": "m-cwt-oystercatcher"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats cockles and mussels.",
+      "full": "On the coast it eats shellfish, mostly cockles and mussels."
+    },
+    "source": "m-cwt-oystercatcher"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives round the coast of Britain, all year.",
+      "full": "It lives all round the coast of Britain. In winter, birds from Norway and Iceland join it."
+    },
+    "source": "m-cwt-oystercatcher"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are fewer than before, so it needs our care.",
+      "full": "Near Threatened. In Britain, the number that nest has gone down by about a quarter since 1995."
+    },
+    "source": "m-bto-oystercatcher"
+  },
+  "quiz": [
+    {
+      "id": "open",
+      "ask": {
+        "easy": "How does it open a shell?",
+        "full": "What does it use to open a mussel?"
+      },
+      "options": [
+        {
+          "easy": "With a stone",
+          "full": "A sharp stone"
+        },
+        {
+          "easy": "With its feet",
+          "full": "Its strong feet"
+        },
+        {
+          "easy": "With its beak",
+          "full": "Its strong, flat bill"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is long and orange.",
+        "full": "It is the brightest part of the bird."
+      },
+      "why": {
+        "easy": "It uses its beak.",
+        "full": "It prises shells open, or hammers them, with its bill."
+      },
+      "source": "m-cwt-oystercatcher"
+    },
+    {
+      "id": "teach",
+      "ask": {
+        "easy": "Who teaches it to open shells?",
+        "full": "How does a young bird learn to open shells?"
+      },
+      "options": [
+        {
+          "easy": "Its mum and dad",
+          "full": "From its parents"
+        },
+        {
+          "easy": "A crab",
+          "full": "By watching crabs"
+        },
+        {
+          "easy": "A seal",
+          "full": "From a seal"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They look after it.",
+        "full": "They looked after it in the nest."
+      },
+      "why": {
+        "easy": "Mum and dad teach it.",
+        "full": "Young birds learn from their parents."
+      },
+      "source": "m-w-oystercatcher"
+    },
+    {
+      "id": "sound",
+      "ask": {
+        "easy": "What does it say?",
+        "full": "What does an oystercatcher's call sound like?"
+      },
+      "options": [
+        {
+          "easy": "Moo",
+          "full": "A low moo"
+        },
+        {
+          "easy": "Peep",
+          "full": "A loud peep"
+        },
+        {
+          "easy": "Woof",
+          "full": "A deep bark"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a high sound.",
+        "full": "It is high and loud."
+      },
+      "why": {
+        "easy": "It says 'peep'.",
+        "full": "Its loud 'peep' is a well-known sound of the seashore."
+      },
+      "source": "m-cwt-oystercatcher"
+    }
+  ],
+  "eats": ["cockles", "mussels", "shellfish"],
+  "traits": ["has wings", "has feathers", "has a long bill", "is black and white", "lives on the shore"]
+}

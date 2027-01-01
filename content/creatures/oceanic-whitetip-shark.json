@@ -1,0 +1,186 @@
+{
+  "id": "oceanic-whitetip-shark",
+  "name": "Oceanic whitetip shark",
+  "species": "Carcharhinus longimanus",
+  "site": "bluewater",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.5,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 3 metres long.",
+      "full": "It usually grows up to 3 metres long."
+    },
+    "source": "l-wikipedia-oceanic-whitetip-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [2, 140],
+    "speed": 1.4,
+    "shy": 1,
+    "rare": true
+  },
+  "look": {
+    "easy": "It has long round fins with white tips.",
+    "full": "A stocky, bronze-grey shark with very long, rounded fins that have white, blotchy tips."
+  },
+  "hint": {
+    "easy": "Look for long round fins with white ends.",
+    "full": "Look for very long, rounded fins with white tips, far from land."
+  },
+  "facts": [
+    {
+      "id": "hands",
+      "text": {
+        "easy": "Its science name means “long hands”. Its fins are very long.",
+        "full": "Its scientific name means “long hands”, for its very large side fins."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    {
+      "id": "friends",
+      "behaviour": "swim",
+      "text": {
+        "easy": "Small stripy fish often swim with it.",
+        "full": "Pilot fish, dolphinfish and remoras may follow it."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    {
+      "id": "whales",
+      "text": {
+        "easy": "It follows pilot whales to find squid.",
+        "full": "It follows pilot whales, because both of them feed on squid."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    {
+      "id": "alone",
+      "text": {
+        "easy": "It mostly swims alone.",
+        "full": "It is usually alone, but many may gather where there is a lot of food."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats squid and open-sea fish such as tuna and barracuda."
+    },
+    "source": "l-wikipedia-oceanic-whitetip-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas, far from land.",
+      "full": "It lives in the open ocean in warm seas all round the world."
+    },
+    "source": "l-wikipedia-oceanic-whitetip-shark"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "It is in very great danger. People caught too many for their fins.",
+      "full": "Critically Endangered. It was once very common, but very many were caught for their fins and meat."
+    },
+    "source": "l-wikipedia-oceanic-whitetip-shark"
+  },
+  "quiz": [
+    {
+      "id": "tips",
+      "ask": {
+        "easy": "What colour are the tips of its fins?",
+        "full": "What colour are the tips of its fins?"
+      },
+      "options": [
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Red",
+          "full": "Red"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name tells you.",
+        "full": "Its name tells you."
+      },
+      "why": {
+        "easy": "They are white.",
+        "full": "They are white."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What does its science name mean?",
+        "full": "What does its science name mean?"
+      },
+      "options": [
+        {
+          "easy": "Long hands",
+          "full": "Long hands"
+        },
+        {
+          "easy": "Big nose",
+          "full": "Big nose"
+        },
+        {
+          "easy": "Fast tail",
+          "full": "Fast tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its side fins.",
+        "full": "Look at its side fins."
+      },
+      "why": {
+        "easy": "It means “long hands”.",
+        "full": "It means “long hands”."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    {
+      "id": "whale",
+      "ask": {
+        "easy": "Who does it follow to find squid?",
+        "full": "Who does it follow to find squid?"
+      },
+      "options": [
+        {
+          "easy": "Pilot whales",
+          "full": "Pilot whales"
+        },
+        {
+          "easy": "Ducks",
+          "full": "Ducks"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They eat squid too.",
+        "full": "They eat squid too."
+      },
+      "why": {
+        "easy": "It follows pilot whales.",
+        "full": "It follows pilot whales."
+      },
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    }
+  ],
+  "eats": ["squid", "tuna"],
+  "traits": ["has fins", "has live young", "longer than a grown-up", "lives in warm water"]
+}

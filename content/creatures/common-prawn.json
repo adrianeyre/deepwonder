@@ -1,0 +1,197 @@
+{
+  "id": "common-prawn",
+  "name": "Common prawn",
+  "species": "Palaemon serratus",
+  "site": "rockpools",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.1,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 10 cm long.",
+      "full": "It is typically about 10 centimetres long, the largest native prawn around the British Isles."
+    },
+    "source": "wikipedia-palaemon-serratus"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 12,
+    "depth": [0.4, 4],
+    "speed": 0.5,
+    "shy": 1.2,
+    "hugsBottom": true,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "You can nearly see through it. It has thin red-brown stripes.",
+    "full": "A see-through body with brownish-red stripes, banded legs and very long feelers."
+  },
+  "hint": {
+    "easy": "Look very closely. This one is almost see-through.",
+    "full": "Look for long feelers and a pair of large eyes. The rest is almost see-through."
+  },
+  "facts": [
+    {
+      "id": "clear",
+      "text": {
+        "easy": "Its body is see-through, with stripes.",
+        "full": "A common prawn has a see-through body with brownish-red stripes along it."
+      },
+      "source": "cornwall-wildlife-trust-common-prawn"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It hides in cracks and under stones.",
+        "full": "Common prawns usually hide in crevices or under stones."
+      },
+      "source": "cornwall-wildlife-trust-common-prawn"
+    },
+    {
+      "id": "clean",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats scraps, so it helps to tidy the pool.",
+        "full": "It is a scavenger, and eats anything from decaying seaweed to dead mussels."
+      },
+      "source": "cornwall-wildlife-trust-common-prawn"
+    },
+    {
+      "id": "hear",
+      "text": {
+        "easy": "It can hear sounds.",
+        "full": "Scientists have shown that this prawn can detect sounds. Few other invertebrates have had their hearing studied so closely."
+      },
+      "source": "wikipedia-palaemon-serratus"
+    },
+    {
+      "id": "nose",
+      "text": {
+        "easy": "It has a spike between its eyes with teeth like a saw.",
+        "full": "A pointed spike with saw-like teeth grows between its eyes. It curves upwards and has a split tip."
+      },
+      "source": "wikipedia-palaemon-serratus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats seaweed and scraps.",
+      "full": "It eats almost anything that it finds, from old seaweed to dead mussels."
+    },
+    "source": "cornwall-wildlife-trust-common-prawn"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near Europe and North Africa.",
+      "full": "It lives in the Atlantic from Denmark to Mauritania, and in the Mediterranean and Black Seas."
+    },
+    "source": "wikipedia-palaemon-serratus"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-palaemon-serratus"
+  },
+  "quiz": [
+    {
+      "id": "body",
+      "ask": {
+        "easy": "What is a prawn's body like?",
+        "full": "What is unusual about a common prawn's body?"
+      },
+      "options": [
+        {
+          "easy": "Furry",
+          "full": "It is covered in fur"
+        },
+        {
+          "easy": "See-through",
+          "full": "It is almost see-through"
+        },
+        {
+          "easy": "Square",
+          "full": "It is shaped like a box"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a bit like a window.",
+        "full": "Light passes through it."
+      },
+      "why": {
+        "easy": "You can nearly see through it.",
+        "full": "Its see-through body has brownish-red stripes."
+      },
+      "source": "cornwall-wildlife-trust-common-prawn"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does a prawn eat?",
+        "full": "What does a common prawn feed on?"
+      },
+      "options": [
+        {
+          "easy": "Scraps",
+          "full": "Scraps of almost anything"
+        },
+        {
+          "easy": "Only cake",
+          "full": "Only fresh fish"
+        },
+        {
+          "easy": "Nothing",
+          "full": "Nothing at all"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It eats what others leave.",
+        "full": "It is a scavenger."
+      },
+      "why": {
+        "easy": "It eats bits that it finds.",
+        "full": "It scavenges, eating anything from old seaweed to dead mussels."
+      },
+      "source": "cornwall-wildlife-trust-common-prawn"
+    },
+    {
+      "id": "hide",
+      "ask": {
+        "easy": "Where does a prawn hide?",
+        "full": "Where are you most likely to find a common prawn hiding?"
+      },
+      "options": [
+        {
+          "easy": "In the clouds",
+          "full": "On open sand"
+        },
+        {
+          "easy": "On a boat",
+          "full": "Inside a fish"
+        },
+        {
+          "easy": "Under stones",
+          "full": "In cracks and under stones"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Look low down in the pool.",
+        "full": "Look low down among the rocks."
+      },
+      "why": {
+        "easy": "It hides in cracks and under stones.",
+        "full": "It hides in crevices and under stones."
+      },
+      "source": "cornwall-wildlife-trust-common-prawn"
+    }
+  ],
+  "eats": ["seaweed", "scraps"],
+  "traits": ["has long feelers", "is see-through", "has ten legs", "lives on the shore", "moults"],
+  "hides": true
+}

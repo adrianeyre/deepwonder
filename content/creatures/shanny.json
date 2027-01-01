@@ -1,0 +1,188 @@
+{
+  "id": "shanny",
+  "name": "Shanny",
+  "species": "Lipophrys pholis",
+  "site": "rockpools",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.12,
+    "measure": "long",
+    "text": {
+      "easy": "It is smaller than a pencil. A big one is 17 cm long.",
+      "full": "The largest reach about 17 centimetres. The ones here are shown at 12 centimetres."
+    },
+    "source": "fishbase-lipophrys-pholis"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 6,
+    "depth": [0.3, 4],
+    "speed": 0.5,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is a small, slimy fish with blotchy brown skin.",
+    "full": "A small, smooth fish without scales. It is blotchy brown or green, and its colour can match its surroundings."
+  },
+  "hint": {
+    "easy": "Look in gaps between the rocks. A small face may look back.",
+    "full": "Look into the cracks and under stones for a small, blotchy face."
+  },
+  "facts": [
+    {
+      "id": "air",
+      "text": {
+        "easy": "It can breathe air when the tide goes out.",
+        "full": "A shanny can breathe air when it is out of the water, and may stay under damp rocks or seaweed until the tide returns."
+      },
+      "source": "fishbase-lipophrys-pholis"
+    },
+    {
+      "id": "skin",
+      "text": {
+        "easy": "It has no scales. Its skin is slimy.",
+        "full": "Its skin has no scales and is covered in slime."
+      },
+      "source": "fishbase-lipophrys-pholis"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It hides in rockpools when the tide is low.",
+        "full": "At low tide it stays in rockpools, or shelters in cracks and under boulders."
+      },
+      "source": "wikipedia-lipophrys-pholis"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The dad guards the eggs.",
+        "full": "The male guards eggs laid by several females."
+      },
+      "source": "fishbase-lipophrys-pholis"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats barnacles, sea snails and algae.",
+      "full": "Shannies eat small animals such as sea snails, barnacles and crabs, and also algae."
+    },
+    "source": "fishbase-lipophrys-pholis"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on rocky shores from Norway to Morocco.",
+      "full": "It lives on the rocky shores of the eastern Atlantic, from Norway to Morocco and Madeira."
+    },
+    "source": "fishbase-lipophrys-pholis"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-lipophrys-pholis"
+  },
+  "quiz": [
+    {
+      "id": "breathe",
+      "ask": {
+        "easy": "What clever thing can a shanny do?",
+        "full": "What can a shanny do that most fish cannot?"
+      },
+      "options": [
+        {
+          "easy": "Breathe air",
+          "full": "Breathe air"
+        },
+        {
+          "easy": "Fly",
+          "full": "Grow feathers"
+        },
+        {
+          "easy": "Bark",
+          "full": "Make a web"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You are doing it now.",
+        "full": "You are doing it right now."
+      },
+      "why": {
+        "easy": "It can breathe air when the tide is out.",
+        "full": "It can breathe air when it is out of the water."
+      },
+      "source": "fishbase-lipophrys-pholis"
+    },
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "What is its skin like?",
+        "full": "How does a shanny's skin feel different from that of most fish?"
+      },
+      "options": [
+        {
+          "easy": "Furry",
+          "full": "It is furry"
+        },
+        {
+          "easy": "Slimy",
+          "full": "It is slimy with no scales"
+        },
+        {
+          "easy": "Hairy",
+          "full": "It is hard like a shell"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is slippery.",
+        "full": "It is smooth and slippery."
+      },
+      "why": {
+        "easy": "It has slime and no scales.",
+        "full": "It has slimy skin without any scales."
+      },
+      "source": "fishbase-lipophrys-pholis"
+    },
+    {
+      "id": "tide",
+      "ask": {
+        "easy": "Where does it go at low tide?",
+        "full": "Where does a shanny prefer to be at low tide?"
+      },
+      "options": [
+        {
+          "easy": "Up a tree",
+          "full": "On dry sand"
+        },
+        {
+          "easy": "Out to sea",
+          "full": "Far out at sea"
+        },
+        {
+          "easy": "In a rockpool",
+          "full": "In a rockpool"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a small pool by the sea.",
+        "full": "Water stays there when the sea goes out."
+      },
+      "why": {
+        "easy": "A rockpool keeps it wet.",
+        "full": "It stays in a rockpool until the tide returns."
+      },
+      "source": "wikipedia-lipophrys-pholis"
+    }
+  ],
+  "eats": ["barnacle", "snail", "crab", "algae"],
+  "traits": ["has fins", "has slimy skin", "can breathe air", "lives on the shore", "smaller than your hand"],
+  "hides": true
+}

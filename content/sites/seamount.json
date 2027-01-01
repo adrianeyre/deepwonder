@@ -1,0 +1,58 @@
+{
+  "id": "seamount",
+  "name": "Seamount",
+  "place": "Cocos Island, Costa Rica",
+  "release": "1.0",
+  "position": [-87.05, 5.5],
+  "ways": ["submarine"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "pinnacle",
+    "seed": 163,
+    "half": 110,
+    "shallow": 24,
+    "deep": 90
+  },
+  "depthScale": [
+    [30, 30],
+    [90, 200]
+  ],
+  "water": {
+    "colour": "#0a4d74",
+    "visibility": 36,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "rock",
+      "count": 260,
+      "depth": [20, 90]
+    },
+    {
+      "kind": "fan",
+      "count": 120,
+      "depth": [24, 90]
+    },
+    {
+      "kind": "soft",
+      "count": 120,
+      "depth": [24, 80]
+    },
+    {
+      "kind": "sponge",
+      "count": 80,
+      "depth": [24, 90]
+    }
+  ],
+  "props": [],
+  "sound": "open",
+  "about": {
+    "easy": "This is a mountain under the sea. Giants visit it to feed.",
+    "full": "An underwater mountain. Currents rise along its sides and bring food, which attracts passing giants."
+  },
+  "source": "wikipedia-seamount",
+  "whyNotScuba": {
+    "easy": "The mountain goes down very deep and the water moves fast, so we use the Submarine.",
+    "full": "The mountain goes down far below the Scuba limit and the currents are strong, so we use the Submarine."
+  }
+}

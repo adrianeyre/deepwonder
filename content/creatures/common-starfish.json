@@ -1,0 +1,188 @@
+{
+  "id": "common-starfish",
+  "name": "Common starfish",
+  "species": "Asterias rubens",
+  "site": "rockpools",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.2,
+    "measure": "wide",
+    "text": {
+      "easy": "It is often 10 to 30 cm wide.",
+      "full": "Most are 10 to 30 centimetres across, although some reach 52 centimetres."
+    },
+    "source": "marlin-common-starfish"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 6,
+    "depth": [0.5, 5],
+    "speed": 0.03,
+    "shy": 0.5,
+    "special": ["feed"],
+    "tide": "low"
+  },
+  "look": {
+    "easy": "It is orange with five arms.",
+    "full": "Usually orange or brownish, with five tapering arms and a line of white spines along each one."
+  },
+  "hint": {
+    "easy": "Look for a slow animal with five arms.",
+    "full": "Look on the rocks and near mussels for a slow animal shaped like a star."
+  },
+  "facts": [
+    {
+      "id": "feet",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It has rows of tiny tube feet under its arms.",
+        "full": "Rows of small tube feet beneath its arms are used for moving and feeding."
+      },
+      "source": "wikipedia-common-starfish"
+    },
+    {
+      "id": "stomach",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It pushes its tummy out to eat a mussel.",
+        "full": "It pulls a mussel slightly open, then pushes part of its stomach inside to digest the soft body."
+      },
+      "source": "wikipedia-common-starfish"
+    },
+    {
+      "id": "regrow",
+      "text": {
+        "easy": "If it loses an arm, it can grow a new one.",
+        "full": "A common starfish can regrow a lost arm within one to two years."
+      },
+      "source": "marlin-common-starfish"
+    },
+    {
+      "id": "smell",
+      "text": {
+        "easy": "It can smell its food.",
+        "full": "It has a good sense of smell, and can detect mussels and crawl towards them."
+      },
+      "source": "wikipedia-common-starfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mussels and other shellfish.",
+      "full": "It feeds on molluscs such as mussels."
+    },
+    "source": "wikipedia-common-starfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the north-east Atlantic Ocean, and all around Britain.",
+      "full": "It lives in the north-east Atlantic, from Norway to Senegal, and also in parts of the western Atlantic."
+    },
+    "source": "wikipedia-common-starfish"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-asterias-rubens"
+  },
+  "quiz": [
+    {
+      "id": "arm",
+      "ask": {
+        "easy": "What happens if it loses an arm?",
+        "full": "What can a common starfish do if it loses an arm?"
+      },
+      "options": [
+        {
+          "easy": "It grows a new one",
+          "full": "Grow a new one"
+        },
+        {
+          "easy": "It turns blue",
+          "full": "Turn blue"
+        },
+        {
+          "easy": "It learns to fly",
+          "full": "Turn into a crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very good at mending itself.",
+        "full": "Starfish are good at repairing themselves."
+      },
+      "why": {
+        "easy": "A new arm can grow back.",
+        "full": "It can regrow an arm within one to two years."
+      },
+      "source": "marlin-common-starfish"
+    },
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "What does it push out to eat?",
+        "full": "Which part of its body does it push into a mussel?"
+      },
+      "options": [
+        {
+          "easy": "Its eye",
+          "full": "Its eye"
+        },
+        {
+          "easy": "Its ear",
+          "full": "Its ear"
+        },
+        {
+          "easy": "Its tummy",
+          "full": "Its stomach"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is where your food goes.",
+        "full": "Your dinner ends up in yours."
+      },
+      "why": {
+        "easy": "Its tummy goes out to meet the food!",
+        "full": "It pushes part of its stomach into the shell to digest the food."
+      },
+      "source": "wikipedia-common-starfish"
+    },
+    {
+      "id": "walk",
+      "ask": {
+        "easy": "What does a starfish move on?",
+        "full": "What does a starfish use to move along?"
+      },
+      "options": [
+        {
+          "easy": "Wheels",
+          "full": "Fins"
+        },
+        {
+          "easy": "Tube feet",
+          "full": "Tube feet"
+        },
+        {
+          "easy": "Wings",
+          "full": "A tail"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are small and under its arms.",
+        "full": "There are rows of them under each arm."
+      },
+      "why": {
+        "easy": "It moves on tiny tube feet.",
+        "full": "It crawls on rows of tube feet."
+      },
+      "source": "wikipedia-common-starfish"
+    }
+  ],
+  "eats": ["mussel", "mollusc"],
+  "traits": ["has five arms", "has tube feet", "is orange", "can regrow parts", "lives on the bottom"]
+}

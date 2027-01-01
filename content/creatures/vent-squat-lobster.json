@@ -1,0 +1,183 @@
+{
+  "id": "vent-squat-lobster",
+  "name": "Vent squat lobster",
+  "species": "Munidopsis exuta",
+  "site": "vents",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.075,
+    "measure": "long",
+    "text": {
+      "easy": "Its body is about 7 cm long. It would fit in your hand.",
+      "full": "Its body is about 7.5 centimetres long, without the claws."
+    },
+    "source": "l-munidopsis-exuta"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 12,
+    "depth": [3500, 3700],
+    "vent": [1, 8],
+    "speed": 0.04,
+    "shy": 0.8,
+    "special": ["crawl", "feed"]
+  },
+  "look": {
+    "easy": "It is pale, with long thin claws. Its tail is folded under its body.",
+    "full": "A pale animal with a rough shell, long claws and a tail folded under its body."
+  },
+  "hint": {
+    "easy": "Look on the rocks near the hot vents for something pale with long claws.",
+    "full": "Look over the rocks round the chimneys for a pale body behind two long claws."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "It looks like a small lobster, but it is not one. Hermit crabs are its closer cousins.",
+        "full": "In spite of its name it is more closely related to hermit crabs and porcelain crabs than to lobsters."
+      },
+      "source": "wikipedia-squat-lobster"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "It keeps its tail tucked under its body.",
+        "full": "It carries its tail folded under its body."
+      },
+      "source": "wikipedia-squat-lobster"
+    },
+    {
+      "id": "eat",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It picks bits of food off the seabed.",
+        "full": "It feeds on the scraps of food that lie on the surface of the seabed."
+      },
+      "source": "sealifebase-munidopsis-crassa"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It lives up to 5 kilometres down.",
+        "full": "It has been found from about 1,000 to 5,300 metres down."
+      },
+      "source": "sealifebase-munidopsis-crassa"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats scraps from the seabed.",
+      "full": "It feeds on scraps that settle on the seabed."
+    },
+    "source": "sealifebase-munidopsis-crassa"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep Atlantic, and in the deep Indian and Pacific oceans too.",
+      "full": "It lives in the Atlantic and the Indo-West Pacific, at vents and at places where gas seeps from the seabed."
+    },
+    "source": "sealifebase-munidopsis-crassa"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-munidopsis-crassa"
+  },
+  "quiz": [
+    {
+      "id": "real",
+      "ask": {
+        "easy": "Is it a real lobster?",
+        "full": "Is it a real lobster?"
+      },
+      "options": [
+        {
+          "easy": "No, it is closer to hermit crabs",
+          "full": "No, its closer relatives are hermit crabs"
+        },
+        {
+          "easy": "Yes, it is a baby lobster",
+          "full": "Yes, it is a young lobster"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name plays a trick on you.",
+        "full": "Its name plays a trick on you."
+      },
+      "why": {
+        "easy": "Hermit crabs are its closer cousins.",
+        "full": "Hermit crabs are its closer cousins."
+      },
+      "source": "wikipedia-squat-lobster"
+    },
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "Where does it keep its tail?",
+        "full": "Where does it keep its tail?"
+      },
+      "options": [
+        {
+          "easy": "Under its body",
+          "full": "Under its body"
+        },
+        {
+          "easy": "On its head",
+          "full": "On its head"
+        },
+        {
+          "easy": "In a shell",
+          "full": "In a shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is folded away.",
+        "full": "It is folded away."
+      },
+      "why": {
+        "easy": "It folds its tail under its body.",
+        "full": "It folds its tail under its body."
+      },
+      "source": "wikipedia-squat-lobster"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where can you find it?",
+        "full": "Where can you find it?"
+      },
+      "options": [
+        {
+          "easy": "Near hot vents in the deep",
+          "full": "Near hot vents in the deep"
+        },
+        {
+          "easy": "On the beach",
+          "full": "On the beach"
+        },
+        {
+          "easy": "In a river",
+          "full": "In a river"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very far down.",
+        "full": "It is very far down."
+      },
+      "why": {
+        "easy": "It lives in the deep, and some live near hot vents.",
+        "full": "It lives in the deep, and some live near hot vents."
+      },
+      "source": "sealifebase-munidopsis-crassa"
+    }
+  ],
+  "eats": ["seabed scraps"],
+  "traits": ["has claws", "is pale", "smaller than your hand", "lives in the deep"]
+}

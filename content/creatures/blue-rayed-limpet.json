@@ -1,0 +1,193 @@
+{
+  "id": "blue-rayed-limpet",
+  "name": "Blue-rayed limpet",
+  "species": "Patella pellucida",
+  "site": "rockpools",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.02,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as small as your thumbnail.",
+      "full": "It grows to no more than 2 centimetres long. That is much smaller than a common limpet."
+    },
+    "source": "m-marlin-blue-rayed-limpet"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 12,
+    "depth": [0.3, 3.5],
+    "speed": 0,
+    "shy": 0.2
+  },
+  "look": {
+    "easy": "It is a tiny brown shell with bright blue lines.",
+    "full": "A tiny, smooth, golden-brown shell with dashed lines of bright blue. It sits on a strap of brown kelp."
+  },
+  "hint": {
+    "easy": "Go close to the brown kelp. Look for tiny blue lines.",
+    "full": "Swim slowly, close to the rocks. Look on pieces of golden kelp for a shell with electric-blue dashes."
+  },
+  "facts": [
+    {
+      "id": "home",
+      "behaviour": "hold",
+      "text": {
+        "easy": "It lives on big brown seaweed called kelp.",
+        "full": "It lives on kelp, and stays there for its whole life. Kelp is a large brown seaweed."
+      },
+      "source": "m-rock-tors-limpet"
+    },
+    {
+      "id": "blue",
+      "text": {
+        "easy": "There is no blue paint in its shell. Light makes the blue.",
+        "full": "The blue is not a dye. Very thin layers inside the shell bounce back blue light."
+      },
+      "source": "m-nature-limpet"
+    },
+    {
+      "id": "dips",
+      "text": {
+        "easy": "It nibbles little dips in the kelp.",
+        "full": "It eats the kelp that it lives on, and leaves tiny dips where it has nibbled."
+      },
+      "source": "m-rock-tors-limpet"
+    },
+    {
+      "id": "rays",
+      "text": {
+        "easy": "A big one can have eight blue lines.",
+        "full": "An adult has between two and eight dashed blue lines. The youngest have none."
+      },
+      "source": "m-marlin-blue-rayed-limpet"
+    },
+    {
+      "id": "move",
+      "text": {
+        "easy": "In autumn it moves down the kelp, away from the torn ends.",
+        "full": "In autumn it moves down the kelp. Storms can tear off the ends, and it could be lost at sea."
+      },
+      "source": "m-rock-tors-limpet"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats kelp.",
+      "full": "It eats the kelp that it lives on."
+    },
+    "source": "m-rock-tors-limpet"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives round nearly all of Britain.",
+      "full": "It lives on nearly all the coasts of Britain and Ireland, and from Iceland and Norway to Portugal."
+    },
+    "source": "m-marlin-blue-rayed-limpet"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them all yet.",
+      "full": "Not Evaluated. Scientists have not yet checked how it is doing across the world."
+    },
+    "source": "m-gbif-status-limpet"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "What does a blue-rayed limpet live on?"
+      },
+      "options": [
+        {
+          "easy": "On kelp",
+          "full": "On kelp"
+        },
+        {
+          "easy": "On a whale",
+          "full": "On the skin of a whale"
+        },
+        {
+          "easy": "In the sand",
+          "full": "Deep in the sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is big and brown, and it grows.",
+        "full": "It is a large brown seaweed."
+      },
+      "why": {
+        "easy": "It lives on kelp.",
+        "full": "It spends its whole life on kelp."
+      },
+      "source": "m-rock-tors-limpet"
+    },
+    {
+      "id": "blue",
+      "ask": {
+        "easy": "What makes its lines blue?",
+        "full": "Where does its blue colour come from?"
+      },
+      "options": [
+        {
+          "easy": "Blue paint",
+          "full": "A blue dye in its skin"
+        },
+        {
+          "easy": "Blue food",
+          "full": "Blue seaweed that it eats"
+        },
+        {
+          "easy": "Light",
+          "full": "Light that bounces off thin layers"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The sun gives us lots of this.",
+        "full": "A soap bubble gets its colours in a similar way."
+      },
+      "why": {
+        "easy": "Light makes the blue.",
+        "full": "Thin layers inside the shell bounce back blue light."
+      },
+      "source": "m-nature-limpet"
+    },
+    {
+      "id": "dips",
+      "ask": {
+        "easy": "What does it leave on the kelp?",
+        "full": "What does it leave behind when it eats?"
+      },
+      "options": [
+        {
+          "easy": "Footprints",
+          "full": "Rows of footprints"
+        },
+        {
+          "easy": "Little dips",
+          "full": "Tiny dips in the kelp"
+        },
+        {
+          "easy": "A web",
+          "full": "A sticky web"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has been nibbling.",
+        "full": "A bite leaves a small hollow."
+      },
+      "why": {
+        "easy": "It leaves little dips.",
+        "full": "It leaves tiny dips where it has nibbled the kelp."
+      },
+      "source": "m-rock-tors-limpet"
+    }
+  ],
+  "eats": ["kelp"],
+  "traits": ["has a shell", "is tiny", "has blue lines", "lives in seaweed", "stays in one place"]
+}

@@ -1,0 +1,196 @@
+{
+  "intro": {
+    "easy": "Choose what happens in each square of sea. Then let the years pass.",
+    "full": "Plan the bay with the people who use it. Choose a rule, press the squares where it applies, and then let the years pass."
+  },
+  "map": {
+    "easy": "Map of the bay",
+    "full": "Map of the bay"
+  },
+  "sq": {
+    "reef": {
+      "easy": "Reef",
+      "full": "Reef"
+    },
+    "grass": {
+      "easy": "Seagrass",
+      "full": "Seagrass"
+    },
+    "sand": {
+      "easy": "Sand",
+      "full": "Sand"
+    },
+    "open": {
+      "easy": "Open water",
+      "full": "Open water"
+    }
+  },
+  "on": {
+    "easy": "Protected",
+    "full": "Protected"
+  },
+  "off": {
+    "easy": "Open to fishing",
+    "full": "Open to fishing"
+  },
+  "near": {
+    "easy": "Close to the harbour",
+    "full": "Close to the harbour"
+  },
+  "fish": {
+    "easy": "Fish",
+    "full": "Fish"
+  },
+  "run": {
+    "easy": "Go forward 5 years",
+    "full": "Let 5 years pass"
+  },
+  "again": {
+    "easy": "Start again",
+    "full": "Start a new plan"
+  },
+  "year": {
+    "easy": "Year",
+    "full": "Year"
+  },
+  "left": {
+    "easy": "Fish in the bay",
+    "full": "Fish in the bay"
+  },
+  "catch": {
+    "easy": "Caught this year",
+    "full": "Catch this year"
+  },
+  "full": {
+    "easy": "of a full bay",
+    "full": "of what the bay could hold"
+  },
+  "start": {
+    "easy": "of the first year",
+    "full": "compared with the first year"
+  },
+  "talk": {
+    "easy": "What people say",
+    "full": "What people in the harbour say"
+  },
+  "people": {
+    "ama": {
+      "easy": "Ama, who fishes",
+      "full": "Ama, who fishes"
+    },
+    "joe": {
+      "easy": "Joe, who runs the dive boat",
+      "full": "Joe, who runs the dive boat"
+    },
+    "none": {
+      "easy": "I can fish anywhere, but I catch less every year. I am worried.",
+      "full": "I can fish anywhere, but every trip brings home less. I am worried about the years ahead."
+    },
+    "early": {
+      "easy": "I have less sea to fish. It is hard at first. I hope that it works.",
+      "full": "I have less water to fish, so this is the hard part. I need it to work."
+    },
+    "better": {
+      "easy": "There are more fish near the edge of the reserve. My catch is going up.",
+      "full": "Fish are spilling over the edge of the reserve, and my catch is going up."
+    },
+    "toomuch": {
+      "easy": "The fish are doing well, but I have nowhere to fish. Can we share?",
+      "full": "The fish are doing well, but there is almost nowhere left for me to work. Could we share the bay?"
+    },
+    "harbour": {
+      "easy": "The squares by the harbour matter to me. My boat is small. Could they be for small boats only?",
+      "full": "You closed the water by the harbour. My boat is small, so going further is slow and costs more fuel. Could some of it be for small boats only?"
+    },
+    "dive": {
+      "easy": "Visitors love to see so many fish.",
+      "full": "Visitors come to see all these fish, and that brings work to the town."
+    },
+    "quiet": {
+      "easy": "There is not much for my divers to see yet.",
+      "full": "There is not much for visitors to see yet."
+    },
+    "small": {
+      "easy": "You kept this water for small boats like mine. Thank you! I can still fish close to home.",
+      "full": "You kept water by the harbour for small boats like mine. I can still work close to home, and the big boats fish further out."
+    }
+  },
+  "chart": {
+    "easy": "Fish in the bay, and catch, for each year",
+    "full": "Fish in the bay, and catch, for each year"
+  },
+  "lineF": {
+    "easy": "Fish",
+    "full": "Fish"
+  },
+  "lineC": {
+    "easy": "Catch",
+    "full": "Catch"
+  },
+  "end": {
+    "easy": "Twenty years have passed. Try another plan and see what changes.",
+    "full": "Twenty years have passed. Try a different plan, and compare the two."
+  },
+  "last": {
+    "easy": "Your last plan",
+    "full": "Your last plan, for comparison"
+  },
+  "squares": {
+    "easy": "Squares protected",
+    "full": "Squares protected"
+  },
+  "how": {
+    "easy": "How this model works",
+    "full": "How this model works"
+  },
+  "model": {
+    "easy": "This is a simple model. Fish grow in number until each square is full. Big boats catch many. Small boats catch fewer. Fish swim to the next square when their own is crowded.",
+    "full": "This is a simple model. In each square, fish increase quickly at first, then more slowly as the square fills up. Big boats take a larger share than small boats, and move to the open squares when others close. Some fish swim into the squares next door."
+  },
+  "limits": {
+    "easy": "Real seas are harder. They have many kinds of fish, weather and rules.",
+    "full": "Real seas are far more complicated. This leaves out different kinds of fish, weather, warming, pollution and rules being broken. The numbers show the idea, not a forecast."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "In Mexico, one reserve really did this. Ten years later it had much more fish.",
+        "full": "It has happened for real. Local families have helped to protect Cabo Pulmo in Mexico. The weight of fish there became more than five times as much in ten years."
+      },
+      "fact": true,
+      "source": "c-cabo-pulmo"
+    },
+    {
+      "text": {
+        "easy": "Fish from a reserve can swim out, and boats nearby can catch more.",
+        "full": "Fish can spill over from a reserve into the water around it. Fishing boats often work along the edge."
+      },
+      "fact": true,
+      "source": "c-mpa"
+    },
+    {
+      "text": {
+        "easy": "People there now work with visitors and divers too.",
+        "full": "At Cabo Pulmo, divers and other visitors now bring work to people who once relied on fishing."
+      },
+      "fact": true,
+      "source": "c-cabo-wiki"
+    }
+  ],
+  "rule": {
+    "easy": "Which rule?",
+    "full": "Which rule will you use?"
+  },
+  "small": {
+    "easy": "Small boats only",
+    "full": "Small boats only"
+  },
+  "smalls": {
+    "easy": "Small boats only",
+    "full": "Squares for small boats only"
+  },
+  "harbour": {
+    "easy": "Squares near the harbour that Ama can fish",
+    "full": "Harbour squares where Ama can fish"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "ui": {
+    "who": {
+      "easy": "Which animal?",
+      "full": "Choose an animal"
+    },
+    "from": {
+      "easy": "Look from",
+      "full": "Look from"
+    },
+    "above": {
+      "easy": "Above",
+      "full": "Above"
+    },
+    "below": {
+      "easy": "Below",
+      "full": "Below"
+    },
+    "side": {
+      "easy": "The side",
+      "full": "The side"
+    },
+    "colour": {
+      "easy": "Its real colours",
+      "full": "Its real colouring"
+    },
+    "colourNote": {
+      "easy": "Turn this off to make it one plain grey.",
+      "full": "Turn it off to see the same animal in one plain grey."
+    },
+    "pic": {
+      "easy": "{name}, seen from {from}. {col}",
+      "full": "{name}, seen from {from}. {col}"
+    },
+    "on": {
+      "easy": "It has its real colours.",
+      "full": "It has its real colours."
+    },
+    "off": {
+      "easy": "It is plain grey.",
+      "full": "It is plain grey."
+    },
+    "seen": {
+      "easy": "Views you have tried: {n} of 3",
+      "full": "Views you have tried: {n} of 3"
+    },
+    "turn": {
+      "easy": "Use the buttons to change the view.",
+      "full": "Use the buttons to change the view."
+    }
+  },
+  "lead": {
+    "easy": "Many sea animals are dark on top and pale below. Look from each side to see why.",
+    "full": "Many sea animals are dark on top and pale underneath. Look from each direction, then switch the colouring off, and compare."
+  },
+  "animals": ["blue-shark", "orca", "emperor-penguin", "manta-ray"],
+  "views": {
+    "above": {
+      "easy": "From above, you look down into dark water. A dark back is hard to see.",
+      "full": "From above, you look down into dark water, and a dark back blends in with it."
+    },
+    "below": {
+      "easy": "From below, you look up at the bright surface. A pale belly is hard to see.",
+      "full": "From below, you look up towards the bright surface, and a pale belly stands out less."
+    },
+    "side": {
+      "easy": "From the side, sunlight brightens the back and leaves the belly in shadow. The colours even that out.",
+      "full": "From the side, sunlight brightens the back and leaves the belly in shade. Dark above and pale below evens this out, so the animal looks flatter and harder to see."
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "This is called countershading. Hunters have it, and so do the animals they hunt.",
+        "full": "This pattern is called countershading. It is found in many mammals, birds, reptiles and fish, in both hunters and hunted."
+      },
+      "source": "a-w-counter",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Scientists still discuss how much each part of it helps.",
+        "full": "Scientists still debate how it helps: blending in from above and below, looking flatter from the side, or both."
+      },
+      "source": "a-w-counter",
+      "fact": true
+    }
+  ]
+}

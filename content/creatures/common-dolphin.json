@@ -1,0 +1,198 @@
+{
+  "id": "common-dolphin",
+  "name": "Common dolphin",
+  "species": "Delphinus delphis",
+  "site": "sardinerun",
+  "group": "mammal",
+  "size": {
+    "metres": 2.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long.",
+      "full": "Adults are 1.9 to 2.5 metres long."
+    },
+    "source": "wikipedia-common-dolphin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 14,
+    "depth": [1, 45],
+    "speed": 2.5,
+    "shy": 1.5,
+    "breath": 60,
+    "special": ["leap", "hunt"],
+    "hunts": "sardine",
+    "group": true
+  },
+  "look": {
+    "easy": "It is dark on top and white below. Its sides have a yellow and grey pattern.",
+    "full": "A dark back and a white belly, with an hourglass pattern of yellow and grey on each side."
+  },
+  "hint": {
+    "easy": "Look for a fast group that goes up to breathe together.",
+    "full": "Watch for a fast group with yellow and grey sides, circling the sardines."
+  },
+  "facts": [
+    {
+      "id": "pod",
+      "behaviour": "swim",
+      "text": {
+        "easy": "They live in big groups.",
+        "full": "Common dolphins are often seen in groups of several hundred."
+      },
+      "source": "wikipedia-common-dolphin"
+    },
+    {
+      "id": "herd",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "They work together to round up sardines.",
+        "full": "During the sardine run, dolphins do most of the work of herding sardines into bait balls."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "whistle",
+      "text": {
+        "easy": "They whistle to each other.",
+        "full": "Common dolphins make whistles, which seem to help the group to stay together."
+      },
+      "source": "wikipedia-common-dolphin"
+    },
+    {
+      "id": "bow",
+      "text": {
+        "easy": "They like to ride the waves made by boats and whales.",
+        "full": "Common dolphins ride the waves pushed up by boats and even by large whales."
+      },
+      "source": "wikipedia-common-dolphin"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "They can dive 200 m down.",
+        "full": "They have been recorded diving to 200 metres."
+      },
+      "source": "wikipedia-common-dolphin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats many kinds of fish and squid."
+    },
+    "source": "wikipedia-common-dolphin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in many warm and mild seas.",
+      "full": "It lives in many of the world's warm and mild seas, including the coast of South Africa."
+    },
+    "source": "wikipedia-common-dolphin"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots of them. Fishing nets can still hurt them.",
+      "full": "Least Concern, although being caught in fishing nets by accident is a danger."
+    },
+    "source": "wikipedia-common-dolphin"
+  },
+  "quiz": [
+    {
+      "id": "team",
+      "ask": {
+        "easy": "How do dolphins catch sardines?",
+        "full": "How do dolphins hunt during the sardine run?"
+      },
+      "options": [
+        {
+          "easy": "They work together",
+          "full": "They herd the fish together"
+        },
+        {
+          "easy": "They use sticks",
+          "full": "They dig in the sand"
+        },
+        {
+          "easy": "They sing them to sleep",
+          "full": "They wait in caves"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They act as a team.",
+        "full": "Teamwork is important."
+      },
+      "why": {
+        "easy": "They round up the fish as a team.",
+        "full": "Together they herd the sardines into tight bait balls."
+      },
+      "source": "wikipedia-sardine-run"
+    },
+    {
+      "id": "talk",
+      "ask": {
+        "easy": "How do dolphins talk to each other?",
+        "full": "What sound helps common dolphins to stay together?"
+      },
+      "options": [
+        {
+          "easy": "They bark",
+          "full": "Barking"
+        },
+        {
+          "easy": "They ring bells",
+          "full": "Drumming"
+        },
+        {
+          "easy": "They whistle",
+          "full": "Whistling"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You can do it with your lips.",
+        "full": "It is a high, clear sound."
+      },
+      "why": {
+        "easy": "They whistle to each other.",
+        "full": "Their whistles seem to keep the group together."
+      },
+      "source": "wikipedia-common-dolphin"
+    },
+    {
+      "id": "group",
+      "ask": {
+        "easy": "How do they live?",
+        "full": "How are common dolphins often seen?"
+      },
+      "options": [
+        {
+          "easy": "Always alone",
+          "full": "Always alone"
+        },
+        {
+          "easy": "In big groups",
+          "full": "In groups of several hundred"
+        },
+        {
+          "easy": "In pairs on land",
+          "full": "Resting on the beach"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They have many friends.",
+        "full": "They are very sociable."
+      },
+      "why": {
+        "easy": "They live in big groups.",
+        "full": "Groups can contain hundreds of dolphins."
+      },
+      "source": "wikipedia-common-dolphin"
+    }
+  ],
+  "eats": ["sardine", "fish", "squid"],
+  "traits": ["breathes air", "has fins", "has live young", "swims in groups", "makes sounds"]
+}

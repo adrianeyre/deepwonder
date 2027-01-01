@@ -1,0 +1,203 @@
+{
+  "id": "toxochelys",
+  "name": "Toxochelys",
+  "species": "Toxochelys latiremis",
+  "say": "tok-soh-KEE-liss",
+  "site": "cretaceous",
+  "group": "reptile",
+  "size": {
+    "metres": 1.4,
+    "measure": "long",
+    "text": {
+      "easy": "Its shell was about 90 cm long. With its head, it was longer than you are tall.",
+      "full": "Its shell was about 90 centimetres long. With its head and tail, the one here is about 1.4 metres."
+    },
+    "source": "m-wikipedia-toxochelys"
+  },
+  "lived": {
+    "ago": [89, 66],
+    "source": "m-wikipedia-toxochelys"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 110],
+    "speed": 1,
+    "shy": 2,
+    "breath": 80,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It was a flat turtle with a wide head. It swam with flippers.",
+    "full": "An early sea turtle with a flat, oval shell, a wide, pointed head and fairly short flippers."
+  },
+  "hint": {
+    "easy": "Look for a flat, round shell in the open water.",
+    "full": "Search the open water for a flat, oval shell with a flipper at each corner."
+  },
+  "facts": [
+    {
+      "id": "first",
+      "text": {
+        "easy": "It is one of the very first sea turtles that we know.",
+        "full": "It is one of the oldest sea turtles known. It was partly like the sea turtles of today, and partly like other turtles."
+      },
+      "source": "m-wikipedia-toxochelys"
+    },
+    {
+      "id": "shell",
+      "text": {
+        "easy": "The bones of its shell were thin, with skin like leather on top.",
+        "full": "Its shell was made of thin bone under a leathery covering, so it was probably not much protection from sharks."
+      },
+      "source": "m-oceansofkansas-turtles",
+      "interpretation": true
+    },
+    {
+      "id": "bones",
+      "text": {
+        "easy": "People find its head and legs more often than its shell.",
+        "full": "Skulls and limb bones are found far more often than shells. The first whole skull was found in Kansas in about 1876."
+      },
+      "source": "m-oceansofkansas-turtles"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It had to come up to breathe, like sea turtles today.",
+        "full": "Sea turtles breathe air. Toxochelys did too, so it had to come up to the surface."
+      },
+      "source": "m-wikipedia-sea-turtle",
+      "interpretation": true
+    },
+    {
+      "id": "beach",
+      "text": {
+        "easy": "The mothers probably swam a very long way to lay eggs on a beach.",
+        "full": "Its fossils lie in the middle of the old sea, so females probably swam hundreds of kilometres to a sandy shore to lay their eggs."
+      },
+      "source": "m-oceansofkansas-turtles",
+      "interpretation": true
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It probably ate seaweed and jellyfish.",
+      "full": "It probably ate seaweed and jellyfish, and perhaps dead animals that floated in the sea."
+    },
+    "source": "m-oceansofkansas-turtles"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in a sea where North America is now.",
+      "full": "Its fossils are found in Kansas, South Dakota and Manitoba, which were once under the sea."
+    },
+    "source": "m-pbdb-toxochelys"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It lived about 80 million years ago. They all died out long ago.",
+      "full": "Extinct. It lived in the Late Cretaceous, the last part of the time of the dinosaurs."
+    },
+    "source": "m-wikipedia-toxochelys"
+  },
+  "quiz": [
+    {
+      "id": "kind",
+      "ask": {
+        "easy": "What kind of animal was it?",
+        "full": "What kind of animal was Toxochelys?"
+      },
+      "options": [
+        {
+          "easy": "A bird",
+          "full": "An early bird"
+        },
+        {
+          "easy": "A snail",
+          "full": "A giant snail"
+        },
+        {
+          "easy": "A sea turtle",
+          "full": "An early sea turtle"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It had a shell and flippers.",
+        "full": "Some of its relatives still swim in the sea."
+      },
+      "why": {
+        "easy": "It was one of the first sea turtles.",
+        "full": "It is one of the oldest sea turtles known."
+      },
+      "source": "m-wikipedia-toxochelys"
+    },
+    {
+      "id": "shell",
+      "ask": {
+        "easy": "What was on top of its shell?",
+        "full": "What covered the thin bone of its shell?"
+      },
+      "options": [
+        {
+          "easy": "Skin like leather",
+          "full": "A leathery covering"
+        },
+        {
+          "easy": "Grass",
+          "full": "A thick layer of grass"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Soft feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Some shoes are made of it.",
+        "full": "Shoes and belts are made of something like it."
+      },
+      "why": {
+        "easy": "It had skin like leather.",
+        "full": "The thin bone lay under a leathery covering."
+      },
+      "source": "m-oceansofkansas-turtles"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where did the mothers lay their eggs?",
+        "full": "Where did the females probably lay their eggs?"
+      },
+      "options": [
+        {
+          "easy": "In the deep sea",
+          "full": "In the deepest water"
+        },
+        {
+          "easy": "On a beach",
+          "full": "On a sandy shore"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a nest in a tree"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You can build sandcastles there.",
+        "full": "Sea turtles of today still go there."
+      },
+      "why": {
+        "easy": "They probably swam to a beach.",
+        "full": "They probably swam hundreds of kilometres to reach one."
+      },
+      "source": "m-oceansofkansas-turtles"
+    }
+  ],
+  "eats": ["seaweed", "jellyfish"],
+  "traits": ["is extinct", "breathes air", "has flippers", "has a shell", "lays eggs"]
+}

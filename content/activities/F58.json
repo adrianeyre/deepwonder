@@ -1,0 +1,128 @@
+{
+  "first": {
+    "easy": "Real ice diving needs special training.",
+    "full": "Real ice diving needs special training. Never go onto or under ice yourself."
+  },
+  "courses": [
+    {
+      "id": "under-ice",
+      "name": {
+        "easy": "Under the ice",
+        "full": "Under the ice"
+      },
+      "about": {
+        "easy": "Go down a hole in the ice. The yellow line leads back.",
+        "full": "Slip through a hole in the ice, and follow a yellow line that always leads home."
+      },
+      "label": {
+        "easy": "Real ice diving needs special training.",
+        "full": "Real ice diving needs special training."
+      },
+      "site": "antarctic",
+      "way": "scuba",
+      "season": "winter",
+      "exit": "hole",
+      "rope": true,
+      "visitors": [
+        {
+          "creature": "weddell-seal",
+          "at": [-16, 20, 18],
+          "count": 1,
+          "radius": 14
+        },
+        {
+          "creature": "adelie-penguin",
+          "at": [-20, 26, 24],
+          "count": 5,
+          "radius": 14
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-19, 24, 20],
+          "text": {
+            "easy": "Follow the yellow line.",
+            "full": "Follow the yellow line down from the hole. Your Buddy is right beside you."
+          },
+          "radius": 3.4,
+          "done": {
+            "text": {
+              "easy": "A line joins an ice diver to someone above.",
+              "full": "An ice diver wears a harness with a line. Somebody above the ice holds the other end the whole time."
+            },
+            "source": "d-ice",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [-10, 22, 14],
+          "text": {
+            "easy": "Look up. The ice is like a ceiling.",
+            "full": "Look up. Light comes through the thin ice, and the thick ice looks dark."
+          },
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [-24, 20, 6],
+          "text": {
+            "easy": "Watch for seals. They make their own holes.",
+            "full": "Keep following the line. Seals use these holes too."
+          },
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [-21.8, 28, 27.9],
+          "text": {
+            "easy": "Follow the line back to the hole.",
+            "full": "Follow the line back to the hole."
+          },
+          "radius": 3.4
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real ice diving needs special training. Never go on or under ice by yourself.",
+          "full": "Real ice diving needs special training and equipment, because there is often only one way in and out. Never walk on or swim under ice yourself."
+        },
+        "source": "d-ice",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "If someone falls through ice, stay off the ice and call 999.",
+        "full": "If somebody falls through ice, stay off it yourself and call 999 straight away."
+      },
+      "source": "rlss-winter-water-safety",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Real ice diving needs special training. Never go on or under ice by yourself.",
+        "full": "Real ice diving needs special training and equipment, because there is often only one way in and out. Never walk on or swim under ice yourself."
+      },
+      "source": "d-ice",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Divers can pull on the rope to ask for help. Five pulls means help!",
+        "full": "Divers and helpers send signals along the line. Five or more tugs is an emergency signal."
+      },
+      "source": "d-ice",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The green light and the yellow line always lead back to the hole.",
+        "full": "The hole is easy to find from anywhere. A green light points to it, the line leads to it, and going up always takes you back to it."
+      }
+    }
+  ]
+}

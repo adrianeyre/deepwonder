@@ -1,0 +1,502 @@
+{
+  "wikipedia-marine-iguana": {
+    "title": "Marine iguana",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Marine_iguana"
+  },
+  "wikipedia-galapagos-penguin": {
+    "title": "Galapagos penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Galapagos_penguin"
+  },
+  "adw-galapagos-penguin": {
+    "title": "Spheniscus mendiculus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Spheniscus_mendiculus/"
+  },
+  "wikipedia-scalloped-hammerhead": {
+    "title": "Scalloped hammerhead",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scalloped_hammerhead"
+  },
+  "noaa-hammerhead": {
+    "title": "Scalloped Hammerhead Shark",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/scalloped-hammerhead-shark"
+  },
+  "wikipedia-galapagos-sea-lion": {
+    "title": "Galápagos sea lion",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_sea_lion"
+  },
+  "adw-galapagos-sea-lion": {
+    "title": "Zalophus wollebaeki",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Zalophus_wollebaeki/"
+  },
+  "fishbase-ogcocephalus-darwini": {
+    "title": "Ogcocephalus darwini",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Ogcocephalus-darwini.html"
+  },
+  "wikipedia-red-lipped-batfish": {
+    "title": "Red-lipped batfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Red-lipped_batfish"
+  },
+  "wikipedia-holacanthus-passer": {
+    "title": "Holacanthus passer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Holacanthus_passer"
+  },
+  "fishbase-holacanthus-passer": {
+    "title": "Holacanthus passer",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Holacanthus-passer.html"
+  },
+  "wikipedia-pseudoliparis-swirei": {
+    "title": "Pseudoliparis swirei",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pseudoliparis_swirei"
+  },
+  "fishbase-pseudoliparis-swirei": {
+    "title": "Pseudoliparis swirei",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pseudoliparis-swirei.html"
+  },
+  "plos-hirondellea-wood": {
+    "title": "The Hadal Amphipod Hirondellea gigas Possessing a Unique Cellulase for Digesting Wooden Debris Buried in the Deepest Seafloor",
+    "publisher": "PLOS ONE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0042727"
+  },
+  "wikipedia-hirondellea-gigas": {
+    "title": "Hirondellea gigas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hirondellea_gigas"
+  },
+  "sealifebase-hirondellea-gigas": {
+    "title": "Hirondellea gigas",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Hirondellea-gigas.html"
+  },
+  "mbari-sea-pig": {
+    "title": "Sea pig",
+    "publisher": "Monterey Bay Aquarium Research Institute",
+    "url": "https://www.mbari.org/animal/sea-pig/"
+  },
+  "echinoblog-challenger-deep": {
+    "title": "Biology we have learned from James Cameron's DeepSea Challenger Expedition",
+    "publisher": "The Echinoblog",
+    "url": "http://echinoblog.blogspot.com/2015/07/biology-we-have-learned-from-james.html"
+  },
+  "wikipedia-sea-cucumber": {
+    "title": "Sea cucumber",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_cucumber"
+  },
+  "sealifebase-benthesicymus-crenatus": {
+    "title": "Benthesicymus crenatus",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Benthesicymus-crenatus.html"
+  },
+  "swan-2021-hadal-decapods": {
+    "title": "Worldwide distribution and depth limits of decapod crustaceans across the abyssal-hadal transition zone",
+    "publisher": "Journal of Crustacean Biology",
+    "url": "https://caladanoceanic.com/wp-content/uploads/2021/02/Swan-et-al-2021.pdf"
+  },
+  "wikipedia-amazon-river-dolphin": {
+    "title": "Amazon river dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amazon_river_dolphin"
+  },
+  "wikipedia-red-bellied-piranha": {
+    "title": "Red-bellied piranha",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Red-bellied_piranha"
+  },
+  "fishbase-pygocentrus-nattereri": {
+    "title": "Pygocentrus nattereri",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pygocentrus-nattereri.html"
+  },
+  "wikipedia-silver-arowana": {
+    "title": "Silver arowana",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silver_arowana"
+  },
+  "fishbase-osteoglossum-bicirrhosum": {
+    "title": "Osteoglossum bicirrhosum",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Osteoglossum-bicirrhosum.html"
+  },
+  "wikipedia-giant-otter": {
+    "title": "Giant otter",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_otter"
+  },
+  "wikipedia-amazonian-manatee": {
+    "title": "Amazonian manatee",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amazonian_manatee"
+  },
+  "adw-amazonian-manatee": {
+    "title": "Trichechus inunguis",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Trichechus_inunguis/"
+  },
+  "wikipedia-tambaqui": {
+    "title": "Tambaqui",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tambaqui"
+  },
+  "wikipedia-baikal-seal": {
+    "title": "Baikal seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Baikal_seal"
+  },
+  "wikipedia-comephorus": {
+    "title": "Comephorus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Comephorus"
+  },
+  "fishbase-comephorus-baikalensis": {
+    "title": "Comephorus baikalensis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Comephorus-baikalensis.html"
+  },
+  "wikipedia-omul": {
+    "title": "Omul",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Omul"
+  },
+  "fishbase-acipenser-baerii": {
+    "title": "Acipenser baerii",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Acipenser-baerii.html"
+  },
+  "wikipedia-siberian-sturgeon": {
+    "title": "Siberian sturgeon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Siberian_sturgeon"
+  },
+  "chapelle-2002-amphipods": {
+    "title": "Antarctic and Baikal Amphipods: A Key for Understanding Polar Gigantism",
+    "publisher": "Université Catholique de Louvain",
+    "url": "https://www.vliz.be/imisdocs/publications/251275.pdf"
+  },
+  "fishbase-cottocomephorus-grewingkii": {
+    "title": "Cottocomephorus grewingkii",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Cottocomephorus-grewingkii.html"
+  },
+  "wikipedia-cottocomephorus": {
+    "title": "Cottocomephorus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cottocomephorus"
+  },
+  "wikipedia-basking-shark": {
+    "title": "Basking shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Basking_shark"
+  },
+  "wikipedia-grey-seal": {
+    "title": "Grey seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Grey_seal"
+  },
+  "noaa-grey-seal": {
+    "title": "Gray Seal",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/gray-seal"
+  },
+  "wikipedia-lion-s-mane-jellyfish": {
+    "title": "Lion's mane jellyfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lion%27s_mane_jellyfish"
+  },
+  "sealifebase-cyanea-capillata": {
+    "title": "Cyanea capillata",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Cyanea-capillata.html"
+  },
+  "wikipedia-atlantic-puffin": {
+    "title": "Atlantic puffin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_puffin"
+  },
+  "rspb-puffin": {
+    "title": "Puffin",
+    "publisher": "RSPB",
+    "url": "https://www.rspb.org.uk/birds-and-wildlife/puffin"
+  },
+  "wikipedia-cancer-pagurus": {
+    "title": "Cancer pagurus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cancer_pagurus"
+  },
+  "wikipedia-cuckoo-wrasse": {
+    "title": "Cuckoo wrasse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cuckoo_wrasse"
+  },
+  "fishbase-labrus-mixtus": {
+    "title": "Labrus mixtus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Labrus-mixtus.html"
+  },
+  "wikipedia-blue-whale": {
+    "title": "Blue whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_whale"
+  },
+  "noaa-blue-whale": {
+    "title": "Blue Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/blue-whale"
+  },
+  "wikipedia-ocean-sunfish": {
+    "title": "Ocean sunfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ocean_sunfish"
+  },
+  "fishbase-kajikia-albida": {
+    "title": "Kajikia albida",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Kajikia-albida.html"
+  },
+  "wikipedia-atlantic-white-marlin": {
+    "title": "Atlantic white marlin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Atlantic_white_marlin"
+  },
+  "wikipedia-blue-shark": {
+    "title": "Blue shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_shark"
+  },
+  "fishbase-thunnus-albacares": {
+    "title": "Thunnus albacares",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Thunnus-albacares.html"
+  },
+  "wikipedia-yellowfin-tuna": {
+    "title": "Yellowfin tuna",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Yellowfin_tuna"
+  },
+  "noaa-man-o-war": {
+    "title": "What is a Portuguese Man o' War?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html"
+  },
+  "wikipedia-portuguese-man-o-war": {
+    "title": "Portuguese man o' war",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Portuguese_man_o%27_war"
+  },
+  "sealifebase-physalia-physalis": {
+    "title": "Physalia physalis",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Physalia-physalis.html"
+  },
+  "wikipedia-sargassum-fish": {
+    "title": "Sargassum fish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sargassum_fish"
+  },
+  "fishbase-histrio-histrio": {
+    "title": "Histrio histrio",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Histrio-histrio.html"
+  },
+  "wikipedia-portunus-sayi": {
+    "title": "Portunus sayi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Portunus_sayi"
+  },
+  "sealifebase-portunus-sayi": {
+    "title": "Portunus sayi",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Portunus-sayi.html"
+  },
+  "fishbase-syngnathus-pelagicus": {
+    "title": "Syngnathus pelagicus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Syngnathus-pelagicus.html"
+  },
+  "wikipedia-syngnathus-pelagicus": {
+    "title": "Syngnathus pelagicus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Syngnathus_pelagicus"
+  },
+  "wikipedia-loggerhead-sea-turtle": {
+    "title": "Loggerhead sea turtle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle"
+  },
+  "noaa-sargasso-sea": {
+    "title": "What is the Sargasso Sea?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/sargassosea.html"
+  },
+  "noaa-loggerhead": {
+    "title": "Loggerhead Turtle",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/loggerhead-turtle"
+  },
+  "wikipedia-mahi-mahi": {
+    "title": "Mahi-mahi",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mahi-mahi"
+  },
+  "noaa-mahi-mahi": {
+    "title": "Atlantic Mahi Mahi",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/atlantic-mahi-mahi"
+  },
+  "wikipedia-european-eel": {
+    "title": "European eel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_eel"
+  },
+  "wikipedia-whale-shark": {
+    "title": "Whale shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whale_shark"
+  },
+  "isra-cocos-seamounts": {
+    "title": "Cocos Island and Seamounts",
+    "publisher": "Important Shark and Ray Areas",
+    "url": "https://sharkrayareas.org/wp-content/uploads/isra-factsheets/12CentralSouthPacific/Cocos-Island-and-Seamounts-12CentralSouthPacific.pdf"
+  },
+  "wikipedia-silky-shark": {
+    "title": "Silky shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Silky_shark"
+  },
+  "cocos-submersible-decade": {
+    "title": "A decade of submersible observations revealed temporal trends in elasmobranchs in a remote island of the Eastern Tropical Pacific Ocean",
+    "publisher": "Scientific Reports",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11178919/"
+  },
+  "fishbase-caranx-sexfasciatus": {
+    "title": "Caranx sexfasciatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Caranx-sexfasciatus.html"
+  },
+  "wikipedia-bigeye-trevally": {
+    "title": "Bigeye trevally",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bigeye_trevally"
+  },
+  "noaa-wahoo": {
+    "title": "Pacific Wahoo",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/pacific-wahoo"
+  },
+  "wikipedia-wahoo": {
+    "title": "Wahoo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wahoo"
+  },
+  "fishbase-acanthocybium-solandri": {
+    "title": "Acanthocybium solandri",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Acanthocybium-solandri.html"
+  },
+  "wikipedia-round-ribbontail-ray": {
+    "title": "Round ribbontail ray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Round_ribbontail_ray"
+  },
+  "fishbase-taeniurops-meyeni": {
+    "title": "Taeniurops meyeni",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Taeniurops-meyeni.html"
+  },
+  "wikipedia-prickly-shark": {
+    "title": "Prickly shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Prickly_shark"
+  },
+  "fishbase-echinorhinus-cookei": {
+    "title": "Echinorhinus cookei",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Echinorhinus-cookei.html"
+  },
+  "long-2011-prickly-shark": {
+    "title": "Tropical Eastern Pacific Records of the Prickly Shark, Echinorhinus cookei",
+    "publisher": "Pacific Science",
+    "url": "https://www.calacademy.org/sites/default/files/assets/ibss/departments/ichthyology/long_et_al_2011_echinorhinus.pdf"
+  },
+  "wikipedia-mexican-blind-brotula": {
+    "title": "Mexican blind brotula",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mexican_blind_brotula"
+  },
+  "fishbase-typhliasina-pearsei": {
+    "title": "Typhliasina pearsei",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Typhliasina-pearsei.html"
+  },
+  "wikipedia-ophisternon-infernale": {
+    "title": "Ophisternon infernale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ophisternon_infernale"
+  },
+  "wikipedia-xibalbanus-tulumensis": {
+    "title": "Xibalbanus tulumensis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Xibalbanus_tulumensis"
+  },
+  "wikipedia-remipedia": {
+    "title": "Remipedia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Remipedia"
+  },
+  "wikipedia-astyanax-altior": {
+    "title": "Astyanax altior",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Astyanax_altior"
+  },
+  "wikipedia-mexican-tetra": {
+    "title": "Mexican tetra",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mexican_tetra"
+  },
+  "nature-typhlatya": {
+    "title": "Distribution patterns, carbon sources and niche partitioning in cave shrimps (Atyidae: Typhlatya)",
+    "publisher": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-020-69562-2"
+  },
+  "pensoft-typhlatya": {
+    "title": "How Tiny Cave Shrimps Power the Underworld of the Yucatan",
+    "publisher": "Pensoft Publishers",
+    "url": "https://blog.pensoft.net/2026/04/20/how-tiny-cave-shrimps-power-the-underworld-of-the-yucatan/"
+  },
+  "frontiers-typhlatya": {
+    "title": "Physiological characterization of Typhlatya cave shrimps: linking habitat with aerobic metabolism",
+    "publisher": "Frontiers in Marine Science",
+    "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.892274/full"
+  },
+  "wikipedia-typhlatya": {
+    "title": "Typhlatya",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Typhlatya"
+  },
+  "wikipedia-mayan-cichlid": {
+    "title": "Mayan cichlid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mayan_cichlid"
+  },
+  "ecosur-cenote-fishes": {
+    "title": "La ictiofauna cenotícola más relevante de la península de Yucatán",
+    "publisher": "ECOSUR",
+    "url": "https://www.ecosur.mx/wp-content/uploads/2021/01/La-ictiofauna-cenot%C3%ADcola-peces-de-cenote-m%C3%A1s-relevante-de-la-pen%C3%ADnsula-de-Yucat%C3%A1n.pdf"
+  },
+  "fishbase-mayaheros-urophthalmus": {
+    "title": "Mayaheros urophthalmus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Mayaheros-urophthalmus.html"
+  }
+}

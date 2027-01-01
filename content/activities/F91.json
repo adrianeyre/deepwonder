@@ -1,0 +1,86 @@
+{
+  "courses": [
+    {
+      "id": "transect",
+      "name": {
+        "easy": "Count the reef",
+        "full": "Count the reef"
+      },
+      "about": {
+        "easy": "Swim along the line and count the animals.",
+        "full": "Swim along a yellow line, and count what you see close to it."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [-34, 2.4, 37],
+      "face": 90,
+      "rope": true,
+      "only": ["parrotfish", "green-turtle", "giant-clam", "blacktip-reef-shark"],
+      "pads": [[-10, 34, 34, -7]],
+      "visitors": [
+        {
+          "creature": "parrotfish",
+          "at": [-14, 2, 34],
+          "radius": 16
+        },
+        {
+          "creature": "giant-clam",
+          "at": [-6, 0.2, 34],
+          "radius": 1
+        },
+        {
+          "creature": "green-turtle",
+          "at": [2, 3, 34],
+          "radius": 14
+        }
+      ],
+      "steps": [
+        {
+          "kind": "count",
+          "at": [-32, 1.6, 34],
+          "to": [14, 1.6, 34],
+          "text": {
+            "easy": "Swim along the yellow line. Press + when you see an animal near it.",
+            "full": "Swim slowly along the yellow line. Press + for each animal within about 6 metres of it, and count each one only once."
+          },
+          "hint": {
+            "easy": "Go slowly. Look left and right.",
+            "full": "Go slowly and look to both sides. Ignore animals that catch you up from behind."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Swim the same line each time. Then you can compare.",
+          "full": "Scientists count along a fixed path called a transect. Counting the same path in the same way is what makes one survey fair to compare with the next."
+        },
+        "source": "d-transect",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Swim the same line each time. Then you can compare.",
+        "full": "Scientists count along a fixed path called a transect. Counting the same path in the same way is what makes one survey fair to compare with the next."
+      },
+      "source": "d-transect",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Real volunteers count reef animals like this.",
+        "full": "Volunteer divers in more than 80 countries survey reefs for Reef Check. They swim along a 100-metre line at the same place, every year or more often."
+      },
+      "source": "d-reefcheck",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Your numbers stay on this device.",
+        "full": "Your results are saved in your profile on this device. They are never sent anywhere."
+      }
+    }
+  ]
+}

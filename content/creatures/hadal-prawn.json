@@ -1,0 +1,184 @@
+{
+  "id": "hadal-prawn",
+  "name": "Hadal prawn",
+  "species": "Benthesicymus crenatus",
+  "site": "mariana",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.18,
+    "measure": "long",
+    "text": {
+      "easy": "It can grow to about 20 cm. That is as long as a pencil.",
+      "full": "It can grow to about 20 centimetres long."
+    },
+    "source": "sealifebase-benthesicymus-crenatus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [6000, 7700],
+    "speed": 0.6,
+    "shy": 1.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a big prawn with long, thin feelers.",
+    "full": "A large, slender prawn with long feelers and thin legs."
+  },
+  "hint": {
+    "easy": "Look for long feelers on the way down, before the deepest part.",
+    "full": "Watch between 6,000 and 7,700 metres for a swimmer with very long feelers."
+  },
+  "facts": [
+    {
+      "id": "record",
+      "text": {
+        "easy": "It swims deeper than almost any other prawn we know.",
+        "full": "Prawns of this kind were filmed 7,716 metres down in the Mariana Trench. In 2021, scientists wrote that no prawn or crab had been seen deeper."
+      },
+      "source": "swan-2021-hadal-decapods"
+    },
+    {
+      "id": "hunt",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It comes to find tiny animals to eat.",
+        "full": "When food falls to the seabed, amphipods gather there. The prawn comes to eat the amphipods."
+      },
+      "source": "swan-2021-hadal-decapods"
+    },
+    {
+      "id": "trenches",
+      "text": {
+        "easy": "It lives in deep trenches in more than one ocean.",
+        "full": "Prawns like this have been filmed in eight ocean trenches, including one in the Atlantic."
+      },
+      "source": "swan-2021-hadal-decapods"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals called amphipods.",
+      "full": "Cameras have filmed it preying on amphipods."
+    },
+    "source": "swan-2021-hadal-decapods"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in very deep water, such as the Mariana Trench.",
+      "full": "It lives in very deep water, including the Mariana, Kermadec and Tonga trenches."
+    },
+    "source": "swan-2021-hadal-decapods"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked how many there are.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-benthesicymus-crenatus"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does this prawn eat?",
+        "full": "What has it been filmed eating?"
+      },
+      "options": [
+        {
+          "easy": "Tiny animals",
+          "full": "Amphipods"
+        },
+        {
+          "easy": "Leaves",
+          "full": "Leaves"
+        },
+        {
+          "easy": "Whales",
+          "full": "Whales"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are smaller than the prawn.",
+        "full": "They are small crustaceans."
+      },
+      "why": {
+        "easy": "It eats tiny amphipods.",
+        "full": "It comes to eat amphipods that gather around food."
+      },
+      "source": "swan-2021-hadal-decapods"
+    },
+    {
+      "id": "record",
+      "ask": {
+        "easy": "What is special about this prawn?",
+        "full": "Which record did this kind of prawn set?"
+      },
+      "options": [
+        {
+          "easy": "It can fly",
+          "full": "The fastest swimmer"
+        },
+        {
+          "easy": "It lives very deep",
+          "full": "The deepest prawn or crab ever filmed at the time"
+        },
+        {
+          "easy": "It is as big as a car",
+          "full": "The largest prawn"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think about where it lives.",
+        "full": "Think about where it lives."
+      },
+      "why": {
+        "easy": "It lives deeper than most other prawns.",
+        "full": "It was filmed 7,716 metres down."
+      },
+      "source": "swan-2021-hadal-decapods"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "In which kind of place does it live?"
+      },
+      "options": [
+        {
+          "easy": "A rock pool",
+          "full": "Rock pools"
+        },
+        {
+          "easy": "A lake",
+          "full": "Lakes"
+        },
+        {
+          "easy": "A deep trench",
+          "full": "Ocean trenches"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is very dark there.",
+        "full": "It is very dark there."
+      },
+      "why": {
+        "easy": "It lives in the deep dark sea.",
+        "full": "It has been filmed in eight different trenches."
+      },
+      "source": "swan-2021-hadal-decapods"
+    }
+  ],
+  "eats": ["amphipods"],
+  "traits": [
+    "has a hard shell",
+    "has lots of legs",
+    "has long feelers",
+    "lives in the deep sea",
+    "lives in the dark"
+  ]
+}

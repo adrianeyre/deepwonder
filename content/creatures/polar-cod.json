@@ -1,0 +1,187 @@
+{
+  "id": "polar-cod",
+  "name": "Polar cod",
+  "species": "Boreogadus saida",
+  "site": "arctic",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 25 cm long.",
+      "full": "It is commonly about 25 centimetres long, and can reach 40."
+    },
+    "source": "fishbase-boreogadus-saida"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 120,
+    "depth": [2, 190],
+    "speed": 0.7,
+    "shy": 1.2,
+    "special": ["hide", "feed"],
+    "underIce": true
+  },
+  "look": {
+    "easy": "It is a slim fish, brown on top and silver below.",
+    "full": "A slender fish with a brownish back, silvery sides and a deeply forked tail."
+  },
+  "hint": {
+    "easy": "Look just under the ice for lots of small, silvery fish.",
+    "full": "Look beneath the ice, where small silvery fish may be sheltering."
+  },
+  "facts": [
+    {
+      "id": "freeze",
+      "text": {
+        "easy": "Its blood has something special in it, so it does not freeze.",
+        "full": "Special antifreeze proteins in its blood stop ice crystals from forming."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "Young ones can shelter in gaps in the ice.",
+        "full": "Some young polar cod live in small spaces inside the sea ice."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    },
+    {
+      "id": "food",
+      "text": {
+        "easy": "Many Arctic animals eat it. It is very important.",
+        "full": "It is a main food for narwhals, belugas and ringed seals."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    },
+    {
+      "id": "two",
+      "text": {
+        "easy": "Some people call it Arctic cod.",
+        "full": "This fish is known as polar cod or Arctic cod, depending on where you live."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats plankton and tiny shrimp-like animals.",
+      "full": "It eats plankton, including tiny crustaceans such as copepods and amphipods."
+    },
+    "source": "wikipedia-boreogadus-saida"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives all around the icy Arctic.",
+      "full": "It lives all around the Arctic Ocean, and in nearby cold seas."
+    },
+    "source": "fishbase-boreogadus-saida"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "fishbase-boreogadus-saida"
+  },
+  "quiz": [
+    {
+      "id": "blood",
+      "ask": {
+        "easy": "What does its blood do?",
+        "full": "Why does a polar cod not freeze?"
+      },
+      "options": [
+        {
+          "easy": "It glows",
+          "full": "Its blood is very hot"
+        },
+        {
+          "easy": "It stops ice",
+          "full": "Antifreeze in its blood"
+        },
+        {
+          "easy": "It sings",
+          "full": "It wears thick fur"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is useful in very cold water.",
+        "full": "It is something in its blood."
+      },
+      "why": {
+        "easy": "Its blood keeps the ice away.",
+        "full": "Antifreeze proteins stop ice crystals from forming."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    },
+    {
+      "id": "who",
+      "ask": {
+        "easy": "Who eats polar cod?",
+        "full": "Which animals depend on polar cod for food?"
+      },
+      "options": [
+        {
+          "easy": "Parrots and monkeys",
+          "full": "Parrots and monkeys"
+        },
+        {
+          "easy": "Cows and sheep",
+          "full": "Cows and sheep"
+        },
+        {
+          "easy": "Seals and whales",
+          "full": "Seals, narwhals and belugas"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They live in the Arctic too.",
+        "full": "They share its icy home."
+      },
+      "why": {
+        "easy": "Many Arctic animals eat it.",
+        "full": "It is a main food for many Arctic mammals."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    },
+    {
+      "id": "hide",
+      "ask": {
+        "easy": "Where can young ones hide?",
+        "full": "Where do some young polar cod shelter?"
+      },
+      "options": [
+        {
+          "easy": "In the ice",
+          "full": "In gaps inside the sea ice"
+        },
+        {
+          "easy": "In a tree",
+          "full": "Among tree roots"
+        },
+        {
+          "easy": "In a nest",
+          "full": "In a nest of feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is cold and white.",
+        "full": "It floats on top of the Arctic Ocean."
+      },
+      "why": {
+        "easy": "Gaps in the ice are good places to hide.",
+        "full": "Small spaces in the ice give them shelter."
+      },
+      "source": "wikipedia-boreogadus-saida"
+    }
+  ],
+  "eats": ["plankton", "crustacean"],
+  "traits": ["has fins", "has scales", "lives in cold water", "swims in groups", "does not freeze"]
+}

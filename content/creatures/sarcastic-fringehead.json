@@ -1,0 +1,198 @@
+{
+  "id": "sarcastic-fringehead",
+  "name": "Sarcastic fringehead",
+  "species": "Neoclinus blanchardi",
+  "site": "kelp",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a pencil.",
+      "full": "Most are between 8 and 20 centimetres long. The largest are about 30 centimetres long."
+    },
+    "source": "m-aop-fringehead"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 4,
+    "depth": [5, 30],
+    "speed": 0.25,
+    "shy": 0.7,
+    "hugsBottom": true,
+    "buries": true,
+    "special": ["gape", "hide"]
+  },
+  "look": {
+    "easy": "It is brown, with a big head, big eyes and a huge mouth. It has little fringes over its eyes.",
+    "full": "A long brown fish with pale blotches, a very large head and mouth, and fringes like tiny branches above its eyes."
+  },
+  "hint": {
+    "easy": "Look on the sand for a big head with a very big mouth.",
+    "full": "Search the sand near the rocks for a small fish with fringes over its eyes. Go slowly, and wait."
+  },
+  "facts": [
+    {
+      "id": "mouth",
+      "behaviour": "gape",
+      "text": {
+        "easy": "It opens its mouth very, very wide. That tells other fish to go away.",
+        "full": "Males open their huge mouths to warn others away. An open mouth can be four times as large as a closed one."
+      },
+      "source": "m-w-fringehead"
+    },
+    {
+      "id": "home",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It lives in an empty shell or a hole. Only its head sticks out.",
+        "full": "It lives in an empty shell, an old burrow or a crack, and sometimes in a bottle. Often it backs in, tail first."
+      },
+      "source": "m-aop-fringehead"
+    },
+    {
+      "id": "wrestle",
+      "text": {
+        "easy": "Two of them push their open mouths together. The biggest one wins.",
+        "full": "When two of them want the same home, they press their open mouths together. This shows them which fish is larger."
+      },
+      "source": "m-w-fringehead"
+    },
+    {
+      "id": "fringe",
+      "text": {
+        "easy": "The fringes over its eyes gave it its name.",
+        "full": "The word “fringehead” comes from the wavy fringes above its eyes."
+      },
+      "source": "m-aop-fringehead"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The dad looks after the eggs.",
+        "full": "A mother lays about 3,000 eggs in a burrow or under a rock. The father guards them until they hatch."
+      },
+      "source": "m-w-fringehead"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small sea animals. Sometimes it eats squid eggs.",
+      "full": "It mostly eats crustaceans and tiny drifting animals. When squid lay their eggs, it eats large numbers of those."
+    },
+    "source": "m-w-fringehead"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast of California and Mexico.",
+      "full": "It lives from San Francisco in California to Cedros Island in Mexico, 3 to 73 metres deep."
+    },
+    "source": "m-aop-fringehead"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists are not worried about it.",
+      "full": "Least Concern. People do little harm to it, and part of its home is protected."
+    },
+    "source": "m-w-fringehead"
+  },
+  "quiz": [
+    {
+      "id": "wide",
+      "ask": {
+        "easy": "What does it do to say “go away”?",
+        "full": "How does a male warn another fish to stay away?"
+      },
+      "options": [
+        {
+          "easy": "It opens its mouth wide",
+          "full": "It opens its huge mouth"
+        },
+        {
+          "easy": "It sings",
+          "full": "It makes a cloud of ink"
+        },
+        {
+          "easy": "It turns blue",
+          "full": "It jumps out of the water"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its big head.",
+        "full": "Think about the largest part of its head."
+      },
+      "why": {
+        "easy": "It opens its very big mouth.",
+        "full": "It opens a mouth that can grow to four times its closed size."
+      },
+      "source": "m-w-fringehead"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "Which of these could be its home?"
+      },
+      "options": [
+        {
+          "easy": "In a nest in a tree",
+          "full": "A nest in the kelp"
+        },
+        {
+          "easy": "In an ice cave",
+          "full": "A hole in the ice"
+        },
+        {
+          "easy": "In an empty shell",
+          "full": "An empty shell"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "A snail may have lived there first.",
+        "full": "Another animal made it and has left."
+      },
+      "why": {
+        "easy": "It lives in an empty shell or a hole.",
+        "full": "It lives in empty shells, old burrows and cracks."
+      },
+      "source": "m-aop-fringehead"
+    },
+    {
+      "id": "guard",
+      "ask": {
+        "easy": "Who looks after the eggs?",
+        "full": "Who guards the eggs until they hatch?"
+      },
+      "options": [
+        {
+          "easy": "The mum",
+          "full": "The mother"
+        },
+        {
+          "easy": "The dad",
+          "full": "The father"
+        },
+        {
+          "easy": "Nobody",
+          "full": "Nobody at all"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is not the mum.",
+        "full": "It is not the parent that lays them."
+      },
+      "why": {
+        "easy": "The dad guards the eggs.",
+        "full": "The father guards about 3,000 eggs."
+      },
+      "source": "m-w-fringehead"
+    }
+  ],
+  "eats": ["small crustaceans", "squid eggs", "plankton"],
+  "traits": ["has fins", "has a big mouth", "lives near the bottom", "lives in a den", "lays eggs"],
+  "hides": true
+}

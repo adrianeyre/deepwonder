@@ -1,0 +1,207 @@
+{
+  "id": "adelie-penguin",
+  "name": "Adélie penguin",
+  "species": "Pygoscelis adeliae",
+  "say": "a-DAY-lee penguin",
+  "site": "antarctic",
+  "group": "bird",
+  "size": {
+    "metres": 0.7,
+    "measure": "tall",
+    "text": {
+      "easy": "It stands about 70 cm tall. That is about as high as a table.",
+      "full": "Adults stand about 70 centimetres tall and weigh between 3 and 6 kilograms."
+    },
+    "source": "aad-adelie-penguin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 12,
+    "depth": [1, 40],
+    "speed": 2.2,
+    "shy": 2,
+    "breath": 45,
+    "special": ["toboggan"],
+    "haulsOut": true,
+    "ashore": true,
+    "group": true,
+    "seasons": ["spring", "summer", "autumn"]
+  },
+  "season": {
+    "text": {
+      "easy": "In winter it moves north, where there is some sunlight.",
+      "full": "In winter, most Adélies move north through the pack ice, to places that have light for at least part of the day."
+    },
+    "source": "w-adelie-penguin"
+  },
+  "look": {
+    "easy": "It is black and white, with a white ring around each eye.",
+    "full": "A black head and back, a clean white front and a white ring around each eye."
+  },
+  "hint": {
+    "easy": "Look for a busy group of small birds. Each has a white ring round its eye.",
+    "full": "Watch for a quick group near the ice, and look for white rings around the eyes."
+  },
+  "facts": [
+    {
+      "id": "toboggan",
+      "behaviour": "toboggan",
+      "text": {
+        "easy": "On snowy ice, it slides along on its tummy.",
+        "full": "When there is enough snow on the ice, Adélies like to drop onto their bellies and toboggan."
+      },
+      "source": "aad-adelie-penguin"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "It makes a nest out of little stones.",
+        "full": "In spring, Adélies build their nests from pebbles that they find on dry land."
+      },
+      "source": "aad-adelie-penguin"
+    },
+    {
+      "id": "ice-walk",
+      "text": {
+        "easy": "It can walk a long way over the ice to get home.",
+        "full": "They are determined walkers, and cross many kilometres of ice to return to their colonies."
+      },
+      "source": "aad-adelie-penguin"
+    },
+    {
+      "id": "winter",
+      "text": {
+        "easy": "In winter, it moves to where there is some sunlight.",
+        "full": "In winter, most Adélies move north through the pack ice to places that have light for at least part of the day."
+      },
+      "source": "w-adelie-penguin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mostly krill, and some fish.",
+      "full": "Mainly Antarctic krill, with fish and other small crustaceans."
+    },
+    "source": "aad-adelie-penguin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives around the coast of Antarctica.",
+      "full": "The coast of Antarctica and the ice around it."
+    },
+    "source": "aad-adelie-penguin"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are millions of them.",
+      "full": "Least Concern. There were thought to be more than 10 million adults in 2020."
+    },
+    "source": "w-adelie-penguin"
+  },
+  "quiz": [
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What does it build its nest from?",
+        "full": "What does an Adélie penguin use to build its nest?"
+      },
+      "options": [
+        {
+          "easy": "Sticks",
+          "full": "Twigs"
+        },
+        {
+          "easy": "Snow",
+          "full": "Snow"
+        },
+        {
+          "easy": "Stones",
+          "full": "Pebbles"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are small and hard.",
+        "full": "No trees grow there, so it uses something from the ground."
+      },
+      "why": {
+        "easy": "It collects little stones.",
+        "full": "It gathers pebbles from dry land."
+      },
+      "source": "aad-adelie-penguin"
+    },
+    {
+      "id": "slide",
+      "ask": {
+        "easy": "How does it slide on the ice?",
+        "full": "How does an Adélie travel quickly over snowy ice?"
+      },
+      "options": [
+        {
+          "easy": "On its tummy",
+          "full": "It slides on its belly"
+        },
+        {
+          "easy": "On its back",
+          "full": "It rolls on its back"
+        },
+        {
+          "easy": "On skates",
+          "full": "It hops on one foot"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a sledge.",
+        "full": "The word is toboggan."
+      },
+      "why": {
+        "easy": "It slides on its tummy like a sledge.",
+        "full": "It drops onto its belly and toboggans."
+      },
+      "source": "aad-adelie-penguin"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What is its main food?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Krill",
+          "full": "Krill"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are small and swim in a big swarm.",
+        "full": "It lives in huge swarms and looks like a shrimp."
+      },
+      "why": {
+        "easy": "It eats lots of krill.",
+        "full": "Krill is its main food."
+      },
+      "source": "aad-adelie-penguin"
+    }
+  ],
+  "eats": ["krill", "small fish"],
+  "traits": [
+    "has feathers",
+    "breathes air",
+    "lays eggs",
+    "lives in cold water",
+    "lives in a group",
+    "cannot fly",
+    "is black and white"
+  ]
+}

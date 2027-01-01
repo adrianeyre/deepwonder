@@ -1,0 +1,116 @@
+{
+  "how": {
+    "easy": "First hear the whale. Then make the same shape with your voice.",
+    "full": "Listen to a whale and study its pattern. Then try to draw the same shape with your own voice."
+  },
+  "choose": {
+    "easy": "Choose a singer",
+    "full": "Choose a singer"
+  },
+  "whale": {
+    "easy": "The whale",
+    "full": "The whale’s pattern"
+  },
+  "you": {
+    "easy": "You",
+    "full": "Your pattern"
+  },
+  "play": {
+    "easy": "Play the whale",
+    "full": "Play the whale"
+  },
+  "mic": {
+    "easy": "Use the microphone",
+    "full": "Use the microphone"
+  },
+  "ask": {
+    "easy": "A grown-up has to say yes first.",
+    "full": "The microphone is off. A Grown-up has to turn it on."
+  },
+  "grown": {
+    "easy": "For the grown-up: sound is turned into a picture on this device. It is never kept or sent. The browser will ask you too. The microphone goes off when you leave this page.",
+    "full": "For the Grown-up: sound is turned into a picture on this device. It is never recorded, stored or sent anywhere. Your browser will also ask for permission, and the microphone goes off when you stop or leave this page."
+  },
+  "allow": {
+    "easy": "Turn on the microphone",
+    "full": "Turn on the microphone"
+  },
+  "off": {
+    "easy": "Turn it off",
+    "full": "Turn the microphone off"
+  },
+  "on": {
+    "easy": "The microphone is on.",
+    "full": "The microphone is on."
+  },
+  "blocked": {
+    "easy": "The microphone did not start. You can draw your song instead.",
+    "full": "The microphone could not be used. You can still draw your song below."
+  },
+  "yours": {
+    "easy": "Your voice makes a moving picture. High sounds go to the top.",
+    "full": "Your voice as a pattern. High sounds are near the top, and the newest sound is on the right."
+  },
+  "draw": {
+    "easy": "No microphone? Make a song here.",
+    "full": "Sing without a microphone"
+  },
+  "drawHow": {
+    "easy": "Move each slider up for a high note and down for a low note. Then press Play.",
+    "full": "Each slider is one note: up is higher and down is lower. Shape a song like the whale’s, and then play it."
+  },
+  "note": {
+    "easy": "Note",
+    "full": "Note"
+  },
+  "playMine": {
+    "easy": "Play my song",
+    "full": "Play my song"
+  },
+  "copy": {
+    "easy": "Start with a whale shape",
+    "full": "Start with a whale’s shape"
+  },
+  "mine": {
+    "easy": "Your song as a line, going up and down.",
+    "full": "Your song, drawn as a line. High notes are near the top."
+  },
+  "low": {
+    "easy": "low",
+    "full": "low"
+  },
+  "mid": {
+    "easy": "medium",
+    "full": "medium"
+  },
+  "high": {
+    "easy": "high",
+    "full": "high"
+  },
+  "tip": {
+    "easy": "Whales slide between notes. Can you slide too?",
+    "full": "Humpbacks often slide from note to note. Try a long “oooh” that climbs and then falls."
+  },
+  "singers": [
+    {
+      "file": "humpback-whale.mp3",
+      "shape": [2, 4, 6, 7, 6, 4, 3, 2]
+    },
+    {
+      "file": "beluga.mp3",
+      "shape": [4, 7, 5, 8, 6, 9, 5, 7]
+    },
+    {
+      "file": "humpback-whale-2.mp3",
+      "shape": [4, 4, 3, 3, 2, 2, 6, 6]
+    }
+  ],
+  "fact": {
+    "text": {
+      "easy": "Male humpbacks sing. A song can last half an hour.",
+      "full": "Male humpbacks sing complicated songs, and can repeat each one many times."
+    },
+    "source": "w-humpback",
+    "fact": true
+  }
+}

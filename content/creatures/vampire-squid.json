@@ -1,0 +1,195 @@
+{
+  "id": "vampire-squid",
+  "name": "Vampire squid",
+  "species": "Vampyroteuthis infernalis",
+  "site": "deep",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 30 cm long. That is as long as a school ruler.",
+      "full": "It grows to about 30 centimetres in total length."
+    },
+    "source": "mbari-vampire-squid"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 3,
+    "depth": [600, 950],
+    "speed": 0.5,
+    "shy": 3,
+    "special": ["fold", "glow"]
+  },
+  "look": {
+    "easy": "It is dark red or black. Skin joins its arms like a cloak.",
+    "full": "A dark red to black animal with large eyes, two small fins and a cloak of skin between its arms."
+  },
+  "hint": {
+    "easy": "Look for something that wears a dark cloak in the deep.",
+    "full": "Watch the gloom below 600 metres for a small animal with fins and a dark cloak."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "It is not a vampire. It is not a squid either!",
+        "full": "Despite its name, it is neither a vampire nor a squid. It is the last living member of an ancient group."
+      },
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "id": "snow",
+      "text": {
+        "easy": "It does not drink blood. It eats tiny bits of food that drift down like snow.",
+        "full": "It eats marine snow: bits of dead plankton, mucus and waste that sink from the water above. It collects them with two long, sticky filaments."
+      },
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "id": "fold",
+      "behaviour": "fold",
+      "text": {
+        "easy": "When it is worried, it pulls its cloak over its body.",
+        "full": "When it feels threatened, it turns its webbed arms inside out over its body. This can confuse a predator."
+      },
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "id": "lights",
+      "behaviour": "glow",
+      "text": {
+        "easy": "It is nearly covered in tiny lights.",
+        "full": "Almost all of its body is covered in organs that make light. It can flash them to confuse a predator."
+      },
+      "source": "w-vampire-squid"
+    },
+    {
+      "id": "breath",
+      "text": {
+        "easy": "It lives where there is very little oxygen.",
+        "full": "It thrives in water where the oxygen is only a fraction of that near the surface. Few hunters can follow it there."
+      },
+      "source": "mbari-vampire-squid"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats bits that drift down through the sea.",
+      "full": "Marine snow, which is made of tiny scraps that sink from above."
+    },
+    "source": "mbari-vampire-squid"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in deep, dark water in warm parts of the world.",
+      "full": "The deep sea in tropical and temperate parts of the world, in water that has little oxygen."
+    },
+    "source": "mbari-vampire-squid"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Scientists have not yet worked out how it is doing.",
+      "full": "Not Evaluated. Scientists have not yet worked out how it is doing."
+    },
+    "source": "gbif-vampire-squid"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does a vampire squid eat?"
+      },
+      "options": [
+        {
+          "easy": "Blood",
+          "full": "Blood"
+        },
+        {
+          "easy": "Bits that drift down",
+          "full": "Marine snow"
+        },
+        {
+          "easy": "Whales",
+          "full": "Whales"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It falls gently, like snow.",
+        "full": "It sinks slowly from the water above."
+      },
+      "why": {
+        "easy": "It eats tiny scraps, not blood.",
+        "full": "It collects sinking scraps with sticky filaments."
+      },
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "id": "fold",
+      "ask": {
+        "easy": "What does it do when it is worried?",
+        "full": "How does it react to a threat?"
+      },
+      "options": [
+        {
+          "easy": "It pulls its cloak over itself",
+          "full": "It turns its cloak inside out over its body"
+        },
+        {
+          "easy": "It bites",
+          "full": "It bites"
+        },
+        {
+          "easy": "It builds a wall",
+          "full": "It buries itself in sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its cloak keeps it hidden.",
+        "full": "Think of what hangs between its arms."
+      },
+      "why": {
+        "easy": "It hides inside its own cloak.",
+        "full": "Its cloak changes its shape and confuses predators."
+      },
+      "source": "mbari-vampire-squid"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Is it really a squid?",
+        "full": "Which of these is true about its name?"
+      },
+      "options": [
+        {
+          "easy": "Yes, a small one",
+          "full": "It is a true squid"
+        },
+        {
+          "easy": "Yes, a baby one",
+          "full": "It is a true vampire"
+        },
+        {
+          "easy": "No, it is not",
+          "full": "It is neither a vampire nor a squid"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its name plays a trick on you.",
+        "full": "Names do not always tell the truth."
+      },
+      "why": {
+        "easy": "It belongs to a very old group of its own.",
+        "full": "It is the last living member of an ancient group."
+      },
+      "source": "mbari-vampire-squid"
+    }
+  ],
+  "eats": ["marine snow"],
+  "traits": ["has eight arms", "glows", "has fins", "lives in the deep", "is dark red"]
+}

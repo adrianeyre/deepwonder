@@ -1,0 +1,187 @@
+{
+  "id": "vent-eelpout",
+  "name": "Vent eelpout",
+  "species": "Pachycara thermophilum",
+  "site": "vents",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.39,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 39 cm long, a bit longer than a ruler.",
+      "full": "The longest one recorded was about 39 centimetres."
+    },
+    "source": "fishbase-pachycara-thermophilum"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 6,
+    "depth": [3500, 3700],
+    "vent": [1, 6],
+    "speed": 0.5,
+    "shy": 1.5,
+    "hugsBottom": true
+  },
+  "look": {
+    "easy": "It is a long, thin fish. It looks a bit like an eel.",
+    "full": "A long, slender fish that looks rather like an eel."
+  },
+  "hint": {
+    "easy": "Look for a long fish near the crowds of shrimps.",
+    "full": "Look near the crowds of shrimps for a long, slow swimmer close to the rock."
+  },
+  "facts": [
+    {
+      "id": "eel",
+      "text": {
+        "easy": "It looks like an eel, but it is a different kind of fish.",
+        "full": "Eelpouts look like eels, but they belong to a different family of fish."
+      },
+      "source": "wikipedia-eelpout"
+    },
+    {
+      "id": "near",
+      "behaviour": "patrol",
+      "text": {
+        "easy": "It swims near the shrimps by the hot vents.",
+        "full": "Scientists have seen a few of these fish among the crowds of vent shrimps at Snake Pit."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    },
+    {
+      "id": "hunter",
+      "text": {
+        "easy": "It is a hunter.",
+        "full": "It is one of the predators of the vent community."
+      },
+      "source": "ifremer-ashadze-vent-community"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "Eelpouts lay their eggs on the seabed.",
+        "full": "Fish in the eelpout family lay their eggs on the seabed."
+      },
+      "source": "wikipedia-eelpout"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It hunts other animals at the vents.",
+      "full": "It is a predator, and hunts other animals at the vents."
+    },
+    "source": "ifremer-ashadze-vent-community"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by vents in the middle of the Atlantic.",
+      "full": "It lives only on the Mid-Atlantic Ridge."
+    },
+    "source": "fishbase-pachycara-thermophilum"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "fishbase-pachycara-thermophilum"
+  },
+  "quiz": [
+    {
+      "id": "look",
+      "ask": {
+        "easy": "Which animal does it look like?",
+        "full": "Which animal does an eelpout look like?"
+      },
+      "options": [
+        {
+          "easy": "An eel",
+          "full": "An eel"
+        },
+        {
+          "easy": "A cat",
+          "full": "A cat"
+        },
+        {
+          "easy": "A starfish",
+          "full": "A starfish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Listen to its name.",
+        "full": "The answer is in its name."
+      },
+      "why": {
+        "easy": "It is long and thin like an eel.",
+        "full": "It is long like an eel, but it belongs to another family."
+      },
+      "source": "wikipedia-eelpout"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where do eelpouts lay eggs?",
+        "full": "Where do fish in the eelpout family lay their eggs?"
+      },
+      "options": [
+        {
+          "easy": "In a tree",
+          "full": "In a nest of twigs"
+        },
+        {
+          "easy": "On the seabed",
+          "full": "On the seabed"
+        },
+        {
+          "easy": "On the beach",
+          "full": "On the beach"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is at the bottom of the sea.",
+        "full": "Look down, not up."
+      },
+      "why": {
+        "easy": "They lay eggs on the seabed.",
+        "full": "Their eggs are laid on the seabed."
+      },
+      "source": "wikipedia-eelpout"
+    },
+    {
+      "id": "near",
+      "ask": {
+        "easy": "Who does it swim near?",
+        "full": "Which animals has it been seen among?"
+      },
+      "options": [
+        {
+          "easy": "Penguins",
+          "full": "Penguins"
+        },
+        {
+          "easy": "Horses",
+          "full": "Horses"
+        },
+        {
+          "easy": "Shrimps",
+          "full": "Vent shrimps"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They live in a big crowd.",
+        "full": "They gather in thousands by the chimneys."
+      },
+      "why": {
+        "easy": "It swims near the shrimps.",
+        "full": "It has been seen among crowds of vent shrimps."
+      },
+      "source": "ifremer-snake-pit-mussels"
+    }
+  ],
+  "eats": ["small animals"],
+  "traits": ["has fins", "long and thin", "lives in deep water", "lives near the bottom"]
+}

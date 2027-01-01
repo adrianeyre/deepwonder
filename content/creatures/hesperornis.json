@@ -1,0 +1,191 @@
+{
+  "id": "hesperornis",
+  "name": "Hesperornis",
+  "species": "Hesperornis regalis",
+  "site": "cretaceous",
+  "group": "bird",
+  "size": {
+    "metres": 1.8,
+    "measure": "long",
+    "text": {
+      "easy": "It was nearly as long as a bed.",
+      "full": "It was about 1.5 to 2 metres long."
+    },
+    "source": "l-wikipedia-hesperornis"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 45],
+    "speed": 1.7,
+    "shy": 4,
+    "breath": 40
+  },
+  "look": {
+    "easy": "It was a big diving bird. It had teeth in its beak and hardly any wings.",
+    "full": "A large, long-bodied diving bird with a long beak full of small teeth and almost no wings."
+  },
+  "hint": {
+    "easy": "Look under water for a big bird that kicks with its feet.",
+    "full": "Look under water for a large bird that has no wings to flap and kicks with its feet."
+  },
+  "facts": [
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "It was a bird with teeth!",
+        "full": "It had teeth as well as a beak."
+      },
+      "source": "l-wikipedia-hesperornis"
+    },
+    {
+      "id": "wings",
+      "text": {
+        "easy": "It could not fly. It had almost no wings.",
+        "full": "It had virtually no wings, so it could not fly."
+      },
+      "source": "l-wikipedia-hesperornis"
+    },
+    {
+      "id": "kick",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It kicked with its strong back legs to swim.",
+        "full": "It swam with its powerful hind legs."
+      },
+      "source": "l-wikipedia-hesperornis"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name means “bird of the west”.",
+        "full": "Its name is Greek for “western bird”."
+      },
+      "source": "l-wikipedia-hesperornis"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It probably ate fish.",
+      "full": "It probably caught fish, which it held with its small teeth."
+    },
+    "source": "l-wikipedia-hesperornis"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in the seas of North America and Russia.",
+      "full": "Its fossils were found in North America and Russia."
+    },
+    "source": "l-wikipedia-hesperornis"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It died out long ago. Other birds still live today.",
+      "full": "Extinct. It is known only from fossils."
+    },
+    "source": "l-wikipedia-hesperornis"
+  },
+  "quiz": [
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What did it have in its beak?",
+        "full": "What did it have in its beak?"
+      },
+      "options": [
+        {
+          "easy": "Teeth",
+          "full": "Teeth"
+        },
+        {
+          "easy": "A bell",
+          "full": "A bell"
+        },
+        {
+          "easy": "A tongue of fire",
+          "full": "A tongue of fire"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "No bird has them now.",
+        "full": "No bird has them now."
+      },
+      "why": {
+        "easy": "It had teeth.",
+        "full": "It had teeth."
+      },
+      "source": "l-wikipedia-hesperornis"
+    },
+    {
+      "id": "fly",
+      "ask": {
+        "easy": "Could it fly?",
+        "full": "Could it fly?"
+      },
+      "options": [
+        {
+          "easy": "No",
+          "full": "No"
+        },
+        {
+          "easy": "Yes, very high",
+          "full": "Yes, very high"
+        },
+        {
+          "easy": "Only at night",
+          "full": "Only at night"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its wings, if you can find them.",
+        "full": "Look at its wings, if you can find them."
+      },
+      "why": {
+        "easy": "It had almost no wings.",
+        "full": "It had almost no wings."
+      },
+      "source": "l-wikipedia-hesperornis"
+    },
+    {
+      "id": "swim",
+      "ask": {
+        "easy": "How did it swim?",
+        "full": "How did it swim?"
+      },
+      "options": [
+        {
+          "easy": "It kicked with its legs",
+          "full": "It kicked with its legs"
+        },
+        {
+          "easy": "It flapped its wings",
+          "full": "It flapped its wings"
+        },
+        {
+          "easy": "It wiggled its tail",
+          "full": "It wiggled its tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Like a duck.",
+        "full": "Like a duck."
+      },
+      "why": {
+        "easy": "It swam with its strong back legs.",
+        "full": "It swam with its strong back legs."
+      },
+      "source": "l-wikipedia-hesperornis"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["lived long ago", "has feathers", "breathes air", "cannot fly", "longer than a grown-up"],
+  "say": "hes-per-OR-nis",
+  "lived": {
+    "ago": [83.6, 72],
+    "source": "l-wikipedia-hesperornis"
+  }
+}

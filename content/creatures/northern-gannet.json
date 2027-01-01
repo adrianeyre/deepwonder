@@ -1,0 +1,195 @@
+{
+  "id": "northern-gannet",
+  "name": "Northern gannet",
+  "species": "Morus bassanus",
+  "site": "scotland",
+  "group": "bird",
+  "size": {
+    "metres": 1.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 1 metre long. Its open wings are twice as wide.",
+      "full": "It is 92 to 110 centimetres long, and its wings stretch to about 2 metres."
+    },
+    "source": "m-adw-gannet"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 4,
+    "depth": [3, 12],
+    "speed": 6,
+    "shy": 2,
+    "air": [3, 8],
+    "special": ["plunge", "glide"]
+  },
+  "look": {
+    "easy": "It is a big white bird with a yellow head and black wing tips.",
+    "full": "A large white seabird with long, narrow wings that end in black, a warm yellow head, and a pale blue-grey bill."
+  },
+  "hint": {
+    "easy": "Look up. A white bird may be about to splash down.",
+    "full": "Look above the waves for long white wings with black ends. Then wait for a splash."
+  },
+  "facts": [
+    {
+      "id": "plunge",
+      "behaviour": "plunge",
+      "text": {
+        "easy": "It drops into the sea, head first, to catch fish.",
+        "full": "It drops into the sea from 10 to 40 metres up. It can hit the water at more than 100 kilometres an hour."
+      },
+      "source": "m-adw-gannet"
+    },
+    {
+      "id": "cushion",
+      "text": {
+        "easy": "Air under its skin makes the splash softer.",
+        "full": "It has air sacs under the skin of its face and chest. They work like bubble wrap when it hits the water."
+      },
+      "source": "m-bute-gannet"
+    },
+    {
+      "id": "nose",
+      "text": {
+        "easy": "It has no nose holes on the outside of its beak.",
+        "full": "You cannot see any nostrils on its beak. They are inside its mouth instead."
+      },
+      "source": "m-bute-gannet"
+    },
+    {
+      "id": "feet",
+      "text": {
+        "easy": "It keeps its egg warm with its big feet.",
+        "full": "A pair has one egg at a time. The parents keep it warm with their webbed feet."
+      },
+      "source": "m-adw-gannet"
+    },
+    {
+      "id": "nests",
+      "text": {
+        "easy": "Gannets nest very close together.",
+        "full": "Gannets nest in crowds. Each nest is just too far from the next one for the birds to peck each other."
+      },
+      "source": "m-bto-gannet"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, and some squid.",
+      "full": "It eats mostly fish that swim in shoals, and sometimes squid."
+    },
+    "source": "m-adw-gannet"
+  },
+  "range": {
+    "text": {
+      "easy": "Many of the world's gannets nest in Britain and Ireland.",
+      "full": "A large share of all northern gannets nest in Britain and Ireland. After nesting, most fly south, as far as West Africa."
+    },
+    "source": "m-bto-gannet"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots of them.",
+      "full": "Least Concern. It is not in danger of dying out at the moment."
+    },
+    "source": "m-gbif-status-gannet"
+  },
+  "quiz": [
+    {
+      "id": "catch",
+      "ask": {
+        "easy": "How does it catch fish?",
+        "full": "How does a gannet catch fish?"
+      },
+      "options": [
+        {
+          "easy": "It drops into the sea",
+          "full": "It drops into the sea from high up"
+        },
+        {
+          "easy": "It waits on a rock",
+          "full": "It waits on the seabed for fish to pass by"
+        },
+        {
+          "easy": "It digs in the sand",
+          "full": "It digs in wet sand at low tide"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Listen for a splash.",
+        "full": "It starts many metres above the waves."
+      },
+      "why": {
+        "easy": "It drops in, head first.",
+        "full": "It drops head first into the sea from 10 to 40 metres up."
+      },
+      "source": "m-adw-gannet"
+    },
+    {
+      "id": "soft",
+      "ask": {
+        "easy": "What makes its splash softer?",
+        "full": "What softens the bump when a gannet hits the water?"
+      },
+      "options": [
+        {
+          "easy": "Thick fur",
+          "full": "A thick coat of fur"
+        },
+        {
+          "easy": "A hard shell",
+          "full": "A hard shell on its chest"
+        },
+        {
+          "easy": "Air under its skin",
+          "full": "Air sacs under its skin"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It works like bubble wrap.",
+        "full": "Bubble wrap is full of the same thing."
+      },
+      "why": {
+        "easy": "It has air under its skin.",
+        "full": "Air sacs in its face and chest work like bubble wrap."
+      },
+      "source": "m-bute-gannet"
+    },
+    {
+      "id": "warm",
+      "ask": {
+        "easy": "How does it keep its egg warm?",
+        "full": "What does a gannet use to keep its egg warm?"
+      },
+      "options": [
+        {
+          "easy": "With its beak",
+          "full": "Its long beak"
+        },
+        {
+          "easy": "With its feet",
+          "full": "Its webbed feet"
+        },
+        {
+          "easy": "With hot sand",
+          "full": "A heap of hot sand"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has two of them, and they are big.",
+        "full": "It uses these for swimming too."
+      },
+      "why": {
+        "easy": "It uses its big feet.",
+        "full": "The parents keep their one egg warm with their webbed feet."
+      },
+      "source": "m-adw-gannet"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["has wings", "has feathers", "breathes air", "lays eggs", "dives from the sky"]
+}

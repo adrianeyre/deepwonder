@@ -1,0 +1,72 @@
+{
+  "scene": {
+    "easy": "A flying fish takes off and glides",
+    "full": "A flying fish takes off and glides"
+  },
+  "below": {
+    "easy": "Follow from below",
+    "full": "Follow from below"
+  },
+  "above": {
+    "easy": "Follow from above",
+    "full": "Follow from above"
+  },
+  "both": {
+    "easy": "Follow both",
+    "full": "Follow both"
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "A hunter is near. The fish swims fast, up and up.",
+        "full": "A bigger fish is close behind. The flying fish speeds up just under the surface."
+      },
+      "source": "d-flying-fish",
+      "fact": true
+    },
+    {
+      "from": 0.3,
+      "text": {
+        "easy": "It jumps out and opens its fins like wings.",
+        "full": "It bursts out of the water and spreads its long fins like wings. It can reach about 70 kilometres an hour."
+      },
+      "source": "d-flying-fish",
+      "fact": true
+    },
+    {
+      "from": 0.6,
+      "text": {
+        "easy": "It does not flap. It glides like a paper plane.",
+        "full": "It glides without flapping. A usual glide is about 50 metres, but it can reach 400 metres with a helpful wind."
+      },
+      "source": "d-flying-fish",
+      "fact": true
+    },
+    {
+      "from": 0.9,
+      "text": {
+        "easy": "Splash! It is safe, far away.",
+        "full": "It slips back into the sea, far from the hunter."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Gliding helps the fish get away from hunters.",
+        "full": "Gliding is a way to escape. To the hunter below, the fish has simply vanished."
+      },
+      "source": "d-flying-fish",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "One flight lasted 45 seconds!",
+        "full": "The longest flight ever filmed lasted 45 seconds. It was recorded by a television crew from a ferry in Japan."
+      },
+      "source": "d-flying-fish",
+      "fact": true
+    }
+  ]
+}

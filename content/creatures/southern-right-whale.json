@@ -1,0 +1,202 @@
+{
+  "id": "southern-right-whale",
+  "name": "Southern right whale",
+  "species": "Eubalaena australis",
+  "site": "sardinerun",
+  "group": "mammal",
+  "size": {
+    "metres": 14.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 15 metres long. That is longer than a bus.",
+      "full": "An adult female is about 15 metres long and can weigh 47 tonnes."
+    },
+    "source": "l-wikipedia-southern-right-whale"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [3, 45],
+    "speed": 1.4,
+    "shy": 4,
+    "breath": 70,
+    "special": ["fluke"],
+    "seasons": ["winter", "spring"]
+  },
+  "look": {
+    "easy": "It is big, round and black. It has white lumps on its head and no back fin.",
+    "full": "A very stout, dark whale with no back fin, a long arched mouth and rough white patches on its head."
+  },
+  "hint": {
+    "easy": "Look for a wide, dark back with no fin.",
+    "full": "Look near the surface for a broad, dark back without a fin, and white patches on the head."
+  },
+  "facts": [
+    {
+      "id": "sail",
+      "text": {
+        "easy": "It holds its tail up in the wind like a sail!",
+        "full": "It sometimes holds its tail out of the water and lets the wind push it, like a sail."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    {
+      "id": "lumps",
+      "text": {
+        "easy": "The white lumps on its head are covered in tiny animals called whale lice.",
+        "full": "The rough patches on its head look white because thousands of whale lice live on them."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    {
+      "id": "calf",
+      "text": {
+        "easy": "Its calf is as long as a car when it is born.",
+        "full": "A newborn calf is 4 to 6 metres long and weighs about 900 kilograms."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    {
+      "id": "name",
+      "behaviour": "surface",
+      "text": {
+        "easy": "Hunters called it the “right” whale to catch. Now it is safe by law.",
+        "full": "Whalers called it the “right” whale to hunt, and killed tens of thousands. Now it is protected."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny sea animals and krill.",
+      "full": "In summer it eats plankton and krill in the cold Southern Ocean."
+    },
+    "source": "l-wikipedia-southern-right-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in all the seas of the southern half of the world.",
+      "full": "It lives right round the Southern Hemisphere, between about 20 and 60 degrees south."
+    },
+    "source": "l-wikipedia-southern-right-whale"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "People hunted almost all of them. Now there are many again.",
+      "full": "Least Concern. It was hunted almost to extinction, and its numbers are now growing."
+    },
+    "source": "l-wikipedia-southern-right-whale"
+  },
+  "quiz": [
+    {
+      "id": "sail",
+      "ask": {
+        "easy": "What does it do with its tail?",
+        "full": "What does it do with its tail?"
+      },
+      "options": [
+        {
+          "easy": "It uses it as a sail",
+          "full": "It uses it as a sail"
+        },
+        {
+          "easy": "It rings a bell",
+          "full": "It rings a bell"
+        },
+        {
+          "easy": "It digs holes",
+          "full": "It digs holes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The wind blows.",
+        "full": "The wind blows."
+      },
+      "why": {
+        "easy": "It holds its tail up in the wind.",
+        "full": "It holds its tail up in the wind."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    {
+      "id": "fin",
+      "ask": {
+        "easy": "What does it not have?",
+        "full": "What does it not have?"
+      },
+      "options": [
+        {
+          "easy": "A fin on its back",
+          "full": "A fin on its back"
+        },
+        {
+          "easy": "A tail",
+          "full": "A tail"
+        },
+        {
+          "easy": "A mouth",
+          "full": "A mouth"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its back.",
+        "full": "Look at its back."
+      },
+      "why": {
+        "easy": "It has no back fin.",
+        "full": "It has no back fin."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    },
+    {
+      "id": "white",
+      "ask": {
+        "easy": "What lives on its white lumps?",
+        "full": "What lives on its white lumps?"
+      },
+      "options": [
+        {
+          "easy": "Whale lice",
+          "full": "Whale lice"
+        },
+        {
+          "easy": "Birds",
+          "full": "Birds"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are very small.",
+        "full": "They are very small."
+      },
+      "why": {
+        "easy": "Whale lice live there.",
+        "full": "Whale lice live there."
+      },
+      "source": "l-wikipedia-southern-right-whale"
+    }
+  ],
+  "eats": ["krill", "plankton"],
+  "traits": [
+    "breathes air",
+    "is a mammal",
+    "has a blowhole",
+    "filters its food",
+    "is very big",
+    "has live young"
+  ],
+  "season": {
+    "text": {
+      "easy": "It comes here in winter and spring to have its calf.",
+      "full": "In winter it travels north to the coast of South Africa, and has its calves there."
+    },
+    "source": "l-wikipedia-southern-right-whale"
+  }
+}

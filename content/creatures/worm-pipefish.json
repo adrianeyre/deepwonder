@@ -1,0 +1,194 @@
+{
+  "id": "worm-pipefish",
+  "name": "Worm pipefish",
+  "species": "Nerophis lumbriciformis",
+  "site": "rockpools",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.14,
+    "measure": "long",
+    "text": {
+      "easy": "It is up to 15 cm long, but as thin as a shoelace.",
+      "full": "It grows to about 15 centimetres long."
+    },
+    "source": "wikipedia-worm-pipefish"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [0.5, 4],
+    "speed": 0.1,
+    "shy": 0.8,
+    "special": ["hide", "feed"],
+    "seasons": ["spring", "summer", "autumn"]
+  },
+  "look": {
+    "easy": "It is brown and very thin, like a worm or a piece of weed.",
+    "full": "A very thin, smooth, dark brown fish with a short, upturned snout."
+  },
+  "hint": {
+    "easy": "Lift your eyes to the wet weed. Is that a worm, or does it have a face?",
+    "full": "Look closely among wet weed and under stones for a thin brown fish like a bootlace."
+  },
+  "facts": [
+    {
+      "id": "family",
+      "text": {
+        "easy": "It is a cousin of the seahorse.",
+        "full": "It belongs to the same family as seahorses."
+      },
+      "source": "wikipedia-worm-pipefish"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The father carries the eggs on his tummy.",
+        "full": "The male carries the eggs on his belly until they hatch."
+      },
+      "source": "wikipedia-worm-pipefish"
+    },
+    {
+      "id": "court",
+      "text": {
+        "easy": "The mother shows off her bright colours to the father.",
+        "full": "Females court the males, and change colour more strongly than the males do."
+      },
+      "source": "fishbase-nerophis-lumbriciformis"
+    },
+    {
+      "id": "fins",
+      "text": {
+        "easy": "It has no fins at the sides or on its tail.",
+        "full": "It has no side fins and no tail fin."
+      },
+      "source": "fishbase-nerophis-lumbriciformis",
+      "behaviour": "hide"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals.",
+      "full": "It eats tiny crustaceans, mostly copepods."
+    },
+    "source": "wikipedia-worm-pipefish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on rocky shores, from Norway to Africa.",
+      "full": "It lives on Atlantic coasts from Norway to Western Sahara."
+    },
+    "source": "wikipedia-worm-pipefish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-worm-pipefish"
+  },
+  "quiz": [
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who carries the eggs?",
+        "full": "Who carries the eggs?"
+      },
+      "options": [
+        {
+          "easy": "The father",
+          "full": "The father"
+        },
+        {
+          "easy": "The mother",
+          "full": "The mother"
+        },
+        {
+          "easy": "A snail",
+          "full": "A snail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is the same with seahorses.",
+        "full": "It is the same with seahorses."
+      },
+      "why": {
+        "easy": "The father carries them on his tummy.",
+        "full": "The father carries them on his tummy."
+      },
+      "source": "wikipedia-worm-pipefish"
+    },
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which animal is its cousin?",
+        "full": "Which animal is its cousin?"
+      },
+      "options": [
+        {
+          "easy": "The seahorse",
+          "full": "The seahorse"
+        },
+        {
+          "easy": "The worm",
+          "full": "The worm"
+        },
+        {
+          "easy": "The eel",
+          "full": "The eel"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Seahorse fathers carry eggs too.",
+        "full": "Seahorse fathers carry eggs too."
+      },
+      "why": {
+        "easy": "Pipefish and seahorses are one family.",
+        "full": "Pipefish and seahorses are one family."
+      },
+      "source": "wikipedia-worm-pipefish"
+    },
+    {
+      "id": "thin",
+      "ask": {
+        "easy": "What does it look like?",
+        "full": "What does it look like?"
+      },
+      "options": [
+        {
+          "easy": "A brown bootlace",
+          "full": "A brown bootlace"
+        },
+        {
+          "easy": "A football",
+          "full": "A football"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is long and thin.",
+        "full": "It is long and thin."
+      },
+      "why": {
+        "easy": "It is as thin as a lace, which hides it in the weed.",
+        "full": "It is long, thin and brown like a strand of weed."
+      },
+      "source": "wikipedia-worm-pipefish"
+    }
+  ],
+  "eats": ["tiny crustaceans"],
+  "traits": ["is long and thin", "has no scales", "lives on the shore", "lives in cool water"],
+  "season": {
+    "text": {
+      "easy": "It is seen from April to October.",
+      "full": "It is seen on the shore from about April to October."
+    },
+    "source": "cornwall-wildlife-trust-worm-pipefish"
+  }
+}

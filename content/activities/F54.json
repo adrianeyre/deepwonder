@@ -1,0 +1,143 @@
+{
+  "courses": [
+    {
+      "id": "hoops",
+      "name": {
+        "easy": "Hover through the hoops",
+        "full": "Hover through the hoops"
+      },
+      "about": {
+        "easy": "Use your breath to go up and down.",
+        "full": "Rise and sink with your breath, and drift through six hoops over the coral."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [0, 2.4, 60],
+      "face": 0,
+      "breathing": true,
+      "pads": [[0, 44, 26, -7]],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [0, 3.2, 52],
+          "text": {
+            "easy": "Breathe in to go up. Breathe out to go down.",
+            "full": "Breathe in to rise and breathe out to sink. Your body follows a moment later, so breathe early."
+          },
+          "mark": "hoop",
+          "turn": 0,
+          "radius": 1.9,
+          "hint": {
+            "easy": "Breathe a little, then wait.",
+            "full": "Breathe gently, then wait. Big breaths take you too far."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [1.5, 2.6, 46],
+          "text": {
+            "easy": "Go through the next hoop.",
+            "full": "Line up early, and let your breath carry you through the next hoop."
+          },
+          "mark": "hoop",
+          "turn": 10,
+          "radius": 1.9,
+          "hint": {
+            "easy": "Breathe a little, then wait.",
+            "full": "Breathe gently, then wait. Big breaths take you too far."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [4, 4.2, 40],
+          "text": {
+            "easy": "Go through the next hoop.",
+            "full": "Line up early, and let your breath carry you through the next hoop."
+          },
+          "mark": "hoop",
+          "turn": 20,
+          "radius": 1.9,
+          "hint": {
+            "easy": "Breathe a little, then wait.",
+            "full": "Breathe gently, then wait. Big breaths take you too far."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [4, 2.4, 34],
+          "text": {
+            "easy": "Go through the next hoop.",
+            "full": "Line up early, and let your breath carry you through the next hoop."
+          },
+          "mark": "hoop",
+          "turn": -5,
+          "radius": 1.9,
+          "hint": {
+            "easy": "Breathe a little, then wait.",
+            "full": "Breathe gently, then wait. Big breaths take you too far."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [1, 3.8, 28],
+          "text": {
+            "easy": "Go through the next hoop.",
+            "full": "Line up early, and let your breath carry you through the next hoop."
+          },
+          "mark": "hoop",
+          "turn": -30,
+          "radius": 1.9,
+          "hint": {
+            "easy": "Breathe a little, then wait.",
+            "full": "Breathe gently, then wait. Big breaths take you too far."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [-3, 2.6, 23],
+          "text": {
+            "easy": "Go through the next hoop.",
+            "full": "Line up early, and let your breath carry you through the next hoop."
+          },
+          "mark": "hoop",
+          "turn": -30,
+          "radius": 1.9,
+          "hint": {
+            "easy": "Breathe a little, then wait.",
+            "full": "Breathe gently, then wait. Big breaths take you too far."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "That is called hovering. Good divers never touch the coral.",
+          "full": "You were neutrally buoyant: neither rising nor sinking. Divers make small corrections all the time, mostly with their breath."
+        },
+        "source": "d-neutral",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Divers use their breath to float up and down a little.",
+        "full": "A diver’s jacket holds a bubble of gas for large changes. Fine control comes from breathing: a deep breath lifts you, and breathing out lets you sink."
+      },
+      "source": "d-bc",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Coral is alive. If you get too close, we stop you.",
+        "full": "Coral is a living animal, and it breaks easily. If you drift too near, we hold you back and tell you why. There is no time limit."
+      }
+    },
+    {
+      "text": {
+        "easy": "Never hold your breath when you use real scuba gear.",
+        "full": "On a real Scuba dive you keep breathing all the time, and never hold your breath."
+      }
+    }
+  ]
+}

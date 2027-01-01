@@ -1,0 +1,205 @@
+{
+  "id": "olive-ridley-turtle",
+  "name": "Olive ridley turtle",
+  "species": "Lepidochelys olivacea",
+  "site": "seamount",
+  "group": "reptile",
+  "size": {
+    "metres": 0.7,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 70 cm long. It is one of the smallest sea turtles.",
+      "full": "Adults are about 60 to 76 centimetres long, and weigh up to 45 kilograms. It is one of the smallest sea turtles."
+    },
+    "source": "m-noaa-olive-ridley"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [12, 60],
+    "speed": 0.9,
+    "shy": 2,
+    "breath": 75,
+    "special": ["feed"],
+    "grazes": true
+  },
+  "look": {
+    "easy": "It has a round, grey-green shell and a beak like a parrot.",
+    "full": "A small sea turtle with a wide, nearly round, grey-green shell, a large head and a strong hooked beak."
+  },
+  "hint": {
+    "easy": "Look for a round green shell that flies through the water.",
+    "full": "Look up as well as down. It must go to the surface to breathe, and comes down to the rock to feed."
+  },
+  "facts": [
+    {
+      "id": "breathe",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It swims up to breathe air, just as you do.",
+        "full": "It can dive deep, but it breathes air. It must come back to the surface for every breath."
+      },
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "deep",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It dives to the bottom to find food.",
+        "full": "It can dive to about 150 metres to find crabs and other animals on the seabed."
+      },
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name comes from its olive green shell.",
+        "full": "It is named after the olive green colour of its shell, which is shaped a little like a heart."
+      },
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "together",
+      "text": {
+        "easy": "Thousands of mums lay their eggs on one beach at the same time.",
+        "full": "Thousands of females come to the same beach together to lay their eggs. This is called an arribada."
+      },
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mum lays about 100 eggs in the sand.",
+        "full": "A female lays about 107 eggs in a nest. They hatch after about 45 to 51 days."
+      },
+      "source": "m-adw-olive-ridley"
+    },
+    {
+      "id": "sun",
+      "text": {
+        "easy": "It likes to float in the warm sun.",
+        "full": "In the afternoon it often floats at the surface and warms itself in the sun."
+      },
+      "source": "m-adw-olive-ridley"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, shrimps, snails, jellyfish and seaweed.",
+      "full": "It eats many things: crabs, shrimps, snails, jellyfish and algae."
+    },
+    "source": "m-adw-olive-ridley"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas in many parts of the world.",
+      "full": "It lives in the warm parts of the Pacific, Indian and Atlantic Oceans."
+    },
+    "source": "m-adw-olive-ridley"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It needs our help. Some get caught in fishing nets.",
+      "full": "Vulnerable. Many were hunted at their nesting beaches, and some are still caught in fishing nets by accident."
+    },
+    "source": "m-adw-olive-ridley"
+  },
+  "quiz": [
+    {
+      "id": "air",
+      "ask": {
+        "easy": "Why does it swim up to the top?",
+        "full": "Why must it go to the surface?"
+      },
+      "options": [
+        {
+          "easy": "To breathe",
+          "full": "To breathe air"
+        },
+        {
+          "easy": "To see the birds",
+          "full": "To dry its shell"
+        },
+        {
+          "easy": "To sleep in a nest",
+          "full": "To drink rain"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You do it all day long.",
+        "full": "It has lungs, as you do."
+      },
+      "why": {
+        "easy": "It swims up to breathe air.",
+        "full": "It breathes air, so it has to come back to the surface."
+      },
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "beach",
+      "ask": {
+        "easy": "What do thousands of mums do together?",
+        "full": "What is an arribada?"
+      },
+      "options": [
+        {
+          "easy": "They build a boat",
+          "full": "A race between young turtles"
+        },
+        {
+          "easy": "They lay eggs on a beach",
+          "full": "Thousands of females laying eggs on one beach"
+        },
+        {
+          "easy": "They climb a tree",
+          "full": "A long sleep on the seabed"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It happens on the sand.",
+        "full": "The word is about arriving."
+      },
+      "why": {
+        "easy": "They all lay their eggs on the same beach.",
+        "full": "In an arribada, thousands of females come to the same beach to lay their eggs."
+      },
+      "source": "m-noaa-olive-ridley"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What gave it its name?",
+        "full": "Where does the word olive in its name come from?"
+      },
+      "options": [
+        {
+          "easy": "Its loud voice",
+          "full": "The food that it eats"
+        },
+        {
+          "easy": "Its long tail",
+          "full": "The place where it was found"
+        },
+        {
+          "easy": "Its green shell",
+          "full": "The colour of its shell"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Look at its back.",
+        "full": "Olives are green."
+      },
+      "why": {
+        "easy": "Its shell is olive green.",
+        "full": "It is named after the olive green colour of its shell."
+      },
+      "source": "m-noaa-olive-ridley"
+    }
+  ],
+  "eats": ["crab", "shrimp", "jellyfish", "snails", "algae"],
+  "traits": ["has a shell", "has flippers", "breathes air", "lays eggs", "swims a long way"]
+}

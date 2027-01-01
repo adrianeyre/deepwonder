@@ -1,0 +1,110 @@
+[
+  {
+    "id": "sardinerun-silver-shoal",
+    "site": "sardinerun",
+    "title": {
+      "easy": "The silver shoal",
+      "full": "The silver shoal"
+    },
+    "brief": {
+      "easy": "Millions of fish are swimming by. Let us find them.",
+      "full": "The sardines are on the move. Find the shoal, and one of the animals that follow it."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "sardine",
+        "text": {
+          "easy": "Scan the silver sardines.",
+          "full": "Scan the shoal of sardines."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "common-dolphin",
+        "text": {
+          "easy": "Scan a dolphin.",
+          "full": "Scan a common dolphin near the shoal."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What a big shoal! Well done.",
+      "full": "Wonderful. You have seen one of the largest gatherings of animals in the sea."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "sardinerun-birds",
+    "site": "sardinerun",
+    "title": {
+      "easy": "Birds under water",
+      "full": "Birds under water"
+    },
+    "brief": {
+      "easy": "Some birds swim here too. Can you find two?",
+      "full": "Two birds come here to fish. One plunges from the sky, and the other cannot fly at all."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "cape-gannet",
+        "text": {
+          "easy": "Scan a bird with a yellow head.",
+          "full": "Scan a Cape gannet under the water."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "african-penguin",
+        "text": {
+          "easy": "Scan a penguin.",
+          "full": "Scan an African penguin."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You found two birds in the sea!",
+      "full": "Excellent. Those two birds reach the fish in very different ways."
+    },
+    "reward": 1,
+    "after": ["sardinerun-silver-shoal"]
+  },
+  {
+    "id": "sardinerun-followers",
+    "site": "sardinerun",
+    "title": {
+      "easy": "Following the fish",
+      "full": "Following the fish"
+    },
+    "brief": {
+      "easy": "Big animals follow the small fish. Stay calm and watch.",
+      "full": "Large animals follow the sardines too. Keep your distance and watch how they move."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "copper-shark",
+        "text": {
+          "easy": "Scan a shark that shines like copper.",
+          "full": "Scan a copper shark at the edge of the shoal."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "brydes-whale",
+        "text": {
+          "easy": "Scan a huge whale.",
+          "full": "Scan a Bryde's whale."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Great watching! They all need the sardines.",
+      "full": "Well done. So many animals depend on these small fish."
+    },
+    "reward": 2,
+    "after": ["sardinerun-silver-shoal"]
+  }
+]

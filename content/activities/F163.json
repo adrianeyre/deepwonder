@@ -1,0 +1,225 @@
+{
+  "label": {
+    "easy": "This animal is made up.",
+    "full": "This animal is invented. Nobody has ever found it."
+  },
+  "tag": {
+    "easy": "Invented for this game",
+    "full": "Invented for this game"
+  },
+  "scene": {
+    "easy": "An invented animal: a see-through swimmer with wing-like fins, blue lights and a long tail",
+    "full": "An invented animal: a see-through swimmer with wing-like fins, blue lights and a long tail"
+  },
+  "study": {
+    "easy": "Study it",
+    "full": "Study it"
+  },
+  "notes": {
+    "easy": "What you know",
+    "full": "Your evidence"
+  },
+  "all": {
+    "easy": "Find out everything first. Then you can name it.",
+    "full": "Gather all the evidence, and then choose a name."
+  },
+  "tools": [
+    {
+      "id": "light",
+      "icon": "light",
+      "name": {
+        "easy": "Turn the lights off",
+        "full": "Turn the lights off"
+      },
+      "say": {
+        "easy": "It glows blue!",
+        "full": "In the dark, it glows with rows of blue lights."
+      }
+    },
+    {
+      "id": "measure",
+      "icon": "compass",
+      "name": {
+        "easy": "Measure it",
+        "full": "Measure it"
+      },
+      "say": {
+        "easy": "It is 24 centimetres long. Half of that is tail.",
+        "full": "It is 24 centimetres long, and half of that is tail."
+      }
+    },
+    {
+      "id": "watch",
+      "icon": "camera",
+      "name": {
+        "easy": "Watch how it moves",
+        "full": "Watch how it moves"
+      },
+      "say": {
+        "easy": "It flaps its fins slowly, like wings.",
+        "full": "It swims by flapping two wide fins, slowly and gently, like wings."
+      }
+    },
+    {
+      "id": "depth",
+      "icon": "down",
+      "name": {
+        "easy": "Check the depth",
+        "full": "Check the depth"
+      },
+      "say": {
+        "easy": "It lives 1,400 metres down.",
+        "full": "It was seen 1,400 metres down, where no sunlight reaches."
+      }
+    },
+    {
+      "id": "compare",
+      "icon": "book",
+      "name": {
+        "easy": "Look in the big book",
+        "full": "Compare it with known animals"
+      },
+      "say": {
+        "easy": "Nobody has written about it before.",
+        "full": "It matches nothing in the records, so it needs a name."
+      }
+    }
+  ],
+  "name": {
+    "easy": "Choose a name",
+    "full": "Build its scientific name"
+  },
+  "first": {
+    "easy": "First name. This is its group.",
+    "full": "First part: the genus, a group of close relatives"
+  },
+  "second": {
+    "easy": "Second name. This is just for this animal.",
+    "full": "Second part: this species only"
+  },
+  "yours": {
+    "easy": "Your name",
+    "full": "Your name"
+  },
+  "means": {
+    "easy": "It means",
+    "full": "It means"
+  },
+  "save": {
+    "easy": "Use this name",
+    "full": "Use this name"
+  },
+  "saved": {
+    "easy": "Saved on this device only. You can change it.",
+    "full": "Your name is saved on this device, and is not sent anywhere. You can change it at any time."
+  },
+  "by": {
+    "easy": "Named by",
+    "full": "Named by"
+  },
+  "genus": [
+    {
+      "id": "stella",
+      "word": "Stellapinna",
+      "mean": {
+        "easy": "star fin",
+        "full": "star fin"
+      },
+      "needs": "light"
+    },
+    {
+      "id": "luna",
+      "word": "Lunapinna",
+      "mean": {
+        "easy": "moon fin",
+        "full": "moon fin"
+      },
+      "needs": "watch"
+    },
+    {
+      "id": "luci",
+      "word": "Lucicauda",
+      "mean": {
+        "easy": "light tail",
+        "full": "light tail"
+      },
+      "needs": "measure"
+    }
+  ],
+  "species": [
+    {
+      "id": "caerulea",
+      "word": "caerulea",
+      "mean": {
+        "easy": "blue",
+        "full": "blue"
+      },
+      "needs": "light"
+    },
+    {
+      "id": "profunda",
+      "word": "profunda",
+      "mean": {
+        "easy": "deep",
+        "full": "of the deep"
+      },
+      "needs": "depth"
+    },
+    {
+      "id": "lenta",
+      "word": "lenta",
+      "mean": {
+        "easy": "slow",
+        "full": "slow"
+      },
+      "needs": "watch"
+    },
+    {
+      "id": "gracilis",
+      "word": "gracilis",
+      "mean": {
+        "easy": "slender",
+        "full": "slender"
+      },
+      "needs": "measure"
+    }
+  ],
+  "how": {
+    "easy": "How real animals get names",
+    "full": "How real species are named"
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Every kind of living thing has a name with two parts. Ours is Homo sapiens.",
+        "full": "Every species has a name in two parts. The first is its genus, and the second is its species. People are Homo sapiens."
+      },
+      "fact": true,
+      "source": "c-binomial"
+    },
+    {
+      "text": {
+        "easy": "A scientist writes about the animal, and tells everyone how to know it.",
+        "full": "The name counts only when a scientist has published a description that explains how the species differs from others."
+      },
+      "fact": true,
+      "source": "c-species-description"
+    },
+    {
+      "text": {
+        "easy": "One animal is kept safe in a museum, so that others can check.",
+        "full": "One example, called the type specimen, is usually kept in a collection so that others can check it."
+      },
+      "fact": true,
+      "source": "c-species-description"
+    },
+    {
+      "text": {
+        "easy": "The words often come from Latin. Any language will do.",
+        "full": "The two words follow Latin grammar, but they can be based on words from any language, on a place, or on a person."
+      },
+      "fact": true,
+      "source": "c-binomial"
+    }
+  ]
+}

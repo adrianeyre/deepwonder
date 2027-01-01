@@ -1,0 +1,88 @@
+{
+  "ui": {
+    "site": {
+      "easy": "Dive Site",
+      "full": "Dive Site"
+    },
+    "map": {
+      "easy": "Chart of {site}. The marker is over water {d} m deep. Use the arrow keys to move it.",
+      "full": "Chart of {site}. The marker is over water {d} m deep. Use the arrow keys to move it."
+    },
+    "name": {
+      "easy": "Name of this place",
+      "full": "Name of this place"
+    },
+    "add": {
+      "easy": "Put a pin here",
+      "full": "Put a pin here"
+    },
+    "here": {
+      "easy": "The seabed here is at {d} m.",
+      "full": "The seabed here is at {d} m."
+    },
+    "list": {
+      "easy": "Your pins",
+      "full": "Your pins"
+    },
+    "none": {
+      "easy": "No pins here yet.",
+      "full": "No pins here yet."
+    },
+    "edit": {
+      "easy": "New name for {name}",
+      "full": "New name for {name}"
+    },
+    "show": {
+      "easy": "Show {name}",
+      "full": "Show {name}"
+    },
+    "del": {
+      "easy": "Remove {name}",
+      "full": "Remove {name}"
+    },
+    "dive": {
+      "easy": "Dive near {name}",
+      "full": "Dive near {name}"
+    },
+    "deep": {
+      "easy": "{d} m deep",
+      "full": "{d} m deep"
+    },
+    "stay": {
+      "easy": "Names and pins stay on this device, with your Profile.",
+      "full": "Names and pins stay on this device, with your Profile."
+    },
+    "full": {
+      "easy": "You have 40 pins, which is the most there can be. Remove one to add another.",
+      "full": "You have 40 pins, which is the most there can be. Remove one to add another."
+    },
+    "unnamed": {
+      "easy": "Pin {n}",
+      "full": "Pin {n}"
+    },
+    "up": {
+      "easy": "North",
+      "full": "North"
+    },
+    "down": {
+      "easy": "South",
+      "full": "South"
+    },
+    "left": {
+      "easy": "West",
+      "full": "West"
+    },
+    "right": {
+      "easy": "East",
+      "full": "East"
+    },
+    "last": {
+      "easy": "The dotted line is your last Dive here.",
+      "full": "The dotted line is your last Dive here."
+    },
+    "other": {
+      "easy": "{n} more at other Dive Sites",
+      "full": "{n} more at other Dive Sites"
+    }
+  }
+}

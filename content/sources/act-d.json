@@ -1,0 +1,232 @@
+{
+  "d-noaa-red": {
+    "title": "Why are so many deep-sea animals red in color?",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/ocean-fact/red-color/"
+  },
+  "d-noaa-light": {
+    "title": "How far does light travel in the ocean?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/light_travel.html"
+  },
+  "d-noaa-biolum": {
+    "title": "What is bioluminescence?",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/ocean-fact/bioluminescence/"
+  },
+  "d-noaa-pressure": {
+    "title": "How does pressure change with ocean depth?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/pressure.html"
+  },
+  "d-noaa-sediment": {
+    "title": "Sediment Cores",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/technology/sediment-cores/"
+  },
+  "d-noaa-ctd": {
+    "title": "CTD",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/technology/ctd/"
+  },
+  "d-noaa-edna": {
+    "title": "Environmental DNA (eDNA)",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/technology/edna/"
+  },
+  "d-noaa-coral": {
+    "title": "Coral Health and Threats in the Pacific Islands",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/pacific-islands/ecosystems/coral-health-and-threats-pacific-islands"
+  },
+  "d-noaa-zoox": {
+    "title": "Corals Tutorial: What is Zooxanthellae?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_corals/coral02_zooxanthellae.html"
+  },
+  "d-noaa-cold": {
+    "title": "Why does the ocean get colder at depth?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/coldocean.html"
+  },
+  "d-noaa-ten": {
+    "title": "Protecting Our Planet Starts with You",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/ocean/earthday.html"
+  },
+  "d-noaa-tides": {
+    "title": "What are tides?",
+    "publisher": "NOAA National Ocean Service",
+    "url": "https://oceanservice.noaa.gov/facts/tides.html"
+  },
+  "d-sussex": {
+    "title": "Go rockpooling, with the Seashore Code",
+    "publisher": "Sussex Wildlife Trust",
+    "url": "https://sussexwildlifetrust.org.uk/activity/rockpooling-in-sussex/"
+  },
+  "d-rnli": {
+    "title": "Beach Safety",
+    "publisher": "RNLI Jersey",
+    "url": "https://www.rnlijersey.org.je/safety-education/beach-safety/"
+  },
+  "d-ex-diver": {
+    "title": "Condiment Diver",
+    "publisher": "Exploratorium",
+    "url": "https://www.exploratorium.edu/snacks/condiment-diver"
+  },
+  "d-ex-shell": {
+    "title": "Shell Shifts",
+    "publisher": "Exploratorium",
+    "url": "https://www.exploratorium.edu/snacks/shell-shifts"
+  },
+  "d-ex-acid": {
+    "title": "Ocean Acidification in a Cup",
+    "publisher": "Exploratorium",
+    "url": "https://www.exploratorium.edu/snacks/ocean-acidification-in-cup"
+  },
+  "d-ex-hydro": {
+    "title": "Eyedropper Hydrometer",
+    "publisher": "Exploratorium",
+    "url": "https://www.exploratorium.edu/snacks/eyedropper-hydrometer"
+  },
+  "d-ex-conv": {
+    "title": "Convection Currents",
+    "publisher": "Exploratorium",
+    "url": "https://www.exploratorium.edu/snacks/convection-currents"
+  },
+  "d-ks2": {
+    "title": "National curriculum in England: science programmes of study",
+    "publisher": "Department for Education",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-science-programmes-of-study/national-curriculum-in-england-science-programmes-of-study"
+  },
+  "d-ori-fish": {
+    "title": "Easy Origami Fish",
+    "publisher": "Origami.me",
+    "url": "https://origami.me/fish/"
+  },
+  "d-ori-boat": {
+    "title": "Easy Origami Boat",
+    "publisher": "Origami.me",
+    "url": "https://origami.me/traditional-boat/"
+  },
+  "d-ori-penguin": {
+    "title": "Origami Penguin",
+    "publisher": "Origami.me",
+    "url": "https://origami.me/penguin/"
+  },
+  "d-ori-angel": {
+    "title": "Easy Origami Angelfish",
+    "publisher": "Origami.me",
+    "url": "https://origami.me/angelfish/"
+  },
+  "d-ori-whale": {
+    "title": "Very Easy Origami Whale Instructions",
+    "publisher": "Origami Way",
+    "url": "https://www.origamiway.com/easy-origami-whale/"
+  },
+  "d-fiu": {
+    "title": "Medina Aquarius Program",
+    "publisher": "Florida International University",
+    "url": "https://environment.fiu.edu/aquarius/"
+  },
+  "d-w-bladder": {
+    "title": "Swim bladder",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Swim_bladder"
+  },
+  "d-w-lateral": {
+    "title": "Lateral line",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lateral_line"
+  },
+  "d-w-anatomy": {
+    "title": "Fish anatomy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fish_anatomy"
+  },
+  "d-w-buddy": {
+    "title": "Buddy check",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buddy_check"
+  },
+  "d-w-sail": {
+    "title": "Point of sail",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Point_of_sail"
+  },
+  "d-w-ballast": {
+    "title": "Ballast tank",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ballast_tank"
+  },
+  "d-w-drag": {
+    "title": "Drag equation",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Drag_equation"
+  },
+  "d-w-hull": {
+    "title": "Submarine hull",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Submarine_hull"
+  },
+  "d-w-parrot": {
+    "title": "Parrotfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Parrotfish"
+  },
+  "d-w-triton": {
+    "title": "Charonia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Charonia"
+  },
+  "d-w-blubber": {
+    "title": "Blubber",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blubber"
+  },
+  "d-w-still": {
+    "title": "Solar still",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Solar_still"
+  },
+  "d-w-fortune": {
+    "title": "Paper fortune teller",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Paper_fortune_teller"
+  },
+  "d-w-popup": {
+    "title": "Pop-up book",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pop-up_book"
+  },
+  "d-w-tektite": {
+    "title": "Tektite habitat",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tektite_habitat"
+  },
+  "d-w-conshelf": {
+    "title": "Continental Shelf Station Two",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Continental_Shelf_Station_Two"
+  },
+  "d-w-aquarius": {
+    "title": "Aquarius Reef Base",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aquarius_Reef_Base"
+  },
+  "d-w-thau": {
+    "title": "Thaumatrope",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thaumatrope"
+  },
+  "d-w-flip": {
+    "title": "Flip book",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flip_book"
+  },
+  "d-w-life": {
+    "title": "Life-support system",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Life-support_system"
+  }
+}

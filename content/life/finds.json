@@ -1,0 +1,699 @@
+[
+  {
+    "kind": "thing",
+    "id": "bronze-cannon",
+    "name": "Bronze cannon",
+    "species": "Bronze gun of a Portuguese ship",
+    "site": "sardinerun",
+    "lives": {
+      "note": "Two Portuguese ships, the São João in 1552 and the São Bento in 1554, were lost on this coast with bronze guns. A diver found a piece of one off Port Edward in 1980. The real guns lay close to the shore, so the whole gun and its depth here are our choice.",
+      "source": "l-sao-joao-finds"
+    },
+    "size": {
+      "metres": 2.64,
+      "measure": "long",
+      "source": "l-sao-bento-guns"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Valhalla,_Tresco_Abbey_Gardens_-_geograph.org.uk_-_1766334.jpg",
+        "checked": "Green bronze, the long taper, the raised rings, the round knob at the back and the pegs at the sides"
+      },
+      {
+        "url": "https://www.flickr.com/photos/40595948@N00/40690687601",
+        "checked": "Lifting handles on top of an old gun, and its worn surface"
+      }
+    ],
+    "count": 1,
+    "depth": [20, 35],
+    "grows": [2.64, 2.64],
+    "sink": 0.05,
+    "tilt": 0.05,
+    "solid": {
+      "radius": 0.07,
+      "height": 0.13,
+      "length": 0.95
+    },
+    "at": [[16, 54, 1.1]],
+    "period": "1500s"
+  },
+  {
+    "kind": "thing",
+    "id": "porcelain-plates",
+    "name": "Porcelain plates",
+    "species": "Blue and white plates from China",
+    "site": "sardinerun",
+    "lives": {
+      "note": "Pieces of Chinese porcelain from the São João and the São Bento still wash up on this coast. Whole plates are rare, and the place and depth here are our choice. The size is that of the small pile. Each plate is about 20 to 25 cm wide.",
+      "source": "l-sao-joao-finds"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "wide",
+      "source": "l-kraak-ware"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Blue_and_white_export_plate_Jingdezhen_Qing_Qianlong_1736_1795.jpg",
+        "checked": "White ground, blue border bands and a picture in the middle of an export plate"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Blue_and_white_Ming_Xuande_1426_1435.jpg",
+        "checked": "Colour of the blue, and the flower sprays of Ming porcelain"
+      }
+    ],
+    "count": 1,
+    "depth": [25, 45],
+    "grows": [0.6, 0.6],
+    "sink": 0.02,
+    "at": [[7, 33, 0.4]],
+    "period": "1500s"
+  },
+  {
+    "kind": "thing",
+    "id": "cannonball-pile",
+    "name": "Pile of cannonballs",
+    "species": "Iron round shot",
+    "site": "scotland",
+    "lives": {
+      "note": "A Spanish Armada ship blew up in Tobermory Bay in 1588, and divers found shot among its ballast stones. Tobermory is on Mull, a little south of our site. The pile and its place are our choice. Each ball is about 10 to 12 cm wide, right for a gun of that time.",
+      "source": "l-tobermory-galleon"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "wide",
+      "source": "l-demi-culverin"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:MaryRose-round_shot.JPG",
+        "checked": "Round shape, different sizes and the pitted surface of old iron shot"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Different_types_of_cannon_balls_Vasa.jpg",
+        "checked": "Rough dark skin of iron shot that was raised from the sea"
+      }
+    ],
+    "count": 1,
+    "depth": [8, 20],
+    "grows": [0.9, 0.9],
+    "sink": 0.06,
+    "solid": {
+      "radius": 0.4,
+      "height": 0.4
+    },
+    "at": [[19, -3, 0.7]],
+    "period": "1588"
+  },
+  {
+    "kind": "thing",
+    "id": "capstan",
+    "name": "Capstan",
+    "species": "Ship's wooden capstan",
+    "site": "scotland",
+    "lives": {
+      "note": "A capstan was raised from the Armada ship in Tobermory Bay, on Mull, in the 1600s. We found no picture of it, so ours follows later wooden ones, and its place is our choice. The size was judged from a photograph with people beside one.",
+      "source": "l-tobermory-galleon"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "tall",
+      "source": "l-capstan-at-work"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Visitors_holding_capstan_bars_turn_the_capstan.jpg",
+        "checked": "Height beside people, narrow waist, and the bars pushed into the head"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Capstan-nautical.jpg",
+        "checked": "Drum with upright ribs, square holes round the head, and the ring at the foot"
+      }
+    ],
+    "count": 1,
+    "depth": [20, 35],
+    "grows": [1.2, 1.2],
+    "sink": 0.06,
+    "tilt": 0.12,
+    "solid": {
+      "radius": 0.36,
+      "height": 0.95
+    },
+    "at": [[7, -24, 2.0]],
+    "period": "1588"
+  },
+  {
+    "kind": "thing",
+    "id": "porthole",
+    "name": "Porthole",
+    "species": "Brass porthole with a hinged window",
+    "site": "scotland",
+    "lives": {
+      "note": "The steamship Thesis sank in the Sound of Mull in 1889, and now lies at 14 to 31 m. The source does not name a porthole. We chose one because iron steamships of that time had them.",
+      "source": "l-ss-thesis"
+    },
+    "size": {
+      "metres": 0.43,
+      "measure": "wide",
+      "source": "l-porthole-size"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Porthole_of_HMS_Gannet.jpg",
+        "checked": "Round frame, hinged window and the screws that hold it shut"
+      },
+      {
+        "url": "https://www.clipper-maritime-antiques.com/ships-portholes/antique-brass-ships-porthole-with-brass-deadlight-storm-cover-no-12b",
+        "checked": "Width of the frame and of the glass"
+      }
+    ],
+    "count": 1,
+    "depth": [15, 30],
+    "grows": [0.43, 0.43],
+    "sink": 0.04,
+    "at": [[10, -12, 0.9]],
+    "period": "Late 1800s"
+  },
+  {
+    "kind": "thing",
+    "id": "oil-lantern",
+    "name": "Oil lantern",
+    "species": "Ship's oil lantern",
+    "site": "antarctic",
+    "lives": {
+      "note": "The whaling ship Guvernøren burned in Antarctica in January 1915, when an oil lamp set fire to her cargo of whale oil. Everybody got off safely, and divers visit the wreck. This lantern on the seabed is our invention.",
+      "source": "l-guvernoren"
+    },
+    "size": {
+      "metres": 0.41,
+      "measure": "tall",
+      "source": "l-rmg-lantern"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Kerosene_lantern.jpg",
+        "checked": "Glass between a round tank and a capped chimney, and the carrying handle"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:CNW_brakeman%27s_kerosene_lantern.JPG",
+        "checked": "Wire guard round the glass, and the holes under the cap"
+      }
+    ],
+    "count": 1,
+    "depth": [8, 25],
+    "grows": [0.41, 0.41],
+    "sink": 0.06,
+    "tilt": 0.2,
+    "at": [[13, 69, 1.7]],
+    "period": "About 1915"
+  },
+  {
+    "kind": "thing",
+    "id": "ships-wheel",
+    "name": "Ship's wheel",
+    "species": "Wooden steering wheel",
+    "site": "arctic",
+    "lives": {
+      "note": "The supply ship Breadalbane was crushed by ice near Beechey Island in 1853, and her crew walked away. Her wheel was raised in 1983. She lies about 100 m down. Ours is shallower, so that a diver can reach it.",
+      "source": "l-breadalbane-finds"
+    },
+    "size": {
+      "metres": 1.32,
+      "measure": "tall",
+      "source": "l-rmg-wheel"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:US_Navy_050823-N-9076B-001_Electrician%27s_Mate_1st_Class_Aaron_Walker_speaks_to_chief_petty_officer_selectees_as_he_stands_at_the_helm_of_USS_Constitution_in_Boston.jpg",
+        "checked": "Height beside a person, ten spokes with turned handles, and the rim"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Victory_wheel_(5694551230).jpg",
+        "checked": "Wheel on its stand, and the drum for the ropes behind it"
+      }
+    ],
+    "count": 1,
+    "depth": [18, 35],
+    "grows": [1.32, 1.32],
+    "sink": 0.06,
+    "tilt": 0.1,
+    "solid": {
+      "radius": 0.3,
+      "height": 0.95
+    },
+    "at": [[13, 39, 0.6]],
+    "period": "1853"
+  },
+  {
+    "kind": "thing",
+    "id": "ships-compass",
+    "name": "Ship's compass",
+    "species": "Compass in a wooden box",
+    "site": "arctic",
+    "lives": {
+      "note": "A camera saw a compass in a cabinet on the wreck of the Breadalbane, which sank near Beechey Island in 1853. She lies about 100 m down. Ours is an ordinary box compass, placed beside the wheel in shallower water.",
+      "source": "l-breadalbane-finds"
+    },
+    "size": {
+      "metres": 0.21,
+      "measure": "wide",
+      "source": "l-rmg-compass"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Fl%C3%BCssigkeitskompass_Plath.JPG",
+        "checked": "Round bowl with a flat card under glass, and the star and ring of marks on the card"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Kardanischer-Kompass.jpg",
+        "checked": "Bowl hung in a ring so that it stays level (a drawing)"
+      }
+    ],
+    "count": 1,
+    "depth": [18, 35],
+    "grows": [0.21, 0.21],
+    "sink": 0.05,
+    "tilt": 0.08,
+    "at": [[16, 39, 2.4]],
+    "period": "1853"
+  },
+  {
+    "kind": "thing",
+    "id": "ships-propeller",
+    "name": "Ship's propeller",
+    "species": "Iron propeller of a steamship",
+    "site": "galapagos",
+    "lives": {
+      "note": "An old steamship lies off San Cristóbal, from the surface down to about 15 m, and divers see its propellers and boilers. The source does not give the size of a propeller, so ours has the size of one from another small steamship.",
+      "source": "l-carawa-wreck"
+    },
+    "size": {
+      "metres": 2.7,
+      "measure": "tall",
+      "source": "l-ss-ironsides"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:RMS_Olympic%27s_propellers.jpg",
+        "checked": "Four broad rounded blades on a round hub (the one in the middle)"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Rudder_and_propeller_Beached_fishing_vessel_N%C3%B8rre_Vorup%C3%B8r_Denmark_2017-04-14.jpg",
+        "checked": "Twist of the blades and the shaft behind them"
+      }
+    ],
+    "count": 1,
+    "depth": [3, 12],
+    "grows": [2.7, 2.7],
+    "sink": 0.12,
+    "tilt": 0.12,
+    "solid": {
+      "radius": 0.3,
+      "height": 0.85
+    },
+    "at": [[25, 17, 1.0]],
+    "period": "Early 1900s"
+  },
+  {
+    "kind": "thing",
+    "id": "ships-boiler",
+    "name": "Ship's boiler",
+    "species": "Boiler of a steam trawler",
+    "site": "rockpools",
+    "lives": {
+      "note": "The steam trawler Marguerite was wrecked in 1922, and her boiler can be seen at low tide in Talland Bay, Cornwall, in about 3 m of water. We found no measurements for it, so ours has the size of a boiler from another small steamship. Its exact place is our choice.",
+      "source": "l-talland-bay"
+    },
+    "size": {
+      "metres": 3.2,
+      "measure": "long",
+      "source": "l-lanai-boiler"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Scotch_boiler_outside_combustion_chamber.jpg",
+        "checked": "Short fat drum with a flat end and rows of rivets"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Scotch_boiler_tubeplate.jpg",
+        "checked": "Rows of round tube holes above the furnace opening, and the rust"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 6],
+    "grows": [3.2, 3.2],
+    "sink": 0.08,
+    "solid": {
+      "radius": 0.45,
+      "height": 0.92
+    },
+    "at": [[3, -17, 0.5]],
+    "period": "Early 1900s"
+  },
+  {
+    "kind": "thing",
+    "id": "figurehead",
+    "name": "Ship's figurehead",
+    "species": "Carved and painted wooden figure",
+    "site": "rockpools",
+    "lives": {
+      "note": "Many ships were lost round the Isles of Scilly, and islanders saved carved figures from the wrecks and the surf. They are kept on Tresco. One would not last long on the seabed, because wood rots and is eaten. Our figure, a woman in blue, is not one of theirs.",
+      "source": "l-valhalla-figureheads"
+    },
+    "size": {
+      "metres": 1.62,
+      "measure": "long",
+      "source": "l-rmg-figurehead"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Tresco_Abbey_Garden._the_Valhalla_Figurehead_Collection_(geograph_7591104).jpg",
+        "checked": "Bright paint, a woman in a blue dress, and the arms held close"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Valhalla,_Tresco_Abbey_Gardens_-_geograph.org.uk_-_1766334.jpg",
+        "checked": "Whole figures leaning forward, and their size beside a cannon"
+      }
+    ],
+    "count": 1,
+    "depth": [1, 5],
+    "grows": [1.62, 1.62],
+    "sink": 0.05,
+    "large": true,
+    "solid": {
+      "radius": 0.14,
+      "height": 0.35,
+      "length": 0.9
+    },
+    "at": [[24, 3, 2.2]],
+    "period": "Mid 1800s"
+  },
+  {
+    "kind": "thing",
+    "id": "marble-statue",
+    "name": "Marble statue",
+    "species": "White marble statue lost as cargo",
+    "site": "mangrove",
+    "lives": {
+      "note": "Blocks, beams and part of a carved marble roof lie about 9 m down north of Bimini. They are thought to be the cargo of a ship from the early 1800s. No statue is recorded there. Ours is invented, and it lies on blocks like those. The source also has strange ideas about Atlantis, which we do not follow.",
+      "source": "l-bimini-marble"
+    },
+    "size": {
+      "metres": 1.78,
+      "measure": "long",
+      "source": "l-borghese-statue"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Antonio_canova,_danzatrice,_ermitage,_01.JPG",
+        "checked": "White marble, the long thin dress with folds, the gathered hair and the round base"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Antonio_canova,_orfeo,_1777,_01.JPG",
+        "checked": "Pose of the shoulders and arms, and how smooth the stone is"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 6],
+    "grows": [1.78, 1.78],
+    "sink": 0.04,
+    "large": true,
+    "solid": {
+      "radius": 0.2,
+      "height": 0.4,
+      "length": 0.8
+    },
+    "at": [[16, -63, 0.8]],
+    "period": "Early 1800s"
+  },
+  {
+    "kind": "thing",
+    "id": "gold-coins",
+    "name": "Gold coins",
+    "species": "Spanish gold coins",
+    "site": "mangrove",
+    "lives": {
+      "note": "The Spanish treasure ship Maravillas sank in 1656 on the Little Bahama Bank, north of Bimini. Divers have found about 3,000 silver coins there and 25 gold ones. A heap like this is our choice. Each of ours is about 3.5 cm wide, for the biggest kind. The source measures a smaller kind at 2.2 cm.",
+      "source": "l-maravillas-finds"
+    },
+    "size": {
+      "metres": 0.28,
+      "measure": "wide",
+      "source": "l-gold-cobs"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Spain_1687_8_Escudo.jpg",
+        "checked": "Cross in a pointed frame on one side, the ring of letters and the colour of the gold"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Doubloon.jpg",
+        "checked": "Shape, edge and colour of a Spanish gold coin"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 6],
+    "grows": [0.28, 0.28],
+    "sink": 0.01,
+    "at": [[16, -51, 0]],
+    "period": "1656"
+  },
+  {
+    "kind": "thing",
+    "id": "treasure-chest",
+    "name": "Treasure chest",
+    "species": "Wooden sea chest with iron bands",
+    "site": "deep",
+    "lives": {
+      "note": "The steamer Central America sank in 1857, in deep water off the south-eastern United States. A box with 123 gold coins was raised from her. That was a plain box. The chest with iron bands and its coins are our choice, and wood rarely lasts so long.",
+      "source": "l-central-america-box"
+    },
+    "size": {
+      "metres": 0.95,
+      "measure": "wide",
+      "source": "l-rijks-sea-chest"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Fine_old_German_chest_(25123211445).jpg",
+        "checked": "Rounded lid, iron bands across it, and the handle at the end"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:ColonialEraChestMayer.jpg",
+        "checked": "Big lock plate in the middle of the front, and the curve of the lid"
+      }
+    ],
+    "count": 1,
+    "depth": [2400, 2900],
+    "grows": [0.95, 0.95],
+    "sink": 0.05,
+    "tilt": 0.06,
+    "solid": {
+      "radius": 0.42,
+      "height": 0.6
+    },
+    "at": [[31, -12, 2.6]],
+    "period": "1850s"
+  },
+  {
+    "kind": "thing",
+    "id": "astrolabe",
+    "name": "Mariner's astrolabe",
+    "species": "Brass astrolabe for finding the way",
+    "site": "deep",
+    "lives": {
+      "note": "A mariner's astrolabe was found on a small Spanish ship that sank in 1622 near the Dry Tortugas, Florida, about 405 m down. Our site is deeper and farther north, so its place is our choice. It lies beside the chest, though the two are from different times.",
+      "source": "l-tortugas-astrolabe"
+    },
+    "size": {
+      "metres": 0.215,
+      "measure": "long",
+      "source": "l-rmg-astrolabe"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Silver-plated_Mariner%27s_Astrolabe.jpg",
+        "checked": "Heavy ring with four gaps, the turning arm and its two upright sights"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Astrolabio_Aveiro_Lisboa_ca1600.jpg",
+        "checked": "Cross inside the ring, and the loop to hold it by"
+      }
+    ],
+    "count": 1,
+    "depth": [2400, 2900],
+    "grows": [0.215, 0.215],
+    "sink": 0.03,
+    "tilt": 0.1,
+    "at": [[33, -10, 1.2]],
+    "period": "1622"
+  },
+  {
+    "kind": "thing",
+    "id": "sextant",
+    "name": "Sextant",
+    "species": "Brass sextant",
+    "site": "reef",
+    "lives": {
+      "note": "HMS Pandora sank on the northern Great Barrier Reef in 1791 and lies at 30 to 33 m. A sextant was among the finds. Ours is not that one, and it lies by itself, away from any wreck.",
+      "source": "l-pandora-finds"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "wide",
+      "source": "l-rmg-sextant"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Spiegelsextant_1810.jpg",
+        "checked": "Open brass frame, curved scale, turning arm, small telescope and mirror"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Sextant.jpg",
+        "checked": "Order of the mirrors, dark glasses and telescope, and the marks on the scale"
+      }
+    ],
+    "count": 1,
+    "depth": [22, 38],
+    "grows": [0.4, 0.4],
+    "sink": 0.03,
+    "tilt": 0.08,
+    "at": [[7, -12, 0.3]],
+    "period": "Late 1700s"
+  },
+  {
+    "kind": "thing",
+    "id": "spyglass",
+    "name": "Spyglass",
+    "species": "Ship's telescope with sliding tubes",
+    "site": "reef",
+    "lives": {
+      "note": "A telescope that slides shut was found on HMS Pandora, lost on the northern Great Barrier Reef in 1791, at 30 to 33 m. That one was made for a pocket. Ours is a longer one for use on deck, and it lies away from any wreck.",
+      "source": "l-pandora-finds"
+    },
+    "size": {
+      "metres": 1.118,
+      "measure": "long",
+      "source": "l-rmg-telescope"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Negretti_zambra_telescope_2.jpg",
+        "checked": "Tubes that slide into each other, each thinner than the last, with a ring at each joint"
+      },
+      {
+        "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-43818",
+        "checked": "Length when open, and the wide wooden tube with brass ends"
+      }
+    ],
+    "count": 1,
+    "depth": [22, 40],
+    "grows": [1.118, 1.118],
+    "sink": 0.02,
+    "tilt": 0.04,
+    "at": [[9, -10, 1.9]],
+    "period": "Late 1700s"
+  },
+  {
+    "kind": "thing",
+    "id": "stone-anchor",
+    "name": "Stone anchor",
+    "species": "Two stones with holes for a rope",
+    "site": "kelp",
+    "lives": {
+      "note": "Stones with holes were found off Palos Verdes, southern California. At first some people thought that they were up to 1,500 years old. Later tests showed that the rock is local, and it is now thought that Chinese settlers used them for fishing in the 1800s. The exact place is our choice.",
+      "source": "l-palos-verdes-stones"
+    },
+    "size": {
+      "metres": 0.75,
+      "measure": "long",
+      "source": "l-chinese-anchors"
+    },
+    "references": [
+      {
+        "url": "https://www.cawreckdivers.org/Chinese%20Anchors.htm",
+        "checked": "Thick stone rings, rough and pitted, with one round hole, and their size"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Bazalt_stone_anchor_Sea_of_Galilee2.jpg",
+        "checked": "Pitted stone with a hole worn through it"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 10],
+    "grows": [0.75, 0.75],
+    "sink": 0.08,
+    "solid": {
+      "radius": 0.4,
+      "height": 0.3
+    },
+    "at": [[10, 44, 0.6]],
+    "period": "1800s"
+  },
+  {
+    "kind": "thing",
+    "id": "copper-diving-helmet",
+    "name": "Copper diving helmet",
+    "species": "Old diver's helmet",
+    "site": "kelp",
+    "lives": {
+      "note": "Abalone divers worked along this coast in big copper helmets. The source tells of one, Roy Hattori, who first dived in 1937. We found no record of a helmet lost on the seabed, so this one is invented.",
+      "source": "l-abalone-divers"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "tall",
+      "source": "l-helmet-size"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Escafandra01_cropped.jpg",
+        "checked": "Round copper head, front window, side windows, and the collar with its curved lower edge"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:DM40_thm.jpg",
+        "checked": "Bars over the windows, the rings of the neck, and the air pipes"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 10],
+    "grows": [0.5, 0.5],
+    "sink": 0.1,
+    "tilt": 0.18,
+    "at": [[10, 32, 2.9]],
+    "period": "1930s"
+  },
+  {
+    "kind": "thing",
+    "id": "maya-pot",
+    "name": "Maya pot",
+    "species": "Round clay water jar",
+    "site": "cenote",
+    "lives": {
+      "note": "Archaeologists found three round pots, probably from a home, 46 to 53 m down in the cenote Yaakun, near Playa del Carmen. Ours is shallower, so that a diver can reach it. The pots in a cenote must stay where they are. The exact age of this one is our choice.",
+      "source": "l-yaakun-pots"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "tall",
+      "source": "l-chen-yuc-jar"
+    },
+    "references": [
+      {
+        "url": "https://www.inah.gob.mx/boletines/cenote-yaakun-en-playa-del-carmen-resguarda-los-restos-de-una-posible-mujer-antigua-yatzil",
+        "checked": "Round clay jar with a turned-out lip and grey dirt on it, half buried on a slope. Ours has a narrower mouth"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Ceramic_Pot_with_Cover_decorated_with_a_Jaguar_Head_..._Becan,_Early_Classi_(_200-600_AD).jpg",
+        "checked": "Colour and wear of dark and orange Maya clay"
+      }
+    ],
+    "count": 1,
+    "depth": [10, 30],
+    "grows": [0.5, 0.5],
+    "sink": 0.1,
+    "tilt": 0.16,
+    "at": [[10, 35, 0.4]],
+    "period": "More than 500 years old"
+  }
+]

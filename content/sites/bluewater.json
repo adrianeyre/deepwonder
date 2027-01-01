@@ -1,0 +1,34 @@
+{
+  "id": "bluewater",
+  "name": "Open blue water",
+  "place": "North Atlantic, near the Azores",
+  "release": "1.0",
+  "position": [-30, 37.5],
+  "ways": ["scuba", "submarine"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "abyss",
+    "seed": 151,
+    "half": 150,
+    "shallow": 300,
+    "deep": 340
+  },
+  "depthScale": [
+    [30, 30],
+    [80, 200],
+    [340, 3000]
+  ],
+  "water": {
+    "colour": "#063f7a",
+    "visibility": 60,
+    "sky": "sun"
+  },
+  "flora": [],
+  "props": ["reference"],
+  "sound": "open",
+  "about": {
+    "easy": "There is only blue. Wait quietly, and see who comes.",
+    "full": "Empty blue water with no seabed in sight. In this game, a marker line shows which way is up. Wait to see what appears."
+  },
+  "source": "wikipedia-pelagic-zone"
+}

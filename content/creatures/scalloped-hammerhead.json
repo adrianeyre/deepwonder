@@ -1,0 +1,183 @@
+{
+  "id": "scalloped-hammerhead",
+  "name": "Scalloped hammerhead",
+  "species": "Sphyrna lewini",
+  "site": "galapagos",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long. That is longer than a bed.",
+      "full": "Males are old enough to breed at about 1.5 to 1.8 metres long, and females at about 2.5 metres. The largest reach 4.3 metres."
+    },
+    "source": "wikipedia-scalloped-hammerhead"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 24,
+    "depth": [12, 50],
+    "speed": 1.2,
+    "shy": 4
+  },
+  "look": {
+    "easy": "Its head is wide, like a hammer. There are bumps along the front edge.",
+    "full": "A grey shark with a wide, hammer-shaped head. Small notches along the front edge give it its name."
+  },
+  "hint": {
+    "easy": "Look out into the blue. Shapes with very wide heads may be swimming together.",
+    "full": "Look towards the deeper blue for a large group of sharks with very wide heads."
+  },
+  "facts": [
+    {
+      "id": "head",
+      "text": {
+        "easy": "Its wide head helps it to find fish.",
+        "full": "Its wide head carries special sensing cells that help it to detect fish."
+      },
+      "source": "wikipedia-scalloped-hammerhead"
+    },
+    {
+      "id": "together",
+      "behaviour": "school",
+      "text": {
+        "easy": "Many of these sharks swim together.",
+        "full": "Scalloped hammerheads are often seen in big schools, sometimes with hundreds of sharks."
+      },
+      "source": "wikipedia-scalloped-hammerhead"
+    },
+    {
+      "id": "pin",
+      "text": {
+        "easy": "It can use its head to hold a stingray down.",
+        "full": "Its head is also a tool. The shark can use it to pin a stingray to the seabed."
+      },
+      "source": "wikipedia-scalloped-hammerhead"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It mainly eats fish such as sardines, mackerel and herring, and sometimes squid, octopus and crabs."
+    },
+    "source": "wikipedia-scalloped-hammerhead"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in warm coastal seas around the world."
+    },
+    "source": "noaa-hammerhead"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "Too many have been caught by people. They need our help.",
+      "full": "Critically Endangered, mainly because too many have been caught, especially for their fins."
+    },
+    "source": "wikipedia-scalloped-hammerhead"
+  },
+  "quiz": [
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What shape is its head?",
+        "full": "What does the shape of its head look like?"
+      },
+      "options": [
+        {
+          "easy": "A hammer",
+          "full": "A hammer"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        },
+        {
+          "easy": "A spoon",
+          "full": "A spoon"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a tool.",
+        "full": "You might find this in a toolbox."
+      },
+      "why": {
+        "easy": "That is how it got its name.",
+        "full": "The wide, flat head looks like a hammer."
+      },
+      "source": "noaa-hammerhead"
+    },
+    {
+      "id": "group",
+      "ask": {
+        "easy": "How do they often swim?",
+        "full": "How are scalloped hammerheads often seen?"
+      },
+      "options": [
+        {
+          "easy": "Hiding in shells",
+          "full": "Hiding in shells"
+        },
+        {
+          "easy": "In big groups",
+          "full": "In large schools"
+        },
+        {
+          "easy": "Upside down",
+          "full": "Upside down"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They like company.",
+        "full": "Think about how many you saw."
+      },
+      "why": {
+        "easy": "Hundreds can swim together.",
+        "full": "Schools can contain hundreds of sharks."
+      },
+      "source": "wikipedia-scalloped-hammerhead"
+    },
+    {
+      "id": "help",
+      "ask": {
+        "easy": "What does its wide head help it to do?",
+        "full": "Why is a wide head useful?"
+      },
+      "options": [
+        {
+          "easy": "Dig a house",
+          "full": "Dig a house"
+        },
+        {
+          "easy": "Float on top",
+          "full": "Float on top"
+        },
+        {
+          "easy": "Find fish",
+          "full": "It helps to detect fish"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is about food.",
+        "full": "It carries special sensing cells."
+      },
+      "why": {
+        "easy": "Its head can sense fish.",
+        "full": "Sensing cells across the head help it to detect fish."
+      },
+      "source": "wikipedia-scalloped-hammerhead"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": [
+    "has fins",
+    "lives in groups",
+    "has a wide head",
+    "lives in warm water",
+    "longer than a grown-up"
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "ui": {
+    "pick": {
+      "easy": "Choose something to make",
+      "full": "Choose something to make"
+    },
+    "need": {
+      "easy": "You need",
+      "full": "You need"
+    },
+    "steps": {
+      "easy": "How to make it",
+      "full": "How to make it"
+    },
+    "help": {
+      "easy": "When a Grown-up should help",
+      "full": "When a Grown-up should help"
+    },
+    "sheet": {
+      "easy": "Craft guide: {name}",
+      "full": "Craft guide: {name}"
+    },
+    "step": {
+      "easy": "Step {n}",
+      "full": "Step {n}"
+    },
+    "cutOut": {
+      "easy": "Pieces to cut out",
+      "full": "Pieces to cut out"
+    },
+    "before": {
+      "easy": "Previous step",
+      "full": "Previous step"
+    },
+    "after": {
+      "easy": "Next step",
+      "full": "Next step"
+    },
+    "of": {
+      "easy": "Step {n} of {all}",
+      "full": "Step {n} of {all}"
+    },
+    "look": {
+      "easy": "Look at one step at a time",
+      "full": "Look at one step at a time"
+    },
+    "done": {
+      "easy": "Finished!",
+      "full": "Finished!"
+    },
+    "square": {
+      "easy": "To make a square, fold one corner over to the other side. Cut off the strip that is left.",
+      "full": "To make a square from a sheet of paper, fold one corner across to the opposite edge and cut off the strip that is left over."
+    },
+    "frame": {
+      "easy": "{n}",
+      "full": "{n}"
+    }
+  },
+  "crafts": [
+    {
+      "id": "whale",
+      "name": {
+        "easy": "Folded whale",
+        "full": "Folded whale"
+      },
+      "source": "d-ori-whale",
+      "help": {
+        "easy": "No scissors are needed if you start with a square.",
+        "full": "No scissors are needed if you start with a square."
+      },
+      "square": true,
+      "needs": [
+        {
+          "easy": "A square of paper, coloured on one side",
+          "full": "A square of paper, coloured on one side"
+        },
+        {
+          "easy": "A pen",
+          "full": "A pen"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Lay the paper with the white side up and a corner on each side. Fold it in half from top to bottom, press, and open it again.",
+          "full": "Lay the paper with the white side up and a corner on each side. Fold it in half from top to bottom, press, and open it again."
+        },
+        {
+          "easy": "Fold the top left edge and the bottom left edge to the crease in the middle.",
+          "full": "Fold the top left edge and the bottom left edge to the crease in the middle."
+        },
+        {
+          "easy": "Fold the right-hand corner in, to where the two edges end.",
+          "full": "Fold the right-hand corner in, to where the two edges end."
+        },
+        {
+          "easy": "Fold the bottom half behind the top half.",
+          "full": "Fold the bottom half behind the top half."
+        },
+        {
+          "easy": "Fold the thin end up to make the tail.",
+          "full": "Fold the thin end up to make the tail."
+        },
+        {
+          "easy": "Draw an eye and a smile.",
+          "full": "Draw an eye and a smile."
+        }
+      ]
+    },
+    {
+      "id": "penguin",
+      "name": {
+        "easy": "Folded penguin",
+        "full": "Folded penguin"
+      },
+      "source": "d-ori-penguin",
+      "help": {
+        "easy": "The head is the hardest fold. A Grown-up can hold the paper while you press it.",
+        "full": "The head is the hardest fold. A Grown-up can hold the paper while you press it."
+      },
+      "square": true,
+      "needs": [
+        {
+          "easy": "A square of paper, dark on one side",
+          "full": "A square of paper, dark on one side"
+        },
+        {
+          "easy": "A pen",
+          "full": "A pen"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Lay the paper with the dark side up and a corner at the top. Fold it in half from side to side, press, and open it. Then turn it over.",
+          "full": "Lay the paper with the dark side up and a corner at the top. Fold it in half from side to side, press, and open it. Then turn it over."
+        },
+        {
+          "easy": "Fold the two top edges towards the middle, but leave a white gap between them.",
+          "full": "Fold the two top edges towards the middle, but leave a white gap between them."
+        },
+        {
+          "easy": "Turn the paper over.",
+          "full": "Turn the paper over."
+        },
+        {
+          "easy": "Fold the two side corners in a little.",
+          "full": "Fold the two side corners in a little."
+        },
+        {
+          "easy": "Fold the bottom corner up.",
+          "full": "Fold the bottom corner up."
+        },
+        {
+          "easy": "Fold the whole model in half, away from you.",
+          "full": "Fold the whole model in half, away from you."
+        },
+        {
+          "easy": "Bend the top over to make the head: open the paper a little, wrap the tip round the outside, and press.",
+          "full": "Bend the top over to make the head: open the paper a little, wrap the tip round the outside, and press."
+        },
+        {
+          "easy": "Draw an eye.",
+          "full": "Draw an eye."
+        }
+      ]
+    },
+    {
+      "id": "boat",
+      "name": {
+        "easy": "Paper boat",
+        "full": "Paper boat"
+      },
+      "source": "d-ori-boat",
+      "help": {
+        "easy": "Float it only in a bowl or a bath, with a Grown-up beside you.",
+        "full": "Float it only in a bowl or a bath, with a Grown-up beside you."
+      },
+      "needs": [
+        {
+          "easy": "One sheet of A4 or US Letter paper",
+          "full": "One sheet of A4 or US Letter paper"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Fold the sheet in half from top to bottom, with the fold at the top. Fold it from side to side to mark the middle, and open that fold again.",
+          "full": "Fold the sheet in half from top to bottom, with the fold at the top. Fold it from side to side to mark the middle, and open that fold again."
+        },
+        {
+          "easy": "Fold the two top corners down to the middle line.",
+          "full": "Fold the two top corners down to the middle line."
+        },
+        {
+          "easy": "Fold the strip at the bottom up at the front. Fold the other strip up at the back.",
+          "full": "Fold the strip at the bottom up at the front. Fold the other strip up at the back."
+        },
+        {
+          "easy": "Open the pocket at the bottom with your thumbs. Push the two ends together until it lies flat as a diamond.",
+          "full": "Open the pocket at the bottom with your thumbs. Push the two ends together until it lies flat as a diamond."
+        },
+        {
+          "easy": "Fold the bottom corner up to the top at the front. Turn over, and do the same at the back.",
+          "full": "Fold the bottom corner up to the top at the front. Turn over, and do the same at the back."
+        },
+        {
+          "easy": "Open the pocket again, and press it flat into a diamond.",
+          "full": "Open the pocket again, and press it flat into a diamond."
+        },
+        {
+          "easy": "Hold the two loose points at the top, and pull them gently apart. There is your boat.",
+          "full": "Hold the two loose points at the top, and pull them gently apart. There is your boat."
+        }
+      ]
+    },
+    {
+      "id": "snapper",
+      "name": {
+        "easy": "Snapping fish",
+        "full": "Snapping fish"
+      },
+      "source": "d-w-fortune",
+      "help": {
+        "easy": "No scissors are needed if you start with a square.",
+        "full": "No scissors are needed if you start with a square."
+      },
+      "square": true,
+      "needs": [
+        {
+          "easy": "A square of paper",
+          "full": "A square of paper"
+        },
+        {
+          "easy": "Pens or crayons",
+          "full": "Pens or crayons"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Fold the paper from corner to corner both ways, and open it, to find the middle.",
+          "full": "Fold the paper from corner to corner both ways, and open it, to find the middle."
+        },
+        {
+          "easy": "Fold all four corners to the middle.",
+          "full": "Fold all four corners to the middle."
+        },
+        {
+          "easy": "Turn the paper over.",
+          "full": "Turn the paper over."
+        },
+        {
+          "easy": "Fold all four corners to the middle again.",
+          "full": "Fold all four corners to the middle again."
+        },
+        {
+          "easy": "Fold it in half, and open it. Fold it in half the other way.",
+          "full": "Fold it in half, and open it. Fold it in half the other way."
+        },
+        {
+          "easy": "Push your thumbs and fingers into the four pockets, and bring the points together.",
+          "full": "Push your thumbs and fingers into the four pockets, and bring the points together."
+        },
+        {
+          "easy": "Draw eyes on the top and teeth inside. Open and close it to make the fish snap.",
+          "full": "Draw eyes on the top and teeth inside. Open and close it to make the fish snap."
+        }
+      ]
+    },
+    {
+      "id": "popup",
+      "name": {
+        "easy": "Pop-up card",
+        "full": "Pop-up card"
+      },
+      "source": "d-w-popup",
+      "help": {
+        "easy": "A Grown-up should help to cut the two slits.",
+        "full": "A Grown-up should help to cut the two slits."
+      },
+      "needs": [
+        {
+          "easy": "A sheet of thin card",
+          "full": "A sheet of thin card"
+        },
+        {
+          "easy": "Scissors and a glue stick",
+          "full": "Scissors and a glue stick"
+        },
+        {
+          "easy": "A pencil, a ruler and colouring pens",
+          "full": "A pencil, a ruler and colouring pens"
+        },
+        {
+          "easy": "The animal on this sheet, or your own drawing",
+          "full": "The animal on this sheet, or your own drawing"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Fold the card in half.",
+          "full": "Fold the card in half."
+        },
+        {
+          "easy": "Draw two lines of the same length from the fold, a little apart. Cut along both.",
+          "full": "Draw two lines of the same length from the fold, a little apart. Cut along both."
+        },
+        {
+          "easy": "Open the card. Push the strip between the cuts through to the inside, so that it stands out like a step.",
+          "full": "Open the card. Push the strip between the cuts through to the inside, so that it stands out like a step."
+        },
+        {
+          "easy": "Close the card, press it, and open it again.",
+          "full": "Close the card, press it, and open it again."
+        },
+        {
+          "easy": "Colour a sea on the inside.",
+          "full": "Colour a sea on the inside."
+        },
+        {
+          "easy": "Cut out the animal and glue it to the front of the step.",
+          "full": "Cut out the animal and glue it to the front of the step."
+        }
+      ]
+    },
+    {
+      "id": "spinner",
+      "name": {
+        "easy": "Fish in a bowl",
+        "full": "Fish in a bowl"
+      },
+      "source": "d-w-thau",
+      "help": {
+        "easy": "A Grown-up should make the two holes.",
+        "full": "A Grown-up should make the two holes."
+      },
+      "needs": [
+        {
+          "easy": "Thin card",
+          "full": "Thin card"
+        },
+        {
+          "easy": "Scissors and glue",
+          "full": "Scissors and glue"
+        },
+        {
+          "easy": "A hole punch or a sharp pencil",
+          "full": "A hole punch or a sharp pencil"
+        },
+        {
+          "easy": "Two pieces of string, about 30 centimetres long",
+          "full": "Two pieces of string, about 30 centimetres long"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Cut round the outside of both circles in one piece. Leave them joined.",
+          "full": "Cut round the outside of both circles in one piece. Leave them joined."
+        },
+        {
+          "easy": "Fold them back to back along the dotted line, and glue them together.",
+          "full": "Fold them back to back along the dotted line, and glue them together."
+        },
+        {
+          "easy": "Make a small hole at each dot, on the left and on the right.",
+          "full": "Make a small hole at each dot, on the left and on the right."
+        },
+        {
+          "easy": "Tie a piece of string through each hole.",
+          "full": "Tie a piece of string through each hole."
+        },
+        {
+          "easy": "Hold one string in each hand. Roll the strings between your fingers to spin the circle.",
+          "full": "Hold one string in each hand. Roll the strings between your fingers to spin the circle."
+        },
+        {
+          "easy": "Watch the fish. It seems to jump into the bowl.",
+          "full": "Watch the fish. It seems to jump into the bowl."
+        }
+      ],
+      "why": {
+        "text": {
+          "easy": "Your eyes mix the two pictures, because they swap so quickly.",
+          "full": "The two pictures swap so quickly that they seem to blend into one."
+        },
+        "fact": true,
+        "source": "d-w-thau"
+      }
+    },
+    {
+      "id": "flip",
+      "name": {
+        "easy": "Swimming flip book",
+        "full": "Swimming flip book"
+      },
+      "source": "d-w-flip",
+      "help": {
+        "easy": "A Grown-up can help to staple or clip the pages.",
+        "full": "A Grown-up can help to staple or clip the pages."
+      },
+      "needs": [
+        {
+          "easy": "Thin card",
+          "full": "Thin card"
+        },
+        {
+          "easy": "Scissors",
+          "full": "Scissors"
+        },
+        {
+          "easy": "A strong clip or a stapler",
+          "full": "A strong clip or a stapler"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Cut out all twelve pages.",
+          "full": "Cut out all twelve pages."
+        },
+        {
+          "easy": "Put them in order, with number 1 on the top.",
+          "full": "Put them in order, with number 1 on the top."
+        },
+        {
+          "easy": "Tap them on the table, so that the right-hand edges line up.",
+          "full": "Tap them on the table, so that the right-hand edges line up."
+        },
+        {
+          "easy": "Clip or staple the left-hand side.",
+          "full": "Clip or staple the left-hand side."
+        },
+        {
+          "easy": "Hold the clip, and let the pages flick past your thumb.",
+          "full": "Hold the clip, and let the pages flick past your thumb."
+        }
+      ],
+      "why": {
+        "text": {
+          "easy": "Each picture is a little different. Quickly, one after another, they seem to move.",
+          "full": "Each picture changes a little from the last. When you see them quickly, one after another, the turtle seems to swim."
+        },
+        "fact": true,
+        "source": "d-w-flip"
+      }
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "red-bellied-piranha",
+  "name": "Red-bellied piranha",
+  "species": "Pygocentrus nattereri",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a ruler. Many are smaller.",
+      "full": "It is rarely longer than 35 centimetres, although the largest reach 50 centimetres."
+    },
+    "source": "wikipedia-red-bellied-piranha"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 26,
+    "depth": [1, 7],
+    "speed": 0.7,
+    "shy": 1.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is silver and grey with a red tummy.",
+    "full": "Grey with silvery flecks, and a reddish belly when it is fully grown."
+  },
+  "hint": {
+    "easy": "Look for a group of silver fish. Their tummies are a warm colour.",
+    "full": "Look for a shoal of deep-bodied, silvery fish with a warm colour underneath."
+  },
+  "facts": [
+    {
+      "id": "safe",
+      "behaviour": "school",
+      "text": {
+        "easy": "Piranhas stay in a group to keep safe.",
+        "full": "Piranhas swim in shoals to protect themselves from predators, not to hunt together."
+      },
+      "source": "wikipedia-red-bellied-piranha"
+    },
+    {
+      "id": "clean",
+      "behaviour": "feed",
+      "text": {
+        "easy": "They eat dead animals, and plants too. This helps to keep the river clean.",
+        "full": "Films make them look fierce, but they are mainly scavengers. In the rainy season they eat mostly plants and insects."
+      },
+      "source": "wikipedia-red-bellied-piranha"
+    },
+    {
+      "id": "drum",
+      "text": {
+        "easy": "It can make a sound like a drum.",
+        "full": "A piranha can make a low, drumming sound."
+      },
+      "source": "wikipedia-red-bellied-piranha"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats insects, plants, fish and dead animals.",
+      "full": "It eats insects, fish, snails, fruit, leaves and the remains of dead animals."
+    },
+    "source": "wikipedia-red-bellied-piranha"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers in South America.",
+      "full": "It lives in South American rivers, including the Amazon and the Paraguay."
+    },
+    "source": "wikipedia-red-bellied-piranha"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-pygocentrus-nattereri"
+  },
+  "quiz": [
+    {
+      "id": "group",
+      "ask": {
+        "easy": "Why do piranhas swim in a group?",
+        "full": "What is the main reason that piranhas swim in shoals?"
+      },
+      "options": [
+        {
+          "easy": "To keep safe",
+          "full": "To protect themselves"
+        },
+        {
+          "easy": "To play games",
+          "full": "To race"
+        },
+        {
+          "easy": "To keep warm",
+          "full": "To keep warm"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Bigger animals hunt them.",
+        "full": "Think about bigger animals."
+      },
+      "why": {
+        "easy": "A group is safer.",
+        "full": "A shoal protects them from predators."
+      },
+      "source": "wikipedia-red-bellied-piranha"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Which of these does it eat?",
+        "full": "What do piranhas mostly eat in the rainy season?"
+      },
+      "options": [
+        {
+          "easy": "Only big animals",
+          "full": "Large animals"
+        },
+        {
+          "easy": "Plants and insects",
+          "full": "Plants and insects"
+        },
+        {
+          "easy": "Sand",
+          "full": "Stones"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They fall into the river.",
+        "full": "There is plenty of it when the forest floods."
+      },
+      "why": {
+        "easy": "It eats plants and insects.",
+        "full": "They mostly eat plants and insects when food is plentiful."
+      },
+      "source": "wikipedia-red-bellied-piranha"
+    },
+    {
+      "id": "sound",
+      "ask": {
+        "easy": "What sound can it make?",
+        "full": "What sound can it make?"
+      },
+      "options": [
+        {
+          "easy": "A song like a bird",
+          "full": "A song like a bird"
+        },
+        {
+          "easy": "A miaow",
+          "full": "A miaow"
+        },
+        {
+          "easy": "A drumming sound",
+          "full": "A drumming sound"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You tap this to make music.",
+        "full": "You tap this to make music."
+      },
+      "why": {
+        "easy": "It can sound like a drum.",
+        "full": "It makes a low, drumming sound."
+      },
+      "source": "wikipedia-red-bellied-piranha"
+    }
+  ],
+  "eats": ["insects", "fish", "plants", "dead animals"],
+  "traits": ["has fins", "has scales", "lives in fresh water", "lives in groups", "lives in warm water"]
+}

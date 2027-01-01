@@ -1,0 +1,133 @@
+{
+  "how": {
+    "easy": "Press a square to put a sound there. Then press Play.",
+    "full": "Each row is a real sound, and each column is a beat. Press squares to place sounds, and then play your piece."
+  },
+  "play": {
+    "easy": "Play",
+    "full": "Play"
+  },
+  "stop": {
+    "easy": "Stop",
+    "full": "Stop"
+  },
+  "clear": {
+    "easy": "Delete this piece",
+    "full": "Delete this piece"
+  },
+  "speed": {
+    "easy": "Speed",
+    "full": "Speed"
+  },
+  "slow": {
+    "easy": "Slow",
+    "full": "Slow"
+  },
+  "mid": {
+    "easy": "Medium",
+    "full": "Medium"
+  },
+  "quick": {
+    "easy": "Quick",
+    "full": "Quick"
+  },
+  "hear": {
+    "easy": "Hear it alone",
+    "full": "Hear it alone"
+  },
+  "beat": {
+    "easy": "beat",
+    "full": "beat"
+  },
+  "saved": {
+    "easy": "Your music is saved.",
+    "full": "Your music is saved with your Profile."
+  },
+  "start": {
+    "easy": "Start with an idea",
+    "full": "Start with an idea"
+  },
+  "ideas": [
+    {
+      "name": {
+        "easy": "Calm sea",
+        "full": "Calm sea"
+      },
+      "rows": {
+        "humpback-whale": [0],
+        "rain-on-sea": [0, 8],
+        "toadfish": [4, 12],
+        "snapping-shrimp": [2, 6, 10, 14]
+      }
+    },
+    {
+      "name": {
+        "easy": "Busy reef",
+        "full": "Busy reef"
+      },
+      "rows": {
+        "snapping-shrimp": [0, 2, 4, 6, 8, 10, 12, 14],
+        "haddock": [0, 4, 8, 12],
+        "toadfish": [0, 8],
+        "common-dolphin": [3, 11]
+      }
+    },
+    {
+      "name": {
+        "easy": "Icy night",
+        "full": "Icy night"
+      },
+      "rows": {
+        "ice-calving": [0],
+        "beluga": [2, 10],
+        "minke-whale": [0, 8],
+        "humpback-whale-2": [6],
+        "orca": [13]
+      }
+    }
+  ],
+  "pattern": {
+    "easy": "What your music looks like",
+    "full": "The pattern of your music"
+  },
+  "patternLabel": {
+    "easy": "A picture of your music. Time goes from left to right.",
+    "full": "A picture of your music. Time runs from left to right, and each sound shows its own pattern."
+  },
+  "real": {
+    "easy": "Every sound here is real. The breaking ice is played three times faster, so that we can hear it.",
+    "full": "Every sound here is a real recording. Whales, fish, shrimps, ice and rain are the instruments. Only the breaking iceberg was changed: NOAA sped it up three times so that people can hear it."
+  },
+  "pieces": {
+    "easy": "Your pieces",
+    "full": "Your pieces"
+  },
+  "piece": {
+    "easy": "Piece",
+    "full": "Piece"
+  },
+  "fresh": {
+    "easy": "New piece",
+    "full": "New piece"
+  },
+  "sure": {
+    "easy": "Delete this piece for good?",
+    "full": "Delete this piece for good?"
+  },
+  "yes": {
+    "easy": "Yes, delete",
+    "full": "Yes, delete"
+  },
+  "no": {
+    "easy": "Keep it",
+    "full": "Keep it"
+  },
+  "many": {
+    "easy": "You have 8 pieces. Delete one to make room.",
+    "full": "You have 8 pieces, which is the most that fit. Delete one to make room for another."
+  },
+  "empty": {
+    "easy": "No sounds yet.",
+    "full": "There are no sounds in this piece yet."
+  }
+}

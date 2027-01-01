@@ -1,0 +1,222 @@
+{
+  "ui": {
+    "stay": {
+      "easy": "Your quizzes stay on this device.",
+      "full": "Your quizzes stay on this device, saved with your Profile. They are never sent anywhere."
+    },
+    "mine": {
+      "easy": "Your quizzes",
+      "full": "Your quizzes"
+    },
+    "none": {
+      "easy": "You have not written a quiz yet.",
+      "full": "You have not written a quiz yet."
+    },
+    "make": {
+      "easy": "Write a new quiz",
+      "full": "Write a new quiz"
+    },
+    "full": {
+      "easy": "You have five quizzes. Delete one to write another.",
+      "full": "You have five quizzes. Delete one to write another."
+    },
+    "title": {
+      "easy": "Name of the quiz",
+      "full": "Name of the quiz"
+    },
+    "untitled": {
+      "easy": "My ocean quiz",
+      "full": "My ocean quiz"
+    },
+    "edit": {
+      "easy": "Change it",
+      "full": "Change it"
+    },
+    "play": {
+      "easy": "Play it",
+      "full": "Play it"
+    },
+    "del": {
+      "easy": "Delete the quiz {name}",
+      "full": "Delete the quiz {name}"
+    },
+    "sure": {
+      "easy": "Delete this quiz?",
+      "full": "Delete this quiz?"
+    },
+    "yes": {
+      "easy": "Yes, delete it",
+      "full": "Yes, delete it"
+    },
+    "no": {
+      "easy": "Keep it",
+      "full": "Keep it"
+    },
+    "count": {
+      "easy": "{n} questions",
+      "full": "{n} questions"
+    },
+    "qn": {
+      "easy": "Question {n}",
+      "full": "Question {n}"
+    },
+    "ask": {
+      "easy": "The question",
+      "full": "The question"
+    },
+    "opt": {
+      "easy": "Answer {n}",
+      "full": "Answer {n}"
+    },
+    "right": {
+      "easy": "This is the right answer",
+      "full": "This is the right answer"
+    },
+    "addOpt": {
+      "easy": "Add another answer",
+      "full": "Add another answer"
+    },
+    "dropOpt": {
+      "easy": "Remove answer {n}",
+      "full": "Remove answer {n}"
+    },
+    "addQ": {
+      "easy": "Add a question",
+      "full": "Add a question"
+    },
+    "dropQ": {
+      "easy": "Delete question {n}",
+      "full": "Delete question {n}"
+    },
+    "up": {
+      "easy": "Move question {n} up",
+      "full": "Move question {n} up"
+    },
+    "down": {
+      "easy": "Move question {n} down",
+      "full": "Move question {n} down"
+    },
+    "done": {
+      "easy": "Done",
+      "full": "Done"
+    },
+    "why": {
+      "easy": "Say why (you can leave this empty)",
+      "full": "Say why (you can leave this empty)"
+    },
+    "made": {
+      "easy": "Made by a Player",
+      "full": "Made by a Player"
+    },
+    "madeNote": {
+      "easy": "A Player wrote this quiz. deepwonder has not checked it.",
+      "full": "A Player on this device wrote this quiz, so deepwonder has not checked whether the answers are true."
+    },
+    "start": {
+      "easy": "Give the device to your friend.",
+      "full": "Hand the device to your friend, then press start."
+    },
+    "go": {
+      "easy": "Start the quiz",
+      "full": "Start the quiz"
+    },
+    "of": {
+      "easy": "Question {n} of {all}",
+      "full": "Question {n} of {all}"
+    },
+    "yesRight": {
+      "easy": "That is the answer they chose!",
+      "full": "That is the answer they chose!"
+    },
+    "notYet": {
+      "easy": "The quiz says: {a}",
+      "full": "The quiz says: {a}"
+    },
+    "next": {
+      "easy": "Next question",
+      "full": "Next question"
+    },
+    "end": {
+      "easy": "You finished the quiz! {n} of {all} answers matched.",
+      "full": "You finished the quiz, and {n} of {all} answers matched the ones that the quiz writer chose."
+    },
+    "again": {
+      "easy": "Play again",
+      "full": "Play again"
+    },
+    "back": {
+      "easy": "Back to the quizzes",
+      "full": "Back to the quizzes"
+    },
+    "need": {
+      "easy": "A question needs words and at least two answers.",
+      "full": "Questions without words, or with fewer than two answers, are left out when the quiz is played."
+    },
+    "tips": {
+      "easy": "A good question has one right answer. Check it in the Logbook first.",
+      "full": "A good quiz question has exactly one right answer. Look it up in the Logbook before you write it."
+    },
+    "starter": {
+      "easy": "Start with an example",
+      "full": "Start with an example"
+    }
+  },
+  "example": {
+    "title": {
+      "easy": "Reef quiz",
+      "full": "Reef quiz"
+    },
+    "qs": [
+      {
+        "q": {
+          "easy": "Which animal lives safely among the arms of a sea anemone?",
+          "full": "Which animal lives safely among the arms of a sea anemone?"
+        },
+        "o": [
+          {
+            "easy": "Clownfish",
+            "full": "Clownfish"
+          },
+          {
+            "easy": "Blue whale",
+            "full": "Blue whale"
+          },
+          {
+            "easy": "Emperor penguin",
+            "full": "Emperor penguin"
+          }
+        ],
+        "right": 0,
+        "why": {
+          "easy": "Look up the clownfish in the Logbook.",
+          "full": "Look up the clownfish in the Logbook."
+        }
+      },
+      {
+        "q": {
+          "easy": "How many arms does an octopus have?",
+          "full": "How many arms does an octopus have?"
+        },
+        "o": [
+          {
+            "easy": "Six",
+            "full": "Six"
+          },
+          {
+            "easy": "Eight",
+            "full": "Eight"
+          },
+          {
+            "easy": "Ten",
+            "full": "Ten"
+          }
+        ],
+        "right": 1,
+        "why": {
+          "easy": "An octopus has eight arms.",
+          "full": "An octopus has eight arms."
+        }
+      }
+    ]
+  }
+}

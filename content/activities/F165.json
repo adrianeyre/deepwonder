@@ -1,0 +1,359 @@
+{
+  "free": {
+    "easy": "You can stop at any time. Your place is saved, and you can still dive anywhere.",
+    "full": "Stop whenever you like. Your place is saved, and every Dive Site stays open while the voyage goes on."
+  },
+  "map": {
+    "easy": "A map of the voyage",
+    "full": "A map of the voyage"
+  },
+  "start": "a1",
+  "nodes": {
+    "a1": {
+      "title": {
+        "easy": "One question",
+        "full": "One question"
+      },
+      "text": {
+        "easy": "The Captain has a question. What feeds the whole sea? We will sail to find out.",
+        "full": "The Captain unrolls a chart. “One question for this voyage. What feeds the whole sea?” Four crosses are marked on it."
+      },
+      "choices": [
+        {
+          "text": {
+            "easy": "Look at the water",
+            "full": "Start with a drop of sea water"
+          },
+          "to": "a2"
+        },
+        {
+          "text": {
+            "easy": "Look for big animals",
+            "full": "Start with the biggest animal"
+          },
+          "to": "a3"
+        }
+      ],
+      "site": "bluewater"
+    },
+    "a2": {
+      "title": {
+        "easy": "A drop of sea",
+        "full": "A drop of sea"
+      },
+      "text": {
+        "easy": "In one drop there are tiny green things. They use sunlight to grow. Small animals eat them.",
+        "full": "Under the microscope the drop is full of phytoplankton. They grow in sunlight, as plants do, and small animals feed on them."
+      },
+      "fact": true,
+      "source": "c-phyto",
+      "choices": [
+        {
+          "text": {
+            "easy": "Who eats the small animals?",
+            "full": "So who eats the small animals?"
+          },
+          "to": "a3b"
+        },
+        {
+          "text": {
+            "easy": "Sail south",
+            "full": "Follow the food south"
+          },
+          "to": "b1"
+        }
+      ],
+      "site": "bluewater"
+    },
+    "a3": {
+      "title": {
+        "easy": "A blue back",
+        "full": "A long blue back"
+      },
+      "creature": "blue-whale",
+      "text": {
+        "easy": "A blue whale! The biggest animal of all. It eats krill, which are tiny.",
+        "full": "A blue whale rises beside the ship. The largest animal ever known swims into clouds of krill with its mouth wide open, then squeezes out the water."
+      },
+      "fact": true,
+      "source": "wikipedia-blue-whale",
+      "choices": [
+        {
+          "text": {
+            "easy": "What do krill eat?",
+            "full": "Then what do krill eat?"
+          },
+          "to": "a2"
+        },
+        {
+          "text": {
+            "easy": "Sail south to find krill",
+            "full": "Sail south, where the krill are"
+          },
+          "to": "b1"
+        }
+      ],
+      "site": "bluewater"
+    },
+    "a3b": {
+      "title": {
+        "easy": "A blue back",
+        "full": "A long blue back"
+      },
+      "creature": "blue-whale",
+      "text": {
+        "easy": "This one does! A blue whale eats krill. Krill are tiny, and there are lots of them.",
+        "full": "As if to answer, a blue whale surfaces. It swims into clouds of krill with its mouth wide open, then squeezes out the water."
+      },
+      "fact": true,
+      "source": "wikipedia-blue-whale",
+      "choices": [
+        {
+          "text": {
+            "easy": "Sail south to find krill",
+            "full": "Sail south, where the krill are"
+          },
+          "to": "b1"
+        }
+      ],
+      "site": "bluewater"
+    },
+    "b1": {
+      "title": {
+        "easy": "The ice",
+        "full": "The ice"
+      },
+      "creature": "krill",
+      "text": {
+        "easy": "Under the ice, the krill are eating. They scrape green algae off the ice.",
+        "full": "Beneath the sea ice, krill are scraping algae from the underside, like sheep on an upside-down field."
+      },
+      "fact": true,
+      "source": "w-krill",
+      "choices": [
+        {
+          "text": {
+            "easy": "Stay for the night",
+            "full": "Watch them after dark"
+          },
+          "to": "b2"
+        },
+        {
+          "text": {
+            "easy": "Follow a whale",
+            "full": "Follow a humpback"
+          },
+          "to": "b3"
+        }
+      ],
+      "site": "antarctic"
+    },
+    "b2": {
+      "title": {
+        "easy": "Small lights",
+        "full": "Small lights"
+      },
+      "creature": "krill",
+      "text": {
+        "easy": "It is dark. The krill shine for a moment. What a sight!",
+        "full": "In the dark the swarm sparkles. Krill have special organs that give out light."
+      },
+      "fact": true,
+      "source": "w-krill",
+      "choices": [
+        {
+          "text": {
+            "easy": "Sail to the deep sea",
+            "full": "Now to the deep, where no plants grow"
+          },
+          "to": "c1"
+        }
+      ],
+      "site": "antarctic"
+    },
+    "b3": {
+      "title": {
+        "easy": "A net of bubbles",
+        "full": "A net of bubbles"
+      },
+      "creature": "humpback-whale",
+      "text": {
+        "easy": "The whales blow bubbles in a ring. The food stays inside. Then, up they come!",
+        "full": "The humpbacks swim in a shrinking circle, blowing bubbles. The bubbles hold the krill together, and up they come through the middle."
+      },
+      "fact": true,
+      "source": "w-humpback",
+      "choices": [
+        {
+          "text": {
+            "easy": "Sail to the deep sea",
+            "full": "Now to the deep, where no plants grow"
+          },
+          "to": "c1"
+        }
+      ],
+      "site": "antarctic"
+    },
+    "c1": {
+      "title": {
+        "easy": "No sunlight",
+        "full": "No sunlight"
+      },
+      "text": {
+        "easy": "It is dark here. Nothing green can grow. But look, it is snowing! Tiny bits of food fall from above.",
+        "full": "No sunlight reaches this place, so nothing green can grow. Yet pale flakes drift past the window. This is marine snow: scraps of food from the bright water above."
+      },
+      "fact": true,
+      "source": "c-snow",
+      "choices": [
+        {
+          "text": {
+            "easy": "Who eats snow?",
+            "full": "Who would eat that?"
+          },
+          "to": "c2"
+        },
+        {
+          "text": {
+            "easy": "Wait for sunset",
+            "full": "Watch what happens at sunset"
+          },
+          "to": "c3"
+        }
+      ],
+      "site": "deep"
+    },
+    "c2": {
+      "title": {
+        "easy": "A snow eater",
+        "full": "A snow eater"
+      },
+      "creature": "vampire-squid",
+      "text": {
+        "easy": "The vampire squid does. It catches the bits with long, sticky threads.",
+        "full": "The vampire squid does. It gathers the flakes with two long, sticky filaments. Its food was made in sunlight, far overhead."
+      },
+      "fact": true,
+      "source": "mbari-vampire-squid",
+      "choices": [
+        {
+          "text": {
+            "easy": "Go to the hot vents",
+            "full": "One more stop: the hot vents"
+          },
+          "to": "d1"
+        }
+      ],
+      "site": "deep"
+    },
+    "c3": {
+      "title": {
+        "easy": "Going up",
+        "full": "Going up"
+      },
+      "creature": "lanternfish",
+      "text": {
+        "easy": "At sunset the lanternfish swim up to eat. By morning they are back in the dark.",
+        "full": "As the sun sets far above, lanternfish swim up to feed near the surface. By daybreak they are back, and the food that they ate has come down with them."
+      },
+      "fact": true,
+      "source": "w-lanternfish",
+      "choices": [
+        {
+          "text": {
+            "easy": "Go to the hot vents",
+            "full": "One more stop: the hot vents"
+          },
+          "to": "d1"
+        }
+      ],
+      "site": "deep"
+    },
+    "d1": {
+      "title": {
+        "easy": "The hot chimneys",
+        "full": "The hot chimneys"
+      },
+      "creature": "vent-shrimp",
+      "text": {
+        "easy": "Hot water comes out of the rock. Thousands of shrimps live here. Tiny bacteria feed them. They do not need the sun!",
+        "full": "Hot, dark water pours from stone chimneys, and thousands of shrimps crowd around. Bacteria in their gill chambers make food from chemicals in the water. Here is a feast that does not begin with sunlight."
+      },
+      "fact": true,
+      "source": "wikipedia-rimicaris-exoculata",
+      "choices": [
+        {
+          "text": {
+            "easy": "Tell the Captain: sunlight feeds the sea",
+            "full": "Report: sunlight feeds nearly all of the sea"
+          },
+          "to": "e1"
+        },
+        {
+          "text": {
+            "easy": "Tell the Captain: there are two answers",
+            "full": "Report: there are two answers"
+          },
+          "to": "e2"
+        },
+        {
+          "text": {
+            "easy": "Tell the Captain: I have a new question",
+            "full": "Report: I have a new question"
+          },
+          "to": "e3"
+        }
+      ],
+      "site": "vents"
+    },
+    "e1": {
+      "title": {
+        "easy": "The report",
+        "full": "The report"
+      },
+      "text": {
+        "easy": "You are right about most of the sea. Tiny green things catch the sun, and the food goes from mouth to mouth, all the way down.",
+        "full": "You are right for most of the ocean. Phytoplankton catch the sunlight, and the food passes from mouth to mouth, all the way down. The Captain draws a small sun on the chart."
+      },
+      "fact": true,
+      "source": "c-phyto",
+      "ending": {
+        "easy": "The sun on the chart",
+        "full": "The sun on the chart"
+      },
+      "site": "vents"
+    },
+    "e2": {
+      "title": {
+        "easy": "The report",
+        "full": "The report"
+      },
+      "text": {
+        "easy": "Yes. Most food begins with the sun. At the vents, it begins with hot water and rock.",
+        "full": "Two answers it is. Sunlight feeds the bright water, and chemicals from the rocks feed the vents. The Captain draws a sun at the top of the chart and a chimney at the bottom."
+      },
+      "fact": true,
+      "source": "c-vents",
+      "ending": {
+        "easy": "Two answers",
+        "full": "Two answers"
+      },
+      "site": "vents"
+    },
+    "e3": {
+      "title": {
+        "easy": "The report",
+        "full": "The report"
+      },
+      "text": {
+        "easy": "What is your question? The Captain smiles. “Good. That is how every voyage begins.”",
+        "full": "The Captain puts the chart away and takes out a clean one. “Good. The best voyages bring home a better question. When do we leave?”"
+      },
+      "ending": {
+        "easy": "A clean chart",
+        "full": "A clean chart"
+      },
+      "site": "vents"
+    }
+  }
+}

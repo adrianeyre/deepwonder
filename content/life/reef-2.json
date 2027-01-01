@@ -1,0 +1,803 @@
+[
+  {
+    "kind": "animal",
+    "id": "reef-stonefish",
+    "name": "Reef stonefish",
+    "species": "Synanceia verrucosa",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 35 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-reef-stonefish"
+    },
+    "size": {
+      "metres": 0.27,
+      "measure": "long",
+      "source": "wikipedia-synanceia-verrucosa"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/4837939",
+        "checked": "Whole side on rubble: humped back, skin covered in warts, mouth that points up"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/31877001",
+        "checked": "Head from the front: how the eyes stand up in knobs, wide upturned mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/398406195",
+        "checked": "Colours that match the algae round it: pink, rust and grey patches"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/105256149",
+        "checked": "From above: broad head, round front fins spread like fans"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [0.5, 30],
+      "speed": 0.05,
+      "shy": 0.1,
+      "hugsBottom": true,
+      "special": ["camouflage", "hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.5,
+      "camouflage": true
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "titan-triggerfish",
+    "name": "Titan triggerfish",
+    "species": "Balistoides viridescens",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 428 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-titan-triggerfish"
+    },
+    "size": {
+      "metres": 0.75,
+      "measure": "long",
+      "source": "l-wikipedia-titan-triggerfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/271196448",
+        "checked": "Whole side: dark crosses on pale scales, dark edge of each fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/216156644",
+        "checked": "Head: strong teeth, dark line like a moustache over the lip, scaleless groove"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/167018749",
+        "checked": "Swimming: how the back and belly fins lean over"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/258990930",
+        "checked": "Eye and cheek: yellow cheek, eye that turns on its own"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 50],
+      "speed": 0.8,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "clown-triggerfish",
+    "name": "Clown triggerfish",
+    "species": "Balistoides conspicillum",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 64 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-clown-triggerfish"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "l-wikipedia-clown-triggerfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/8065420",
+        "checked": "Whole side: large white spots on the black belly, yellow net on the back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/50359567",
+        "checked": "Head: bright yellow lips, pale band in front of the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/265818771",
+        "checked": "Tail and rear fins: yellow bases and dark edges"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [3, 75],
+      "speed": 0.7,
+      "shy": 1.2,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "picasso-triggerfish",
+    "name": "Picasso triggerfish",
+    "species": "Rhinecanthus aculeatus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 441 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-picasso-triggerfish"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "l-wikipedia-picasso-triggerfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/135595382",
+        "checked": "Whole side: slanting pale bars near the tail, dark patch on the flank"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/139168068",
+        "checked": "Head: yellow line from the lip, blue and dark bars through the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/422322494",
+        "checked": "Over sand: depth of the body, pale belly, clear fins"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [0.5, 50],
+      "speed": 0.7,
+      "shy": 1,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "moorish-idol",
+    "name": "Moorish idol",
+    "species": "Zanclus cornutus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 1,504 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-moorish-idol"
+    },
+    "size": {
+      "metres": 0.21,
+      "measure": "long",
+      "source": "l-wikipedia-moorish-idol"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/156191754",
+        "checked": "Whole side: black, white and yellow bands, long white streamer on the back"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/67007818",
+        "checked": "Head: long snout with an orange saddle, fine white lines round the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/8899168",
+        "checked": "Tail: black with a thin pale edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/257411512",
+        "checked": "Pair side by side: how thin the body is, and how the streamer trails"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [3, 180],
+      "speed": 0.8,
+      "shy": 1.3,
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "emperor-angelfish",
+    "name": "Emperor angelfish",
+    "species": "Pomacanthus imperator",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 67 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-emperor-angelfish"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "l-wikipedia-emperor-angelfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/154902026",
+        "checked": "Whole side: thin yellow and blue lines along the body, yellow tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/216967618",
+        "checked": "Head: dark mask through the eye with blue edges, pale mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/245226806",
+        "checked": "Behind the head: wide black patch, blue spine on the cheek"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/152500109",
+        "checked": "Belly fin: dark with curved blue lines"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 100],
+      "speed": 0.6,
+      "shy": 1.1
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "regal-angelfish",
+    "name": "Regal angelfish",
+    "species": "Pygoplites diacanthus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 296 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-regal-angelfish"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "long",
+      "source": "l-wikipedia-regal-angelfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/70898508",
+        "checked": "Whole side: white and blue bars with dark edges on orange, yellow tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/186994138",
+        "checked": "Head: grey-blue mask, blue spine on the cheek, yellow mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/310374894",
+        "checked": "Rear fins: blue dots on the back fin, orange and blue lines on the belly fin"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 80],
+      "speed": 0.55,
+      "shy": 1.4,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "threadfin-butterflyfish",
+    "name": "Threadfin butterflyfish",
+    "species": "Chaetodon auriga",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 1,151 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-threadfin-butterflyfish"
+    },
+    "size": {
+      "metres": 0.23,
+      "measure": "long",
+      "source": "l-wikipedia-threadfin-butterflyfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/5636348",
+        "checked": "Whole side: two sets of slanting grey lines that meet, yellow rear"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/304670682",
+        "checked": "Head: black band through the eye, pointed white snout"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/10240210",
+        "checked": "Back fin: black spot and the thread that trails behind it"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [1, 35],
+      "speed": 0.6,
+      "shy": 1.1,
+      "group": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "copperband-butterflyfish",
+    "name": "Copperband butterflyfish",
+    "species": "Chelmon rostratus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 658 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-copperband-butterflyfish"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "long",
+      "source": "l-wikipedia-copperband-butterflyfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/320621550",
+        "checked": "Whole side: orange bands with dark edges on silver-white, spot with a pale ring"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/99152017",
+        "checked": "Head: very long thin snout with an orange top, band through the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/80562422",
+        "checked": "Tail: dark band across its root, clear fin"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 25],
+      "speed": 0.5,
+      "shy": 1.1,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-tang",
+    "name": "Blue tang",
+    "species": "Paracanthurus hepatus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 67 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-blue-tang"
+    },
+    "size": {
+      "metres": 0.31,
+      "measure": "long",
+      "source": "l-fishbase-blue-tang"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/134787524",
+        "checked": "Whole side: black palette shape that leaves a blue oval, yellow wedge of a tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/4594909",
+        "checked": "Head: small mouth, dark band that starts at the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/318689146",
+        "checked": "Group over coral: how high they swim, light and dark blues"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/3206510",
+        "checked": "Front fin: yellow tip with a dark edge"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [2, 40],
+      "speed": 0.8,
+      "shy": 1.3,
+      "group": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "mandarinfish",
+    "name": "Mandarinfish",
+    "species": "Synchiropus splendidus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 5 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-mandarinfish"
+    },
+    "size": {
+      "metres": 0.06,
+      "measure": "long",
+      "source": "l-fishbase-mandarinfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/20751199",
+        "checked": "Whole side: orange wavy bands with dark blue edges on blue-green"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/377348643",
+        "checked": "Head: green and yellow cheek with blue lines, red-rimmed eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/45539171",
+        "checked": "Fins spread: blue edges, tall first back fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/144661946",
+        "checked": "Belly fins used like feet on coral rubble"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [1, 18],
+      "speed": 0.12,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["hide", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "yellow-boxfish",
+    "name": "Yellow boxfish",
+    "species": "Ostracion cubicus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 324 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-yellow-boxfish"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "l-fishbase-yellow-boxfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/10556043",
+        "checked": "Young fish from the side: bright yellow with round black spots"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/10119961",
+        "checked": "From the front: square outline, small mouth under a bump"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/139103113",
+        "checked": "How the small fins stick out of the box"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/25151762",
+        "checked": "Adult: longer body, smaller spots, blunt bump on the snout"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 45],
+      "speed": 0.35,
+      "shy": 0.9,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "long-spine-porcupinefish",
+    "name": "Long-spine porcupinefish",
+    "species": "Diodon holocanthus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 4 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-long-spine-porcupinefish"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "long",
+      "source": "l-wikipedia-long-spine-porcupinefish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/9894654",
+        "checked": "Whole side with its spines flat: dark bars, small dots, round tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/104406626",
+        "checked": "Head: very large eye, wide hard beak"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/48765900",
+        "checked": "Spines: long and round, longest on the forehead"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/140697951",
+        "checked": "From the front: broad head, front fins held out"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [2, 60],
+      "speed": 0.35,
+      "shy": 0.9,
+      "hugsBottom": true,
+      "special": ["hide", "rest"],
+      "night": {
+        "style": "roam",
+        "special": ["hunt"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.9
+    },
+    "when": {
+      "note": "It hides in holes by day, and comes out at night to crush snails, urchins and crabs.",
+      "source": "l-fishbase-long-spine-porcupinefish"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-moray",
+    "name": "Giant moray",
+    "species": "Gymnothorax javanicus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 163 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-giant-moray"
+    },
+    "size": {
+      "metres": 2.4,
+      "measure": "long",
+      "source": "wikipedia-giant-moray"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/16819575",
+        "checked": "Head and neck out of a hole: small eye far forward, black patch round the gill hole"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/5407554",
+        "checked": "Body: dark leopard blotches that get smaller to the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/71375900",
+        "checked": "Open mouth: pointed teeth, wrinkled throat"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/350100068",
+        "checked": "Swimming free: how deep the body is and how the fin runs along it"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1, 50],
+      "speed": 0.5,
+      "shy": 0.5,
+      "hugsBottom": true,
+      "special": ["hide", "gape", "clean"],
+      "night": {
+        "style": "roam",
+        "special": ["hunt"]
+      }
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.6
+    },
+    "when": {
+      "note": "By day it sits in a hole with its head out, and at night it hunts over the reef.",
+      "source": "wikipedia-giant-moray"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ribbon-eel",
+    "name": "Ribbon eel",
+    "species": "Rhinomuraena quaesita",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 2 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E. Divers see it with its head out of sand and rubble.",
+      "source": "l-gbif-reef-ribbon-eel"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "long",
+      "source": "l-wikipedia-ribbon-eel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/135349661",
+        "checked": "Blue male: yellow jaws and back fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/9926533",
+        "checked": "Head: leaf-shaped flaps on the nose, gaping jaws"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/252596944",
+        "checked": "Chin: three small feelers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/32460005",
+        "checked": "Front half out of its hole: thin flat body, fin like a ribbon"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [3, 57],
+      "speed": 0.15,
+      "shy": 0.9,
+      "hugsBottom": true,
+      "special": ["hide", "gape"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "trumpetfish",
+    "name": "Trumpetfish",
+    "species": "Aulostomus chinensis",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 239 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-trumpetfish"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "long",
+      "source": "l-wikipedia-trumpetfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/106903370",
+        "checked": "Whole side: long stiff body, pale bands across brown"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/356761618",
+        "checked": "Head: tube of a snout with a small feeler under the chin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/257890763",
+        "checked": "Rear: back and belly fins set far back, dark spots on the small tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/217437315",
+        "checked": "How it hangs beside other fish and coral"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 120],
+      "speed": 0.5,
+      "shy": 0.8,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-green-chromis",
+    "name": "Blue-green chromis",
+    "species": "Chromis viridis",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 760 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-blue-green-chromis"
+    },
+    "size": {
+      "metres": 0.1,
+      "measure": "long",
+      "source": "l-wikipedia-blue-green-chromis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/194638761",
+        "checked": "Whole side: pale green to blue, forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/16866103",
+        "checked": "Group above branching coral: number of fish and how far they go from it"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/265391059",
+        "checked": "Head: large eye, thin blue line from eye to snout"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 45,
+      "depth": [1, 12],
+      "speed": 0.5,
+      "shy": 1.2,
+      "group": true,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.6
+    }
+  }
+]

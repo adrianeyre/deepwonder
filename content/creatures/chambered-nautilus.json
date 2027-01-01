@@ -1,0 +1,186 @@
+{
+  "id": "chambered-nautilus",
+  "name": "Chambered nautilus",
+  "species": "Nautilus pompilius",
+  "site": "reef",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.2,
+    "measure": "long",
+    "text": {
+      "easy": "Its shell is about 20 cm across. That is as big as a side plate.",
+      "full": "It can grow to about 20 centimetres."
+    },
+    "source": "adw-nautilus-pompilius"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 2,
+    "depth": [110, 190],
+    "speed": 0.2,
+    "shy": 1,
+    "special": ["jet", "fold"]
+  },
+  "look": {
+    "easy": "It has a round shell with brown stripes, and lots of thin tentacles.",
+    "full": "A smooth, coiled shell with red-brown stripes above and white below, and a bunch of thin tentacles."
+  },
+  "hint": {
+    "easy": "Dive deep, by the steep edge of the reef. Look for a striped shell that swims backwards.",
+    "full": "Take the Submarine to the deep edge of the reef, and look for a coiled shell that swims backwards."
+  },
+  "facts": [
+    {
+      "id": "tentacles",
+      "text": {
+        "easy": "It has about 90 tentacles, and none of them has suckers.",
+        "full": "It has about 90 tentacles without suckers, unlike the arms of an octopus or squid."
+      },
+      "source": "wikipedia-chambered-nautilus"
+    },
+    {
+      "id": "shade",
+      "text": {
+        "easy": "Its shell is dark on top and pale below. That makes it hard to see.",
+        "full": "Its shell is dark above and light below, a pattern called countershading that hides it in open water."
+      },
+      "source": "wikipedia-chambered-nautilus",
+      "behaviour": "swim"
+    },
+    {
+      "id": "smell",
+      "text": {
+        "easy": "It cannot see well. It finds its food by smell.",
+        "full": "Its eyes have no lens, so it relies on its sense of smell to find food."
+      },
+      "source": "adw-nautilus-pompilius"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "Its shell keeps it safe, but only down to about 600 metres. Deeper than that, the water would crush it.",
+        "full": "Its shell can stand the pressure down to about 600 metres. Deeper than that, it would collapse."
+      },
+      "source": "wikipedia-chambered-nautilus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, fish and dead animals.",
+      "full": "It feeds on crabs, fish and dead animals."
+    },
+    "source": "adw-nautilus-pompilius"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by deep reefs in the Pacific and Indian oceans.",
+      "full": "It lives from the Andaman Sea to Fiji, and from Japan to the Great Barrier Reef."
+    },
+    "source": "wikipedia-chambered-nautilus"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. People catch too many for their shells.",
+      "full": "Vulnerable. Too many are caught for their shells, which are made into jewellery and ornaments."
+    },
+    "source": "wikipedia-chambered-nautilus"
+  },
+  "quiz": [
+    {
+      "id": "suckers",
+      "ask": {
+        "easy": "How many suckers are on its tentacles?",
+        "full": "How are its tentacles different from an octopus’s arms?"
+      },
+      "options": [
+        {
+          "easy": "None at all",
+          "full": "They have no suckers"
+        },
+        {
+          "easy": "Two on each",
+          "full": "They have two suckers"
+        },
+        {
+          "easy": "A hundred",
+          "full": "They have more suckers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has lots of tentacles, but they are smooth.",
+        "full": "It has lots of tentacles, but they are smooth."
+      },
+      "why": {
+        "easy": "Its tentacles have no suckers.",
+        "full": "Its tentacles have no suckers."
+      },
+      "source": "wikipedia-chambered-nautilus"
+    },
+    {
+      "id": "find",
+      "ask": {
+        "easy": "How does it find its food?",
+        "full": "How does it find its food?"
+      },
+      "options": [
+        {
+          "easy": "By smell",
+          "full": "By smell"
+        },
+        {
+          "easy": "By looking",
+          "full": "By looking"
+        },
+        {
+          "easy": "By asking a shark",
+          "full": "By asking a shark"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its eyes do not see well.",
+        "full": "Its eyes do not see well."
+      },
+      "why": {
+        "easy": "It smells its food in the dark.",
+        "full": "Its eyes have no lens, so it relies on smell."
+      },
+      "source": "adw-nautilus-pompilius"
+    },
+    {
+      "id": "shell",
+      "ask": {
+        "easy": "Why is its shell dark on top?",
+        "full": "Why is its shell dark on top?"
+      },
+      "options": [
+        {
+          "easy": "To help it hide",
+          "full": "To help it hide"
+        },
+        {
+          "easy": "To keep it warm",
+          "full": "To keep it warm"
+        },
+        {
+          "easy": "To show off",
+          "full": "To show off"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The deep sea is dark when you look down.",
+        "full": "The deep sea is dark when you look down."
+      },
+      "why": {
+        "easy": "From above, a dark shell is hard to see in deep water.",
+        "full": "The dark top blends with the deep water below."
+      },
+      "source": "wikipedia-chambered-nautilus"
+    }
+  ],
+  "eats": ["crab", "fish", "dead animals"],
+  "traits": ["has a shell", "has tentacles", "has no bones", "lives in warm water"]
+}

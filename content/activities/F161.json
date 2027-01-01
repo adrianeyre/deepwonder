@@ -1,0 +1,256 @@
+{
+  "start": {
+    "easy": "This reef used to crackle and chirp. Now it is quiet. What happened?",
+    "full": "Last year this reef crackled, chirped and popped. This year the microphone hears almost nothing. What has happened?"
+  },
+  "made": {
+    "easy": "This reef is made up. The science is real.",
+    "full": "This reef was invented for the game. The science behind it is real."
+  },
+  "look": {
+    "easy": "Look for clues",
+    "full": "Gather the evidence"
+  },
+  "found": {
+    "easy": "Clue book",
+    "full": "Your notebook"
+  },
+  "more": {
+    "easy": "Look in every place first.",
+    "full": "Look in all five places before you decide."
+  },
+  "weigh": {
+    "easy": "Now think. Does each idea fit the clues?",
+    "full": "Now weigh the evidence. Test each idea against what you found."
+  },
+  "idea": {
+    "easy": "Ideas",
+    "full": "Ideas"
+  },
+  "fits": {
+    "easy": "It fits",
+    "full": "It fits"
+  },
+  "not": {
+    "easy": "It does not fit",
+    "full": "It does not fit"
+  },
+  "think": {
+    "easy": "Look at the clue again.",
+    "full": "Check your notebook again."
+  },
+  "scene": {
+    "easy": "A pale, still coral reef under water",
+    "full": "A pale, still coral reef under water"
+  },
+  "after": {
+    "easy": "The same reef with more fish and new coral",
+    "full": "The same reef with more fish and new coral"
+  },
+  "then": {
+    "easy": "Last year",
+    "full": "Last year"
+  },
+  "now": {
+    "easy": "This year",
+    "full": "This year"
+  },
+  "many": {
+    "easy": "Lots of tall, close clicks.",
+    "full": "Many tall clicks, packed closely together."
+  },
+  "few": {
+    "easy": "Hardly any clicks. The line is nearly flat.",
+    "full": "Hardly any clicks. The line is almost flat."
+  },
+  "sound": {
+    "easy": "Sound from the reef",
+    "full": "Sound from the reef"
+  },
+  "clues": [
+    {
+      "id": "listen",
+      "name": {
+        "easy": "Listen",
+        "full": "Listen"
+      },
+      "tool": "sonar",
+      "say": {
+        "easy": "The microphone hears very little, by day and by night.",
+        "full": "The underwater microphone picks up far fewer clicks and chirps than last year, both by day and by night."
+      }
+    },
+    {
+      "id": "coral",
+      "name": {
+        "easy": "Look at the coral",
+        "full": "Examine the coral"
+      },
+      "tool": "light",
+      "say": {
+        "easy": "The coral is white. It is standing up. Nothing is broken.",
+        "full": "Most of the coral is white, or has turned brown and fuzzy. The branches still stand, and none are snapped."
+      }
+    },
+    {
+      "id": "heat",
+      "name": {
+        "easy": "Read the thermometer",
+        "full": "Check the temperature record"
+      },
+      "tool": "gear",
+      "say": {
+        "easy": "The water was much too warm for many weeks.",
+        "full": "The water stayed warmer than usual for eight weeks in the summer."
+      }
+    },
+    {
+      "id": "fish",
+      "name": {
+        "easy": "Count the fish",
+        "full": "Count the fish"
+      },
+      "tool": "camera",
+      "say": {
+        "easy": "All kinds of fish are missing. Even the tiny ones that nobody catches.",
+        "full": "Numbers are down for every kind of fish, even tiny ones that nobody catches."
+      }
+    },
+    {
+      "id": "log",
+      "name": {
+        "easy": "Ask at the harbour",
+        "full": "Read the harbour’s logbook"
+      },
+      "tool": "book",
+      "say": {
+        "easy": "There was no big storm this year.",
+        "full": "The harbour log shows no storms this year, and few fishing trips to the reef."
+      }
+    }
+  ],
+  "ideas": [
+    {
+      "id": "storm",
+      "name": {
+        "easy": "A big storm broke the reef",
+        "full": "A storm broke the coral"
+      },
+      "fits": false,
+      "clue": "log",
+      "why": {
+        "easy": "No. There was no storm, and nothing is broken.",
+        "full": "It does not fit. The log shows no storm, and the branches are unbroken. Storms can quieten a reef, but not this time."
+      }
+    },
+    {
+      "id": "fishing",
+      "name": {
+        "easy": "People took too many fish",
+        "full": "Too many fish were caught"
+      },
+      "fits": false,
+      "clue": "fish",
+      "why": {
+        "easy": "No. Tiny fish are missing too, and nobody catches those.",
+        "full": "It does not fit. Few boats came, and even the kinds that nobody catches are missing."
+      }
+    },
+    {
+      "id": "asleep",
+      "name": {
+        "easy": "The animals are asleep",
+        "full": "The microphone was used at a quiet time"
+      },
+      "fits": false,
+      "clue": "listen",
+      "why": {
+        "easy": "No. It is quiet by day and by night.",
+        "full": "It does not fit. The recordings cover both day and night."
+      }
+    },
+    {
+      "id": "heat",
+      "name": {
+        "easy": "The water got too warm",
+        "full": "Warm water bleached the coral"
+      },
+      "fits": true,
+      "clue": "coral",
+      "why": {
+        "easy": "Yes! Warm water turned the coral white. Then the noisy animals went away.",
+        "full": "It fits everything. Weeks of warm water bleached the coral. Fewer fish and shrimps could live there, so the reef grew quiet."
+      }
+    }
+  ],
+  "solved": {
+    "easy": "Case solved",
+    "full": "Case solved"
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "When water is too warm, coral turns white. It is still alive, and can get better if the water cools.",
+        "full": "When water is too warm, corals push out the algae that live in them and turn white. They are still alive, and can recover if conditions improve."
+      },
+      "fact": true,
+      "source": "c-bleaching"
+    },
+    {
+      "text": {
+        "easy": "Real scientists found that hurt reefs are quieter.",
+        "full": "On the Great Barrier Reef, scientists found that reefs damaged by cyclones and bleaching were far quieter, and drew in 40 per cent fewer young fish."
+      },
+      "fact": true,
+      "source": "c-reef-quiet"
+    }
+  ],
+  "help": {
+    "easy": "Now help the reef. Put the speakers where fish can hear them.",
+    "full": "Scientists have tried something clever: playing the sound of a healthy reef. Place three loudspeakers."
+  },
+  "place": {
+    "easy": "Put a speaker here",
+    "full": "Place a loudspeaker"
+  },
+  "spots": [
+    {
+      "easy": "Left",
+      "full": "Left"
+    },
+    {
+      "easy": "Middle",
+      "full": "Middle"
+    },
+    {
+      "easy": "Right",
+      "full": "Right"
+    }
+  ],
+  "hope": [
+    {
+      "text": {
+        "easy": "It really works! Twice as many fish came.",
+        "full": "It has been tried for real. Where healthy sounds were played for six weeks, twice as many fish arrived, with half as many kinds again."
+      },
+      "fact": true,
+      "source": "c-reef-speakers"
+    },
+    {
+      "text": {
+        "easy": "One reef in Australia got better by itself in 12 years.",
+        "full": "Reefs can recover. Scott Reef, off Australia, was badly bleached in 1998 and had recovered within 12 years."
+      },
+      "fact": true,
+      "source": "c-scott-reef"
+    }
+  ],
+  "end": {
+    "easy": "Listen. The reef is waking up.",
+    "full": "The reef is beginning to crackle again. Cooler seas and clean water will give it the best chance."
+  },
+  "again": {
+    "easy": "Open the case again",
+    "full": "Start the case again"
+  }
+}

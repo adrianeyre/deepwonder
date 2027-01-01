@@ -1,0 +1,127 @@
+{
+  "m-gbif-monterey-electric-ray": {
+    "title": "Records of Tetronarce californica round Monterey, 36.4 to 36.8 N and 121.8 to 122.1 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=8202844&decimalLatitude=36.4,36.8&decimalLongitude=-122.1,-121.8&limit=5"
+  },
+  "m-gbif-monterey-fringehead": {
+    "title": "Records of Neoclinus blanchardi round Monterey, 36.4 to 36.8 N and 121.8 to 122.1 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2381417&decimalLatitude=36.4,36.8&decimalLongitude=-122.1,-121.8&limit=5"
+  },
+  "m-gbif-monterey-ochre-star": {
+    "title": "Records of Pisaster ochraceus round Monterey, 36.4 to 36.8 N and 121.8 to 122.1 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2273754&decimalLatitude=36.4,36.8&decimalLongitude=-122.1,-121.8&limit=5"
+  },
+  "m-gbif-wild-coast-yellow-nosed": {
+    "title": "Records of Thalassarche carteri off the Wild Coast and its neighbours, 30.5 to 33 S and 28 to 31 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=4352295&decimalLatitude=-33,-30.5&decimalLongitude=28,31&limit=5"
+  },
+  "m-gbif-tulum-motmot": {
+    "title": "Records of Eumomota superciliosa round Tulum, 20 to 20.6 N and 87.2 to 87.8 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2475276&decimalLatitude=20,20.6&decimalLongitude=-87.8,-87.2&limit=5"
+  },
+  "m-gbif-tulum-firemouth": {
+    "title": "Records of Thorichthys meeki round Tulum, 20 to 20.8 N and 87 to 88 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2370898&decimalLatitude=20,20.8&decimalLongitude=-88,-87&limit=5"
+  },
+  "m-fishbase-electric-ray": {
+    "title": "Tetronarce californica, Pacific electric ray",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Tetronarce-californica.html"
+  },
+  "m-mba-electric-ray": {
+    "title": "Pacific electric ray",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/pacific-electric-ray"
+  },
+  "m-w-electric-ray": {
+    "title": "Pacific electric ray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pacific_electric_ray"
+  },
+  "m-aop-fringehead": {
+    "title": "Sarcastic Fringehead",
+    "publisher": "Aquarium of the Pacific",
+    "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/sarcastic_fringehead"
+  },
+  "m-w-fringehead": {
+    "title": "Sarcastic fringehead",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sarcastic_fringehead"
+  },
+  "m-aop-ochre-star": {
+    "title": "Ochre Sea Star",
+    "publisher": "Aquarium of the Pacific",
+    "url": "https://www.aquariumofpacific.org/reportcard/info/ochre_sea_star"
+  },
+  "m-marine-ochre-star": {
+    "title": "Pisaster (Ochre Star)",
+    "publisher": "MARINe, University of California, Santa Cruz",
+    "url": "https://marine.ucsc.edu/target/target-species-pisaster/"
+  },
+  "m-adw-ochre-star": {
+    "title": "Pisaster ochraceus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Pisaster_ochraceus/"
+  },
+  "m-w-ochre-star": {
+    "title": "Pisaster ochraceus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pisaster_ochraceus"
+  },
+  "m-sanbi-chokka": {
+    "title": "Cape Hope Squid",
+    "publisher": "South African National Biodiversity Institute",
+    "url": "https://www.sanbi.org/animal-of-the-week/cape-hope-squid/"
+  },
+  "m-sanbi-offshore-users": {
+    "title": "User profiles for the South African offshore environment, SANBI Biodiversity Series 10",
+    "publisher": "South African National Biodiversity Institute",
+    "url": "https://www.sanbi.org/wp-content/uploads/2024/05/2008_BioSeries10.pdf"
+  },
+  "m-w-chokka": {
+    "title": "Loligo reynaudii",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Loligo_reynaudii"
+  },
+  "m-w-yellow-nosed": {
+    "title": "Indian yellow-nosed albatross",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Indian_yellow-nosed_albatross"
+  },
+  "m-iziko-yellow-nosed": {
+    "title": "Thalassarche carteri (Indian yellow-nosed albatross)",
+    "publisher": "Biodiversity Explorer, the web of life in southern Africa",
+    "url": "https://www.biodiversityexplorer.info/birds/diomedeidae/thalassarche_carteri.htm"
+  },
+  "m-adw-motmot": {
+    "title": "Eumomota superciliosa, turquoise-browed motmot",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Eumomota_superciliosa/"
+  },
+  "m-w-motmot": {
+    "title": "Turquoise-browed motmot",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Turquoise-browed_motmot"
+  },
+  "m-fishbase-firemouth": {
+    "title": "Thorichthys meeki, Firemouth cichlid",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Thorichthys-meeki.html"
+  },
+  "m-w-firemouth": {
+    "title": "Firemouth cichlid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Firemouth_cichlid"
+  },
+  "m-tfh-firemouth": {
+    "title": "Thorichthys meeki",
+    "publisher": "Tropical Fish Hobbyist Magazine",
+    "url": "https://www.tfhmagazine.com/articles/freshwater/thorichthys-meeki"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "map": {
+    "easy": "A map of the way north, along the west coast of South America.",
+    "full": "A map of the way north, along the west coast of South America."
+  },
+  "total": {
+    "easy": "How far so far",
+    "full": "Distance so far"
+  },
+  "left": {
+    "easy": "Still to go",
+    "full": "Distance left"
+  },
+  "km": {
+    "easy": "km",
+    "full": "km"
+  },
+  "stop": {
+    "easy": "Stop",
+    "full": "Stop"
+  },
+  "saved": {
+    "easy": "Your place is saved. You can stop now and swim on another day.",
+    "full": "Your place is saved after every stop, so you can leave and carry on another day."
+  },
+  "go": {
+    "easy": "Swim on",
+    "full": "Swim on north"
+  },
+  "again": {
+    "easy": "Travel again",
+    "full": "Travel again"
+  },
+  "arrive": {
+    "easy": "Finish the journey",
+    "full": "Finish the journey"
+  },
+  "measured": {
+    "text": {
+      "easy": "Scientists saw the same whales in both places. They are about 8,300 kilometres apart.",
+      "full": "Photographs of tails showed the same whales at both ends, about 8,300 kilometres apart. The distances here are measured along the line on the map."
+    },
+    "fact": true,
+    "source": "c-rasmussen"
+  },
+  "end": {
+    "easy": "You made it. In a few months the whales will swim all the way back to feed.",
+    "full": "You have arrived. In a few months the whales will turn round and swim back to the ice to feed."
+  },
+  "line": [
+    [-62.5, -64.8],
+    [-66, -62],
+    [-73, -57],
+    [-77, -48],
+    [-76, -38],
+    [-73.5, -28],
+    [-73.5, -20],
+    [-79, -13],
+    [-82.5, -6],
+    [-82.5, 0],
+    [-82, 5],
+    [-84.2, 8.7]
+  ],
+  "stops": [
+    {
+      "at": 0,
+      "place": {
+        "easy": "Antarctic Peninsula",
+        "full": "Antarctic Peninsula"
+      },
+      "when": {
+        "text": {
+          "easy": "In the summer the whale eats and eats.",
+          "full": "Humpbacks spend the warmer months feeding and building up blubber for the winter."
+        },
+        "fact": true,
+        "source": "noaa-humpback"
+      },
+      "game": "net",
+      "title": {
+        "easy": "Blow a bubble net",
+        "full": "Blow a bubble net"
+      },
+      "how": {
+        "easy": "Press the button to blow a ring of bubbles. Each ring brings the krill closer together.",
+        "full": "Each press blows a smaller ring of bubbles around the krill. Keep going until they are packed together."
+      },
+      "press": {
+        "easy": "Blow bubbles",
+        "full": "Blow bubbles"
+      },
+      "ready": {
+        "easy": "Swim up and gulp",
+        "full": "Lunge up through the middle"
+      },
+      "well": {
+        "text": {
+          "easy": "The bubbles make a wall. The krill stay in the middle.",
+          "full": "The bubbles act as a net that holds the food together. The whale then swims up with its mouth open."
+        },
+        "fact": true,
+        "source": "w-humpback"
+      },
+      "timing": {
+        "text": {
+          "easy": "The whales leave between the middle of March and the middle of July.",
+          "full": "Whales with satellite tags set off from the Antarctic Peninsula between 16 March and 15 July."
+        },
+        "source": "s-tagged-humpbacks",
+        "fact": true
+      }
+    },
+    {
+      "at": 3,
+      "place": {
+        "easy": "Off southern Chile",
+        "full": "The cold sea off Chile"
+      },
+      "when": {
+        "text": {
+          "easy": "It leaves the cold sea before winter.",
+          "full": "As the southern winter comes, the whale leaves its feeding grounds and heads for the equator."
+        },
+        "fact": true,
+        "source": "w-humpback"
+      },
+      "game": "pace",
+      "title": {
+        "easy": "Choose a steady speed",
+        "full": "Choose a steady speed"
+      },
+      "how": {
+        "easy": "Move the slider. How many days will the whole trip take?",
+        "full": "Set a swimming speed, and see how many days the whole journey would take without a rest."
+      },
+      "speed": {
+        "easy": "Speed",
+        "full": "Speed"
+      },
+      "kmh": {
+        "easy": "km an hour",
+        "full": "km an hour"
+      },
+      "days": {
+        "easy": "Days of swimming",
+        "full": "Days of swimming"
+      },
+      "press": {
+        "easy": "Swim at this speed",
+        "full": "Swim at this speed"
+      },
+      "well": {
+        "text": {
+          "easy": "Whales with tags swam at about 6 kilometres an hour on this trip.",
+          "full": "Humpbacks can cruise at about 8 to 15 kilometres an hour, but tagged whales averaged about 6 on this journey. A real whale also rests and changes speed."
+        },
+        "fact": true,
+        "source": "s-tagged-humpbacks"
+      },
+      "timing": {
+        "text": {
+          "easy": "Many tagged whales passed close to the bottom of Chile.",
+          "full": "The tagged whales spread out over the ocean, but many of their routes came together near the southern tip of Chile."
+        },
+        "source": "s-tagged-humpbacks",
+        "fact": true
+      }
+    },
+    {
+      "at": 8,
+      "place": {
+        "easy": "Off northern Peru",
+        "full": "Warmer water off Peru"
+      },
+      "when": {
+        "text": {
+          "easy": "It uses the fat that it stored in summer.",
+          "full": "It has eaten little since the summer, and lives on its store of blubber."
+        },
+        "fact": true,
+        "source": "noaa-humpback"
+      },
+      "game": "ask",
+      "title": {
+        "easy": "Who is singing?",
+        "full": "Who is singing?"
+      },
+      "ask": {
+        "ask": {
+          "easy": "You hear a long song under the water. Who is it?",
+          "full": "A long, complicated song fills the water. Who is singing?"
+        },
+        "options": [
+          {
+            "easy": "A mother whale calling her baby",
+            "full": "A mother calling to her calf"
+          },
+          {
+            "easy": "A male humpback",
+            "full": "A male humpback whale"
+          },
+          {
+            "easy": "A ship",
+            "full": "A ship"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "easy": "Only some humpbacks sing these long songs.",
+          "full": "It is a humpback, but only half of them sing like this."
+        },
+        "why": {
+          "easy": "Yes. Male humpbacks sing. One song can last for half an hour.",
+          "full": "Yes. Male humpbacks sing complicated songs, and can repeat each one many times."
+        },
+        "source": "w-humpback",
+        "fact": true
+      },
+      "timing": {
+        "text": {
+          "easy": "Real whales took 41 to 54 days to swim from Antarctica to Peru.",
+          "full": "The tagged whales that finished the journey to Peru took 41 to 54 days. The first arrived in the middle of June."
+        },
+        "source": "s-tagged-humpbacks",
+        "fact": true
+      }
+    },
+    {
+      "at": 11,
+      "place": {
+        "easy": "Off Costa Rica",
+        "full": "Off Costa Rica, Central America"
+      },
+      "when": {
+        "text": {
+          "easy": "Baby whales are born in the middle of winter.",
+          "full": "Calves are usually born in the middle of winter, in warm, shallow water."
+        },
+        "fact": true,
+        "source": "w-humpback"
+      },
+      "game": "calf",
+      "title": {
+        "easy": "Help the calf to breathe",
+        "full": "Help the calf with its first breaths"
+      },
+      "how": {
+        "easy": "Press the button to lift the calf up to the air. Do it three times.",
+        "full": "The mother nudges her newborn calf to the surface. Lift it up for its first three breaths."
+      },
+      "press": {
+        "easy": "Lift the calf",
+        "full": "Lift the calf"
+      },
+      "well": {
+        "text": {
+          "easy": "A new calf is as long as a big car.",
+          "full": "A newborn calf is already about 4 to 5 metres long. It will stay with its mother for up to a year."
+        },
+        "fact": true,
+        "source": "noaa-humpback"
+      },
+      "timing": {
+        "text": {
+          "easy": "Whales from Antarctica spend their winter here.",
+          "full": "Whales from Antarctica spend the southern winter here. Others come from the north at the opposite time of year."
+        },
+        "source": "c-rasmussen",
+        "fact": true
+      }
+    }
+  ]
+}

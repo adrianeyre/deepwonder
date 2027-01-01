@@ -1,0 +1,178 @@
+{
+  "id": "mahi-mahi",
+  "name": "Mahi-mahi",
+  "species": "Coryphaena hippurus",
+  "site": "sargasso",
+  "group": "bony fish",
+  "size": {
+    "metres": 1,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 1 m long. That is as long as a guitar.",
+      "full": "Many are about 1 metre long."
+    },
+    "source": "wikipedia-mahi-mahi"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 20,
+    "depth": [1, 30],
+    "speed": 2.2,
+    "shy": 2.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is gold, blue and green. Males have a tall forehead.",
+    "full": "Dazzling gold sides with bright blue and green above. Males have a tall, bulging forehead."
+  },
+  "hint": {
+    "easy": "Look for a bright flash of gold and green under the seaweed.",
+    "full": "Look beneath the floating weed for a fast fish flashing gold, blue and green."
+  },
+  "facts": [
+    {
+      "id": "shade",
+      "text": {
+        "easy": "It likes to swim near floating things.",
+        "full": "Females and smaller males often gather near floating objects, such as Sargassum weed."
+      },
+      "source": "noaa-mahi-mahi"
+    },
+    {
+      "id": "grow",
+      "text": {
+        "easy": "It grows up fast. It lives for only a few years.",
+        "full": "It can have young of its own when only 4 to 5 months old, and lives for up to 5 years."
+      },
+      "source": "noaa-mahi-mahi"
+    },
+    {
+      "id": "day",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It looks for food near the top in the day.",
+        "full": "It feeds in surface water during the day."
+      },
+      "source": "noaa-mahi-mahi"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, crabs and squid.",
+      "full": "It eats fish such as flying fish and sargassum fish, and also crabs and squid."
+    },
+    "source": "wikipedia-mahi-mahi"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in warm seas around the world, often far from land."
+    },
+    "source": "wikipedia-mahi-mahi"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-mahi-mahi"
+  },
+  "quiz": [
+    {
+      "id": "float",
+      "ask": {
+        "easy": "What does it like to swim near?",
+        "full": "What do mahi-mahi often gather near?"
+      },
+      "options": [
+        {
+          "easy": "Floating things",
+          "full": "Floating objects"
+        },
+        {
+          "easy": "Ice",
+          "full": "Icebergs"
+        },
+        {
+          "easy": "Mud",
+          "full": "Muddy riverbanks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Golden seaweed is one.",
+        "full": "Golden seaweed is one."
+      },
+      "why": {
+        "easy": "It often stays by floating seaweed.",
+        "full": "They gather near floating objects such as Sargassum."
+      },
+      "source": "noaa-mahi-mahi"
+    },
+    {
+      "id": "male",
+      "ask": {
+        "easy": "How can you tell a big male?",
+        "full": "How do adult males look different?"
+      },
+      "options": [
+        {
+          "easy": "A red hat",
+          "full": "They have no fins"
+        },
+        {
+          "easy": "A tall forehead",
+          "full": "They have a tall forehead"
+        },
+        {
+          "easy": "A long beard",
+          "full": "They are striped"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look above its eyes.",
+        "full": "Look above its eyes."
+      },
+      "why": {
+        "easy": "Males have a tall forehead.",
+        "full": "Males grow a bulging forehead; females have a rounded head."
+      },
+      "source": "wikipedia-mahi-mahi"
+    },
+    {
+      "id": "age",
+      "ask": {
+        "easy": "How long does it live?",
+        "full": "How long can a mahi-mahi live?"
+      },
+      "options": [
+        {
+          "easy": "A hundred years",
+          "full": "Up to 100 years"
+        },
+        {
+          "easy": "One day",
+          "full": "About one day"
+        },
+        {
+          "easy": "A few years",
+          "full": "Up to 5 years"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It grows up fast.",
+        "full": "It grows up fast."
+      },
+      "why": {
+        "easy": "It lives for up to 5 years.",
+        "full": "It lives for up to 5 years."
+      },
+      "source": "noaa-mahi-mahi"
+    }
+  ],
+  "eats": ["small fish", "crabs", "squid"],
+  "traits": ["has fins", "has scales", "is colourful", "lives in warm water", "swims fast"]
+}

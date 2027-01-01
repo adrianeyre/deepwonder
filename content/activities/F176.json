@@ -1,0 +1,250 @@
+{
+  "ui": {
+    "which": {
+      "easy": "Choose a Creature",
+      "full": "Choose a Creature"
+    },
+    "see": {
+      "easy": "Watch how it folds",
+      "full": "Watch how it folds"
+    },
+    "fold": {
+      "easy": "Folding",
+      "full": "Folding"
+    },
+    "pct": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "turn": {
+      "easy": "Turn it round",
+      "full": "Turn it round"
+    },
+    "canvas": {
+      "easy": "{name} paper model, {n}% folded",
+      "full": "{name} paper model, {n}% folded"
+    },
+    "play": {
+      "easy": "Fold it",
+      "full": "Fold it"
+    },
+    "flat": {
+      "easy": "Unfold it",
+      "full": "Unfold it"
+    },
+    "level": {
+      "easy": "{n} pieces",
+      "full": "{n} pieces"
+    },
+    "easy": {
+      "easy": "Good to start with",
+      "full": "Good to start with"
+    },
+    "mid": {
+      "easy": "A little longer",
+      "full": "A little longer"
+    },
+    "hard": {
+      "easy": "Take your time",
+      "full": "Take your time"
+    },
+    "need": {
+      "easy": "You need",
+      "full": "You need"
+    },
+    "steps": {
+      "easy": "How to make it",
+      "full": "How to make it"
+    },
+    "size": {
+      "easy": "Printed size is about {n} cm long",
+      "full": "Printed size is about {n} cm long"
+    },
+    "paper": {
+      "easy": "Thick paper or thin card works best.",
+      "full": "Thin card, about 160 g per square metre, holds its shape best."
+    },
+    "key": {
+      "easy": "Key",
+      "full": "Key"
+    },
+    "cut": {
+      "easy": "Cut along solid lines",
+      "full": "Cut along solid lines"
+    },
+    "foldL": {
+      "easy": "Fold along dashed lines, away from you",
+      "full": "Fold along dashed lines, away from you"
+    },
+    "glue": {
+      "easy": "Dotted black and white lines show where fins go",
+      "full": "Dotted black and white lines show where fins go"
+    },
+    "sheet": {
+      "easy": "Paper model: {name}",
+      "full": "Paper model: {name}"
+    },
+    "piece": {
+      "easy": "{n}. {name}",
+      "full": "{n}. {name}"
+    },
+    "sideA": {
+      "easy": "side",
+      "full": "side"
+    },
+    "sideB": {
+      "easy": "other side",
+      "full": "other side"
+    },
+    "top": {
+      "easy": "back strip",
+      "full": "back strip"
+    },
+    "bottom": {
+      "easy": "tummy strip",
+      "full": "tummy strip"
+    },
+    "body": {
+      "easy": "Body",
+      "full": "Body"
+    },
+    "head": {
+      "easy": "Head",
+      "full": "Head"
+    },
+    "shell": {
+      "easy": "Shell",
+      "full": "Shell"
+    },
+    "tail": {
+      "easy": "tail",
+      "full": "tail"
+    },
+    "backA": {
+      "easy": "back fin",
+      "full": "back fin"
+    },
+    "backB": {
+      "easy": "second back fin",
+      "full": "second back fin"
+    },
+    "under": {
+      "easy": "under fin",
+      "full": "under fin"
+    },
+    "arm": {
+      "easy": "fin",
+      "full": "fin"
+    },
+    "fluke": {
+      "easy": "tail fluke",
+      "full": "tail fluke"
+    },
+    "beak": {
+      "easy": "beak",
+      "full": "beak"
+    },
+    "foot": {
+      "easy": "foot",
+      "full": "foot"
+    },
+    "claw": {
+      "easy": "claw",
+      "full": "claw"
+    },
+    "leg": {
+      "easy": "legs",
+      "full": "legs"
+    },
+    "eye": {
+      "easy": "eye",
+      "full": "eye"
+    },
+    "help": {
+      "easy": "Ask a Grown-up to help with the scissors.",
+      "full": "Ask a Grown-up to help with the scissors, and with scoring the folds."
+    },
+    "page": {
+      "easy": "Sheet {n} of {all}",
+      "full": "Sheet {n} of {all}"
+    }
+  },
+  "needs": [
+    {
+      "easy": "Paper or thin card",
+      "full": "Paper or thin card"
+    },
+    {
+      "easy": "Scissors",
+      "full": "Scissors"
+    },
+    {
+      "easy": "A glue stick",
+      "full": "A glue stick"
+    },
+    {
+      "easy": "A ruler, to help with the folds",
+      "full": "A ruler, to help with the folds"
+    }
+  ],
+  "steps": [
+    {
+      "easy": "Cut out every piece on the solid lines.",
+      "full": "Cut out every piece along the solid lines. Leave the white tabs on."
+    },
+    {
+      "easy": "Fold on the dashed lines. Fold the coloured side out.",
+      "full": "Fold along the dashed lines with the colours on the outside. Running a ruler along the line first gives a neat fold."
+    },
+    {
+      "easy": "Glue the tabs on one side piece. Stick them inside the back strip.",
+      "full": "Start in the middle. Glue the top tabs of one side piece inside the edge of the back strip, one tab at a time."
+    },
+    {
+      "easy": "Do the same with the other side.",
+      "full": "Glue the other side piece to the other edge of the back strip in the same way."
+    },
+    {
+      "easy": "Fold the ends of the back strip down to close the nose and tail.",
+      "full": "Fold the ends of the back strip down to make the nose and the tail end, and glue them to the end tabs."
+    },
+    {
+      "easy": "Glue on the tummy strip to close the body.",
+      "full": "Glue the tummy strip over the tabs that are left. This closes the body."
+    },
+    {
+      "easy": "Glue matching fins back to back. Leave the tabs open.",
+      "full": "Glue the two halves of each tall fin back to back, but keep their tabs apart. Open the tabs like a letter T."
+    },
+    {
+      "easy": "Stick on the fins, on the dotted lines.",
+      "full": "Glue each fin on its dotted line. Bend the side fins to a shape that looks alive."
+    }
+  ],
+  "extra": {
+    "clownfish": {
+      "easy": "The fin with two humps goes along the back in two parts.",
+      "full": "The two back fins sit one behind the other, along the top."
+    },
+    "orca": {
+      "easy": "The white patch goes next to the eye. Check it is at the front.",
+      "full": "Bend the two tail flukes flat. An orca moves its tail up and down."
+    },
+    "emperor-penguin": {
+      "easy": "Stand it on its feet. The white side is the front.",
+      "full": "For the penguin, the tummy strip is the front and the back strip is the back. Bend the wings down, and glue the feet at the bottom."
+    },
+    "scalloped-hammerhead": {
+      "easy": "Make the head as a second little box. Glue it on the front.",
+      "full": "Make the wide head as a second box, and glue its narrow end to the front of the body."
+    },
+    "green-turtle": {
+      "easy": "Make the head as a second little box. Glue it to the shell.",
+      "full": "Make the head as a second box, and glue it to the front of the shell."
+    },
+    "shore-crab": {
+      "easy": "Bend each leg down in the middle.",
+      "full": "Bend each leg down in the middle so that the crab stands up. The claws point forwards."
+    }
+  }
+}

@@ -1,0 +1,846 @@
+[
+  {
+    "kind": "animal",
+    "id": "oscar",
+    "name": "Oscar",
+    "species": "Astronotus ocellatus",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives in quiet, shallow water in the Amazon basin, and shelters under sunken branches.",
+      "source": "amazon-w-oscar"
+    },
+    "size": {
+      "metres": 0.26,
+      "measure": "long",
+      "source": "amazon-fb-oscar"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Astronotus-ocellatus.html",
+        "checked": "Length, and the black spot with an orange edge at the root of the tail"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Oscar_(fish)",
+        "checked": "Oval body, thick lips, dark olive colour with orange marks, and large rounded fins"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [2, 6],
+      "speed": 0.6,
+      "shy": 1.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "discus",
+    "name": "Green discus",
+    "species": "Symphysodon tarzoo",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Found in the western Amazon, west of the Purus. Discus live in floodplain lakes and flooded forests.",
+      "source": "amazon-w-discus"
+    },
+    "size": {
+      "metres": 0.17,
+      "measure": "long",
+      "source": "amazon-fb-discus"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Symphysodon-tarzoo.html",
+        "checked": "Length, range and red spots"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Discus_(fish)",
+        "checked": "Round, very flat body, long low fins, small mouth, dark bars and wavy blue-green lines"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 8,
+      "depth": [2, 5],
+      "speed": 0.4,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "freshwater-angelfish",
+    "name": "Freshwater angelfish",
+    "species": "Pterophyllum scalare",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives in swamps and on flooded ground in the Amazon basin, where plants are thick.",
+      "source": "amazon-fb-angelfish"
+    },
+    "size": {
+      "metres": 0.12,
+      "measure": "long",
+      "source": "amazon-fb-angelfish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Pterophyllum-scalare.html",
+        "checked": "Silver body with four dark bars in adults"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pterophyllum_scalare",
+        "checked": "Arrow shape, tall back and anal fins, and long thin pelvic fins"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [2, 5],
+      "speed": 0.4,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "peacock-bass",
+    "name": "Peacock bass",
+    "species": "Cichla monoculus",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Found along the Solimões and Amazon rivers and the lower parts of the rivers that join them.",
+      "source": "amazon-fb-cichla"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "amazon-fb-cichla"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Cichla-monoculus.html",
+        "checked": "Three dark bars, dark blotches behind the gill cover, and which fins have no pale spots"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cichla_monoculus",
+        "checked": "Shape of the body, large mouth, and the eye spot on the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [2, 7],
+      "speed": 1,
+      "shy": 2,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "payara",
+    "name": "Payara",
+    "species": "Hydrolycus scomberoides",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives in the rivers of the Amazon basin, so it stays on the deep side.",
+      "source": "amazon-fb-payara"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "amazon-fb-payara"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Hydrolycus-scomberoides.html",
+        "checked": "Length, silver colour, and the place of the back fin and the anal fin"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hydrolycus_scomberoides",
+        "checked": "Steep mouth, two very long lower teeth, and wing-like front fins"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [3, 9],
+      "speed": 1.4,
+      "shy": 2.5,
+      "special": ["hunt"],
+      "side": -0.5
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "arapaima",
+    "name": "Arapaima",
+    "species": "Arapaima gigas",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "One of the best-known fish of the Mamirauá reserve. It lives in floodplain lakes and flooded forest.",
+      "source": "amazon-w-mamiraua"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "long",
+      "source": "amazon-fb-arapaima"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Arapaima-gigas.html",
+        "checked": "Length, and the back fin and anal fin set far back"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Arapaima_gigas/",
+        "checked": "Broad flat head, upturned mouth, large scales, and the red marks near the tail"
+      },
+      {
+        "url": "https://nationalzoo.si.edu/animals/arapaima",
+        "checked": "It breathes air, and stays down for 10 to 20 minutes"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 8],
+      "speed": 0.8,
+      "shy": 2.5,
+      "breath": 90,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "electric-eel",
+    "name": "Electric eel",
+    "species": "Electrophorus varii",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "This is the electric eel of the lowland floodplain of the Amazon.",
+      "source": "amazon-fb-eel"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "long",
+      "source": "amazon-fb-eel"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Electrophorus-varii.html",
+        "checked": "Which species lives here, its length, and that it must breathe air"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Electric_eel",
+        "checked": "Flat head, long round body, and one long fin along the belly"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Electrophorus_varii",
+        "checked": "Shape of the head and body"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [2, 7],
+      "speed": 0.4,
+      "shy": 1.5,
+      "breath": 90,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "roam",
+        "special": ["hunt"]
+      }
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.8
+    },
+    "when": {
+      "note": "Electric eels are mostly active at night.",
+      "source": "amazon-w-eel"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "red-tailed-catfish",
+    "name": "Red-tailed catfish",
+    "species": "Phractocephalus hemioliopterus",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives in the rivers of the Amazon basin, close to the bottom.",
+      "source": "amazon-fb-redtail"
+    },
+    "size": {
+      "metres": 1.1,
+      "measure": "long",
+      "source": "amazon-w-redtail"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Phractocephalus-hemioliopterus.html",
+        "checked": "Broad head, barbels, and the white band along the side"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Redtail_catfish",
+        "checked": "Size, dark back, white side, and the orange-red tail"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [4, 9],
+      "speed": 0.5,
+      "shy": 1.8,
+      "hugsBottom": true,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "tiger-shovelnose-catfish",
+    "name": "Tiger shovelnose catfish",
+    "species": "Pseudoplatystoma tigrinum",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "Lives in deep river channels, lakes and flooded forests.",
+      "source": "amazon-fb-shovelnose"
+    },
+    "size": {
+      "metres": 0.95,
+      "measure": "long",
+      "source": "amazon-fb-shovelnose"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Pseudoplatystoma-tigrinum.html",
+        "checked": "Length, dark loops and bars, and where it lives"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pseudoplatystoma_tigrinum",
+        "checked": "Long flat snout, long barbels, and striped sides"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [3, 9],
+      "speed": 0.7,
+      "shy": 2,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "roam",
+        "special": ["hunt"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    },
+    "when": {
+      "note": "It hunts mostly at night.",
+      "source": "amazon-fb-shovelnose"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ocellate-river-stingray",
+    "name": "Ocellate river stingray",
+    "species": "Potamotrygon motoro",
+    "site": "amazon",
+    "group": "shark or ray",
+    "lives": {
+      "note": "A freshwater ray of the Amazon basin. It lies on sandy and muddy bottoms.",
+      "source": "amazon-adw-stingray"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "amazon-fb-stingray"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Potamotrygon-motoro.html",
+        "checked": "Width of the disc"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Potamotrygon_motoro/",
+        "checked": "Yellow-orange spots with dark rings on a brown back"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ocellate_river_stingray",
+        "checked": "Almost round disc, eyes raised above it, and a short strong tail with a spine"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [2, 7],
+      "speed": 0.5,
+      "shy": 2,
+      "hugsBottom": true,
+      "special": ["rest", "feed"]
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "green-anaconda",
+    "name": "Green anaconda",
+    "species": "Eunectes murinus",
+    "site": "amazon",
+    "group": "reptile",
+    "lives": {
+      "note": "Common in the Amazon basin of Brazil, in shallow, slow water and on flooded land.",
+      "source": "amazon-adw-anaconda"
+    },
+    "size": {
+      "metres": 4.5,
+      "measure": "long",
+      "source": "amazon-w-anaconda"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Green_anaconda",
+        "checked": "Length of a female, pairs of dark ovals along the back, and yellow spots on the sides"
+      },
+      {
+        "url": "https://nationalzoo.si.edu/animals/green-anaconda",
+        "checked": "Thick body, olive green colour, and eyes and nose on top of the head"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [1, 4],
+      "speed": 0.5,
+      "shy": 2,
+      "breath": 80,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "tucuxi",
+    "name": "Tucuxi",
+    "species": "Sotalia fluviatilis",
+    "site": "amazon",
+    "group": "mammal",
+    "lives": {
+      "note": "Seen in the Mamirauá reserve. It keeps to open rivers and lakes and avoids the flooded trees, so it stays on the deep side.",
+      "source": "amazon-w-mamiraua"
+    },
+    "size": {
+      "metres": 1.45,
+      "measure": "long",
+      "source": "amazon-adw-tucuxi"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tucuxi",
+        "checked": "Clear beak, low triangular fin, grey back and pale pink belly"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Sotalia_fluviatilis/",
+        "checked": "Length, the pale patch on the side, and that it avoids flooded forest"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [4, 9],
+      "speed": 1.8,
+      "shy": 3,
+      "breath": 50,
+      "group": true,
+      "side": -1
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 1.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "black-caiman",
+    "name": "Black caiman",
+    "species": "Melanosuchus niger",
+    "site": "amazon",
+    "group": "reptile",
+    "lives": {
+      "note": "Abundant in the flooded forest, where it is one of the top hunters.",
+      "source": "wikipedia-varzea-forest"
+    },
+    "size": {
+      "metres": 2.6,
+      "measure": "long",
+      "source": "amazon-w-caiman"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_caiman",
+        "checked": "Length of adults, broad snout, bony ridge above the eyes, and grey-brown bands on the jaw"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Melanosuchus_niger/",
+        "checked": "Black back, pale bands along the sides, and that it spreads out in the floods"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 6],
+      "speed": 1,
+      "shy": 2,
+      "breath": 80,
+      "haulsOut": true,
+      "ashore": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-river-turtle",
+    "name": "Giant South American river turtle",
+    "species": "Podocnemis expansa",
+    "site": "amazon",
+    "group": "reptile",
+    "lives": {
+      "note": "Lives in deep rivers, lakes and flooded forest.",
+      "source": "amazon-w-river-turtle"
+    },
+    "size": {
+      "metres": 0.92,
+      "measure": "long",
+      "source": "amazon-w-river-turtle"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Arrau_turtle",
+        "checked": "Shell of a female, wide and flat, and broadest towards the back"
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Podocnemis_expansa/",
+        "checked": "Small head, webbed feet and grey-brown colour"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 8],
+      "speed": 0.7,
+      "shy": 2.5,
+      "breath": 80,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "matamata-turtle",
+    "name": "Matamata",
+    "species": "Chelus fimbriata",
+    "site": "amazon",
+    "group": "reptile",
+    "lives": {
+      "note": "Lives throughout the Amazon, on the soft, muddy bottom of shallow, slow water.",
+      "source": "amazon-adw-matamata"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "amazon-adw-matamata"
+    },
+    "references": [
+      {
+        "url": "https://animaldiversity.org/accounts/Chelus_fimbriatus/",
+        "checked": "Length of the shell, and where it lives"
+      },
+      {
+        "url": "https://nationalzoo.si.edu/animals/matamata-turtle",
+        "checked": "Flat triangular head, long thin nose used as a snorkel, and flaps of skin"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mata_mata",
+        "checked": "Rough shell with three rows of knobs, and a long thick neck"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1.5, 3.5],
+      "speed": 0.15,
+      "shy": 1,
+      "breath": 90,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "surinam-toad",
+    "name": "Surinam toad",
+    "species": "Pipa pipa",
+    "site": "amazon",
+    "group": "amphibian",
+    "lives": {
+      "note": "Found in Amazonas, Brazil, in murky, slow water and in pools that are left by floods.",
+      "source": "amazon-w-toad"
+    },
+    "size": {
+      "metres": 0.21,
+      "measure": "long",
+      "source": "amazon-adw-toad"
+    },
+    "references": [
+      {
+        "url": "https://animaldiversity.org/accounts/Pipa_pipa/",
+        "checked": "Length of the body (the model also has its legs stretched out), very flat body, triangular head, and that it lies on the bottom and comes up to breathe"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Common_Suriname_toad",
+        "checked": "Tiny eyes, star-shaped finger tips, and large webbed back feet"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1.5, 4],
+      "speed": 0.3,
+      "shy": 1.2,
+      "breath": 90,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "giant-water-lily",
+    "name": "Giant water lily",
+    "species": "Victoria amazonica",
+    "site": "amazon",
+    "lives": {
+      "note": "Grows in still water of the Amazon basin that is up to 5 m deep. Its leaf floats on a long stalk.",
+      "source": "amazon-w-lily"
+    },
+    "size": {
+      "metres": 2.7,
+      "measure": "wide",
+      "source": "amazon-w-lily"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Victoria_amazonica",
+        "checked": "Width of a leaf, upturned rim, and the white flower"
+      },
+      {
+        "url": "https://plants.ces.ncsu.edu/plants/victoria-amazonica/",
+        "checked": "Ribbed underside, spines, and the long stalk"
+      }
+    ],
+    "count": 14,
+    "depth": [2, 5.2],
+    "grows": [2, 3.4],
+    "up": "surface",
+    "tilt": 0.01
+  },
+  {
+    "kind": "thing",
+    "id": "water-hyacinth",
+    "name": "Water hyacinth",
+    "species": "Pontederia crassipes",
+    "site": "amazon",
+    "lives": {
+      "note": "Floats on the surface. It is a favourite food of the manatees that swim in the flooded forest.",
+      "source": "wikipedia-amazonian-manatee"
+    },
+    "size": {
+      "metres": 0.64,
+      "measure": "wide",
+      "source": "amazon-w-hyacinth"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pontederia_crassipes",
+        "checked": "Round leaves, swollen stalks, purple flowers and dark feathery roots"
+      },
+      {
+        "url": "https://tropical.theferns.info/viewtropical.php?id=Eichhornia+crassipes",
+        "checked": "Height above the water"
+      }
+    ],
+    "count": 110,
+    "depth": [2, 9],
+    "grows": [0.5, 0.85],
+    "up": "surface",
+    "tilt": 0.04
+  },
+  {
+    "kind": "thing",
+    "id": "kapok-tree",
+    "name": "Kapok tree",
+    "species": "Ceiba pentandra",
+    "site": "amazon",
+    "lives": {
+      "note": "The most common tree on the higher banks of the flooded forest here, so it stands in the shallower water.",
+      "source": "amazon-w-purus-varzea"
+    },
+    "size": {
+      "metres": 32,
+      "measure": "tall",
+      "source": "amazon-tf-kapok"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ceiba_pentandra",
+        "checked": "Huge thin buttresses, straight grey trunk and wide crown"
+      },
+      {
+        "url": "https://tropical.theferns.info/viewtropical.php?id=Ceiba+pentandra",
+        "checked": "Height, and that it stands in forest that floods each year"
+      }
+    ],
+    "count": 2,
+    "depth": [2, 4],
+    "grows": [28, 34],
+    "tilt": 0.02,
+    "sink": 0.012,
+    "large": true,
+    "solid": {
+      "radius": 0.07,
+      "height": 0.6
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "acai-palm",
+    "name": "Açaí palm",
+    "species": "Euterpe oleracea",
+    "site": "amazon",
+    "lives": {
+      "note": "Grows on floodplains and in the flooded forests of this part of the Amazon.",
+      "source": "amazon-w-purus-varzea"
+    },
+    "size": {
+      "metres": 17.5,
+      "measure": "tall",
+      "source": "amazon-w-acai"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/A%C3%A7a%C3%AD_palm",
+        "checked": "Slender trunks in a clump, and leaves up to 3 m long"
+      },
+      {
+        "url": "https://tropical.theferns.info/viewtropical.php?id=Euterpe+oleracea",
+        "checked": "Height, and that it grows on river edges that flood"
+      }
+    ],
+    "count": 4,
+    "depth": [2, 4],
+    "grows": [13, 18],
+    "tilt": 0.03,
+    "sink": 0.01,
+    "large": true,
+    "solid": {
+      "radius": 0.04,
+      "height": 0.6
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "fallen-rainforest-tree",
+    "name": "Fallen rainforest tree",
+    "species": "Fallen tree",
+    "site": "amazon",
+    "lives": {
+      "note": "Fish live around sunken fallen logs in the lakes of the Brazilian Amazon.",
+      "source": "amazon-logs"
+    },
+    "size": {
+      "metres": 11,
+      "measure": "long",
+      "source": "amazon-logs"
+    },
+    "references": [
+      {
+        "url": "https://doi.org/10.4025/actascibiolsci.v46i1.70913",
+        "checked": "That whole logs lie under water in Amazon lakes"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Large_woody_debris",
+        "checked": "Trunk with its plate of roots and broken branches"
+      }
+    ],
+    "count": 2,
+    "depth": [3, 8],
+    "grows": [9, 12],
+    "tilt": 0.05,
+    "sink": 0.004,
+    "large": true,
+    "solid": {
+      "radius": 0.08,
+      "height": 0.11,
+      "length": 0.9
+    }
+  }
+]

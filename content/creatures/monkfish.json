@@ -1,0 +1,198 @@
+{
+  "id": "monkfish",
+  "name": "Monkfish",
+  "species": "Lophius piscatorius",
+  "site": "scotland",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.8,
+    "measure": "long",
+    "text": {
+      "easy": "Most are as long as your arm, or a bit longer.",
+      "full": "Most are 50 centimetres to 1 metre long. The biggest reach 2 metres."
+    },
+    "source": "m-habitas-monkfish"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [14, 23],
+    "speed": 0.15,
+    "shy": 0.5,
+    "hugsBottom": true,
+    "buries": true,
+    "special": ["hide", "rest"]
+  },
+  "look": {
+    "easy": "It is a wide, flat fish with a huge mouth and lots of skin flaps.",
+    "full": "A wide, flat fish with a huge mouth, sharp teeth, a fringe of skin flaps, and a thin rod on its head."
+  },
+  "hint": {
+    "easy": "Look at the sand. Does part of it have eyes?",
+    "full": "Search the sand for a wide, round shape with a frilly edge. Look for a thin rod that stands up."
+  },
+  "facts": [
+    {
+      "id": "rod",
+      "text": {
+        "easy": "It has its own fishing rod on its head.",
+        "full": "The first spine on its head is a fishing rod. A flap of skin at the end is the lure that brings fish close."
+      },
+      "source": "m-habitas-monkfish"
+    },
+    {
+      "id": "hide",
+      "behaviour": "hide",
+      "text": {
+        "easy": "It hides in the sand and waits.",
+        "full": "It lies half covered in sand or mud, and waits for a fish to come close."
+      },
+      "source": "m-adw-monkfish"
+    },
+    {
+      "id": "match",
+      "behaviour": "rest",
+      "text": {
+        "easy": "Its colours match the seabed.",
+        "full": "Its colour changes from place to place to match the seabed. The fringe of skin flaps hides its outline."
+      },
+      "source": "m-habitas-monkfish"
+    },
+    {
+      "id": "walk",
+      "text": {
+        "easy": "It can walk on its fins.",
+        "full": "It can use its fins like feet to walk along the seabed."
+      },
+      "source": "m-w-monkfish"
+    },
+    {
+      "id": "ribbon",
+      "text": {
+        "easy": "Its eggs float in a very long ribbon.",
+        "full": "A female lays up to 2.8 million eggs in one ribbon of jelly. The ribbon can be more than 10 metres long."
+      },
+      "source": "m-adw-monkfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish. Little ones eat small sea animals.",
+      "full": "Adults eat mostly fish. Young ones start with small animals without backbones."
+    },
+    "source": "m-adw-monkfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives all round Britain.",
+      "full": "It is common all round Britain, from 2 metres deep to more than 500 metres."
+    },
+    "source": "m-habitas-monkfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still lots of them in the sea.",
+      "full": "Least Concern. It is not in danger of dying out at the moment."
+    },
+    "source": "m-gbif-status-monkfish"
+  },
+  "quiz": [
+    {
+      "id": "rod",
+      "ask": {
+        "easy": "What is on its head?",
+        "full": "What does a monkfish have on its head?"
+      },
+      "options": [
+        {
+          "easy": "A hat",
+          "full": "A hard helmet"
+        },
+        {
+          "easy": "A horn",
+          "full": "A sharp horn"
+        },
+        {
+          "easy": "A fishing rod",
+          "full": "A fishing rod with a lure"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "People use one to catch fish.",
+        "full": "It brings small fish closer."
+      },
+      "why": {
+        "easy": "It has its own fishing rod.",
+        "full": "Its first spine is a rod, with a flap of skin as the lure."
+      },
+      "source": "m-habitas-monkfish"
+    },
+    {
+      "id": "wait",
+      "ask": {
+        "easy": "Where does it wait?",
+        "full": "Where does a monkfish wait for its food?"
+      },
+      "options": [
+        {
+          "easy": "In the sand",
+          "full": "Half covered by sand or mud"
+        },
+        {
+          "easy": "On a boat",
+          "full": "Under a boat at the surface"
+        },
+        {
+          "easy": "In a shell",
+          "full": "Inside an empty shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look down.",
+        "full": "It is a flat fish that lives on the bottom."
+      },
+      "why": {
+        "easy": "It hides in the sand.",
+        "full": "It lies half covered in sand or mud until a fish comes close."
+      },
+      "source": "m-adw-monkfish"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "What do its eggs float in?",
+        "full": "How do a monkfish's eggs travel?"
+      },
+      "options": [
+        {
+          "easy": "A nest",
+          "full": "In a nest of stones"
+        },
+        {
+          "easy": "A long ribbon",
+          "full": "In a long ribbon of jelly"
+        },
+        {
+          "easy": "A box",
+          "full": "In a hard, square case"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is long and thin.",
+        "full": "It can be as long as a bus."
+      },
+      "why": {
+        "easy": "They float in a long ribbon.",
+        "full": "They drift in a ribbon of jelly that can be more than 10 metres long."
+      },
+      "source": "m-adw-monkfish"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["has fins", "is wide and flat", "has a huge mouth", "lives on the seabed", "hides very well"],
+  "hides": true
+}

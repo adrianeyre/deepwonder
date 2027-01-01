@@ -1,0 +1,328 @@
+{
+  "ui": {
+    "beach": {
+      "easy": "Kind of beach",
+      "full": "Kind of beach"
+    },
+    "rocky": {
+      "easy": "Rocky, with pools",
+      "full": "Rocky, with pools"
+    },
+    "sandy": {
+      "easy": "Sandy",
+      "full": "Sandy"
+    },
+    "any": {
+      "easy": "A bit of both",
+      "full": "A bit of both"
+    },
+    "choose": {
+      "easy": "Things to look for",
+      "full": "Things to look for"
+    },
+    "chosen": {
+      "easy": "{n} chosen",
+      "full": "{n} chosen"
+    },
+    "sheet": {
+      "easy": "Beach checklist",
+      "full": "Beach checklist"
+    },
+    "intro": {
+      "easy": "Look with your eyes. Tick what you see.",
+      "full": "Look carefully, tick what you find, and leave everything where it lives."
+    },
+    "code": {
+      "easy": "The Seashore Code",
+      "full": "The Seashore Code"
+    },
+    "safe": {
+      "easy": "Staying safe",
+      "full": "Staying safe"
+    },
+    "when": {
+      "easy": "Low tide today is at",
+      "full": "Low tide today is at"
+    },
+    "notes": {
+      "easy": "Something else I saw",
+      "full": "Something else I saw"
+    },
+    "none": {
+      "easy": "Choose some things to look for.",
+      "full": "Choose some things to look for."
+    },
+    "noName": {
+      "easy": "There is no need to write your name on the sheet.",
+      "full": "There is no need to write your name on the sheet."
+    },
+    "tides": {
+      "easy": "Ask a Grown-up to look up the tide times before you go.",
+      "full": "Ask a Grown-up to look up the tide times before you go."
+    }
+  },
+  "items": [
+    {
+      "id": "shore-crab",
+      "beach": "rocky",
+      "art": "c:shore-crab",
+      "name": {
+        "easy": "Shore crab",
+        "full": "Shore crab"
+      }
+    },
+    {
+      "id": "anemone",
+      "beach": "rocky",
+      "art": "c:beadlet-anemone",
+      "name": {
+        "easy": "Beadlet anemone",
+        "full": "Beadlet anemone"
+      }
+    },
+    {
+      "id": "starfish",
+      "beach": "rocky",
+      "art": "c:common-starfish",
+      "name": {
+        "easy": "Common starfish",
+        "full": "Common starfish"
+      }
+    },
+    {
+      "id": "hermit",
+      "beach": "rocky",
+      "art": "c:hermit-crab",
+      "name": {
+        "easy": "Hermit crab",
+        "full": "Hermit crab"
+      }
+    },
+    {
+      "id": "prawn",
+      "beach": "rocky",
+      "art": "c:common-prawn",
+      "name": {
+        "easy": "Common prawn",
+        "full": "Common prawn"
+      }
+    },
+    {
+      "id": "shanny",
+      "beach": "rocky",
+      "art": "c:shanny",
+      "name": {
+        "easy": "Shanny (a small fish)",
+        "full": "Shanny (a small fish)"
+      }
+    },
+    {
+      "id": "limpet",
+      "beach": "rocky",
+      "art": "limpet",
+      "name": {
+        "easy": "Limpet",
+        "full": "Limpet"
+      }
+    },
+    {
+      "id": "barnacle",
+      "beach": "rocky",
+      "art": "barnacle",
+      "name": {
+        "easy": "Barnacles",
+        "full": "Barnacles"
+      }
+    },
+    {
+      "id": "mussel",
+      "beach": "rocky",
+      "art": "mussel",
+      "name": {
+        "easy": "Mussels",
+        "full": "Mussels"
+      }
+    },
+    {
+      "id": "wrack",
+      "beach": "both",
+      "art": "wrack",
+      "name": {
+        "easy": "Seaweed with air bubbles",
+        "full": "Seaweed with air bubbles"
+      }
+    },
+    {
+      "id": "razor",
+      "beach": "sandy",
+      "art": "razor",
+      "name": {
+        "easy": "Razor shell",
+        "full": "Razor shell"
+      }
+    },
+    {
+      "id": "cockle",
+      "beach": "sandy",
+      "art": "cockle",
+      "name": {
+        "easy": "Cockle shell",
+        "full": "Cockle shell"
+      }
+    },
+    {
+      "id": "worm",
+      "beach": "sandy",
+      "art": "worm",
+      "name": {
+        "easy": "Swirls of sand made by a lugworm",
+        "full": "Swirls of sand made by a lugworm"
+      }
+    },
+    {
+      "id": "purse",
+      "beach": "sandy",
+      "art": "purse",
+      "name": {
+        "easy": "Mermaid’s purse (an empty egg case)",
+        "full": "Mermaid’s purse (an empty egg case)"
+      }
+    },
+    {
+      "id": "cuttle",
+      "beach": "sandy",
+      "art": "cuttle",
+      "name": {
+        "easy": "Cuttlebone",
+        "full": "Cuttlebone"
+      }
+    },
+    {
+      "id": "feather",
+      "beach": "both",
+      "art": "feather",
+      "name": {
+        "easy": "A feather",
+        "full": "A feather"
+      }
+    },
+    {
+      "id": "gull",
+      "beach": "both",
+      "art": "gull",
+      "name": {
+        "easy": "A gull",
+        "full": "A gull"
+      }
+    },
+    {
+      "id": "drift",
+      "beach": "both",
+      "art": "drift",
+      "name": {
+        "easy": "Driftwood",
+        "full": "Driftwood"
+      }
+    }
+  ],
+  "code": [
+    {
+      "text": {
+        "easy": "Put every rock and seaweed back just as you found it.",
+        "full": "Lift stones gently, and put rocks and seaweed back exactly as you found them. They are somebody’s home."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    },
+    {
+      "text": {
+        "easy": "Leave limpets and anemones where they are.",
+        "full": "Leave animals that hold on to the rock, such as limpets and anemones, where they are."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    },
+    {
+      "text": {
+        "easy": "Be gentle. Put animals back where you found them.",
+        "full": "Be gentle with animals, and put them back where you found them. Leave living things at the coast."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    },
+    {
+      "text": {
+        "easy": "Give sea birds lots of space.",
+        "full": "Give sea birds plenty of space."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    },
+    {
+      "text": {
+        "easy": "Take your litter home.",
+        "full": "Take all of your litter home with you."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    }
+  ],
+  "safe": [
+    {
+      "text": {
+        "easy": "Go with a Grown-up. Choose a beach with a lifeguard.",
+        "full": "Go with a Grown-up, and choose a beach with a lifeguard when you can."
+      },
+      "fact": true,
+      "source": "d-rnli"
+    },
+    {
+      "text": {
+        "easy": "Swim between the red and yellow flags. A red flag means stay out.",
+        "full": "Swim between the red and yellow flags, which mark the safest area. Never go into the water when a red flag is flying."
+      },
+      "fact": true,
+      "source": "d-rnli"
+    },
+    {
+      "text": {
+        "easy": "The tide comes in fast. Keep looking at the sea.",
+        "full": "The tide can come in quickly, so check the tide times and keep watching the water."
+      },
+      "fact": true,
+      "source": "d-rnli"
+    },
+    {
+      "text": {
+        "easy": "Agree where to meet if you get lost.",
+        "full": "Agree on a meeting place in case anybody gets lost."
+      },
+      "fact": true,
+      "source": "d-rnli"
+    },
+    {
+      "text": {
+        "easy": "Rocks are slippery. Walk, do not run. Keep away from cliffs.",
+        "full": "Do not run on slippery rocks, keep away from the foot of cliffs, and avoid soft mud."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    },
+    {
+      "text": {
+        "easy": "In trouble in the water? Lie back, float and call for help.",
+        "full": "If you get into trouble in the water, lean back, stretch out your arms and legs to float, and call for help."
+      },
+      "fact": true,
+      "source": "d-rnli"
+    },
+    {
+      "text": {
+        "easy": "Wash your hands before you eat.",
+        "full": "Wash your hands before you eat."
+      },
+      "fact": true,
+      "source": "d-sussex"
+    }
+  ]
+}

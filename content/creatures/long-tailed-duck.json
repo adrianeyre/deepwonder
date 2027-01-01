@@ -1,0 +1,202 @@
+{
+  "id": "long-tailed-duck",
+  "name": "Long-tailed duck",
+  "species": "Clangula hyemalis",
+  "site": "arctic",
+  "group": "bird",
+  "size": {
+    "metres": 0.53,
+    "measure": "long",
+    "text": {
+      "easy": "A male is about 53 cm long. A lot of that is tail.",
+      "full": "Males are 48 to 58 centimetres long. The tail alone can be 10 to 15 centimetres."
+    },
+    "source": "m-adw-long-tailed-duck"
+  },
+  "behaviour": {
+    "style": "float",
+    "count": 5,
+    "depth": [3, 11],
+    "speed": 0.8,
+    "shy": 3,
+    "special": ["plunge"],
+    "seasons": ["summer"]
+  },
+  "season": {
+    "text": {
+      "easy": "It comes for the summer. In winter it swims on seas further south.",
+      "full": "It spends the summer in the Arctic, and flies south again from early September."
+    },
+    "source": "m-adw-long-tailed-duck"
+  },
+  "look": {
+    "easy": "It is a small dark duck with a white patch on its face. The male has a very long tail.",
+    "full": "A small sea duck. In summer the male has a dark head, neck and breast, a pale patch round each eye and a very long, thin tail."
+  },
+  "hint": {
+    "easy": "Look on top of the water for a long, thin tail. Then it goes under!",
+    "full": "Watch the ducks on the surface. One with a long, thin tail may suddenly dive."
+  },
+  "facts": [
+    {
+      "id": "dive",
+      "behaviour": "plunge",
+      "text": {
+        "easy": "It dives under the water to find food.",
+        "full": "It dives to the seabed for food, and usually stays under for 25 to 60 seconds."
+      },
+      "source": "m-adw-long-tailed-duck"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It can dive deeper than most other ducks.",
+        "full": "It can dive to about 60 metres. It uses its wings to swim down, so it can go much deeper than other ducks."
+      },
+      "source": "m-wikipedia-long-tailed-duck"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "Only the male has the very long tail.",
+        "full": "The two long tail feathers that gave this duck its name belong to the adult male."
+      },
+      "source": "m-adw-long-tailed-duck"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "Its feathers change colour for summer and for winter.",
+        "full": "It looks very different in summer and in winter. The male's head is mostly dark in summer and mostly white in winter."
+      },
+      "source": "m-wikipedia-long-tailed-duck"
+    },
+    {
+      "id": "call",
+      "text": {
+        "easy": "It is a noisy duck. It seems to sing.",
+        "full": "It calls far more than most ducks, and people can hear a flock from a long way off."
+      },
+      "source": "m-audubon-long-tailed-duck"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small sea animals, such as shellfish.",
+      "full": "It eats crustaceans, molluscs, small fish and fish eggs, and also some plants."
+    },
+    "source": "m-adw-long-tailed-duck"
+  },
+  "range": {
+    "text": {
+      "easy": "It nests in the far north of the world.",
+      "full": "It nests round the Arctic, in Canada, Alaska, Greenland, Iceland, Norway and Russia, and winters further south."
+    },
+    "source": "m-adw-long-tailed-duck"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. Some get caught in fishing nets.",
+      "full": "Vulnerable. Far fewer now spend the winter in the Baltic Sea, partly because some get caught in fishing nets."
+    },
+    "source": "m-wikipedia-long-tailed-duck"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it find its food?",
+        "full": "How does it get most of its food?"
+      },
+      "options": [
+        {
+          "easy": "It dives",
+          "full": "It dives to the seabed"
+        },
+        {
+          "easy": "It climbs trees",
+          "full": "It picks fruit from trees"
+        },
+        {
+          "easy": "It digs in snow",
+          "full": "It digs under the snow"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It goes under the water.",
+        "full": "You may see it vanish from the surface."
+      },
+      "why": {
+        "easy": "It dives under the water for food.",
+        "full": "It dives down, and is under for up to a minute."
+      },
+      "source": "m-adw-long-tailed-duck"
+    },
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "Who has the very long tail?",
+        "full": "Which long-tailed ducks have the very long tail feathers?"
+      },
+      "options": [
+        {
+          "easy": "The chicks",
+          "full": "The ducklings"
+        },
+        {
+          "easy": "The eggs",
+          "full": "Adult females"
+        },
+        {
+          "easy": "The male",
+          "full": "Adult males"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is not the mum.",
+        "full": "It is not the one that sits on the eggs."
+      },
+      "why": {
+        "easy": "Only the male has it.",
+        "full": "The two long feathers belong to adult males."
+      },
+      "source": "m-adw-long-tailed-duck"
+    },
+    {
+      "id": "change",
+      "ask": {
+        "easy": "What changes in winter?",
+        "full": "What changes between summer and winter?"
+      },
+      "options": [
+        {
+          "easy": "How many feet it has",
+          "full": "The number of its toes"
+        },
+        {
+          "easy": "The colour of its feathers",
+          "full": "The colour of its feathers"
+        },
+        {
+          "easy": "The shape of its eggs",
+          "full": "The shape of its bill"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look at its head.",
+        "full": "The male's head is dark now. It will not stay like that."
+      },
+      "why": {
+        "easy": "It gets new feathers with other colours.",
+        "full": "It grows new feathers, and the male's head turns mostly white."
+      },
+      "source": "m-wikipedia-long-tailed-duck"
+    }
+  ],
+  "eats": ["crustaceans", "shellfish", "small fish"],
+  "traits": ["has feathers", "has webbed feet", "has a long tail", "breathes air", "lays eggs"]
+}

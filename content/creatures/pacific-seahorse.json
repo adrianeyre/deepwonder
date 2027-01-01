@@ -1,0 +1,208 @@
+{
+  "id": "pacific-seahorse",
+  "name": "Pacific seahorse",
+  "species": "Hippocampus ingens",
+  "site": "galapagos",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.24,
+    "measure": "tall",
+    "text": {
+      "easy": "It can be up to 30 cm tall. That is as tall as a school ruler is long.",
+      "full": "Adults are 13 to 30 centimetres tall. It is so big that it is also called the giant seahorse."
+    },
+    "source": "m-adw-pacific-seahorse"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 4,
+    "depth": [3, 18],
+    "speed": 0.1,
+    "shy": 1
+  },
+  "look": {
+    "easy": "It is orange and red with thin white lines. It has a long nose and a curly tail.",
+    "full": "A large orange-red seahorse with fine white lines, rings of bony plates, a long snout and a small crown. Its tail curls round a sea fan."
+  },
+  "hint": {
+    "easy": "Look at the red branches. One of them has an eye!",
+    "full": "Look closely at the branches of the sea fans. Somebody may be holding on with a tail."
+  },
+  "facts": [
+    {
+      "id": "hold",
+      "behaviour": "hold",
+      "text": {
+        "easy": "It holds on with its tail, so the sea does not carry it away.",
+        "full": "It curls its tail round the branches of sea fans and black coral. There it stays still and is hard to see."
+      },
+      "source": "m-fb-pacific-seahorse"
+    },
+    {
+      "id": "colour",
+      "text": {
+        "easy": "It can change colour.",
+        "full": "It can change its colour to suit the place where it lives. Some are dark red, some yellow and some greenish brown."
+      },
+      "source": "m-adw-pacific-seahorse"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The dad carries the eggs in a pouch on his tummy.",
+        "full": "The mother puts her eggs in the father's pouch. He carries them for about two weeks."
+      },
+      "source": "m-adw-pacific-seahorse"
+    },
+    {
+      "id": "babies",
+      "text": {
+        "easy": "One dad can have 2000 babies!",
+        "full": "As many as 2000 tiny seahorses can come out of the pouch. From then on they look after themselves."
+      },
+      "source": "m-adw-pacific-seahorse"
+    },
+    {
+      "id": "suck",
+      "text": {
+        "easy": "It has no teeth. It sucks up food with its long nose.",
+        "full": "It has no teeth. It sucks in small animals through its snout, as you would use a straw."
+      },
+      "source": "m-adw-pacific-seahorse"
+    },
+    {
+      "id": "night",
+      "text": {
+        "easy": "It is busy at night.",
+        "full": "It is nocturnal, which means that it is busy at night."
+      },
+      "source": "m-fb-pacific-seahorse"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny shrimps and other tiny animals.",
+      "full": "It eats small crustaceans, such as mysid shrimps, and other tiny drifting animals."
+    },
+    "source": "m-adw-pacific-seahorse"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the warm Pacific Ocean, from California to Peru.",
+      "full": "It lives along the coast from California to Peru, and round the Cocos, Malpelo and Galápagos Islands."
+    },
+    "source": "m-adw-pacific-seahorse"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It needs our help. There are fewer than before.",
+      "full": "Vulnerable. Shrimp boats catch thousands by accident each year. Some countries now protect it by law."
+    },
+    "source": "m-adw-pacific-seahorse"
+  },
+  "quiz": [
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "What does it use its tail for?",
+        "full": "How does it stay in one place?"
+      },
+      "options": [
+        {
+          "easy": "To hold on",
+          "full": "It curls its tail round a branch"
+        },
+        {
+          "easy": "To write",
+          "full": "It digs its tail into the sand"
+        },
+        {
+          "easy": "To make a noise",
+          "full": "It sticks to the rock with a sucker"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You do this with your hands.",
+        "full": "Look at what it is holding."
+      },
+      "why": {
+        "easy": "It holds on to branches with its tail.",
+        "full": "Its tail curls round the branches of sea fans and black coral."
+      },
+      "source": "m-fb-pacific-seahorse"
+    },
+    {
+      "id": "who",
+      "ask": {
+        "easy": "Who carries the eggs?",
+        "full": "Who carries the eggs until they hatch?"
+      },
+      "options": [
+        {
+          "easy": "The mum",
+          "full": "The mother, in her mouth"
+        },
+        {
+          "easy": "A crab",
+          "full": "Nobody. They are left on the sand"
+        },
+        {
+          "easy": "The dad",
+          "full": "The father, in a pouch"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "He has a pouch.",
+        "full": "Seahorses do this in an unusual way."
+      },
+      "why": {
+        "easy": "The dad carries them in his pouch.",
+        "full": "The mother puts the eggs in the father's pouch, and he carries them for about two weeks."
+      },
+      "source": "m-adw-pacific-seahorse"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "How does it eat?",
+        "full": "How does a seahorse eat without teeth?"
+      },
+      "options": [
+        {
+          "easy": "It uses a spoon",
+          "full": "It grinds food with its tail"
+        },
+        {
+          "easy": "It sucks food up",
+          "full": "It sucks food in through its snout"
+        },
+        {
+          "easy": "It bites with big teeth",
+          "full": "It swallows stones to crush its food"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think of a straw.",
+        "full": "Its snout is shaped like a tube."
+      },
+      "why": {
+        "easy": "It sucks up food with its long nose.",
+        "full": "It has no teeth, and sucks in small animals through its snout."
+      },
+      "source": "m-adw-pacific-seahorse"
+    }
+  ],
+  "eats": ["shrimp", "plankton"],
+  "traits": [
+    "has fins",
+    "has a curly tail",
+    "can change colour",
+    "the father carries the eggs",
+    "is busy at night"
+  ],
+  "hides": true
+}

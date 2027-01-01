@@ -1,0 +1,196 @@
+{
+  "id": "black-caiman",
+  "name": "Black caiman",
+  "species": "Melanosuchus niger",
+  "site": "amazon",
+  "group": "reptile",
+  "size": {
+    "metres": 2.6,
+    "measure": "long",
+    "text": {
+      "easy": "It is often more than 2.5 metres long. Old males can be as long as a big car.",
+      "full": "Most adults are 2.2 to 2.9 metres long, and a few old males pass 5 metres."
+    },
+    "source": "amazon-w-caiman"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [1, 6],
+    "speed": 1,
+    "shy": 2,
+    "breath": 80,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It is black and scaly, with bony bumps over its eyes.",
+    "full": "A large, dark crocodile-like reptile with thick, scaled skin and eyes on top of its head."
+  },
+  "hint": {
+    "easy": "Look at the top of the water for two eyes and a nose.",
+    "full": "Look along the surface for two eyes and a nose, with the dark body hidden below."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest hunter in the Amazon.",
+        "full": "It is the largest predator in the Amazon basin."
+      },
+      "source": "amazon-w-caiman"
+    },
+    {
+      "id": "eyes",
+      "behaviour": "surface",
+      "text": {
+        "easy": "Its eyes and nose are on top of its head. It can hide and still see.",
+        "full": "Its eyes and nostrils are on top of its head, so that it can see and breathe while the rest is hidden."
+      },
+      "source": "amazon-w-caiman"
+    },
+    {
+      "id": "dark",
+      "text": {
+        "easy": "Its dark skin hides it at night.",
+        "full": "Its dark skin helps it to hide when it hunts at night."
+      },
+      "source": "amazon-w-caiman"
+    },
+    {
+      "id": "pod",
+      "text": {
+        "easy": "The mother guards a big group of babies. Some are not even hers!",
+        "full": "Young ones gather in groups that a female guards. Some may come from other nests."
+      },
+      "source": "amazon-w-caiman"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, birds and turtles.",
+      "full": "Adults eat fish such as piranhas and catfish, and also birds, turtles and mammals."
+    },
+    "source": "amazon-w-caiman"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers and lakes in South America.",
+      "full": "It lives in slow rivers, lakes and flooded land in the Amazon basin."
+    },
+    "source": "amazon-w-caiman"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "People hunted almost all of them for their skin. Now there are many again.",
+      "full": "Least Concern. It was hunted almost to extinction for its skin, and has since recovered."
+    },
+    "source": "amazon-w-caiman"
+  },
+  "quiz": [
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "Where are its eyes?",
+        "full": "Where are its eyes?"
+      },
+      "options": [
+        {
+          "easy": "On top of its head",
+          "full": "On top of its head"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        },
+        {
+          "easy": "Under its chin",
+          "full": "Under its chin"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They stay out of the water.",
+        "full": "They stay out of the water."
+      },
+      "why": {
+        "easy": "They are on top of its head, so that it can hide and look.",
+        "full": "They are on top of its head, so that it can hide and look."
+      },
+      "source": "amazon-w-caiman"
+    },
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "How does its dark skin help?",
+        "full": "How does its dark skin help?"
+      },
+      "options": [
+        {
+          "easy": "It hides at night",
+          "full": "It hides at night"
+        },
+        {
+          "easy": "It keeps it clean",
+          "full": "It keeps it clean"
+        },
+        {
+          "easy": "It scares ants",
+          "full": "It scares ants"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "When does it hunt?",
+        "full": "When does it hunt?"
+      },
+      "why": {
+        "easy": "It is hard to see in the dark.",
+        "full": "It is hard to see in the dark."
+      },
+      "source": "amazon-w-caiman"
+    },
+    {
+      "id": "babies",
+      "ask": {
+        "easy": "Who guards the babies?",
+        "full": "Who guards the babies?"
+      },
+      "options": [
+        {
+          "easy": "A mother",
+          "full": "A mother"
+        },
+        {
+          "easy": "A fish",
+          "full": "A fish"
+        },
+        {
+          "easy": "Nobody",
+          "full": "Nobody"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "She may look after babies that are not hers.",
+        "full": "She may look after babies that are not hers."
+      },
+      "why": {
+        "easy": "A female guards the group.",
+        "full": "A female guards the group."
+      },
+      "source": "amazon-w-caiman"
+    }
+  ],
+  "eats": ["piranha", "catfish", "turtle"],
+  "traits": [
+    "has scales",
+    "breathes air",
+    "lays eggs",
+    "comes onto land",
+    "longer than a grown-up",
+    "lives in rivers"
+  ]
+}

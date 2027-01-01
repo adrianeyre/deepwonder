@@ -1,0 +1,186 @@
+{
+  "id": "icefish",
+  "name": "Blackfin icefish",
+  "species": "Chaenocephalus aceratus",
+  "site": "antarctic",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 50 cm long.",
+      "full": "It is commonly about 50 centimetres long, and the largest reach 72 centimetres."
+    },
+    "source": "fishbase-blackfin-icefish"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 5,
+    "depth": [25, 195],
+    "speed": 0.6,
+    "shy": 1.8,
+    "special": ["rest"],
+    "hugsBottom": true
+  },
+  "look": {
+    "easy": "It is a grey or brown fish with a flat head and a big mouth. It has no scales.",
+    "full": "A grey to brown fish with a flattened head, a large mouth and smooth skin without scales. Some have dark stripes down their sides."
+  },
+  "hint": {
+    "easy": "Look on the seabed for a fish with a flat head and a big mouth.",
+    "full": "Search the cold seabed for a fish with a flattened head and a wide mouth."
+  },
+  "facts": [
+    {
+      "id": "blood",
+      "text": {
+        "easy": "Its blood is clear, not red!",
+        "full": "Its blood is see-through. It has no haemoglobin, the substance that makes our blood red and carries oxygen."
+      },
+      "source": "nhm-icefish"
+    },
+    {
+      "id": "oxygen",
+      "text": {
+        "easy": "Very cold water has lots of oxygen in it. That helps the icefish to live.",
+        "full": "Cold water holds plenty of oxygen, which simply dissolves in the icefish's blood. A large heart pumps a lot of blood around its body."
+      },
+      "source": "kim-2019-icefish-genome"
+    },
+    {
+      "id": "antifreeze",
+      "text": {
+        "easy": "It has something special in its blood that stops ice from forming.",
+        "full": "Its blood contains natural antifreeze, which keeps ice from forming inside its body."
+      },
+      "source": "nhm-icefish"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "Dad looks after the eggs on the seabed.",
+        "full": "The eggs lie on the seabed, and the male guards them for months until they hatch."
+      },
+      "source": "w-blackfin-icefish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and krill.",
+      "full": "Adults eat mostly fish and krill."
+    },
+    "source": "fishbase-blackfin-icefish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the icy sea near the top of the Antarctic Peninsula.",
+      "full": "The Southern Ocean, around the northern Antarctic Peninsula, the Scotia Sea and Bouvet Island."
+    },
+    "source": "fishbase-blackfin-icefish"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than there used to be, so it needs care.",
+      "full": "Vulnerable. Its numbers have fallen."
+    },
+    "source": "fishbase-blackfin-icefish"
+  },
+  "quiz": [
+    {
+      "id": "blood",
+      "ask": {
+        "easy": "What colour is its blood?",
+        "full": "What is unusual about its blood?"
+      },
+      "options": [
+        {
+          "easy": "Green",
+          "full": "It is green"
+        },
+        {
+          "easy": "Clear",
+          "full": "It is see-through"
+        },
+        {
+          "easy": "Red",
+          "full": "It is dark red"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It looks a bit like water.",
+        "full": "Something that makes blood red is missing."
+      },
+      "why": {
+        "easy": "It has no red in its blood, so it is clear.",
+        "full": "Without haemoglobin, its blood is see-through."
+      },
+      "source": "nhm-icefish"
+    },
+    {
+      "id": "freeze",
+      "ask": {
+        "easy": "What stops ice from forming inside it?",
+        "full": "What keeps ice from forming in its body?"
+      },
+      "options": [
+        {
+          "easy": "A warm coat",
+          "full": "Thick fur"
+        },
+        {
+          "easy": "Hot food",
+          "full": "Warm meals"
+        },
+        {
+          "easy": "Special blood",
+          "full": "Natural antifreeze"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is inside its body.",
+        "full": "Cars use something similar in winter."
+      },
+      "why": {
+        "easy": "Its blood has something in it that stops ice.",
+        "full": "Its blood contains natural antifreeze."
+      },
+      "source": "nhm-icefish"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Who guards the eggs?",
+        "full": "Which parent guards the eggs?"
+      },
+      "options": [
+        {
+          "easy": "Dad",
+          "full": "The male"
+        },
+        {
+          "easy": "A penguin",
+          "full": "A penguin"
+        },
+        {
+          "easy": "No one",
+          "full": "Neither of them"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is one of the parents.",
+        "full": "Seahorse young are cared for by the same parent."
+      },
+      "why": {
+        "easy": "Dad stays with the eggs.",
+        "full": "The male guards them for months."
+      },
+      "source": "w-blackfin-icefish"
+    }
+  ],
+  "eats": ["krill", "small fish"],
+  "traits": ["has fins", "has no scales", "has clear blood", "lives in cold water", "lives on the seabed"]
+}

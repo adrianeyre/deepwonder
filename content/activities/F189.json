@@ -1,0 +1,628 @@
+{
+  "pick": {
+    "easy": "Pick any month",
+    "full": "Choose any month"
+  },
+  "now": {
+    "easy": "This month",
+    "full": "This month"
+  },
+  "map": {
+    "easy": "A world map with a mark for each animal",
+    "full": "A world map with a mark for each animal"
+  },
+  "tap": {
+    "easy": "Tap an animal to find it on the map.",
+    "full": "Choose an entry to find it on the map."
+  },
+  "always": {
+    "easy": "Every month is always open. Nothing runs out.",
+    "full": "Every month is always open, and nothing here expires."
+  },
+  "about": {
+    "easy": "Animals do not read calendars. These are the usual times.",
+    "full": "These are the usual times. They shift a little with the weather and the place."
+  },
+  "months": [
+    {
+      "name": {
+        "easy": "January",
+        "full": "January"
+      },
+      "list": [
+        {
+          "creature": "",
+          "at": [-114.2, 27.8],
+          "place": {
+            "easy": "Mexico",
+            "full": "Mexico"
+          },
+          "text": {
+            "easy": "Grey whale babies are born in warm, calm bays.",
+            "full": "Most grey whale calves are born around the middle of this month, in sheltered lagoons."
+          },
+          "fact": true,
+          "source": "c-grey-whale"
+        },
+        {
+          "creature": "emperor-penguin",
+          "at": [77, -67.5],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Grown-up emperor penguins get new feathers.",
+            "full": "Adult emperor penguins moult, this month or next. It takes only about 34 days."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        },
+        {
+          "creature": "marine-iguana",
+          "at": [-90.6, -0.8],
+          "place": {
+            "easy": "Galápagos Islands",
+            "full": "Galápagos Islands"
+          },
+          "text": {
+            "easy": "Marine iguanas start to dig their nests.",
+            "full": "Marine iguanas breed, and the first females dig their nests."
+          },
+          "fact": true,
+          "source": "wikipedia-marine-iguana"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "February",
+        "full": "February"
+      },
+      "list": [
+        {
+          "creature": "",
+          "at": [-83.4, 10.3],
+          "place": {
+            "easy": "Costa Rica",
+            "full": "Costa Rica"
+          },
+          "text": {
+            "easy": "Leatherback turtles come to the beach to lay eggs.",
+            "full": "Leatherback turtles begin to nest on the beaches of Parismina."
+          },
+          "fact": true,
+          "source": "c-leatherback"
+        },
+        {
+          "creature": "adelie-penguin",
+          "at": [140, -66.6],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Adélie penguins finish raising their chicks.",
+            "full": "The breeding season of the Adélie penguin comes to an end."
+          },
+          "fact": true,
+          "source": "w-adelie-penguin"
+        },
+        {
+          "creature": "marine-iguana",
+          "at": [-90.6, -0.8],
+          "place": {
+            "easy": "Galápagos Islands",
+            "full": "Galápagos Islands"
+          },
+          "text": {
+            "easy": "Marine iguanas bury their eggs.",
+            "full": "Marine iguanas are nesting. Some mothers guard the spot for several days."
+          },
+          "fact": true,
+          "source": "wikipedia-marine-iguana"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "March",
+        "full": "March"
+      },
+      "list": [
+        {
+          "creature": "narwhal",
+          "at": [-65, 73],
+          "place": {
+            "easy": "The Arctic",
+            "full": "The Arctic"
+          },
+          "text": {
+            "easy": "Narwhals find their mates in the icy sea.",
+            "full": "Narwhals mate among the pack ice, far from shore."
+          },
+          "fact": true,
+          "source": "wikipedia-narwhal"
+        },
+        {
+          "creature": "marine-iguana",
+          "at": [-90.6, -0.8],
+          "place": {
+            "easy": "Galápagos Islands",
+            "full": "Galápagos Islands"
+          },
+          "text": {
+            "easy": "The last iguanas are choosing mates.",
+            "full": "The breeding season of the marine iguana ends, while nesting goes on."
+          },
+          "fact": true,
+          "source": "wikipedia-marine-iguana"
+        },
+        {
+          "creature": "",
+          "at": [10.6, -3.4],
+          "place": {
+            "easy": "Gabon, Africa",
+            "full": "Gabon, Africa"
+          },
+          "text": {
+            "easy": "Lots of leatherback turtles lay eggs in Africa.",
+            "full": "Leatherback turtles are nesting on the beaches of Mayumba, as they do from October to April."
+          },
+          "fact": true,
+          "source": "c-leatherback"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "April",
+        "full": "April"
+      },
+      "list": [
+        {
+          "creature": "atlantic-puffin",
+          "at": [-7.3, 57.8],
+          "place": {
+            "easy": "Western Scotland",
+            "full": "Western Scotland"
+          },
+          "text": {
+            "easy": "Puffins are back! They lay one white egg.",
+            "full": "Puffins have come back to land. In southern colonies, egg-laying begins this month."
+          },
+          "fact": true,
+          "source": "wikipedia-atlantic-puffin"
+        },
+        {
+          "creature": "emperor-penguin",
+          "at": [77, -67.5],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Emperor penguins walk over the ice to meet.",
+            "full": "Emperor penguins gather on the sea ice to breed, as the southern winter comes near."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        },
+        {
+          "creature": "narwhal",
+          "at": [-65, 73],
+          "place": {
+            "easy": "The Arctic",
+            "full": "The Arctic"
+          },
+          "text": {
+            "easy": "Narwhals are still out among the ice.",
+            "full": "Narwhals are still among the offshore pack ice, where they mate until May."
+          },
+          "fact": true,
+          "source": "wikipedia-narwhal"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "May",
+        "full": "May"
+      },
+      "list": [
+        {
+          "creature": "sardine",
+          "at": [30.9, -30.8],
+          "place": {
+            "easy": "South Africa",
+            "full": "South Africa"
+          },
+          "text": {
+            "easy": "The sardine run begins. There are billions of fish!",
+            "full": "The sardine run begins. Billions of sardines start to move along the coast."
+          },
+          "fact": true,
+          "source": "wikipedia-sardine-run"
+        },
+        {
+          "creature": "emperor-penguin",
+          "at": [77, -67.5],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Each emperor mother lays one egg.",
+            "full": "Each female emperor penguin lays one egg, in May or early June."
+          },
+          "fact": true,
+          "source": "c-penguin-egg"
+        },
+        {
+          "creature": "whale-shark",
+          "at": [-87, 21.6],
+          "place": {
+            "easy": "Yucatán, Mexico",
+            "full": "Yucatán, Mexico"
+          },
+          "text": {
+            "easy": "Whale sharks meet to eat.",
+            "full": "Whale sharks start to gather off the coast to feed. Large numbers come in most years until September."
+          },
+          "fact": true,
+          "source": "wikipedia-whale-shark"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "June",
+        "full": "June"
+      },
+      "list": [
+        {
+          "creature": "cuttlefish",
+          "at": [137.7, -33],
+          "place": {
+            "easy": "South Australia",
+            "full": "South Australia"
+          },
+          "text": {
+            "easy": "Giant cuttlefish meet, and show off their colours.",
+            "full": "As the southern winter sets in, giant cuttlefish gather near Whyalla to breed."
+          },
+          "fact": true,
+          "source": "c-cuttlefish"
+        },
+        {
+          "creature": "emperor-penguin",
+          "at": [77, -67.5],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Emperor fathers keep the eggs warm on their feet.",
+            "full": "Emperor fathers huddle in the dark, each with an egg on his feet. They eat nothing at all."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        },
+        {
+          "creature": "sardine",
+          "at": [30.9, -30.8],
+          "place": {
+            "easy": "South Africa",
+            "full": "South Africa"
+          },
+          "text": {
+            "easy": "Dolphins herd the sardines into balls.",
+            "full": "The sardine run goes on. Dolphins herd the fish into tight bait balls."
+          },
+          "fact": true,
+          "source": "wikipedia-sardine-run"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "July",
+        "full": "July"
+      },
+      "list": [
+        {
+          "creature": "narwhal",
+          "at": [-65, 73],
+          "place": {
+            "easy": "The Arctic",
+            "full": "The Arctic"
+          },
+          "text": {
+            "easy": "Baby narwhals are born.",
+            "full": "Narwhal calves are born this month and next."
+          },
+          "fact": true,
+          "source": "wikipedia-narwhal"
+        },
+        {
+          "creature": "basking-shark",
+          "at": [-6.8, 56.6],
+          "place": {
+            "easy": "Western Scotland",
+            "full": "Western Scotland"
+          },
+          "text": {
+            "easy": "Basking sharks swim with their mouths open.",
+            "full": "In summer, basking sharks gather where the plankton is thickest."
+          },
+          "fact": true,
+          "source": "wikipedia-basking-shark"
+        },
+        {
+          "creature": "copper-shark",
+          "at": [30.9, -30.8],
+          "place": {
+            "easy": "South Africa",
+            "full": "South Africa"
+          },
+          "text": {
+            "easy": "Copper sharks follow the sardines.",
+            "full": "It is winter here, and copper sharks follow the sardine run along the coast."
+          },
+          "fact": true,
+          "source": "wikipedia-copper-shark"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "August",
+        "full": "August"
+      },
+      "list": [
+        {
+          "creature": "emperor-penguin",
+          "at": [77, -67.5],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Tiny emperor chicks have hatched.",
+            "full": "Emperor chicks have hatched. They weigh about 315 grams."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        },
+        {
+          "creature": "basking-shark",
+          "at": [-6.8, 56.6],
+          "place": {
+            "easy": "Western Scotland",
+            "full": "Western Scotland"
+          },
+          "text": {
+            "easy": "Basking sharks are still here.",
+            "full": "Basking sharks are still feeding near the surface in the summer months."
+          },
+          "fact": true,
+          "source": "wikipedia-basking-shark"
+        },
+        {
+          "creature": "whale-shark",
+          "at": [-87, 21.6],
+          "place": {
+            "easy": "Yucatán, Mexico",
+            "full": "Yucatán, Mexico"
+          },
+          "text": {
+            "easy": "Many whale sharks are feeding together.",
+            "full": "Whale sharks are gathered to feed. In 2009, more than 400 were seen together here."
+          },
+          "fact": true,
+          "source": "wikipedia-whale-shark"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "September",
+        "full": "September"
+      },
+      "list": [
+        {
+          "creature": "omul",
+          "at": [107, 52.6],
+          "place": {
+            "easy": "Lake Baikal, Russia",
+            "full": "Lake Baikal, Russia"
+          },
+          "text": {
+            "easy": "Omul leave the lake and swim up the rivers.",
+            "full": "Autumn is here. Omul leave the lake and swim up rivers to lay their eggs."
+          },
+          "fact": true,
+          "source": "wikipedia-omul"
+        },
+        {
+          "creature": "grey-seal",
+          "at": [-1.5, 55.6],
+          "place": {
+            "easy": "Coasts of Britain",
+            "full": "Coasts of Britain"
+          },
+          "text": {
+            "easy": "Look out for fluffy white seal pups. Stay far away.",
+            "full": "Grey seal pups with white coats are seen from autumn to winter. Keep well back."
+          },
+          "fact": true,
+          "source": "c-bdmlr"
+        },
+        {
+          "creature": "whale-shark",
+          "at": [-87, 21.6],
+          "place": {
+            "easy": "Yucatán, Mexico",
+            "full": "Yucatán, Mexico"
+          },
+          "text": {
+            "easy": "The whale sharks will soon move on.",
+            "full": "The gathering of whale sharks ends. They set off across the ocean."
+          },
+          "fact": true,
+          "source": "wikipedia-whale-shark"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "October",
+        "full": "October"
+      },
+      "list": [
+        {
+          "creature": "",
+          "at": [105.6, -10.5],
+          "place": {
+            "easy": "Christmas Island",
+            "full": "Christmas Island"
+          },
+          "text": {
+            "easy": "Rain comes. The red crabs start to walk to the sea.",
+            "full": "When the wet season begins, usually this month or next, millions of red crabs start walking to the coast."
+          },
+          "fact": true,
+          "source": "c-red-crab"
+        },
+        {
+          "creature": "",
+          "at": [-114.2, 27.8],
+          "place": {
+            "easy": "Pacific coast of North America",
+            "full": "Pacific coast of North America"
+          },
+          "text": {
+            "easy": "Grey whales start to swim south.",
+            "full": "Grey whales set off south from the Arctic, on a journey of two to three months."
+          },
+          "fact": true,
+          "source": "c-grey-whale"
+        },
+        {
+          "creature": "adelie-penguin",
+          "at": [140, -66.6],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Adélie penguins come back to their nests.",
+            "full": "Late in the month, Adélie penguins start to return to their colonies, and look for pebbles."
+          },
+          "fact": true,
+          "source": "w-adelie-penguin"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "November",
+        "full": "November"
+      },
+      "list": [
+        {
+          "creature": "",
+          "at": [146.5, -17.8],
+          "place": {
+            "easy": "Great Barrier Reef, Australia",
+            "full": "Great Barrier Reef, Australia"
+          },
+          "text": {
+            "easy": "Corals make their babies, all on the same few nights.",
+            "full": "On outer reefs, corals spawn on a few nights after a full moon, this month or next."
+          },
+          "fact": true,
+          "source": "c-gbr-spawn"
+        },
+        {
+          "creature": "adelie-penguin",
+          "at": [140, -66.6],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "Adélie penguins sit on their eggs.",
+            "full": "Adélie penguins are on their nests of stones."
+          },
+          "fact": true,
+          "source": "w-adelie-penguin"
+        },
+        {
+          "creature": "grey-seal",
+          "at": [-1.5, 55.6],
+          "place": {
+            "easy": "Coasts of Britain",
+            "full": "Coasts of Britain"
+          },
+          "text": {
+            "easy": "Seal pups are resting. Let them sleep.",
+            "full": "Grey seal pups are on the beaches. A pup alone is often just waiting."
+          },
+          "fact": true,
+          "source": "c-bdmlr"
+        }
+      ]
+    },
+    {
+      "name": {
+        "easy": "December",
+        "full": "December"
+      },
+      "list": [
+        {
+          "creature": "marine-iguana",
+          "at": [-90.6, -0.8],
+          "place": {
+            "easy": "Galápagos Islands",
+            "full": "Galápagos Islands"
+          },
+          "text": {
+            "easy": "Marine iguanas turn bright colours.",
+            "full": "The breeding season begins, and male marine iguanas grow brighter."
+          },
+          "fact": true,
+          "source": "wikipedia-marine-iguana"
+        },
+        {
+          "creature": "",
+          "at": [105.6, -10.5],
+          "place": {
+            "easy": "Christmas Island",
+            "full": "Christmas Island"
+          },
+          "text": {
+            "easy": "Tiny baby crabs come out of the sea.",
+            "full": "Young red crabs come ashore, three to four weeks after the eggs were released."
+          },
+          "fact": true,
+          "source": "c-red-crab"
+        },
+        {
+          "creature": "emperor-penguin",
+          "at": [77, -67.5],
+          "place": {
+            "easy": "Antarctica",
+            "full": "Antarctica"
+          },
+          "text": {
+            "easy": "The dark feathers of emperor penguins fade to brown.",
+            "full": "The dark feathers of emperor penguins fade to brown in the summer sun."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        }
+      ]
+    }
+  ]
+}

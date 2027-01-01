@@ -1,0 +1,244 @@
+{
+  "courses": [
+    {
+      "id": "glow",
+      "name": {
+        "easy": "Lights out",
+        "full": "Lights out"
+      },
+      "about": {
+        "easy": "Turn off the lights and see who glows.",
+        "full": "Turn off the Submarine’s lights, and learn to read the signals of the deep."
+      },
+      "site": "deep",
+      "way": "submarine",
+      "time": "night",
+      "needs": 1000,
+      "start": [0, 38, 40],
+      "face": 0,
+      "visitors": [
+        {
+          "creature": "lanternfish",
+          "at": [0, 74, 16],
+          "radius": 12
+        },
+        {
+          "creature": "anglerfish",
+          "at": [-8, 64, 22],
+          "count": 3,
+          "radius": 8
+        },
+        {
+          "creature": "vampire-squid",
+          "at": [10, 84, 10],
+          "count": 3,
+          "radius": 8
+        }
+      ],
+      "steps": [
+        {
+          "kind": "lights",
+          "seconds": 5,
+          "text": {
+            "easy": "Turn off the lights. Wait for your eyes to get used to the dark.",
+            "full": "Turn off the lights, and wait a moment for your eyes to adjust."
+          },
+          "hint": {
+            "easy": "Press the Lights button.",
+            "full": "Use the Lights button in the row of tools."
+          },
+          "done": {
+            "text": {
+              "easy": "Most deep-sea animals can make light. Most of it is blue or green.",
+              "full": "In one part of the Pacific, about 76% of the main groups of deep-sea animals can make their own light. Most of it is blue or green."
+            },
+            "source": "d-biolum",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [-8, 64, 22],
+          "text": {
+            "easy": "Find a small light that hangs still.",
+            "full": "Look for a single, steady light that seems to hang in the water."
+          },
+          "creature": "anglerfish",
+          "radius": 9
+        },
+        {
+          "kind": "ask",
+          "text": {
+            "easy": "A small light hangs in front of a big mouth. What is it for?",
+            "full": "One glowing tip hangs in front of a large mouth. What does the signal mean?"
+          },
+          "options": [
+            {
+              "easy": "Come closer, little fish!",
+              "full": "Come closer, little fish!"
+            },
+            {
+              "easy": "I am lost",
+              "full": "I am lost"
+            },
+            {
+              "easy": "Goodnight",
+              "full": "Goodnight"
+            }
+          ],
+          "answer": 0,
+          "hint": {
+            "easy": "Think about a fishing rod.",
+            "full": "Think about a fishing rod."
+          },
+          "done": {
+            "text": {
+              "easy": "The light is a lure. It brings food to the anglerfish.",
+              "full": "It is a lure. The glowing tip, called an esca, draws prey towards the anglerfish."
+            },
+            "source": "d-anglerfish",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [0, 74, 16],
+          "text": {
+            "easy": "Now find lots of tiny lights together.",
+            "full": "Now look for rows of tiny lights moving together."
+          },
+          "creature": "lanternfish",
+          "radius": 10
+        },
+        {
+          "kind": "ask",
+          "text": {
+            "easy": "These fish have lights on their tummies. Why?",
+            "full": "Rows of lights shine from the undersides of these fish. Why would a fish light up its belly?"
+          },
+          "options": [
+            {
+              "easy": "To read in the dark",
+              "full": "To read in the dark"
+            },
+            {
+              "easy": "To hide from animals below",
+              "full": "To hide from animals below"
+            },
+            {
+              "easy": "To keep warm",
+              "full": "To keep warm"
+            }
+          ],
+          "answer": 1,
+          "hint": {
+            "easy": "Think about looking up at a bright sky.",
+            "full": "Imagine looking up at the fish against faint light from above."
+          },
+          "done": {
+            "text": {
+              "easy": "The lights match the glow from above. That hides the fish.",
+              "full": "This is counter-illumination. Light from the belly matches the faint light from above, so the fish leaves no dark shape for an animal below to see."
+            },
+            "source": "d-counter",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [10, 84, 10],
+          "text": {
+            "easy": "Find a soft blue glow with a cloak.",
+            "full": "Now find an animal that carries a cloak and glows at the tips of its arms."
+          },
+          "creature": "vampire-squid",
+          "radius": 9
+        },
+        {
+          "kind": "ask",
+          "text": {
+            "easy": "Something scares the vampire squid. It glows. What does it mean?",
+            "full": "A vampire squid that feels threatened puts on a light show. What does it do?"
+          },
+          "options": [
+            {
+              "easy": "It says hello",
+              "full": "It says hello"
+            },
+            {
+              "easy": "It confuses the hunter, so the squid can get away",
+              "full": "It confuses the hunter, so the squid can get away"
+            }
+          ],
+          "answer": 1,
+          "hint": {
+            "easy": "What would you do in the dark to get away?",
+            "full": "What would you do in the dark to get away?"
+          },
+          "done": {
+            "text": {
+              "easy": "Its lights confuse a hunter while it slips away.",
+              "full": "Its light organs can confuse and distract an animal that is hunting it, so that it can slip away into the dark."
+            },
+            "source": "w-vampire-squid",
+            "fact": true
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "You can read light signals now!",
+          "full": "You can now read three signals: come here, you cannot see me, and look over there."
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Animals glow to catch food, to hide and to find each other.",
+        "full": "Living things use their own light to lure prey, to hide, to confuse hunters and to find a mate."
+      },
+      "source": "d-biolum",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Lures can be many colours. Some are yellow, like ours. Many are blue or green.",
+        "full": "Depending on the species, an anglerfish’s lure may glow pink, white, yellow, green or blue. Blue-green light travels furthest in the sea."
+      },
+      "source": "s-ceratioidei",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Lanternfish glow a weak blue, green or yellow. Each kind has its own pattern of lights.",
+        "full": "Lanternfish give off a weak blue, green or yellow light. Each species has its own pattern of light organs."
+      },
+      "source": "s-lanternfish",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A vampire squid has its biggest lights at the tips of its arms. It can also squirt out glowing blue slime.",
+        "full": "A vampire squid’s largest light organs are at the tips of its arms and by its fins. It can also release a cloud of mucus full of glowing blue specks."
+      },
+      "source": "w-vampire-squid",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Some fish have a long glowing whisker on the chin.",
+        "full": "Many dragonfishes have a glowing lure on a long thread under the chin."
+      },
+      "source": "d-stomiidae",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "In real life some animals flash. Ours glow slowly, so they are safe for everyone to watch.",
+        "full": "Some of these animals flash quickly in real life. Ours brighten and fade slowly, so that they are comfortable and safe to watch."
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "northern-bottlenose-whale",
+  "name": "Northern bottlenose whale",
+  "species": "Hyperoodon ampullatus",
+  "site": "bluewater",
+  "group": "mammal",
+  "size": {
+    "metres": 8,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 8 m long. That is as long as two cars.",
+      "full": "Adults are on average 7 to 9 metres long, and weigh 5 to 8 tonnes."
+    },
+    "source": "m-nammco-bottlenose-whale"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 3,
+    "depth": [2, 900],
+    "speed": 1.8,
+    "shy": 4,
+    "breath": 90,
+    "group": true,
+    "seasons": ["summer"]
+  },
+  "season": {
+    "text": {
+      "easy": "It visits this sea in summer.",
+      "full": "Scientists saw it round the Azores mostly in July and August, and never after September."
+    },
+    "source": "m-silva-azores-whales"
+  },
+  "look": {
+    "easy": "It has a big round forehead and a short beak, like a bottle.",
+    "full": "A grey-brown whale with a high, rounded forehead above a short beak. Its small back fin is far behind the middle."
+  },
+  "hint": {
+    "easy": "Look for a big round head. It may come to look at you!",
+    "full": "Listen for a deep breath at the surface, or go down with the submarine. This whale is curious about boats."
+  },
+  "facts": [
+    {
+      "id": "breathe",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe air. Then it goes down again.",
+        "full": "Between deep dives these whales stay at the surface to breathe and rest, sometimes for an hour or more."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It is one of the best divers in the world.",
+        "full": "It often dives deeper than 1,000 metres for an hour. One went down to 2,340 metres."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "curious",
+      "text": {
+        "easy": "It likes to look at boats.",
+        "full": "It seems to be curious. It comes up to slow boats and boats that have stopped."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "click",
+      "text": {
+        "easy": "It makes clicks to find squid in the dark.",
+        "full": "It makes clicks that are too high for us to hear. Scientists think that it listens to the echoes to find food."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "pale",
+      "text": {
+        "easy": "Old whales have pale faces.",
+        "full": "Its forehead gets paler with age. In some old males it is nearly white."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats squid from the deep sea.",
+      "full": "It eats mostly deep-sea squid, and also some fish that live near the bottom."
+    },
+    "source": "m-wikipedia-bottlenose-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in the north of the Atlantic Ocean.",
+      "full": "It lives only in the North Atlantic, where the water is deep. One tagged whale swam from near Jan Mayen island, in the Arctic, to the Azores."
+    },
+    "source": "m-nammco-bottlenose-whale"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "Near Threatened. People once hunted it a lot. Loud noise in the sea can trouble it.",
+      "full": "Near Threatened. Hunting made its number much smaller in the past. Today, loud noise and fishing gear are risks."
+    },
+    "source": "m-wikipedia-bottlenose-whale"
+  },
+  "quiz": [
+    {
+      "id": "boat",
+      "ask": {
+        "easy": "What does it do when it sees a boat?",
+        "full": "What does this whale often do near a slow boat?"
+      },
+      "options": [
+        {
+          "easy": "It comes to look",
+          "full": "It comes closer"
+        },
+        {
+          "easy": "It falls asleep",
+          "full": "It falls asleep"
+        },
+        {
+          "easy": "It sings a song",
+          "full": "It turns white"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It wants to know more!",
+        "full": "It seems to be curious."
+      },
+      "why": {
+        "easy": "It likes to look at boats.",
+        "full": "It is curious, and comes up to slow boats."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "deep",
+      "ask": {
+        "easy": "How well can it dive?",
+        "full": "How deep did one of these whales go?"
+      },
+      "options": [
+        {
+          "easy": "Not at all",
+          "full": "About 20 metres"
+        },
+        {
+          "easy": "Very, very deep",
+          "full": "2,340 metres"
+        },
+        {
+          "easy": "Only in a pool",
+          "full": "About 200 metres"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is one of the best.",
+        "full": "It is far more than a kilometre."
+      },
+      "why": {
+        "easy": "It is one of the best divers.",
+        "full": "One whale went down to 2,340 metres."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    },
+    {
+      "id": "face",
+      "ask": {
+        "easy": "What happens to its face as it gets old?",
+        "full": "How does its forehead change with age?"
+      },
+      "options": [
+        {
+          "easy": "It grows hair",
+          "full": "It grows hair"
+        },
+        {
+          "easy": "It gets stripes",
+          "full": "It gets dark stripes"
+        },
+        {
+          "easy": "It gets pale",
+          "full": "It gets paler"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of a grandad’s hair.",
+        "full": "Some old males look nearly white there."
+      },
+      "why": {
+        "easy": "Old whales have pale faces.",
+        "full": "Its forehead gets paler, and nearly white in some old males."
+      },
+      "source": "m-nammco-bottlenose-whale"
+    }
+  ],
+  "eats": ["squid", "fish"],
+  "traits": ["breathes air", "is a mammal", "has live young", "has a blowhole", "longer than a car"]
+}

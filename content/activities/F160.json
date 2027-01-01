@@ -1,0 +1,54 @@
+{
+  "how": {
+    "easy": "Turn over two cards. Do they sound the same? Do they look the same?",
+    "full": "Turn over two cards to hear and see two calls. Find every matching pair."
+  },
+  "size": {
+    "easy": "How many pairs?",
+    "full": "How many pairs?"
+  },
+  "pairs": {
+    "easy": "pairs",
+    "full": "pairs"
+  },
+  "card": {
+    "easy": "Card",
+    "full": "Card"
+  },
+  "closed": {
+    "easy": "face down",
+    "full": "face down"
+  },
+  "found": {
+    "easy": "found",
+    "full": "found"
+  },
+  "same": {
+    "easy": "They match! It is:",
+    "full": "A match:"
+  },
+  "diff": {
+    "easy": "Those two are different. Look at the shapes, and try again.",
+    "full": "Those are two different calls. Remember their patterns, and try again."
+  },
+  "hear": {
+    "easy": "Hear it again",
+    "full": "Hear it again"
+  },
+  "done": {
+    "easy": "You found every pair!",
+    "full": "You have found every pair."
+  },
+  "again": {
+    "easy": "New cards",
+    "full": "Deal new cards"
+  },
+  "quiet": {
+    "easy": "No sound? The pictures match too.",
+    "full": "You can play without sound, because every call has its own pattern."
+  },
+  "turned": {
+    "easy": "Turned over",
+    "full": "Turned over"
+  }
+}

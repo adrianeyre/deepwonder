@@ -1,0 +1,178 @@
+{
+  "id": "yellowfin-tuna",
+  "name": "Yellowfin tuna",
+  "species": "Thunnus albacares",
+  "site": "bluewater",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a child's bed. Some are longer.",
+      "full": "It is commonly about 1.5 metres long, and the largest reach 2.4 metres."
+    },
+    "source": "fishbase-thunnus-albacares"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 30,
+    "depth": [1, 100],
+    "speed": 2.4,
+    "shy": 4,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is dark blue and silver. Some of its fins are bright yellow.",
+    "full": "A sleek, dark blue and silver fish with bright yellow fins and a row of tiny yellow finlets."
+  },
+  "hint": {
+    "easy": "Look for a group of fast fish with sunny yellow fins.",
+    "full": "Look for a fast shoal flashing silver and yellow in the open water."
+  },
+  "facts": [
+    {
+      "id": "fins",
+      "text": {
+        "easy": "It is named after its yellow fins.",
+        "full": "Its second back fin, the fin below it and the tiny finlets near the tail are all bright yellow."
+      },
+      "source": "wikipedia-yellowfin-tuna"
+    },
+    {
+      "id": "school",
+      "behaviour": "school",
+      "text": {
+        "easy": "It swims with fish of the same size.",
+        "full": "Yellowfin often travel in schools with others of a similar size, sometimes with other kinds of tuna."
+      },
+      "source": "wikipedia-yellowfin-tuna"
+    },
+    {
+      "id": "warm",
+      "text": {
+        "easy": "Its body is warm. Most fish are as cool as the sea.",
+        "full": "Tuna are warm-blooded, which is rare in fish."
+      },
+      "source": "wikipedia-yellowfin-tuna"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and shrimps.",
+      "full": "It eats fish, squid and crustaceans that swim in the open ocean."
+    },
+    "source": "wikipedia-yellowfin-tuna"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm oceans all round the world.",
+      "full": "It lives in warm oceans around the world, mostly in the top 100 metres."
+    },
+    "source": "wikipedia-yellowfin-tuna"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern, although many are caught for food."
+    },
+    "source": "wikipedia-yellowfin-tuna"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "How did it get its name?",
+        "full": "Why is it called a yellowfin?"
+      },
+      "options": [
+        {
+          "easy": "It has yellow fins",
+          "full": "It has yellow fins"
+        },
+        {
+          "easy": "It eats bananas",
+          "full": "It eats bananas"
+        },
+        {
+          "easy": "It lives in yellow water",
+          "full": "It lives in yellow water"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its fins.",
+        "full": "Its name is a clue."
+      },
+      "why": {
+        "easy": "Its fins are bright yellow.",
+        "full": "Several of its fins and finlets are bright yellow."
+      },
+      "source": "wikipedia-yellowfin-tuna"
+    },
+    {
+      "id": "warm",
+      "ask": {
+        "easy": "What is special about its body?",
+        "full": "What is unusual about a tuna's blood?"
+      },
+      "options": [
+        {
+          "easy": "It is frozen",
+          "full": "It is icy cold"
+        },
+        {
+          "easy": "It is warm",
+          "full": "It is warm"
+        },
+        {
+          "easy": "It is made of wood",
+          "full": "It has none"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You are like this too.",
+        "full": "You are like this too."
+      },
+      "why": {
+        "easy": "Most fish are not warm.",
+        "full": "Tuna are warm-blooded, unlike most fish."
+      },
+      "source": "wikipedia-yellowfin-tuna"
+    },
+    {
+      "id": "group",
+      "ask": {
+        "easy": "Who does it swim with?",
+        "full": "Which fish does it often travel with?"
+      },
+      "options": [
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        },
+        {
+          "easy": "Nobody",
+          "full": "Nobody"
+        },
+        {
+          "easy": "Fish of the same size",
+          "full": "Fish of the same size"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are as big as it is.",
+        "full": "They are as big as it is."
+      },
+      "why": {
+        "easy": "They swim together in a school.",
+        "full": "It schools with similarly sized fish."
+      },
+      "source": "wikipedia-yellowfin-tuna"
+    }
+  ],
+  "eats": ["fish", "squid", "crustaceans"],
+  "traits": ["has fins", "has scales", "lives in groups", "lives in warm water", "swims fast"]
+}

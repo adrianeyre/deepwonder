@@ -1,0 +1,242 @@
+{
+  "ui": {
+    "ash": {
+      "easy": "Ash eruption",
+      "full": "Erupt ash for two weeks"
+    },
+    "lava": {
+      "easy": "Lava flow",
+      "full": "Let lava flow for three months"
+    },
+    "wait1": {
+      "easy": "Wait 1 year",
+      "full": "Wait 1 year"
+    },
+    "wait10": {
+      "easy": "Wait 10 years",
+      "full": "Wait 10 years"
+    },
+    "again": {
+      "easy": "Start a new island",
+      "full": "Start a new island"
+    },
+    "time": {
+      "easy": "Time that has passed",
+      "full": "Time that has passed"
+    },
+    "years": {
+      "easy": "{n} years",
+      "full": "{n} years"
+    },
+    "high": {
+      "easy": "Height above the seabed",
+      "full": "Height above the seabed"
+    },
+    "above": {
+      "easy": "Height above the sea",
+      "full": "Height above the sea"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "area": {
+      "easy": "Size of the island",
+      "full": "Size of the island"
+    },
+    "km2": {
+      "easy": "{n} square km",
+      "full": "{n} square km"
+    },
+    "under": {
+      "easy": "still under water",
+      "full": "still under water"
+    },
+    "cover": {
+      "easy": "Covered by lava",
+      "full": "Covered by lava"
+    },
+    "yes": {
+      "easy": "yes",
+      "full": "yes"
+    },
+    "no": {
+      "easy": "no",
+      "full": "no"
+    },
+    "pic": {
+      "easy": "A volcano in the sea. Its top is {state}. {n} years have passed.",
+      "full": "A volcano on a seabed 130 metres down, cut away to show its layers. Its top is {state}. {n} years have passed."
+    },
+    "up": {
+      "easy": "{n} metres above the sea",
+      "full": "{n} metres above the sea"
+    },
+    "down": {
+      "easy": "{n} metres under the sea",
+      "full": "{n} metres under the sea"
+    },
+    "sea": {
+      "easy": "Sea",
+      "full": "Sea"
+    },
+    "bed": {
+      "easy": "Seabed: 130 m down",
+      "full": "Seabed: 130 m down"
+    },
+    "what": {
+      "easy": "What just happened",
+      "full": "What just happened"
+    },
+    "sAsh": {
+      "easy": "Ash piled up under the water. The volcano grew.",
+      "full": "Hot rock met cold water and burst into ash. The pile grew taller."
+    },
+    "sUp": {
+      "easy": "The top is out of the water. You have a new island.",
+      "full": "The top has broken the surface. A new island is born."
+    },
+    "sLava": {
+      "easy": "Lava ran over the ash and set hard. Now the island has a shell.",
+      "full": "Lava flowed over the loose ash and set hard. The island now has a tough cover."
+    },
+    "sNoLava": {
+      "easy": "Under the water, the rock still bursts into ash. Build above the sea first.",
+      "full": "While the top is under water, the sea turns the lava to ash. Build above the surface first."
+    },
+    "sGone": {
+      "easy": "The waves washed the loose ash away. The island is under the sea again.",
+      "full": "The waves washed the loose ash away, and the island has sunk from sight. This really happens. You can build on what is left."
+    },
+    "sWear": {
+      "easy": "The waves wore the edges away. The island is smaller, but it is still here.",
+      "full": "The waves cut into the edges. The island is smaller, but its hard lava has held."
+    },
+    "sStill": {
+      "easy": "Nothing much changed under the water.",
+      "full": "Deep under the waves, little has changed."
+    }
+  },
+  "lead": {
+    "easy": "A volcano wakes up on the seabed. Can you build an island that lasts?",
+    "full": "A volcano begins to erupt on the seabed, 130 metres down. Build an island that will last for 50 years."
+  },
+  "goals": [
+    {
+      "id": "up",
+      "text": {
+        "easy": "Reach the top of the sea",
+        "full": "Break the surface"
+      }
+    },
+    {
+      "id": "worn",
+      "text": {
+        "easy": "See what waves do to an island",
+        "full": "Let the sea work on your island for at least a year"
+      }
+    },
+    {
+      "id": "last",
+      "text": {
+        "easy": "Make an island that lasts 50 years",
+        "full": "Make an island that is still there 50 years later"
+      }
+    }
+  ],
+  "done": {
+    "easy": "Done",
+    "full": "Done"
+  },
+  "hints": [
+    {
+      "easy": "Loose ash washes away. Hard lava does not wash away so fast.",
+      "full": "Waves soon wash loose ash away. What could protect it?"
+    }
+  ],
+  "win": {
+    "easy": "Your island has a hard cover of lava, so it lasts. The sea still wears it away, bit by bit.",
+    "full": "Hard lava protects the loose ash inside, so your island has lasted. The sea still wears it away a little each year, and one day it will be gone."
+  },
+  "real": {
+    "easy": "A real island: Surtsey, near Iceland",
+    "full": "A real island: Surtsey, near Iceland"
+  },
+  "story": [
+    {
+      "year": {
+        "easy": "1963",
+        "full": "1963"
+      },
+      "text": {
+        "easy": "A volcano 130 metres down reached the top of the sea in November.",
+        "full": "An eruption that began 130 metres down broke the surface on 14 November."
+      }
+    },
+    {
+      "year": {
+        "easy": "1964",
+        "full": "1964"
+      },
+      "text": {
+        "easy": "Lava began to cover the ash, and kept it safe.",
+        "full": "Lava began to flow, and made a hard cap that the waves could not easily wash away."
+      }
+    },
+    {
+      "year": {
+        "easy": "1966",
+        "full": "1966"
+      },
+      "text": {
+        "easy": "A small island beside it, made only of ash, was washed away in weeks.",
+        "full": "A smaller island next to it, Jólnir, had no lava cap. It was worn away below the sea by October."
+      }
+    },
+    {
+      "year": {
+        "easy": "1967",
+        "full": "1967"
+      },
+      "text": {
+        "easy": "The eruption stopped. The island was 2.7 square kilometres.",
+        "full": "The eruption ended on 5 June. The island had reached 2.7 square kilometres."
+      }
+    },
+    {
+      "year": {
+        "easy": "2012",
+        "full": "2012"
+      },
+      "text": {
+        "easy": "The sea had worn it down to 1.3 square kilometres.",
+        "full": "The sea had worn it down to 1.3 square kilometres."
+      }
+    }
+  ],
+  "storySource": "a-w-surtsey",
+  "facts": [
+    {
+      "text": {
+        "easy": "Scientists think Surtsey will be here until at least the year 2100.",
+        "full": "Surtsey will probably stay above the sea until at least the year 2100."
+      },
+      "source": "a-w-surtsey",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The islands of Hawaii were made by volcanoes too, over millions of years.",
+        "full": "The islands of Hawaii were built by volcanoes too. One hot spot deep in the Earth has made a long chain of them, over about 70 million years."
+      },
+      "source": "a-usgs-hawaii",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "Our island copies how fast Surtsey grew and wore away. Real ones are all different.",
+      "full": "This model is based on Surtsey. Its cone has one simple slope, and it loses land at the average rate that Surtsey did. Real eruptions are far less even."
+    }
+  }
+}

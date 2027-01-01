@@ -1,0 +1,186 @@
+{
+  "id": "anglerfish",
+  "name": "Humpback anglerfish",
+  "species": "Melanocetus johnsonii",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.18,
+    "measure": "long",
+    "text": {
+      "easy": "A female can be 18 cm long. A male is shorter than your thumb.",
+      "full": "Females reach about 18 centimetres long. Males are tiny, at less than 3 centimetres."
+    },
+    "source": "ausmus-humpback-blackdevil"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 3,
+    "depth": [450, 950],
+    "speed": 0.4,
+    "shy": 2,
+    "special": ["glow"]
+  },
+  "look": {
+    "easy": "It is dark and round with a big mouth. It has a little light on its head.",
+    "full": "A dark, round fish with a large mouth, long teeth and a glowing lure on its head."
+  },
+  "hint": {
+    "easy": "Look for one tiny light, all alone in the dark.",
+    "full": "Dim your lights and look for a single small glow that hangs in the dark."
+  },
+  "facts": [
+    {
+      "id": "light",
+      "behaviour": "glow",
+      "text": {
+        "easy": "She has a glowing light on her head. Small animals come to look at it.",
+        "full": "A female has a lure on her head. It glows, and brings prey close to her mouth."
+      },
+      "source": "mbari-deep-sea-anglerfish"
+    },
+    {
+      "id": "bacteria",
+      "text": {
+        "easy": "Tiny living things inside the lure make it shine.",
+        "full": "The light is made by bacteria that live inside the lure."
+      },
+      "source": "mbari-deep-sea-anglerfish"
+    },
+    {
+      "id": "male",
+      "text": {
+        "easy": "The male is very tiny. He has no light.",
+        "full": "Males are far smaller than females and have no lure. Their large eyes and nostrils may help them to find a mate."
+      },
+      "source": "uw-anglerfish-immune"
+    },
+    {
+      "id": "stomach",
+      "text": {
+        "easy": "Her tummy can stretch. She can eat a very big dinner!",
+        "full": "Her stomach stretches so much that she can swallow a meal heavier than herself. That helps when food is hard to find."
+      },
+      "source": "w-humpback-anglerfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "She eats almost anything she can catch.",
+      "full": "Fish and nearly anything else that comes close, even prey larger than herself."
+    },
+    "source": "w-humpback-anglerfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep, dark sea in many parts of the world.",
+      "full": "Deep water in the tropical and temperate parts of all oceans."
+    },
+    "source": "fishbase-humpback-anglerfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists are not worried about it at the moment.",
+      "full": "Least Concern. It lives over a very wide area."
+    },
+    "source": "fishbase-humpback-anglerfish"
+  },
+  "quiz": [
+    {
+      "id": "light",
+      "ask": {
+        "easy": "What is the light for?",
+        "full": "What does a female use her lure for?"
+      },
+      "options": [
+        {
+          "easy": "Reading",
+          "full": "Reading in the dark"
+        },
+        {
+          "easy": "Bringing food close",
+          "full": "Bringing prey close"
+        },
+        {
+          "easy": "Keeping warm",
+          "full": "Keeping herself warm"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It helps her to get dinner.",
+        "full": "A fishing rod has a lure too."
+      },
+      "why": {
+        "easy": "Small animals come to see the light.",
+        "full": "The glow attracts prey towards her mouth."
+      },
+      "source": "mbari-deep-sea-anglerfish"
+    },
+    {
+      "id": "glow",
+      "ask": {
+        "easy": "What makes the light glow?",
+        "full": "What produces the light in the lure?"
+      },
+      "options": [
+        {
+          "easy": "Tiny living things",
+          "full": "Bacteria"
+        },
+        {
+          "easy": "A battery",
+          "full": "Electricity"
+        },
+        {
+          "easy": "The Moon",
+          "full": "Sunlight"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are too small to see.",
+        "full": "They are alive, and too small to see without a microscope."
+      },
+      "why": {
+        "easy": "Tiny living things shine inside the lure.",
+        "full": "Glowing bacteria live inside the lure."
+      },
+      "source": "mbari-deep-sea-anglerfish"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "Who is bigger?",
+        "full": "Which is larger, the female or the male?"
+      },
+      "options": [
+        {
+          "easy": "The male",
+          "full": "The male"
+        },
+        {
+          "easy": "They are the same",
+          "full": "They are the same size"
+        },
+        {
+          "easy": "The female",
+          "full": "The female"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "She is the one with the light.",
+        "full": "The one with the lure is larger."
+      },
+      "why": {
+        "easy": "The female is much bigger.",
+        "full": "Females reach 18 centimetres, and males stay under 3."
+      },
+      "source": "ausmus-humpback-blackdevil"
+    }
+  ],
+  "eats": ["deep-sea fish"],
+  "traits": ["has fins", "glows", "lives in the deep", "has long teeth", "smaller than your hand"]
+}

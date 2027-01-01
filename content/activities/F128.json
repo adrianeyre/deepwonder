@@ -1,0 +1,174 @@
+{
+  "ui": {
+    "mouth": {
+      "easy": "Which mouth?",
+      "full": "Which mouth?"
+    },
+    "baleen": {
+      "easy": "Baleen",
+      "full": "Baleen"
+    },
+    "teeth": {
+      "easy": "Teeth",
+      "full": "Teeth"
+    },
+    "push": {
+      "easy": "Push the water out",
+      "full": "Push the water out"
+    },
+    "pc": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "again": {
+      "easy": "Take another mouthful",
+      "full": "Take another mouthful"
+    },
+    "pic": {
+      "easy": "A big open mouth from the side, full of water and krill. {what} at the front. {n} of {all} krill are still inside.",
+      "full": "A whale’s mouth, cut away to show the inside. It holds sea water and krill, with {what} at the way out. {n} of {all} krill are still inside, and {w} per cent of the water."
+    },
+    "water": {
+      "easy": "Water left",
+      "full": "Water left"
+    },
+    "krill": {
+      "easy": "Krill still inside",
+      "full": "Krill still inside"
+    },
+    "of": {
+      "easy": "{n} of {all}",
+      "full": "{n} of {all}"
+    },
+    "gap": {
+      "easy": "Gaps",
+      "full": "Gaps"
+    },
+    "gapB": {
+      "easy": "thinner than a krill",
+      "full": "narrower than a krill"
+    },
+    "gapT": {
+      "easy": "wider than a krill",
+      "full": "wider than a krill"
+    },
+    "tongue": {
+      "easy": "Tongue",
+      "full": "Tongue"
+    },
+    "out": {
+      "easy": "Water out",
+      "full": "Water out"
+    },
+    "result": {
+      "easy": "What you caught",
+      "full": "What you caught"
+    },
+    "colW": {
+      "easy": "Mouth",
+      "full": "Mouth"
+    },
+    "colK": {
+      "easy": "Krill caught",
+      "full": "Krill caught"
+    },
+    "mealT": {
+      "easy": "How much is that?",
+      "full": "How much is that?"
+    },
+    "mass": {
+      "easy": "Your weight",
+      "full": "Your weight"
+    },
+    "kg": {
+      "easy": "{n} kg",
+      "full": "{n} kg"
+    },
+    "you": {
+      "easy": "If you ate like a whale",
+      "full": "The same share of your weight"
+    },
+    "whale": {
+      "easy": "A blue whale",
+      "full": "A blue whale"
+    },
+    "whaleV": {
+      "easy": "up to 16,000 kg a day",
+      "full": "up to 16,000 kg a day"
+    },
+    "day": {
+      "easy": "{n} kg a day",
+      "full": "{n} kg a day"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "A mouth is full of sea and krill. Which one keeps the krill in?",
+      "full": "A whale pushes the water back out of its mouth. Which will keep more krill inside?"
+    },
+    "options": [
+      {
+        "easy": "Teeth",
+        "full": "Teeth"
+      },
+      {
+        "easy": "Baleen, a hairy fringe",
+        "full": "Baleen, a fringe of bristles"
+      },
+      {
+        "easy": "They will be the same",
+        "full": "They will be the same"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said teeth. Try both and see.",
+        "full": "You predicted teeth. Try both, and compare."
+      },
+      {
+        "easy": "You said baleen. Try both and see.",
+        "full": "You predicted baleen. Try both, and compare."
+      },
+      {
+        "easy": "You said the same. Try both and see.",
+        "full": "You predicted no difference. Try both, and compare."
+      }
+    ]
+  },
+  "win": {
+    "easy": "The fringe lets water out and keeps the krill in. Teeth leave gaps, so krill slip away.",
+    "full": "Baleen works as a sieve: water passes through the fringe, but krill cannot. Teeth like these are for gripping, and the gaps between them let krill slip away with the water."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Baleen is made of keratin, like your fingernails.",
+        "full": "Baleen is made of keratin, the same stuff as your hair and fingernails. The plates are 0.5 to 3.5 metres long, with hairy fringes."
+      },
+      "source": "a-w-baleen",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A blue whale can eat up to 16 tonnes of krill in one day of feeding.",
+        "full": "A blue whale can eat up to 16 tonnes of krill in one day of feeding. That is about 12 per cent of its own weight."
+      },
+      "source": "a-bal-krill",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Some teeth can sieve too. A leopard seal’s back teeth lock together to make a sieve.",
+        "full": "Some teeth can sieve as well. A leopard seal’s back teeth lock together, so it can strain krill from the water."
+      },
+      "source": "w-leopard-seal",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "This picture shows only a little of the mouth.",
+      "full": "The picture shows a small part of the mouth, with 60 krill. A real mouthful holds far more. The krill are not drawn to scale with the whale."
+    }
+  }
+}

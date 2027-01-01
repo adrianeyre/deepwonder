@@ -1,0 +1,188 @@
+{
+  "id": "oarfish",
+  "name": "Oarfish",
+  "species": "Regalecus glesne",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It is often about 3 metres long. The longest ones are 8 metres!",
+      "full": "It is commonly about 3 metres long, and the longest reliable record is about 8 metres."
+    },
+    "source": "b-oarfish"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [250, 900],
+    "speed": 0.4,
+    "shy": 3,
+    "rare": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is long and silver, like a ribbon, with a red fin all along its back.",
+    "full": "A very long, silver, ribbon-like fish with a red fin along its whole back and a crest on its head."
+  },
+  "hint": {
+    "easy": "Look in the deep water for a shiny ribbon that hangs straight up.",
+    "full": "Search deep water for a long, silver ribbon with a red crest, hanging upright."
+  },
+  "facts": [
+    {
+      "id": "longest",
+      "text": {
+        "easy": "It is the longest bony fish in the world.",
+        "full": "It is the longest bony fish in the world."
+      },
+      "source": "b-oarfish"
+    },
+    {
+      "id": "upright",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It may hang straight up in the water to look for food above it.",
+        "full": "It hangs upright in the water. Scientists think that it looks up for the shapes of its prey against the light."
+      },
+      "source": "life-fb-regalecus-glesne"
+    },
+    {
+      "id": "serpent",
+      "text": {
+        "easy": "Sea serpents are only stories. People may have told them after they saw this fish.",
+        "full": "Sightings of oarfish may be behind some old stories of sea serpents."
+      },
+      "source": "b-oarfish"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "It may lose a piece of its tail and live.",
+        "full": "Large ones have lost the ends of their bodies, several times in their lives, and survive."
+      },
+      "source": "b-oarfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals such as krill.",
+      "full": "It feeds on krill and other small animals that drift in the sea."
+    },
+    "source": "b-oarfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in most of the oceans, but not where it is icy.",
+      "full": "It lives all over the world, except in polar seas."
+    },
+    "source": "b-oarfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe, but they do not see it often.",
+      "full": "Least Concern."
+    },
+    "source": "b-oarfish"
+  },
+  "quiz": [
+    {
+      "id": "record",
+      "ask": {
+        "easy": "What is special about the oarfish?",
+        "full": "Which record does it hold?"
+      },
+      "options": [
+        {
+          "easy": "It is the longest bony fish",
+          "full": "It is the longest bony fish"
+        },
+        {
+          "easy": "It is the fastest fish",
+          "full": "It is the fastest fish"
+        },
+        {
+          "easy": "It is the smallest fish",
+          "full": "It is the smallest fish"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a ribbon.",
+        "full": "Think of a ribbon."
+      },
+      "why": {
+        "easy": "No other bony fish is as long.",
+        "full": "No other bony fish is as long."
+      },
+      "source": "b-oarfish"
+    },
+    {
+      "id": "story",
+      "ask": {
+        "easy": "Which story may have started with this fish?",
+        "full": "Which story may have started with this fish?"
+      },
+      "options": [
+        {
+          "easy": "The sea serpent",
+          "full": "The sea serpent"
+        },
+        {
+          "easy": "The three bears",
+          "full": "The three bears"
+        },
+        {
+          "easy": "The gingerbread man",
+          "full": "The gingerbread man"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a long monster in the sea.",
+        "full": "It is a long monster in the sea."
+      },
+      "why": {
+        "easy": "People may have seen an oarfish and thought of a sea serpent.",
+        "full": "People may have seen an oarfish and thought of a sea serpent."
+      },
+      "source": "b-oarfish"
+    },
+    {
+      "id": "hang",
+      "ask": {
+        "easy": "How does it hang in the water to feed?",
+        "full": "How does it hang in the water to feed?"
+      },
+      "options": [
+        {
+          "easy": "Straight up",
+          "full": "Straight up"
+        },
+        {
+          "easy": "Upside down in a cave",
+          "full": "Upside down in a cave"
+        },
+        {
+          "easy": "Curled in a ball",
+          "full": "Curled in a ball"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its head is at the top.",
+        "full": "Its head is at the top."
+      },
+      "why": {
+        "easy": "It hangs upright and looks for food above it.",
+        "full": "It hangs upright and looks for food above it."
+      },
+      "source": "life-fb-regalecus-glesne"
+    }
+  ],
+  "eats": ["krill", "plankton", "small fish"],
+  "traits": ["has fins", "is silver", "is long and thin", "longer than a grown-up", "lives in the deep"],
+  "say": "OR-fish"
+}

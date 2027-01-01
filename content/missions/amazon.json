@@ -1,0 +1,115 @@
+[
+  {
+    "id": "amazon-pink-visitor",
+    "site": "amazon",
+    "title": {
+      "easy": "Something pink",
+      "full": "Something pink"
+    },
+    "brief": {
+      "easy": "Something pink swims between the trees. Can you find it?",
+      "full": "A pink animal is swimming among the flooded trees. Find it, and see it breathe."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "amazon-river-dolphin",
+        "count": 1,
+        "text": {
+          "easy": "Scan an Amazon river dolphin.",
+          "full": "Scan an Amazon river dolphin."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "amazon-river-dolphin",
+        "count": 1,
+        "text": {
+          "easy": "See it come up to breathe.",
+          "full": "See it come up to breathe."
+        },
+        "behaviour": "surface"
+      }
+    ],
+    "done": {
+      "easy": "A pink dolphin! You found it.",
+      "full": "You found the pink river dolphin. It breathes air, just as we do."
+    },
+    "reward": 1
+  },
+  {
+    "id": "amazon-fruit-eaters",
+    "site": "amazon",
+    "title": {
+      "easy": "Fruit for lunch",
+      "full": "Fruit for lunch"
+    },
+    "brief": {
+      "easy": "Some fish here eat fruit! Look under the trees.",
+      "full": "When the forest floods, some river animals eat fruit and plants. Find two of them."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "tambaqui",
+        "count": 1,
+        "text": {
+          "easy": "Scan a tambaqui.",
+          "full": "Scan a tambaqui."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "amazonian-manatee",
+        "count": 1,
+        "text": {
+          "easy": "Scan an Amazonian manatee.",
+          "full": "Scan an Amazonian manatee."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Yum! They love plants and fruit.",
+      "full": "Well done. The tambaqui even helps to plant new trees."
+    },
+    "reward": 1
+  },
+  {
+    "id": "amazon-true-piranha",
+    "site": "amazon",
+    "title": {
+      "easy": "The real piranha",
+      "full": "The truth about piranhas"
+    },
+    "brief": {
+      "easy": "People tell scary stories about piranhas. See what they are really like.",
+      "full": "Stories make piranhas sound fierce. Watch them quietly and find out what is true."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "red-bellied-piranha",
+        "count": 1,
+        "text": {
+          "easy": "Scan a red-bellied piranha.",
+          "full": "Scan a red-bellied piranha."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "red-bellied-piranha",
+        "count": 1,
+        "text": {
+          "easy": "See the piranhas swim together.",
+          "full": "See the piranhas shoaling."
+        },
+        "behaviour": "school"
+      }
+    ],
+    "done": {
+      "easy": "They stay together to keep safe.",
+      "full": "Now you know. They shoal to stay safe, and they help to keep the river clean."
+    },
+    "reward": 2
+  }
+]

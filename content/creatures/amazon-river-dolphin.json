@@ -1,0 +1,188 @@
+{
+  "id": "amazon-river-dolphin",
+  "name": "Amazon river dolphin",
+  "species": "Inia geoffrensis",
+  "site": "amazon",
+  "group": "mammal",
+  "size": {
+    "metres": 2.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long. That is as long as a bed.",
+      "full": "Males average 2.3 metres long and females about 2 metres."
+    },
+    "source": "wikipedia-amazon-river-dolphin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 9],
+    "speed": 1.2,
+    "shy": 2.5,
+    "breath": 60,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is pink and grey. It has a long, thin snout.",
+    "full": "A pink or grey dolphin with a long snout, large flippers and a low ridge on its back."
+  },
+  "hint": {
+    "easy": "Look for something pink moving between the trees.",
+    "full": "Watch between the flooded trees for a pink shape with a long snout."
+  },
+  "facts": [
+    {
+      "id": "pink",
+      "text": {
+        "easy": "It is born grey. It turns pink as it grows up.",
+        "full": "Young dolphins are dark grey. They grow paler with age, and adults turn pink. Males are often the pinkest."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    },
+    {
+      "id": "neck",
+      "text": {
+        "easy": "It can turn its head to the side. This helps it to swim between trees.",
+        "full": "Unlike dolphins in the ocean, it can turn its head by 90 degrees, which helps among the flooded trees."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    },
+    {
+      "id": "air",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe. It breathes air, as you do.",
+        "full": "When it surfaces, the tip of its snout, its forehead and its back fin all appear together."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    },
+    {
+      "id": "menu",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats many kinds of fish.",
+        "full": "It eats at least 53 different kinds of fish, including catfish and piranhas."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats lots of different fish.",
+      "full": "It has one of the widest diets of any toothed whale, with at least 53 kinds of fish."
+    },
+    "source": "wikipedia-amazon-river-dolphin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers in South America.",
+      "full": "It lives only in South America."
+    },
+    "source": "wikipedia-amazon-river-dolphin"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are fewer than before. Fishing nets and dams can harm them.",
+      "full": "Endangered. Fishing, dams and pollution all threaten it."
+    },
+    "source": "wikipedia-amazon-river-dolphin"
+  },
+  "quiz": [
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour can a grown-up one be?",
+        "full": "What colour do adults often become?"
+      },
+      "options": [
+        {
+          "easy": "Pink",
+          "full": "Pink"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        },
+        {
+          "easy": "Orange",
+          "full": "Orange"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a flamingo.",
+        "full": "It is an unusual colour for a dolphin."
+      },
+      "why": {
+        "easy": "It turns pink as it grows up.",
+        "full": "Adults turn pink, especially males."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    },
+    {
+      "id": "head",
+      "ask": {
+        "easy": "What can it do with its head?",
+        "full": "What can it do that ocean dolphins cannot?"
+      },
+      "options": [
+        {
+          "easy": "Take it off",
+          "full": "Walk on land"
+        },
+        {
+          "easy": "Turn it to the side",
+          "full": "Turn its head by 90 degrees"
+        },
+        {
+          "easy": "Make it glow",
+          "full": "Breathe under water"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It helps between trees.",
+        "full": "It is useful among flooded trees."
+      },
+      "why": {
+        "easy": "This helps it to swim round trees.",
+        "full": "Its neck bones are not joined together, so its head can turn."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does it live?",
+        "full": "In what kind of place does it live?"
+      },
+      "options": [
+        {
+          "easy": "In the deep sea",
+          "full": "In the deep sea"
+        },
+        {
+          "easy": "In the snow",
+          "full": "In the snow"
+        },
+        {
+          "easy": "In rivers",
+          "full": "In rivers"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its name tells you.",
+        "full": "Look at its name."
+      },
+      "why": {
+        "easy": "It lives in rivers in South America.",
+        "full": "It lives in the rivers and flooded forests of South America."
+      },
+      "source": "wikipedia-amazon-river-dolphin"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["breathes air", "has flippers", "lives in fresh water", "is pink", "lives in warm water"]
+}

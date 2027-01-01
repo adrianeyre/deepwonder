@@ -1,0 +1,178 @@
+{
+  "id": "tambaqui",
+  "name": "Tambaqui",
+  "species": "Colossoma macropomum",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.7,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 70 cm long. That is as long as a big dog.",
+      "full": "It is typically about 70 centimetres long, and can reach 1.1 metres."
+    },
+    "source": "wikipedia-tambaqui"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [2, 9],
+    "speed": 0.8,
+    "shy": 1.8,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a big, deep fish. It is dark underneath.",
+    "full": "A large, deep-bodied fish, usually greyish or olive above and black below."
+  },
+  "hint": {
+    "easy": "Look under the trees for a big fish. It may be waiting for fruit to fall.",
+    "full": "Look beneath the flooded trees for a large, dark fish with an unusual taste in food."
+  },
+  "facts": [
+    {
+      "id": "fruit",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats fruit that falls from trees.",
+        "full": "When the forest floods, it swims among the trees and eats fallen fruit and seeds."
+      },
+      "source": "wikipedia-tambaqui"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its flat teeth can crush nuts.",
+        "full": "Its teeth are shaped rather like your back teeth, and can crush hard seeds and nuts."
+      },
+      "source": "wikipedia-tambaqui"
+    },
+    {
+      "id": "seeds",
+      "text": {
+        "easy": "It helps trees to grow in new places. It carries their seeds.",
+        "full": "It swallows seeds and drops them somewhere else, so it helps to plant the forest, much as birds do."
+      },
+      "source": "wikipedia-tambaqui"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fruit and seeds.",
+      "full": "In the flood season it eats mostly fruit and seeds, with some zooplankton, insects and snails."
+    },
+    "source": "wikipedia-tambaqui"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers in South America.",
+      "full": "It lives in the Amazon and Orinoco river basins of South America."
+    },
+    "source": "wikipedia-tambaqui"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "People have caught too many. There are fewer big ones now.",
+      "full": "Near Threatened. Overfishing has reduced wild numbers, and many fish are caught while still young."
+    },
+    "source": "wikipedia-tambaqui"
+  },
+  "quiz": [
+    {
+      "id": "fruit",
+      "ask": {
+        "easy": "What does it find under the trees?",
+        "full": "What does it eat in the flooded forest?"
+      },
+      "options": [
+        {
+          "easy": "Fruit",
+          "full": "Fruit"
+        },
+        {
+          "easy": "Ice",
+          "full": "Ice"
+        },
+        {
+          "easy": "Shells",
+          "full": "Shells"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It falls from trees.",
+        "full": "It falls from the branches above."
+      },
+      "why": {
+        "easy": "Fruit falls into the water.",
+        "full": "Fallen fruit and seeds are its main food there."
+      },
+      "source": "wikipedia-tambaqui"
+    },
+    {
+      "id": "plant",
+      "ask": {
+        "easy": "How does it help the forest?",
+        "full": "How does this fish help trees?"
+      },
+      "options": [
+        {
+          "easy": "It waters them",
+          "full": "It waters them"
+        },
+        {
+          "easy": "It spreads their seeds",
+          "full": "It spreads their seeds"
+        },
+        {
+          "easy": "It paints them",
+          "full": "It paints them"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "New trees grow from these.",
+        "full": "New trees grow from these."
+      },
+      "why": {
+        "easy": "The seeds grow in new places.",
+        "full": "It drops seeds in new places, much as birds do."
+      },
+      "source": "wikipedia-tambaqui"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What are its teeth good for?",
+        "full": "What are its teeth good for?"
+      },
+      "options": [
+        {
+          "easy": "Cutting metal",
+          "full": "Cutting metal"
+        },
+        {
+          "easy": "Singing",
+          "full": "Singing"
+        },
+        {
+          "easy": "Crushing nuts",
+          "full": "Crushing seeds and nuts"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are flat and strong.",
+        "full": "They are flat and strong."
+      },
+      "why": {
+        "easy": "Its teeth are flat and strong.",
+        "full": "Its teeth work rather like your back teeth."
+      },
+      "source": "wikipedia-tambaqui"
+    }
+  ],
+  "eats": ["fruit", "seeds", "zooplankton"],
+  "traits": ["has fins", "has scales", "eats plants", "lives in fresh water", "lives in warm water"]
+}

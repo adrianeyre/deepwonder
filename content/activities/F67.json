@@ -1,0 +1,118 @@
+{
+  "scene": {
+    "easy": "Small fish clean a visitor at a cleaning station",
+    "full": "Small fish clean a visitor at a cleaning station"
+  },
+  "where": {
+    "easy": "How far away do you wait?",
+    "full": "How far away do you wait?"
+  },
+  "far": {
+    "easy": "6 metres",
+    "full": "6 metres away"
+  },
+  "mid": {
+    "easy": "4 metres",
+    "full": "4 metres away"
+  },
+  "near": {
+    "easy": "2 metres",
+    "full": "2 metres away"
+  },
+  "left": {
+    "easy": "That was too close. The visitor has gone. Go back a little, and wait.",
+    "full": "You came too close, and the visitor has left. Move back and give it time to return."
+  },
+  "stay": {
+    "easy": "Good. The visitor feels safe and stays.",
+    "full": "At this distance the visitor feels safe, so it stays."
+  },
+  "places": [
+    {
+      "id": "manta",
+      "name": {
+        "easy": "Manta rays",
+        "full": "Manta rays"
+      },
+      "parts": [
+        {
+          "from": 0,
+          "text": {
+            "easy": "A manta ray comes to the reef to get clean.",
+            "full": "A manta ray glides in to a cleaning station, a place on the reef where small fish clean larger animals."
+          },
+          "source": "d-cleaning",
+          "fact": true
+        },
+        {
+          "from": 0.35,
+          "text": {
+            "easy": "It stays almost still. The little fish get to work.",
+            "full": "It holds almost still above the coral for several minutes while the cleaners work."
+          },
+          "source": "d-oceanic-manta",
+          "fact": true
+        },
+        {
+          "from": 0.7,
+          "text": {
+            "easy": "Another manta waits for its turn.",
+            "full": "A second manta circles nearby and waits for its turn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "turtle",
+      "name": {
+        "easy": "Green turtle",
+        "full": "Green turtle"
+      },
+      "parts": [
+        {
+          "from": 0,
+          "text": {
+            "easy": "A green turtle rests on the reef.",
+            "full": "In Hawaii, a green turtle settles by the reef and keeps still."
+          },
+          "source": "d-cleaning",
+          "fact": true
+        },
+        {
+          "from": 0.35,
+          "text": {
+            "easy": "Yellow fish nibble the green algae off its shell.",
+            "full": "Yellow tangs graze the algae from its shell."
+          },
+          "source": "d-yellow-tang",
+          "fact": true
+        },
+        {
+          "from": 0.7,
+          "text": {
+            "easy": "Both of them win. The fish get food and the turtle gets clean. A second turtle waits for its turn.",
+            "full": "Both of them gain. The fish have a meal, and the turtle has a cleaner shell. A second turtle rests nearby and waits for its turn."
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "The blue fish is a cleaner wrasse. It eats tiny pests off other fish.",
+        "full": "The bluestreak cleaner wrasse eats parasites and dead skin from larger fish."
+      },
+      "source": "d-cleaner-wrasse",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Even hunters do not eat the cleaners.",
+        "full": "Many different animals visit cleaning stations, including fish, turtles and rays. Visitors often hold a special pose to show that they are ready."
+      },
+      "source": "d-cleaning",
+      "fact": true
+    }
+  ]
+}

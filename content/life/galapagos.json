@@ -1,0 +1,672 @@
+[
+  {
+    "kind": "animal",
+    "id": "black-striped-salema",
+    "name": "Black-striped salema",
+    "species": "Xenocys jessiae",
+    "site": "galapagos",
+    "lives": {
+      "note": "Lives only at the Galápagos, from 3 to 18 metres, in large groups by day along walls and rocky slopes.",
+      "source": "galapagos-fb-salema"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "long",
+      "source": "galapagos-fb-salema"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Xenocys-jessiae.html",
+        "checked": "Up to 30 cm, large groups by day, depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Xenocys_jessiae",
+        "checked": "Photograph: slim silver body, dark level stripes, large eye, small slanting mouth, forked tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 12,
+      "depth": [3, 18],
+      "speed": 1.1,
+      "shy": 2
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "razor-surgeonfish",
+    "name": "Razor surgeonfish",
+    "species": "Prionurus laticlavius",
+    "site": "galapagos",
+    "lives": {
+      "note": "Galápagos, 3 to 30 metres, in big schools that graze algae on rocks.",
+      "source": "galapagos-fb-razor"
+    },
+    "size": {
+      "metres": 0.35,
+      "measure": "long",
+      "source": "galapagos-fb-razor"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Prionurus-laticlavius.html",
+        "checked": "Commonly 25 cm and up to 60 cm. Schools, food and depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Prionurus_laticlavius",
+        "checked": "Photograph: grey oval body, two dark bars on the head, yellow tail, three black bony plates before the tail."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "school",
+      "count": 9,
+      "depth": [3, 28],
+      "speed": 0.9,
+      "shy": 1.8,
+      "grazes": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "mexican-hogfish",
+    "name": "Mexican hogfish",
+    "species": "Bodianus diplotaenia",
+    "site": "galapagos",
+    "lives": {
+      "note": "Galápagos, 5 to 76 metres, mostly 5 to 18 metres, on rock and coral reefs.",
+      "source": "galapagos-fb-hogfish"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "galapagos-fb-hogfish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Bodianus-diplotaenia.html",
+        "checked": "Commonly 45 cm. Depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bodianus_diplotaenia",
+        "checked": "Photograph of a male: bump on the forehead, yellow bar on the side, long points on the tail and fins."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [5, 40],
+      "speed": 0.8,
+      "shy": 1.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bluechin-parrotfish",
+    "name": "Bluechin parrotfish",
+    "species": "Scarus ghobban",
+    "site": "galapagos",
+    "lives": {
+      "note": "Occurs at the Galápagos, from 1 to 90 metres, on reefs.",
+      "source": "galapagos-w-ghobban"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "galapagos-fb-parrotfish"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Scarus-ghobban.html",
+        "checked": "Commonly 30 cm and up to 75 cm. Depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Scarus_ghobban",
+        "checked": "Photograph: blue-green scales with salmon edges, blue marks round the beak and eye, fins with blue edges."
+      }
+    ],
+    "group": "bony fish",
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [3, 25],
+      "speed": 0.9,
+      "shy": 1.8,
+      "special": ["feed"],
+      "grazes": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "galapagos-shark",
+    "name": "Galápagos shark",
+    "species": "Carcharhinus galapagensis",
+    "site": "galapagos",
+    "lives": {
+      "note": "Named after the Galápagos. Lives round islands, from the surface to 286 metres, and often near the bottom.",
+      "source": "galapagos-fb-shark"
+    },
+    "size": {
+      "metres": 2.5,
+      "measure": "long",
+      "source": "galapagos-fb-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Carcharhinus-galapagensis.html",
+        "checked": "Commonly 3 m. Tall first fin that starts above the tip of the inner edge of the side fins, low ridge on the back."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Galapagos_shark",
+        "checked": "Photograph: brownish grey back, white belly, wide round snout, long pointed side fins."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [4, 120],
+      "speed": 1.8,
+      "shy": 2.5
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "galapagos-bullhead-shark",
+    "name": "Galápagos bullhead shark",
+    "species": "Heterodontus quoyi",
+    "site": "galapagos",
+    "lives": {
+      "note": "Galápagos, 3 to 40 metres, resting on rocky reefs with sand between the rocks.",
+      "source": "galapagos-fb-bullhead"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "galapagos-fb-bullhead"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Heterodontus-quoyi.html",
+        "checked": "Up to 1.07 m. Depth, and rests without moving on the bottom."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Galapagos_bullhead_shark",
+        "checked": "Blunt pig-like snout, ridge above the eye, spine in front of each back fin, large black spots on grey-brown."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [5, 40],
+      "speed": 0.35,
+      "shy": 1.4,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "golden-cownose-ray",
+    "name": "Golden cownose ray",
+    "species": "Rhinoptera steindachneri",
+    "site": "galapagos",
+    "lives": {
+      "note": "Galápagos, from the surface to 65 metres, mostly above 25 metres, often in schools.",
+      "source": "galapagos-fb-cownose"
+    },
+    "size": {
+      "metres": 0.85,
+      "measure": "wide",
+      "source": "galapagos-fb-cownose"
+    },
+    "references": [
+      {
+        "url": "https://www.fishbase.se/summary/Rhinoptera-steindachneri.html",
+        "checked": "Up to 91.6 cm wide. Schools and depth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Golden_cownose_ray",
+        "checked": "Photograph of a school: golden brown pointed wings, head with two lobes, thin tail."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "school",
+      "count": 5,
+      "depth": [3, 25],
+      "speed": 1.2,
+      "shy": 2.5
+    },
+    "look": {
+      "motion": "wings",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "diamond-stingray",
+    "name": "Diamond stingray",
+    "species": "Hypanus dipterurus",
+    "site": "galapagos",
+    "lives": {
+      "note": "Found round the Galápagos on sandy or muddy flats near rocky reefs, to about 30 metres.",
+      "source": "galapagos-w-stingray"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "wide",
+      "source": "galapagos-fb-stingray"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Diamond_stingray",
+        "checked": "Diamond outline, brown back, row of thorns, low fold on a tail like a whip, eyes on top."
+      },
+      {
+        "url": "https://www.fishbase.se/summary/Hypanus-dipterurus.html",
+        "checked": "Size, outline of the disc and tail."
+      }
+    ],
+    "group": "shark or ray",
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [4, 30],
+      "speed": 0.8,
+      "shy": 1.8,
+      "hugsBottom": true,
+      "special": ["hide", "feed"],
+      "buries": true
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "chocolate-chip-star",
+    "name": "Chocolate chip star",
+    "species": "Nidorellia armata",
+    "site": "galapagos",
+    "lives": {
+      "note": "Range includes the Galápagos. Clings to rocky reefs.",
+      "source": "galapagos-w-nidorellia"
+    },
+    "size": {
+      "metres": 0.15,
+      "measure": "wide",
+      "source": "galapagos-rls-star"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Nidorellia_armata",
+        "checked": "Photograph: thick cushion with five short arms, tan with dark brown cone-shaped spines."
+      },
+      {
+        "url": "https://reeflifesurvey.com/species/nidorellia-armata/",
+        "checked": "Up to 23 cm, and pattern of the spines. Depth from 0 to 183 m."
+      }
+    ],
+    "group": "echinoderm",
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [4, 30],
+      "speed": 0.03,
+      "shy": 0.5
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sally-lightfoot-crab",
+    "name": "Sally Lightfoot crab",
+    "species": "Grapsus grapsus",
+    "site": "galapagos",
+    "lives": {
+      "note": "Galápagos, on rocks at and just below the water line, 0 to 5 metres.",
+      "source": "galapagos-slb-crab"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "wide",
+      "source": "galapagos-slb-crab"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Grapsus_grapsus",
+        "checked": "Photograph of an adult: round flat shell, red-orange with pale streaks, pale blue below, blunt red claws."
+      },
+      {
+        "url": "https://animaldiversity.org/accounts/Grapsus_grapsus/",
+        "checked": "Shell 5 to 8 cm across. The model is measured over its spread legs, which reach about three times as far."
+      },
+      {
+        "url": "https://galapagosconservation.org.uk/species/sally-lightfoot-crab/",
+        "checked": "Five pairs of legs, bright adult colours, lives on the shore."
+      }
+    ],
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 6,
+      "depth": [0, 5],
+      "speed": 0.35,
+      "shy": 2
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "galapagos-slipper-lobster",
+    "name": "Galápagos slipper lobster",
+    "species": "Scyllarides astori",
+    "site": "galapagos",
+    "lives": {
+      "note": "Galápagos, on rocky reefs from 10 to 50 metres.",
+      "source": "galapagos-slb-lobster"
+    },
+    "size": {
+      "metres": 0.27,
+      "measure": "long",
+      "source": "galapagos-slb-lobster"
+    },
+    "references": [
+      {
+        "url": "https://www.sealifebase.se/summary/Scyllarides-astori.html",
+        "checked": "Commonly 25 cm. Depth."
+      },
+      {
+        "url": "https://reeflifesurvey.com/species/scyllarides-astori/",
+        "checked": "Photograph: brown and yellow mottling, wide flat plates in front of the head, no claws, broad tail fan."
+      }
+    ],
+    "group": "crustacean",
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [10, 45],
+      "speed": 0.15,
+      "shy": 1.2
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "waved-albatross",
+    "name": "Waved albatross",
+    "species": "Phoebastria irrorata",
+    "site": "galapagos",
+    "lives": {
+      "note": "Nests on Española in the Galápagos and feeds at sea round the islands.",
+      "source": "galapagos-gct-albatross"
+    },
+    "size": {
+      "metres": 0.87,
+      "measure": "long",
+      "source": "galapagos-gct-albatross"
+    },
+    "references": [
+      {
+        "url": "https://galapagosconservation.org.uk/species/waved-albatross/",
+        "checked": "80 to 93 cm long, wings more than 2.2 m across, long yellow bill, cream neck."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Waved_albatross",
+        "checked": "Photographs: pale head with a yellow wash, grey wavy bars on the body, brown wings, bluish feet."
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 1],
+      "speed": 3,
+      "shy": 2,
+      "air": [3, 10],
+      "seasons": ["spring", "summer", "autumn"],
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.5
+    },
+    "when": {
+      "note": "Comes to its nests from about April and leaves by the end of December. It spends January to March at sea.",
+      "source": "galapagos-gct-albatross"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "magnificent-frigatebird",
+    "name": "Magnificent frigatebird",
+    "species": "Fregata magnificens",
+    "site": "galapagos",
+    "lives": {
+      "note": "About two thousand nest at the Galápagos. It flies over the sea and picks food from the surface.",
+      "source": "galapagos-w-frigatebird"
+    },
+    "size": {
+      "metres": 1,
+      "measure": "long",
+      "source": "galapagos-slb-frigatebird"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Magnificent_frigatebird",
+        "checked": "Photographs of males: black with a purple gloss, red throat, bent narrow wings, deep fork in the tail, hooked bill."
+      },
+      {
+        "url": "https://www.sealifebase.se/summary/Fregata-magnificens.html",
+        "checked": "89 to 114 cm long."
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 1],
+      "speed": 3,
+      "shy": 2.5,
+      "air": [6, 14]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "flightless-cormorant",
+    "name": "Flightless cormorant",
+    "species": "Nannopterum harrisi",
+    "site": "galapagos",
+    "lives": {
+      "note": "Lives only at the Galápagos. Dives in shallow water near the shore and feeds close to the seabed.",
+      "source": "galapagos-w-cormorant"
+    },
+    "size": {
+      "metres": 0.92,
+      "measure": "long",
+      "source": "galapagos-gct-cormorant"
+    },
+    "references": [
+      {
+        "url": "https://galapagosconservation.org.uk/species/flightless-cormorant/",
+        "checked": "Turquoise eyes, about 90 cm long, wings about a third of the size needed to fly."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Flightless_cormorant",
+        "checked": "Photographs: dark back, brown belly, ragged small wings, long hooked bill, strong legs with four webbed toes."
+      }
+    ],
+    "group": "bird",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 15],
+      "speed": 1.3,
+      "shy": 1.8,
+      "breath": 60,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "galapagos-fur-seal",
+    "name": "Galápagos fur seal",
+    "species": "Arctocephalus galapagoensis",
+    "site": "galapagos",
+    "lives": {
+      "note": "Lives only at the Galápagos, on rocky shores. Most dives reach 10 to 30 metres.",
+      "source": "galapagos-adw-fur-seal"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "long",
+      "source": "galapagos-adw-fur-seal"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_fur_seal",
+        "checked": "Photographs: short pointed snout, large dark eyes, small ears that stick out, thick grey-brown fur, long dark flippers."
+      },
+      {
+        "url": "https://galapagosconservation.org.uk/species/galapagos-fur-seal/",
+        "checked": "Large eyes, dives to between 10 and 50 metres, rests on rocky shores."
+      }
+    ],
+    "group": "mammal",
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [1, 30],
+      "speed": 1.8,
+      "shy": 2.2,
+      "breath": 75,
+      "haulsOut": true,
+      "ashore": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "sea-stack",
+    "name": "Sea stack",
+    "species": "Volcanic tuff",
+    "site": "galapagos",
+    "lives": {
+      "note": "Kicker Rock, off San Cristóbal, is two upright towers of volcanic tuff that rise from the seabed far above the sea. This one is a small stack of the same rock.",
+      "source": "galapagos-dm-kicker"
+    },
+    "size": {
+      "metres": 14,
+      "measure": "tall",
+      "source": "galapagos-w-stack"
+    },
+    "references": [
+      {
+        "url": "https://divememo.com/en/dive-sites/kicker-rock",
+        "checked": "Description only: upright towers of volcanic tuff, worn by the sea. The real rock is about 148 m tall, so the model is a much smaller stack."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stack_(geology)",
+        "checked": "Photograph of Downpatrick Head: steep sides, light and dark level beds, ledges, and a dark foot worn by the waves."
+      }
+    ],
+    "count": 1,
+    "depth": [4, 6],
+    "grows": [13, 15],
+    "large": true,
+    "tilt": 0,
+    "solid": {
+      "radius": 0.15,
+      "height": 0.95
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "lava-tube",
+    "name": "Lava tube",
+    "species": "Basalt",
+    "site": "galapagos",
+    "lives": {
+      "note": "Off Isabela, lava tubes that have fallen in make arches and tunnels above and below the water. Most are 3 to 15 metres deep.",
+      "source": "galapagos-dive-tuneles"
+    },
+    "size": {
+      "metres": 8,
+      "measure": "wide",
+      "source": "galapagos-w-lava-tube"
+    },
+    "references": [
+      {
+        "url": "https://galapagosalternative.com/activities/lava-tunnel-snorkeling/",
+        "checked": "Photograph from the air: low dark humps of cracked basalt under shallow water, with green and yellow growth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lava",
+        "checked": "Photograph of ropy lava: many fine curved folds, bunched together like cloth."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lava_tube",
+        "checked": "Photograph inside a tube: low round opening, thick rough roof, level floor."
+      }
+    ],
+    "count": 2,
+    "depth": [7, 15],
+    "grows": [7, 9],
+    "large": true,
+    "solid": {
+      "radius": 0.27,
+      "height": 0.34
+    },
+    "sink": 0.01
+  }
+]

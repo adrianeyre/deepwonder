@@ -1,0 +1,192 @@
+{
+  "scotland-marlin-conger": {
+    "title": "European conger (Conger conger)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/2126"
+  },
+  "scotland-marlin-lumpsucker": {
+    "title": "Lumpsucker (Cyclopterus lumpus)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1531"
+  },
+  "scotland-marlin-skate": {
+    "title": "Common skate (Dipturus batis)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1436"
+  },
+  "scotland-marlin-octopus": {
+    "title": "Curled octopus (Eledone cirrhosa)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1116"
+  },
+  "scotland-marlin-cod": {
+    "title": "Atlantic cod (Gadus morhua)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/2095"
+  },
+  "scotland-marlin-wrasse": {
+    "title": "Ballan wrasse (Labrus bergylta)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1739"
+  },
+  "scotland-marlin-otter": {
+    "title": "Eurasian river otter (Lutra lutra)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/2317"
+  },
+  "scotland-marlin-scallop": {
+    "title": "Great scallop (Pecten maximus)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1398"
+  },
+  "scotland-marlin-pollack": {
+    "title": "Pollack (Pollachius pollachius)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/9"
+  },
+  "scotland-marlin-catshark": {
+    "title": "Small-spotted catshark (Scyliorhinus canicula)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1493"
+  },
+  "scotland-marlin-spurdog": {
+    "title": "Spiny dogfish (Squalus acanthias)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/68"
+  },
+  "scotland-marlin-dory": {
+    "title": "John dory (Zeus faber)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1542"
+  },
+  "scotland-marlin-wolffish": {
+    "title": "Wolf fish or Catfish (Anarhichas lupus)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1747"
+  },
+  "scotland-marlin-fingers": {
+    "title": "Dead man's fingers (Alcyonium digitatum)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1187"
+  },
+  "scotland-marlin-cup": {
+    "title": "Devonshire cup coral (Caryophyllia smithii)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1668"
+  },
+  "scotland-marlin-plumose": {
+    "title": "Plumose anemone (Metridium senile)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1185"
+  },
+  "scotland-marlin-fan": {
+    "title": "Northern sea fan (Callistephanus pallida)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1276"
+  },
+  "scotland-marlin-oarweed": {
+    "title": "Oarweed (Laminaria digitata)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1386"
+  },
+  "scotland-marlin-sugar": {
+    "title": "Sugar kelp (Saccharina latissima)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1375"
+  },
+  "scotland-marlin-maerl": {
+    "title": "Maerl (Phymatolithon calcareum)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1210"
+  },
+  "scotland-marlin-eelgrass": {
+    "title": "Common eelgrass (Zostera marina)",
+    "publisher": "The Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1282"
+  },
+  "scotland-hwdt-minke": {
+    "title": "Minke Whale",
+    "publisher": "Hebridean Whale & Dolphin Trust",
+    "url": "https://hwdt.org/minke-whale"
+  },
+  "scotland-hwdt-porpoise": {
+    "title": "Harbour Porpoise",
+    "publisher": "Hebridean Whale & Dolphin Trust",
+    "url": "https://hwdt.org/harbour-porpoise"
+  },
+  "scotland-hwdt-white-beaked": {
+    "title": "White-beaked Dolphin",
+    "publisher": "Hebridean Whale & Dolphin Trust",
+    "url": "https://hwdt.org/whitebeaked-dolphin"
+  },
+  "scotland-hwdt-rissos": {
+    "title": "Risso's Dolphin",
+    "publisher": "Hebridean Whale & Dolphin Trust",
+    "url": "https://hwdt.org/rissos-dolphin"
+  },
+  "scotland-swt-guillemot": {
+    "title": "Guillemot",
+    "publisher": "Scottish Wildlife Trust",
+    "url": "https://scottishwildlifetrust.org.uk/species/guillemot"
+  },
+  "scotland-swt-otter": {
+    "title": "Otter",
+    "publisher": "Scottish Wildlife Trust",
+    "url": "https://scottishwildlifetrust.org.uk/species/otter"
+  },
+  "scotland-w-common-murre": {
+    "title": "Common murre",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_murre"
+  },
+  "scotland-w-staffa": {
+    "title": "Staffa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Staffa"
+  },
+  "scotland-w-cyclopterus": {
+    "title": "Cyclopterus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cyclopterus"
+  },
+  "scotland-fishbase-skate": {
+    "title": "Dipturus intermedius",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Dipturus-intermedius.html"
+  },
+  "scotland-fishbase-spurdog": {
+    "title": "Squalus acanthias",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Squalus-acanthias.html"
+  },
+  "scotland-fishbase-cod": {
+    "title": "Gadus morhua",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Gadus-morhua.html"
+  },
+  "scotland-fishbase-pollack": {
+    "title": "Pollachius pollachius",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pollachius-pollachius.html"
+  },
+  "scotland-fishbase-wrasse": {
+    "title": "Labrus bergylta",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Labrus-bergylta.html"
+  },
+  "scotland-fishbase-wolffish": {
+    "title": "Anarhichas lupus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Anarhichas-lupus.html"
+  },
+  "scotland-fishbase-dory": {
+    "title": "Zeus faber",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Zeus-faber.html"
+  },
+  "scotland-fishbase-conger": {
+    "title": "Conger conger",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Conger-conger.html"
+  }
+}

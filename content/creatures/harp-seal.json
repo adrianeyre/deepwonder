@@ -1,0 +1,205 @@
+{
+  "id": "harp-seal",
+  "name": "Harp seal",
+  "species": "Pagophilus groenlandicus",
+  "site": "arctic",
+  "group": "mammal",
+  "size": {
+    "metres": 1.6,
+    "measure": "long",
+    "text": {
+      "easy": "It is as long as a grown-up is tall.",
+      "full": "Adults are 1.7 to 2 metres long."
+    },
+    "source": "wikipedia-harp-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 150],
+    "speed": 1.7,
+    "shy": 2.5,
+    "breath": 65,
+    "haulsOut": true,
+    "group": true,
+    "special": ["hunt"],
+    "hunts": "polar-cod",
+    "seasons": ["summer", "autumn"]
+  },
+  "look": {
+    "easy": "It is silver with a black face. On its back is a black shape like a harp.",
+    "full": "A silver-grey seal with a dark head and a black, curved mark on its back."
+  },
+  "hint": {
+    "easy": "Look for silver seals with a big black mark. They swim in a group.",
+    "full": "Look for a group of silver seals with black, curved marks on their backs."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "The black shape on its back looks like a harp.",
+        "full": "Its name comes from the black mark on its back, which is shaped like a harp."
+      },
+      "source": "wikipedia-harp-seal"
+    },
+    {
+      "id": "white",
+      "text": {
+        "easy": "A new pup is white and fluffy.",
+        "full": "A pup has a white coat for its first two to three weeks."
+      },
+      "source": "wikipedia-harp-seal"
+    },
+    {
+      "id": "far",
+      "text": {
+        "easy": "It can swim 4,000 km in a year and then back again.",
+        "full": "One population regularly travels up to 4,000 kilometres after the breeding season."
+      },
+      "source": "wikipedia-harp-seal",
+      "behaviour": "swim"
+    },
+    {
+      "id": "name2",
+      "text": {
+        "easy": "Its science name means “ice lover from Greenland”.",
+        "full": "Its scientific name means “ice-lover from Greenland”."
+      },
+      "source": "wikipedia-harp-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish. Pups eat small sea animals.",
+      "full": "It eats fish such as herring and polar cod, and also crustaceans."
+    },
+    "source": "wikipedia-harp-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold North Atlantic and the Arctic.",
+      "full": "It lives in the northernmost Atlantic Ocean and the Arctic Ocean."
+    },
+    "source": "wikipedia-harp-seal"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are still many, but it needs ice to have its pups on.",
+      "full": "Near Threatened."
+    },
+    "source": "wikipedia-harp-seal"
+  },
+  "quiz": [
+    {
+      "id": "harp",
+      "ask": {
+        "easy": "What does the mark on its back look like?",
+        "full": "What does the mark on its back look like?"
+      },
+      "options": [
+        {
+          "easy": "A harp",
+          "full": "A harp"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        },
+        {
+          "easy": "A boat",
+          "full": "A boat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You can play music on it.",
+        "full": "You can play music on it."
+      },
+      "why": {
+        "easy": "It looks like a harp.",
+        "full": "It looks like a harp."
+      },
+      "source": "wikipedia-harp-seal"
+    },
+    {
+      "id": "pup",
+      "ask": {
+        "easy": "What colour is a new pup?",
+        "full": "What colour is a new pup?"
+      },
+      "options": [
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is the same as the snow.",
+        "full": "It is the same as the snow."
+      },
+      "why": {
+        "easy": "It is white for two to three weeks.",
+        "full": "It is white for two to three weeks."
+      },
+      "source": "wikipedia-harp-seal"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "What does its name say it loves?",
+        "full": "What does its name say it loves?"
+      },
+      "options": [
+        {
+          "easy": "Ice",
+          "full": "Ice"
+        },
+        {
+          "easy": "Sand",
+          "full": "Sand"
+        },
+        {
+          "easy": "Jungle",
+          "full": "Jungle"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is cold.",
+        "full": "It is cold."
+      },
+      "why": {
+        "easy": "Its scientific name means “ice-lover”.",
+        "full": "Its scientific name means “ice-lover”."
+      },
+      "source": "wikipedia-harp-seal"
+    }
+  ],
+  "eats": ["polar cod", "herring", "krill"],
+  "traits": [
+    "has fur",
+    "has flippers",
+    "breathes air",
+    "is a mammal",
+    "lives in groups",
+    "lives in cold water"
+  ],
+  "season": {
+    "text": {
+      "easy": "It comes here in summer and autumn.",
+      "full": "It travels north in spring, and feeds in the Arctic in summer and autumn."
+    },
+    "source": "arctic-dfo-harp"
+  }
+}

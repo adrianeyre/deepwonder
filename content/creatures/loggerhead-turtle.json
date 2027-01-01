@@ -1,0 +1,188 @@
+{
+  "id": "loggerhead-turtle",
+  "name": "Loggerhead turtle",
+  "species": "Caretta caretta",
+  "site": "sargasso",
+  "group": "reptile",
+  "size": {
+    "metres": 0.4,
+    "measure": "long",
+    "text": {
+      "easy": "The turtles here are still young and small. A grown-up shell is about 90 cm long.",
+      "full": "The turtles in the floating weed are young. The shell of an adult is about 90 centimetres long."
+    },
+    "source": "wikipedia-loggerhead-sea-turtle"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 8],
+    "speed": 0.7,
+    "shy": 1.8,
+    "breath": 80,
+    "special": ["rest", "feed"]
+  },
+  "look": {
+    "easy": "It is red-brown with a big head.",
+    "full": "A reddish-brown turtle with a large head and a heart-shaped shell."
+  },
+  "hint": {
+    "easy": "Look near the seaweed for a young swimmer with a shell.",
+    "full": "Look beside the floating weed for a young animal with a shell and four flippers."
+  },
+  "facts": [
+    {
+      "id": "nursery",
+      "behaviour": "rest",
+      "text": {
+        "easy": "Baby turtles hide and feed in floating seaweed.",
+        "full": "Young turtles use mats of Sargassum weed as a nursery, where they find food and shelter."
+      },
+      "source": "noaa-sargasso-sea"
+    },
+    {
+      "id": "years",
+      "text": {
+        "easy": "Young ones live far out at sea for many years.",
+        "full": "Loggerheads spend the first 7 to 15 years of their lives in the open ocean."
+      },
+      "source": "noaa-loggerhead"
+    },
+    {
+      "id": "air",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe.",
+        "full": "Like all sea turtles it is a reptile, and has to come to the surface to breathe."
+      },
+      "source": "noaa-loggerhead"
+    },
+    {
+      "id": "jaws",
+      "text": {
+        "easy": "It has a big head and strong jaws.",
+        "full": "It is named after its large head. Its powerful jaws can crush hard shells."
+      },
+      "source": "noaa-loggerhead"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Young ones eat small things that float by.",
+      "full": "Young ones in the open ocean eat many kinds of floating food. Adults eat animals with hard shells, such as whelks."
+    },
+    "source": "noaa-loggerhead"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in the Atlantic, Pacific and Indian oceans and in the Mediterranean."
+    },
+    "source": "wikipedia-loggerhead-sea-turtle"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "Fishing nets and plastic can harm it. We can help by keeping plastic out of the sea.",
+      "full": "Vulnerable. Fishing nets and lines, and rubbish that it mistakes for food, both harm it."
+    },
+    "source": "wikipedia-loggerhead-sea-turtle"
+  },
+  "quiz": [
+    {
+      "id": "nursery",
+      "ask": {
+        "easy": "Where do baby turtles hide?",
+        "full": "Where do young turtles find shelter at sea?"
+      },
+      "options": [
+        {
+          "easy": "In floating seaweed",
+          "full": "In floating seaweed"
+        },
+        {
+          "easy": "In a cave",
+          "full": "In a cave"
+        },
+        {
+          "easy": "In a boat",
+          "full": "In a boat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is golden and floats.",
+        "full": "It is golden and floats."
+      },
+      "why": {
+        "easy": "It gives them food and a safe place.",
+        "full": "Sargassum weed gives them food and shelter."
+      },
+      "source": "noaa-sargasso-sea"
+    },
+    {
+      "id": "air",
+      "ask": {
+        "easy": "Why does it come to the top?",
+        "full": "Why does a turtle come to the surface?"
+      },
+      "options": [
+        {
+          "easy": "To wave",
+          "full": "To wave"
+        },
+        {
+          "easy": "To breathe",
+          "full": "To breathe"
+        },
+        {
+          "easy": "To sing",
+          "full": "To sing"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You need this too.",
+        "full": "You need this too."
+      },
+      "why": {
+        "easy": "Turtles breathe air.",
+        "full": "Turtles are reptiles and breathe air."
+      },
+      "source": "noaa-loggerhead"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What is big about a loggerhead?",
+        "full": "Which part of its body gave it its name?"
+      },
+      "options": [
+        {
+          "easy": "Its tail",
+          "full": "Its tail"
+        },
+        {
+          "easy": "Its toes",
+          "full": "Its toes"
+        },
+        {
+          "easy": "Its head",
+          "full": "Its head"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its name is a clue.",
+        "full": "Its name is a clue."
+      },
+      "why": {
+        "easy": "It has a big head and strong jaws.",
+        "full": "Its large head holds powerful jaw muscles."
+      },
+      "source": "noaa-loggerhead"
+    }
+  ],
+  "eats": ["floating animals", "shellfish"],
+  "traits": ["has a shell", "has flippers", "breathes air", "lives in warm water", "lays eggs"]
+}

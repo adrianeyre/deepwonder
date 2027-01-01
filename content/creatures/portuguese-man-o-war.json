@@ -1,0 +1,187 @@
+{
+  "id": "portuguese-man-o-war",
+  "name": "Portuguese man o' war",
+  "species": "Physalia physalis",
+  "site": "bluewater",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.15,
+    "measure": "tall",
+    "text": {
+      "easy": "Its float stands about 15 cm out of the water. Its tentacles are much longer than a car.",
+      "full": "The float rises up to about 15 centimetres above the water. The tentacles below average 10 metres and can reach 30 metres."
+    },
+    "source": "noaa-man-o-war"
+  },
+  "behaviour": {
+    "style": "drift",
+    "count": 8,
+    "depth": [0, 1],
+    "speed": 0.2,
+    "shy": 0.3,
+    "floats": -1.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has a float like a balloon. It can be blue, purple or pink.",
+    "full": "A balloon-like float, which may be blue, violet or pink, with long, thin tentacles below."
+  },
+  "hint": {
+    "easy": "Look at the top of the water for a balloon. Do not go close.",
+    "full": "Look up at the surface for a blue or pink balloon trailing long threads. Keep well away."
+  },
+  "facts": [
+    {
+      "id": "team",
+      "text": {
+        "easy": "It looks like one animal. It is really a team.",
+        "full": "It looks like a jellyfish, but it is a colony of many small bodies called zooids. Each kind does one job."
+      },
+      "source": "noaa-man-o-war"
+    },
+    {
+      "id": "sail",
+      "text": {
+        "easy": "The wind blows it along like a boat.",
+        "full": "It cannot swim. Winds and ocean currents push it along, sometimes in groups of 1,000 or more."
+      },
+      "source": "noaa-man-o-war"
+    },
+    {
+      "id": "sting",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It stings to catch small fish. Never touch one.",
+        "full": "Its tentacles sting and paralyse small fish and crustaceans. The sting is very painful for people, so never touch one."
+      },
+      "source": "noaa-man-o-war"
+    },
+    {
+      "id": "sink",
+      "text": {
+        "easy": "It can let out its air and hide under the water.",
+        "full": "If something attacks at the surface, it can let the gas out of its float and sink for a short time."
+      },
+      "source": "wikipedia-portuguese-man-o-war"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish and tiny sea animals.",
+      "full": "It eats small fish, molluscs, small crustaceans and zooplankton."
+    },
+    "source": "wikipedia-portuguese-man-o-war"
+  },
+  "range": {
+    "text": {
+      "easy": "It floats in warm seas.",
+      "full": "It floats in the Atlantic, Indian and Pacific oceans, mostly where the water is warm."
+    },
+    "source": "wikipedia-portuguese-man-o-war"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-physalia-physalis"
+  },
+  "quiz": [
+    {
+      "id": "team",
+      "ask": {
+        "easy": "What is it made of?",
+        "full": "What makes up a Portuguese man o' war?"
+      },
+      "options": [
+        {
+          "easy": "A team of tiny bodies",
+          "full": "A colony of small bodies called zooids"
+        },
+        {
+          "easy": "Plastic",
+          "full": "One single jellyfish"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "A kind of seaweed"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They work together.",
+        "full": "They work together."
+      },
+      "why": {
+        "easy": "Each one has its own job.",
+        "full": "Each kind of zooid does a different job."
+      },
+      "source": "noaa-man-o-war"
+    },
+    {
+      "id": "move",
+      "ask": {
+        "easy": "How does it move?",
+        "full": "What moves it across the sea?"
+      },
+      "options": [
+        {
+          "easy": "It has a motor",
+          "full": "A jet of water"
+        },
+        {
+          "easy": "The wind and sea push it",
+          "full": "Wind and currents"
+        },
+        {
+          "easy": "It walks",
+          "full": "Strong fins"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think of a sailing boat.",
+        "full": "Think of a sailing boat."
+      },
+      "why": {
+        "easy": "It sails along.",
+        "full": "It has no way of swimming, so wind and currents carry it."
+      },
+      "source": "noaa-man-o-war"
+    },
+    {
+      "id": "safe",
+      "ask": {
+        "easy": "You see one on the beach. What do you do?",
+        "full": "What should you do if you find one on a beach?"
+      },
+      "options": [
+        {
+          "easy": "Pick it up",
+          "full": "Pick it up"
+        },
+        {
+          "easy": "Take it home",
+          "full": "Take it home"
+        },
+        {
+          "easy": "Do not touch it",
+          "full": "Stay away and never touch it"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It can hurt you.",
+        "full": "It can hurt you."
+      },
+      "why": {
+        "easy": "It can sting you.",
+        "full": "Its sting is very painful."
+      },
+      "source": "noaa-man-o-war"
+    }
+  ],
+  "eats": ["small fish", "crustaceans", "zooplankton"],
+  "traits": ["has tentacles", "can sting", "floats on top", "drifts with the sea", "lives in warm water"]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "white-tailed-eagle",
+  "name": "White-tailed eagle",
+  "species": "Haliaeetus albicilla",
+  "site": "scotland",
+  "group": "bird",
+  "size": {
+    "metres": 0.9,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 90 cm long. Its open wings are wider than a bed is long.",
+      "full": "It is up to 1 metre long. Its wings can stretch to 2.4 metres, which is wider than most doors are high."
+    },
+    "source": "m-fls-eagle"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 2,
+    "depth": [0, 1],
+    "speed": 4,
+    "shy": 2,
+    "air": [4, 8],
+    "special": ["glide", "hunt"]
+  },
+  "look": {
+    "easy": "It is a huge brown bird with a white tail and a yellow beak.",
+    "full": "A huge brown eagle with a pale head, a big yellow bill, a short white tail, and wings that end in feathers like fingers."
+  },
+  "hint": {
+    "easy": "Look up for very wide wings.",
+    "full": "Look above the water for broad, straight wings with ends like spread fingers."
+  },
+  "facts": [
+    {
+      "id": "glide",
+      "behaviour": "glide",
+      "text": {
+        "easy": "Its wings are so big that people call it a flying barn door.",
+        "full": "Its wings are so long and broad that it has the nickname of 'flying barn door'."
+      },
+      "source": "m-bto-eagle"
+    },
+    {
+      "id": "surface",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It picks up fish from the top of the sea.",
+        "full": "It takes fish from the surface of the water as it flies over."
+      },
+      "source": "m-w-eagle"
+    },
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest hunting bird in Britain.",
+        "full": "It is the largest bird of prey in Britain, and the fourth largest eagle in the world."
+      },
+      "source": "m-naturescot-eagle"
+    },
+    {
+      "id": "return",
+      "text": {
+        "easy": "Once there were none left here. People brought them back.",
+        "full": "By 1916 it no longer nested in Britain. People began to bring it back in 1975, on the Scottish island of Rum."
+      },
+      "source": "m-bto-eagle"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "Young ones are brown. They get a white tail when they grow up.",
+        "full": "Young birds are brown all over. They need four to five years to grow the pale head and white tail of an adult."
+      },
+      "source": "m-naturescot-eagle"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, birds and rabbits.",
+      "full": "It eats fish, birds, rabbits and hares. It also takes food from otters, and follows fishing boats."
+    },
+    "source": "m-fls-eagle"
+  },
+  "range": {
+    "text": {
+      "easy": "In Britain, most live on the west coast of Scotland.",
+      "full": "In Britain, most nest in the west of Scotland, on islands such as Mull, Skye and the Outer Hebrides."
+    },
+    "source": "m-bto-eagle"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are more of them now than before.",
+      "full": "Least Concern across the world. In Britain it is still a rare bird."
+    },
+    "source": "m-gbif-status-eagle"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What do people call it?",
+        "full": "Which nickname does this eagle have?"
+      },
+      "options": [
+        {
+          "easy": "Flying teapot",
+          "full": "Flying teapot"
+        },
+        {
+          "easy": "Flying barn door",
+          "full": "Flying barn door"
+        },
+        {
+          "easy": "Flying carpet",
+          "full": "Flying carpet"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is something very wide.",
+        "full": "It is part of a farm building."
+      },
+      "why": {
+        "easy": "Its wings are as big as a door.",
+        "full": "It is called a 'flying barn door' because its wings are so broad."
+      },
+      "source": "m-bto-eagle"
+    },
+    {
+      "id": "back",
+      "ask": {
+        "easy": "How did it come back to Scotland?",
+        "full": "How did these eagles return to Scotland?"
+      },
+      "options": [
+        {
+          "easy": "People brought them",
+          "full": "People brought them back"
+        },
+        {
+          "easy": "They swam",
+          "full": "They swam across the North Sea"
+        },
+        {
+          "easy": "They hid in caves",
+          "full": "They came out of hiding in caves"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They had some help.",
+        "full": "It began on the island of Rum in 1975."
+      },
+      "why": {
+        "easy": "People brought them back.",
+        "full": "People began to bring them back in 1975."
+      },
+      "source": "m-bto-eagle"
+    },
+    {
+      "id": "young",
+      "ask": {
+        "easy": "What is different about a young one?",
+        "full": "What is a young white-tailed eagle missing?"
+      },
+      "options": [
+        {
+          "easy": "It has no wings",
+          "full": "Its wings"
+        },
+        {
+          "easy": "It has no beak",
+          "full": "Its beak"
+        },
+        {
+          "easy": "It has no white tail",
+          "full": "Its white tail"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think about its name.",
+        "full": "The adult is named after this."
+      },
+      "why": {
+        "easy": "A young one is brown all over.",
+        "full": "Its tail turns white as it grows up, over four to five years."
+      },
+      "source": "m-naturescot-eagle"
+    }
+  ],
+  "eats": ["fish", "seabird", "rabbit"],
+  "traits": ["has wings", "has feathers", "breathes air", "has claws", "is very big"]
+}

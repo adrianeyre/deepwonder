@@ -1,0 +1,226 @@
+{
+  "ui": {
+    "when": {
+      "easy": "When will you tow the net?",
+      "full": "When will you tow the net?"
+    },
+    "day": {
+      "easy": "Midday",
+      "full": "Midday"
+    },
+    "night": {
+      "easy": "Midnight",
+      "full": "Midnight"
+    },
+    "tow": {
+      "easy": "Tow the net",
+      "full": "Tow the net near the surface"
+    },
+    "picNet": {
+      "easy": "A small boat tows a fine net just under the surface. It is {when}. Dots deeper down show where most of the plankton is.",
+      "full": "A small boat tows a fine net just under the surface. It is {when}. Dots deeper down show where most of the plankton is."
+    },
+    "dish": {
+      "easy": "Count what you caught",
+      "full": "Count what you caught"
+    },
+    "picDish": {
+      "easy": "A dish of sea water. In it: {list}.",
+      "full": "A dish of sea water. In it: {list}."
+    },
+    "count": {
+      "easy": "Counted: {n}",
+      "full": "Counted: {n}"
+    },
+    "one": {
+      "easy": "Count one more",
+      "full": "Count one more"
+    },
+    "less": {
+      "easy": "Take one off",
+      "full": "Take one off"
+    },
+    "check": {
+      "easy": "Check my count",
+      "full": "Check my count"
+    },
+    "again": {
+      "easy": "Look again at: {name}. Try counting from left to right.",
+      "full": "Look again at: {name}. Try counting from left to right."
+    },
+    "right": {
+      "easy": "Your count matches the dish.",
+      "full": "Your count matches the dish."
+    },
+    "back": {
+      "easy": "Put them all back in the sea",
+      "full": "Return them all to the sea"
+    },
+    "backDone": {
+      "easy": "They are all back in the sea.",
+      "full": "Every one of them is back in the sea."
+    },
+    "log": {
+      "easy": "In your Logbook",
+      "full": "Recorded in your Logbook"
+    },
+    "kind": {
+      "easy": "Kind",
+      "full": "Kind"
+    },
+    "none": {
+      "easy": "Not yet",
+      "full": "Not yet"
+    },
+    "total": {
+      "easy": "Total",
+      "full": "Total"
+    },
+    "showMove": {
+      "easy": "Time of day",
+      "full": "Time of day"
+    },
+    "picMove": {
+      "easy": "A picture of the sea from the top to 500 metres. Tiny animals are at {n} metres.",
+      "full": "A cross-section of the sea to 500 metres. At this hour most of the drifting animals are near {n} metres."
+    },
+    "hour": {
+      "easy": "{n}:00",
+      "full": "{n}:00"
+    },
+    "light": {
+      "easy": "Sunlit water",
+      "full": "Sunlit water"
+    },
+    "dark": {
+      "easy": "Dark water",
+      "full": "Dark water"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "When will the net catch more little animals?",
+      "full": "When will a net near the surface catch more small animals?"
+    },
+    "options": [
+      {
+        "easy": "At midday",
+        "full": "At midday"
+      },
+      {
+        "easy": "At midnight",
+        "full": "At midnight"
+      },
+      {
+        "easy": "The same",
+        "full": "The same"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said midday. Count both samples to find out.",
+        "full": "You said midday. Count both samples to find out."
+      },
+      {
+        "easy": "You said midnight. Count both samples to find out.",
+        "full": "You said midnight. Count both samples to find out."
+      },
+      {
+        "easy": "You said the same. Count both samples to find out.",
+        "full": "You said the same. Count both samples to find out."
+      }
+    ]
+  },
+  "kinds": [
+    {
+      "id": "copepod",
+      "name": {
+        "easy": "Copepods",
+        "full": "Copepods"
+      },
+      "day": 4,
+      "night": 9,
+      "size": 60
+    },
+    {
+      "id": "krill",
+      "name": {
+        "easy": "Krill",
+        "full": "Krill"
+      },
+      "day": 0,
+      "night": 5,
+      "size": 120
+    },
+    {
+      "id": "arrow",
+      "name": {
+        "easy": "Arrow worms",
+        "full": "Arrow worms"
+      },
+      "day": 1,
+      "night": 3,
+      "size": 110
+    },
+    {
+      "id": "butterfly",
+      "name": {
+        "easy": "Sea butterflies",
+        "full": "Sea butterflies"
+      },
+      "day": 2,
+      "night": 4,
+      "size": 42
+    },
+    {
+      "id": "round",
+      "name": {
+        "easy": "Big diatoms",
+        "full": "Big diatoms"
+      },
+      "day": 5,
+      "night": 5,
+      "size": 24
+    }
+  ],
+  "made": {
+    "text": {
+      "easy": "These two samples are made up by the game, to show the pattern that scientists find. They are not real counts.",
+      "full": "The game made these two samples to show the pattern that scientists find. They are not real counts, and the plankton is not all drawn to one scale."
+    }
+  },
+  "explain": {
+    "easy": "There were more animals at night. Each evening they swim up to feed in the dark. At dawn they go back down to hide.",
+    "full": "The night sample had more animals. After sunset, many swim up from deep water to feed. Before dawn they go down again, where it is too dark for hunters to see them. The diatoms cannot swim up and down, so their number stayed the same."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "It happens all over the world, each day. No bigger journey of animals is known.",
+        "full": "This nightly journey happens all over the ocean. By weight, it is the largest regular movement of animals in the world."
+      },
+      "source": "a-w-dvm",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Changes in the light tell them when to go.",
+        "full": "Changing light seems to be the main signal that tells them when to move."
+      },
+      "source": "a-w-dvm",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Plankton means drifters. Currents carry them along.",
+        "full": "The word plankton comes from the Greek for drifter. Currents carry plankton along, though many can swim up and down."
+      },
+      "source": "a-noaa-plankton",
+      "fact": true
+    }
+  ]
+}

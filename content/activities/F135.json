@@ -1,0 +1,269 @@
+{
+  "ui": {
+    "which": {
+      "easy": "What do the plates do?",
+      "full": "What do the plates do?"
+    },
+    "apart": {
+      "easy": "Move apart",
+      "full": "Move apart"
+    },
+    "meet": {
+      "easy": "Meet",
+      "full": "Meet"
+    },
+    "time": {
+      "easy": "Time that has passed",
+      "full": "Time that has passed"
+    },
+    "my": {
+      "easy": "{n} million years",
+      "full": "{n} million years"
+    },
+    "zero": {
+      "easy": "Now",
+      "full": "Now"
+    },
+    "speed": {
+      "easy": "How fast?",
+      "full": "Speed"
+    },
+    "slow": {
+      "easy": "2.5 cm a year",
+      "full": "2.5 cm a year (Mid-Atlantic Ridge)"
+    },
+    "fast": {
+      "easy": "15 cm a year",
+      "full": "15 cm a year (East Pacific Rise)"
+    },
+    "picA": {
+      "easy": "Two plates move apart. New seabed fills the middle. There are {n} kilometres of it.",
+      "full": "A cut through the seabed. Two plates move apart at a ridge, and hot rock rises to fill the space. {n} kilometres of new seabed have formed, in stripes that are older farther from the ridge."
+    },
+    "picB": {
+      "easy": "One plate slides down under another. There is a deep trench. {n} kilometres have gone down.",
+      "full": "A cut through the seabed. An ocean plate bends and slides down under a continent, along a deep trench. {n} kilometres of old seabed have gone down."
+    },
+    "ridge": {
+      "easy": "Ridge",
+      "full": "Ridge"
+    },
+    "trench": {
+      "easy": "Trench",
+      "full": "Trench"
+    },
+    "mantle": {
+      "easy": "Hot rock",
+      "full": "Hot rock"
+    },
+    "plate": {
+      "easy": "Plate",
+      "full": "Plate"
+    },
+    "volcano": {
+      "easy": "Volcanoes",
+      "full": "Volcanoes"
+    },
+    "old": {
+      "easy": "Old seabed",
+      "full": "Old seabed"
+    },
+    "newest": {
+      "easy": "Newest",
+      "full": "Newest"
+    },
+    "land": {
+      "easy": "Land",
+      "full": "Land"
+    },
+    "km": {
+      "easy": "{n} km",
+      "full": "{n} km"
+    },
+    "made": {
+      "easy": "New seabed made",
+      "full": "New seabed made"
+    },
+    "sunk": {
+      "easy": "Old seabed gone down",
+      "full": "Old seabed gone down"
+    },
+    "life": {
+      "easy": "In 10 years",
+      "full": "In 10 years"
+    },
+    "lifeV": {
+      "easy": "{n} cm",
+      "full": "{n} cm"
+    },
+    "sea": {
+      "easy": "Sea",
+      "full": "Sea"
+    },
+    "map": {
+      "easy": "Real places",
+      "full": "See them on a map"
+    },
+    "mapPic": {
+      "easy": "A map of the world with {n} places marked. {name} is chosen.",
+      "full": "A map of the world with {n} places marked. {name} is chosen."
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "How fast do the plates move?",
+      "full": "How fast do most plates move?"
+    },
+    "options": [
+      {
+        "easy": "As fast as you walk",
+        "full": "As fast as you walk"
+      },
+      {
+        "easy": "As fast as a snail",
+        "full": "As fast as a snail"
+      },
+      {
+        "easy": "As fast as your fingernails grow",
+        "full": "As fast as your fingernails grow"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "Much slower than that. They move about as fast as your fingernails grow.",
+        "full": "Much slower than that. They move about as fast as your fingernails grow."
+      },
+      {
+        "easy": "Even slower than that. They move about as fast as your fingernails grow.",
+        "full": "Even slower than that. They move about as fast as your fingernails grow."
+      },
+      {
+        "easy": "Yes. The slow ones move about as fast as your fingernails grow.",
+        "full": "Yes. The slow ones move about as fast as your fingernails grow."
+      }
+    ]
+  },
+  "speedFact": {
+    "text": {
+      "easy": "The slow plates move as fast as fingernails grow. The fastest move as fast as hair grows.",
+      "full": "At the Mid-Atlantic Ridge, plates move 1 to 4 centimetres a year, about as fast as fingernails grow. The Nazca Plate moves about 16 centimetres a year, about as fast as hair grows."
+    },
+    "source": "a-w-plates",
+    "fact": true
+  },
+  "apartFacts": [
+    {
+      "text": {
+        "easy": "Where plates move apart, hot rock comes up and makes new seabed.",
+        "full": "Where plates move apart, melted rock rises from below and cools into new seabed. The Atlantic grew this way, from a small inlet into an ocean."
+      },
+      "source": "a-usgs-plates",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The ridges join up in a line about 65,000 kilometres long. It is the longest chain of mountains on Earth.",
+        "full": "The ridges join up into the longest chain of mountains on Earth, about 65,000 kilometres long. Most of it is under water."
+      },
+      "source": "a-noaa-ridge",
+      "fact": true
+    }
+  ],
+  "meetFacts": [
+    {
+      "text": {
+        "easy": "Where plates meet, one can slide under the other. That makes a deep trench.",
+        "full": "Where plates meet, one can slide down under the other. This makes long, narrow trenches, which can be 8 to 10 kilometres deep."
+      },
+      "source": "a-usgs-plates",
+      "fact": true
+    }
+  ],
+  "places": [
+    {
+      "id": "mar",
+      "kind": "ridge",
+      "lon": -33,
+      "lat": 30,
+      "name": {
+        "easy": "Mid-Atlantic Ridge",
+        "full": "Mid-Atlantic Ridge"
+      },
+      "source": "a-usgs-plates",
+      "text": {
+        "easy": "A ridge. The plates move apart about 2.5 centimetres a year.",
+        "full": "A ridge down the middle of the Atlantic. The plates move apart at about 2.5 centimetres a year."
+      }
+    },
+    {
+      "id": "iceland",
+      "kind": "ridge",
+      "lon": -19,
+      "lat": 65,
+      "name": {
+        "easy": "Iceland",
+        "full": "Iceland"
+      },
+      "source": "a-usgs-plates",
+      "text": {
+        "easy": "Here the ridge comes up out of the sea.",
+        "full": "Here the Mid-Atlantic Ridge rises above the sea, so people can stand on it."
+      }
+    },
+    {
+      "id": "epr",
+      "kind": "ridge",
+      "lon": -112,
+      "lat": -27,
+      "name": {
+        "easy": "East Pacific Rise",
+        "full": "East Pacific Rise"
+      },
+      "source": "a-usgs-plates",
+      "text": {
+        "easy": "A fast ridge. The plates move apart more than 15 centimetres a year.",
+        "full": "A fast ridge near Easter Island. The plates move apart at more than 15 centimetres a year."
+      }
+    },
+    {
+      "id": "peru",
+      "kind": "trench",
+      "lon": -72,
+      "lat": -23,
+      "name": {
+        "easy": "Peru-Chile Trench",
+        "full": "Peru-Chile Trench"
+      },
+      "source": "a-usgs-plates",
+      "text": {
+        "easy": "A trench. The seabed slides down under South America.",
+        "full": "A trench. The Nazca Plate slides down under South America, and the Andes are pushed up."
+      }
+    },
+    {
+      "id": "mariana",
+      "kind": "trench",
+      "lon": 143,
+      "lat": 12,
+      "name": {
+        "easy": "Mariana Trench",
+        "full": "Mariana Trench"
+      },
+      "source": "a-w-mariana",
+      "text": {
+        "easy": "A trench, with the deepest place in the sea.",
+        "full": "A trench where the Pacific Plate slides under the Mariana Plate. It holds the deepest known place in the ocean."
+      }
+    }
+  ],
+  "win": {
+    "easy": "New seabed is made at ridges. Old seabed goes down at trenches.",
+    "full": "New seabed is made at the ridges, and old seabed sinks at the trenches. That is why the Earth does not grow bigger."
+  },
+  "model": {
+    "text": {
+      "easy": "The picture is squashed. The real plates are far wider.",
+      "full": "The picture is not to scale: heights are stretched, and the real plates are thousands of kilometres wide. It shows the total speed at which the two plates move."
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "how": {
+    "easy": "This is a shadow. Who made it?",
+    "full": "Here is an outline with everything else hidden. Whose is it?"
+  },
+  "need": {
+    "easy": "Scan four animals first. Or play with all of them now.",
+    "full": "Scan at least four Creatures to play with your own. You can also play with every Creature now."
+  },
+  "everyone": {
+    "easy": "Use every animal",
+    "full": "Use every Creature"
+  },
+  "everyoneNote": {
+    "easy": "Some of them you have not met yet.",
+    "full": "This includes Creatures that you have not Scanned yet."
+  },
+  "clue": {
+    "easy": "The clue is in the shape",
+    "full": "The clue is in the shape"
+  },
+  "site": {
+    "easy": "It lives here:",
+    "full": "You can meet it here:"
+  },
+  "hint": {
+    "easy": "Hint",
+    "full": "Hint"
+  },
+  "shadow": {
+    "easy": "A shadow of a Creature. The hints describe it in words.",
+    "full": "The outline of a mystery Creature. The hints describe it in words."
+  },
+  "no": {
+    "easy": "Not that one. Look at the shape again.",
+    "full": "It is not that one. Look at the outline again."
+  },
+  "next": {
+    "easy": "Next shadow",
+    "full": "Next shadow"
+  },
+  "clues": {
+    "clownfish": {
+      "easy": "A round fish with a wavy top fin and a fan for a tail.",
+      "full": "A round fish with a wavy top fin and a fan for a tail."
+    },
+    "octopus": {
+      "easy": "A soft bag for a body, with a bunch of long arms.",
+      "full": "A soft bag for a body, with a bunch of long arms."
+    },
+    "seahorse": {
+      "easy": "A horse’s head, a round tummy and a curly tail.",
+      "full": "A horse’s head, a round tummy and a curly tail."
+    },
+    "manta-ray": {
+      "easy": "Wide, pointed wings, two little horns and a thin tail.",
+      "full": "Wide, pointed wings, two little horns and a thin tail."
+    },
+    "green-turtle": {
+      "easy": "A smooth, oval shell with long front flippers.",
+      "full": "A smooth, oval shell with long front flippers."
+    },
+    "giant-clam": {
+      "easy": "A wavy opening, like a giant smile.",
+      "full": "A wavy opening, like a giant smile."
+    },
+    "bottlenose-dolphin": {
+      "easy": "A short beak, and one curved fin on its back.",
+      "full": "A short beak, and one curved fin on its back."
+    },
+    "blacktip-reef-shark": {
+      "easy": "A pointed nose, and a tail with a taller top half.",
+      "full": "A pointed nose, and a tail with a taller top half."
+    },
+    "parrotfish": {
+      "easy": "A deep body, with a beak at the front.",
+      "full": "A deep body, with a beak at the front."
+    },
+    "emperor-penguin": {
+      "easy": "A smooth, heavy body with a thin beak and stiff wings.",
+      "full": "A smooth, heavy body with a thin beak and stiff wings."
+    },
+    "adelie-penguin": {
+      "easy": "A smooth body with stiff wings and a short beak.",
+      "full": "A smooth body with stiff wings and a short beak."
+    },
+    "humpback-whale": {
+      "easy": "Very long flippers, and a tiny fin far down its back.",
+      "full": "Very long flippers, and a tiny fin far down its back."
+    },
+    "orca": {
+      "easy": "A very tall fin on its back.",
+      "full": "A very tall fin on its back."
+    },
+    "leopard-seal": {
+      "easy": "A long body with a big head and a wide mouth.",
+      "full": "A long body with a big head and a wide mouth."
+    },
+    "weddell-seal": {
+      "easy": "A very round body with a small head.",
+      "full": "A very round body with a small head."
+    },
+    "krill": {
+      "easy": "A bent body with long feelers and many legs.",
+      "full": "A bent body with long feelers and many legs."
+    },
+    "narwhal": {
+      "easy": "One very long tusk at the front.",
+      "full": "One very long tusk at the front."
+    },
+    "walrus": {
+      "easy": "Two long tusks, and a big, round body.",
+      "full": "Two long tusks, and a big, round body."
+    },
+    "beluga": {
+      "easy": "A round, bulging forehead, and no fin on its back.",
+      "full": "A round, bulging forehead, and no fin on its back."
+    },
+    "bowhead-whale": {
+      "easy": "A huge, curved mouth, and no fin on its back.",
+      "full": "A huge, curved mouth, and no fin on its back."
+    },
+    "sperm-whale": {
+      "easy": "A big, square head that takes up a third of its body.",
+      "full": "A big, square head that takes up a third of its body."
+    },
+    "anglerfish": {
+      "easy": "A round body, a huge mouth, and a rod on its head.",
+      "full": "A round body, a huge mouth, and a rod on its head."
+    },
+    "giant-squid": {
+      "easy": "A long, pointed body, with arms and two longer tentacles.",
+      "full": "A long, pointed body, with arms and two longer tentacles."
+    },
+    "vampire-squid": {
+      "easy": "Arms joined by a web, like an umbrella.",
+      "full": "Arms joined by a web, like an umbrella."
+    },
+    "dumbo-octopus": {
+      "easy": "Two fins that look like big ears.",
+      "full": "Two fins that look like big ears."
+    },
+    "gulper-eel": {
+      "easy": "An enormous mouth on a thin, whippy tail.",
+      "full": "An enormous mouth on a thin, whippy tail."
+    },
+    "sea-otter": {
+      "easy": "A long body, short front paws and a flat tail.",
+      "full": "A long body, short front paws and a flat tail."
+    },
+    "california-sea-lion": {
+      "easy": "Long front flippers and a small, pointed head.",
+      "full": "Long front flippers and a small, pointed head."
+    },
+    "purple-sea-urchin": {
+      "easy": "A ball covered in spikes.",
+      "full": "A ball covered in spikes."
+    },
+    "scalloped-hammerhead": {
+      "easy": "A wide head, shaped like a hammer.",
+      "full": "A wide head, shaped like a hammer."
+    },
+    "marine-iguana": {
+      "easy": "Four legs with claws, a crest of spines and a long tail.",
+      "full": "Four legs with claws, a crest of spines and a long tail."
+    },
+    "red-lipped-batfish": {
+      "easy": "A flat head, and fins that look like legs.",
+      "full": "A flat head, and fins that look like legs."
+    },
+    "whale-shark": {
+      "easy": "A wide, flat head and a very big tail.",
+      "full": "A wide, flat head and a very big tail."
+    },
+    "ocean-sunfish": {
+      "easy": "A tall fin above, a tall fin below, and almost no tail.",
+      "full": "A tall fin above, a tall fin below, and almost no tail."
+    },
+    "white-marlin": {
+      "easy": "A long, sharp bill at the front.",
+      "full": "A long, sharp bill at the front."
+    },
+    "blue-shark": {
+      "easy": "A slim body with very long side fins.",
+      "full": "A slim body with very long side fins."
+    },
+    "portuguese-man-o-war": {
+      "easy": "A float on top, with long strings hanging down.",
+      "full": "A float on top, with long strings hanging down."
+    },
+    "common-starfish": {
+      "easy": "Five arms, like a star.",
+      "full": "Five arms, like a star."
+    },
+    "shore-crab": {
+      "easy": "A wide shell, eight legs and two claws.",
+      "full": "A wide shell, eight legs and two claws."
+    },
+    "hermit-crab": {
+      "easy": "A spiral shell with legs coming out of it.",
+      "full": "A spiral shell with legs coming out of it."
+    },
+    "atlantic-puffin": {
+      "easy": "A tall, triangle-shaped beak.",
+      "full": "A tall, triangle-shaped beak."
+    },
+    "basking-shark": {
+      "easy": "A giant with a very wide open mouth.",
+      "full": "A giant with a very wide open mouth."
+    },
+    "lions-mane-jellyfish": {
+      "easy": "A round bell with a mass of trailing tentacles.",
+      "full": "A round bell with a mass of trailing tentacles."
+    },
+    "southern-stingray": {
+      "easy": "A flat diamond with a tail like a whip.",
+      "full": "A flat diamond with a tail like a whip."
+    },
+    "west-indian-manatee": {
+      "easy": "A round body with a tail like a paddle.",
+      "full": "A round body with a tail like a paddle."
+    },
+    "queen-conch": {
+      "easy": "A big, spiral shell with a wide lip.",
+      "full": "A big, spiral shell with a wide lip."
+    },
+    "ammonite": {
+      "easy": "A flat spiral, with arms at the open end.",
+      "full": "A flat spiral, with arms at the open end."
+    },
+    "elasmosaur": {
+      "easy": "A very long neck with a tiny head.",
+      "full": "A very long neck with a tiny head."
+    },
+    "mosasaur": {
+      "easy": "A long body with four paddles, and huge jaws.",
+      "full": "A long body with four paddles, and huge jaws."
+    },
+    "archelon": {
+      "easy": "A giant turtle, with a hooked beak and big flippers.",
+      "full": "A giant turtle, with a hooked beak and big flippers."
+    },
+    "european-eel": {
+      "easy": "Long and thin, with one fin that runs right round its tail.",
+      "full": "Long and thin, with one fin that runs right round its tail."
+    },
+    "giant-otter": {
+      "easy": "A long body, short legs and a strong, flat tail.",
+      "full": "A long body, short legs and a strong, flat tail."
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "id": "snakelocks-anemone",
+  "name": "Snakelocks anemone",
+  "species": "Anemonia viridis",
+  "site": "rockpools",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.18,
+    "measure": "wide",
+    "text": {
+      "easy": "It is about as wide as your hand, with its arms spread out.",
+      "full": "With its tentacles spread, it can be about 18 centimetres across."
+    },
+    "source": "marlin-snakelocks-anemone"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 8,
+    "depth": [0.5, 4],
+    "speed": 0,
+    "shy": 1
+  },
+  "look": {
+    "easy": "It has lots of long green arms with purple tips.",
+    "full": "A bunch of long, wavy green tentacles, often with purple tips."
+  },
+  "hint": {
+    "easy": "Look in the sunny part of the pool for wavy green hair with purple ends.",
+    "full": "Search sunny, shallow places for a mass of green tentacles with purple tips."
+  },
+  "facts": [
+    {
+      "id": "sun",
+      "text": {
+        "easy": "Tiny plants called algae live inside it. They need sun, so it picks sunny pools.",
+        "full": "Algae live inside its tentacles and need light, so it lives in the sunniest pools."
+      },
+      "source": "wikipedia-snakelocks-anemone"
+    },
+    {
+      "id": "glow",
+      "text": {
+        "easy": "Its green colour does not come from the algae. It is a special green that glows in blue light.",
+        "full": "Its green comes from a fluorescent protein, and not from its algae."
+      },
+      "source": "wikipedia-snakelocks-anemone"
+    },
+    {
+      "id": "sting",
+      "behaviour": "hold",
+      "text": {
+        "easy": "Its arms sting tiny animals and pull them in.",
+        "full": "Its tentacles are lined with stinging cells, which it uses to catch prey."
+      },
+      "source": "adw-anemonia-viridis"
+    },
+    {
+      "id": "split",
+      "text": {
+        "easy": "It can split into two. Then there are two anemones!",
+        "full": "It can make a copy of itself by splitting in two, which takes from 5 minutes to 2 hours."
+      },
+      "source": "adw-anemonia-viridis"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small animals, and its algae make food for it.",
+      "full": "It catches small animals with its stinging tentacles, and gets food from the algae inside it."
+    },
+    "source": "adw-anemonia-viridis"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast, from Scotland to the Mediterranean Sea.",
+      "full": "It lives in the eastern Atlantic Ocean and the Mediterranean Sea."
+    },
+    "source": "wikipedia-snakelocks-anemone"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-snakelocks-anemone"
+  },
+  "quiz": [
+    {
+      "id": "sunny",
+      "ask": {
+        "easy": "Why does it like sunny pools?",
+        "full": "Why does it like sunny pools?"
+      },
+      "options": [
+        {
+          "easy": "The algae in it need light",
+          "full": "The algae in it need light"
+        },
+        {
+          "easy": "It wants a tan",
+          "full": "It wants a tan"
+        },
+        {
+          "easy": "It is scared of the dark",
+          "full": "It is scared of the dark"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Plants need the sun.",
+        "full": "Plants need the sun."
+      },
+      "why": {
+        "easy": "Algae live inside it, and they need light to make food.",
+        "full": "Algae live inside it, and they need light to make food."
+      },
+      "source": "wikipedia-snakelocks-anemone"
+    },
+    {
+      "id": "split",
+      "ask": {
+        "easy": "How can it make another anemone?",
+        "full": "How can it make another anemone?"
+      },
+      "options": [
+        {
+          "easy": "By splitting in two",
+          "full": "By splitting in two"
+        },
+        {
+          "easy": "By knitting one",
+          "full": "By knitting one"
+        },
+        {
+          "easy": "By asking a crab",
+          "full": "By asking a crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "One becomes two.",
+        "full": "One becomes two."
+      },
+      "why": {
+        "easy": "It splits into two halves, and each is a whole anemone.",
+        "full": "It splits into two halves, and each is a whole anemone."
+      },
+      "source": "adw-anemonia-viridis"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What do its arms look like?",
+        "full": "What do its arms look like?"
+      },
+      "options": [
+        {
+          "easy": "Snakes",
+          "full": "Snakes"
+        },
+        {
+          "easy": "Spoons",
+          "full": "Spoons"
+        },
+        {
+          "easy": "Stars",
+          "full": "Stars"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its name.",
+        "full": "Look at its name."
+      },
+      "why": {
+        "easy": "Its long, wavy arms look like snakes.",
+        "full": "Its long, wavy tentacles look like a head of snakes."
+      },
+      "source": "wikipedia-snakelocks-anemone"
+    }
+  ],
+  "eats": ["small animals", "algae"],
+  "traits": ["has tentacles", "can sting", "stays in one place", "lives on the shore"]
+}

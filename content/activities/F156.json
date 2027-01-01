@@ -1,0 +1,87 @@
+{
+  "choose": {
+    "easy": "Pick a photo",
+    "full": "Choose a photo"
+  },
+  "none": {
+    "easy": "You have no photos yet. Take one on a Dive. Or try one of these pictures.",
+    "full": "You have not taken a photo yet. Press the camera during a Dive. You can also practise with a picture from the game."
+  },
+  "size": {
+    "easy": "How many pieces?",
+    "full": "How many pieces?"
+  },
+  "start": {
+    "easy": "Make the jigsaw",
+    "full": "Make the jigsaw"
+  },
+  "how": {
+    "easy": "Press a piece. Then press where it goes.",
+    "full": "Choose a piece, and then choose its place. You can also drag it there. With a keyboard, use Tab and Enter."
+  },
+  "piece": {
+    "easy": "Piece",
+    "full": "Piece"
+  },
+  "row": {
+    "easy": "row",
+    "full": "row"
+  },
+  "col": {
+    "easy": "column",
+    "full": "column"
+  },
+  "space": {
+    "easy": "Space",
+    "full": "Space"
+  },
+  "full": {
+    "easy": "has a piece in it",
+    "full": "has a piece in it"
+  },
+  "chosen": {
+    "easy": "You are holding piece",
+    "full": "You are holding piece"
+  },
+  "no": {
+    "easy": "That piece does not fit there. Look at the colours and the edges.",
+    "full": "That piece does not fit there. Compare its edges and colours with the spaces."
+  },
+  "yes": {
+    "easy": "It fits!",
+    "full": "It fits."
+  },
+  "hint": {
+    "easy": "Show me where",
+    "full": "Show me where it goes"
+  },
+  "here": {
+    "easy": "It goes here:",
+    "full": "It belongs here:"
+  },
+  "done": {
+    "easy": "Your picture is finished!",
+    "full": "The picture is complete."
+  },
+  "other": {
+    "easy": "Choose another photo",
+    "full": "Choose another photo"
+  },
+  "guide": {
+    "easy": "Show a faint picture underneath",
+    "full": "Show a faint picture underneath"
+  },
+  "stay": {
+    "easy": "Your photos stay on this device.",
+    "full": "Your photos stay on this device. This jigsaw is cut here, and nothing is sent anywhere."
+  },
+  "tray": {
+    "easy": "Pieces",
+    "full": "Pieces"
+  },
+  "board": {
+    "easy": "Jigsaw",
+    "full": "Jigsaw"
+  },
+  "demo": ["clownfish", "orca", "green-turtle", "seahorse"]
+}

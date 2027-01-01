@@ -1,0 +1,282 @@
+{
+  "l-gbif-reef-mushroom-coral": {
+    "title": "Records of Fungia fungites from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Fungia%20fungites&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-mushroom-coral": {
+    "title": "Fungia fungites",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/fungia-fungites"
+  },
+  "l-gbif-reef-bubble-coral": {
+    "title": "Records of Plerogyra sinuosa from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Plerogyra%20sinuosa&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-bubble-coral": {
+    "title": "Plerogyra sinuosa",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/plerogyra-sinuosa"
+  },
+  "l-gbif-reef-fire-coral": {
+    "title": "Records of Millepora from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=1004776&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-fire-coral": {
+    "title": "Millepora platyphylla",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/millepora-platyphylla"
+  },
+  "l-gbif-reef-blue-coral": {
+    "title": "Records of Heliopora coerulea from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Heliopora%20coerulea&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealifebase-blue-coral": {
+    "title": "Heliopora coerulea",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Heliopora-coerulea.html"
+  },
+  "l-gbif-reef-cauliflower-coral": {
+    "title": "Records of Pocillopora from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Pocillopora&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-cauliflower-coral": {
+    "title": "Pocillopora verrucosa",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/pocillopora-verrucosa"
+  },
+  "l-gbif-reef-finger-coral": {
+    "title": "Records of Porites cylindrica from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Porites%20cylindrica&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-finger-coral": {
+    "title": "Porites cylindrica",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/porites-cylindrica"
+  },
+  "l-gbif-reef-flowerpot-coral": {
+    "title": "Records of Goniopora from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Goniopora&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-flowerpot-coral": {
+    "title": "Goniopora columna",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/goniopora-columna"
+  },
+  "l-gbif-reef-sun-coral": {
+    "title": "Records of Tubastraea from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Tubastraea&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-sun-coral": {
+    "title": "Tubastraea coccinea",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/tubastraea-coccinea"
+  },
+  "l-gbif-reef-torch-coral": {
+    "title": "Records of Euphyllia glabrescens from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Euphyllia%20glabrescens&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-torch-coral": {
+    "title": "Euphyllia glabrescens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Euphyllia_glabrescens"
+  },
+  "l-gbif-reef-hammer-coral": {
+    "title": "Records of Fimbriaphyllia ancora from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Fimbriaphyllia%20ancora&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-hammer-coral": {
+    "title": "Fimbriaphyllia ancora",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/fimbriaphyllia-ancora"
+  },
+  "l-gbif-reef-star-coral": {
+    "title": "Records of Dipsastraea from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Dipsastraea&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealifebase-star-coral": {
+    "title": "Dipsastraea favus",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Dipsastraea-favus.html"
+  },
+  "l-gbif-reef-maze-coral": {
+    "title": "Records of Platygyra from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Platygyra&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-maze-coral": {
+    "title": "Platygyra daedalea",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/platygyra-daedalea"
+  },
+  "l-gbif-reef-black-coral": {
+    "title": "Records of Antipathes from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Antipathes&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-black-coral": {
+    "title": "Antipathes dichotoma",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/antipathes-dichotoma"
+  },
+  "l-gbif-reef-whip-coral": {
+    "title": "Records of Junceella from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Junceella&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-whip-coral": {
+    "title": "Junceella juncea",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/junceella-juncea"
+  },
+  "l-gbif-reef-toadstool-leather-coral": {
+    "title": "Records of Sarcophyton from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2262479&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-toadstool-leather-coral": {
+    "title": "Sarcophyton glaucum",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/sarcophyton-glaucum"
+  },
+  "l-gbif-reef-finger-leather-coral": {
+    "title": "Records of Sinularia from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Sinularia&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-living-oceans-soft-corals": {
+    "title": "Swimming among soft corals of the Great Barrier Reef",
+    "publisher": "Khaled bin Sultan Living Oceans Foundation",
+    "url": "https://www.livingoceansfoundation.org/swimming-among-soft-corals-great-barrier-reef/"
+  },
+  "l-gbif-reef-pulsing-xenia": {
+    "title": "Records of Xenia from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2263819&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-xenia-depth": {
+    "title": "Physiology of the widespread pulsating soft coral Xenia umbellata",
+    "publisher": "Ecology and Evolution",
+    "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10483"
+  },
+  "l-gbif-reef-tube-anemone": {
+    "title": "Records of Cerianthidae from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Cerianthidae&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-tube-anemone": {
+    "title": "Cerianthus membranaceus",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/cerianthus-membranaceus"
+  },
+  "l-gbif-reef-carpet-anemone": {
+    "title": "Records of Stichodactyla from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Stichodactyla&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-sealife-guide-carpet-anemone": {
+    "title": "Stichodactyla gigantea",
+    "publisher": "Sealife Guide",
+    "url": "https://sealife.guide/en/species/stichodactyla-gigantea"
+  },
+  "l-gbif-reef-vase-sponge": {
+    "title": "Records of Callyspongia from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Callyspongia&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-reeflex-vase-sponge": {
+    "title": "Callyspongia aerizusa",
+    "publisher": "Reeflex",
+    "url": "https://www.reeflex.net/tiere/10137_Callyspongia_Cladochalina_aerizusa.htm"
+  },
+  "l-gbif-reef-elephant-ear-sponge": {
+    "title": "Records of Ianthella basta from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Ianthella%20basta&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-elephant-ear-sponge": {
+    "title": "Ianthella basta",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ianthella_basta"
+  },
+  "l-gbif-reef-sea-grapes": {
+    "title": "Records of Caulerpa racemosa from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Caulerpa%20racemosa&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-monaco-sea-grapes": {
+    "title": "Caulerpa racemosa",
+    "publisher": "Monaco Nature Encyclopedia",
+    "url": "https://www.monaconatureencyclopedia.com/caulerpa-racemosa/?lang=en"
+  },
+  "l-gbif-reef-halimeda": {
+    "title": "Records of Halimeda from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Halimeda&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-halimeda": {
+    "title": "Halimeda opuntia",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Halimeda_opuntia"
+  },
+  "l-gbif-reef-bubble-algae": {
+    "title": "Records of Ventricaria ventricosa from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Ventricaria%20ventricosa&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-wikipedia-bubble-algae": {
+    "title": "Valonia ventricosa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Valonia_ventricosa"
+  },
+  "l-gbif-reef-peacocks-tail": {
+    "title": "Records of Padina from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Padina&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-jungledragon-peacocks-tail": {
+    "title": "Padina australis",
+    "publisher": "JungleDragon",
+    "url": "https://www.jungledragon.com/specie/26552/alga_padina_australis.html"
+  },
+  "l-gbif-reef-paddle-weed": {
+    "title": "Records of Halophila ovalis from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Halophila%20ovalis&decimalLatitude=-19,-14&decimalLongitude=144,148.5"
+  },
+  "l-seagrass-watch-paddle-weed": {
+    "title": "Seagrass-Watch workshop: Archer Point",
+    "publisher": "Seagrass-Watch",
+    "url": "https://www.seagrasswatch.org/wp-content/uploads/Resources/Proceeding/PDF/Archer_Pt_Jul14.pdf"
+  },
+  "l-porites-giant": {
+    "title": "Field measurements of a massive Porites coral at Goolboodi (Orpheus Island), Great Barrier Reef",
+    "publisher": "Scientific Reports",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8376919/"
+  },
+  "l-ribbon-reefs-caves": {
+    "title": "Diving the Great Barrier Reef",
+    "publisher": "Dive The World",
+    "url": "https://www.dive-the-world.com/diving-sites-australia-great-barrier-reef.php"
+  },
+  "l-raine-island": {
+    "title": "Patterns of nesting behaviour and nesting success for green turtles at Raine Island",
+    "publisher": "ResearchGate",
+    "url": "https://www.researchgate.net/publication/357005516"
+  },
+  "l-dbca-turtle-tracks": {
+    "title": "Turtle Monitoring Field Guide",
+    "publisher": "Western Australia Department of Biodiversity, Conservation and Attractions",
+    "url": "https://library.dbca.wa.gov.au/static/FullTextFiles/627882.pdf"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mangrove",
+  "name": "Mangrove and seagrass nursery",
+  "place": "Bimini, The Bahamas",
+  "release": "1.0",
+  "position": [-79.25, 25.75],
+  "ways": ["scuba", "snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "lagoon",
+    "seed": 83,
+    "half": 70,
+    "shallow": 1.5,
+    "deep": 8
+  },
+  "depthScale": [[10, 10]],
+  "water": {
+    "colour": "#3b7f6c",
+    "visibility": 18,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "mangrove",
+      "count": 90,
+      "depth": [0, 4]
+    },
+    {
+      "kind": "seagrass",
+      "count": 1400,
+      "depth": [1, 8]
+    },
+    {
+      "kind": "sponge",
+      "count": 40,
+      "depth": [2, 8]
+    }
+  ],
+  "props": [],
+  "sound": "mangrove",
+  "about": {
+    "easy": "Baby animals hide between the roots. It is like a school for fish.",
+    "full": "Tangled mangrove roots shelter young fish and sharks until they are big enough for open water."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Many fish grow up here, then move to the coral reef. Reefs near mangroves can have many more big fish.",
+        "full": "Many reef fish spend their early lives among mangrove roots before they move out to the coral. In the Caribbean, the total weight of some reef fish was more than twice as great where the reef had plenty of mangroves near by."
+      },
+      "source": "nature-mangrove-fish"
+    }
+  ],
+  "source": "wikipedia-mangrove",
+  "facts": [
+    {
+      "id": "nursery",
+      "when": "arrive",
+      "text": {
+        "easy": "Look between the roots. Young fish hide there. When they are big, many swim out to the coral reef.",
+        "full": "Look between the roots, where young fish shelter. When they are bigger, many of them swim out to live on the coral reef."
+      },
+      "source": "nature-mangrove-fish"
+    }
+  ]
+}

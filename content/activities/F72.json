@@ -1,0 +1,181 @@
+{
+  "watch": {
+    "easy": "Watch",
+    "full": "Watch"
+  },
+  "again": {
+    "easy": "Watch again",
+    "full": "Watch again"
+  },
+  "solve": {
+    "easy": "Your turn",
+    "full": "Your turn"
+  },
+  "scene": {
+    "easy": "An octopus wraps its arms round a jar, twists the lid off and takes the fish inside.",
+    "full": "A drawing of an octopus. It wraps its arms round a jar, turns the lid until it comes off, and reaches in for the fish."
+  },
+  "stages": [
+    {
+      "easy": "It can see the fish. It touches the jar with its suckers.",
+      "full": "It has seen the fish, and feels the jar with its suckers."
+    },
+    {
+      "easy": "It holds the jar tight with some arms.",
+      "full": "Some arms hold the jar still."
+    },
+    {
+      "easy": "Other arms twist the lid.",
+      "full": "Other arms turn the lid, a little at a time."
+    },
+    {
+      "easy": "Off it comes! Now for the fish.",
+      "full": "The lid is off. One arm reaches in for the fish."
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "A giant octopus called Pandora learned to open jars. The first took her 15 minutes. Later she took about 2.",
+        "full": "At the Seattle Aquarium, a giant Pacific octopus called Pandora opened her first screw-top jar in 15 minutes. Later ones took about two minutes on average."
+      },
+      "source": "b-octopus-smarts",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Billye opened a bottle that is hard even for people. She had to push and turn.",
+        "full": "Another octopus, Billye, opened a childproof bottle, which has to be pushed down and turned at the same time. It took 55 minutes at first, and about five once she had learned."
+      },
+      "source": "b-octopus-smarts",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "An octopus can taste with its suckers.",
+        "full": "Octopuses taste with their suckers, so holes in the bottle let Billye know that there was food inside."
+      },
+      "source": "b-octopus-smarts",
+      "fact": true
+    }
+  ],
+  "how": {
+    "easy": "You are the octopus. Open the lid to reach the fish. Try things. Nothing can break.",
+    "full": "You are the octopus. Work out how to open each lid and reach the fish. Try anything you like, for as long as you like."
+  },
+  "levels": [
+    {
+      "name": {
+        "easy": "Screw lid",
+        "full": "A screw-top jar"
+      },
+      "steps": ["left", "left", "pull"],
+      "hints": [
+        {
+          "easy": "Pulling does nothing yet. The lid is screwed on.",
+          "full": "Pulling does nothing while the lid is screwed on. What would loosen it?"
+        },
+        {
+          "easy": "Turn it to the left, two times. Then pull.",
+          "full": "Turn it left twice, and then pull."
+        }
+      ],
+      "why": {
+        "easy": "Turning left undoes a screw. Then it lifts off.",
+        "full": "Turning left loosens the screw thread, and then the lid lifts off."
+      }
+    },
+    {
+      "name": {
+        "easy": "Push and turn",
+        "full": "A childproof bottle"
+      },
+      "steps": ["push", "left", "pull"],
+      "hints": [
+        {
+          "easy": "It just clicks round. What did Billye do?",
+          "full": "It clicks round without loosening. Remember what Billye had to do."
+        },
+        {
+          "easy": "Push down first. Then turn left. Then pull.",
+          "full": "Push down, turn left while it is down, and then pull."
+        }
+      ],
+      "why": {
+        "easy": "You pushed and turned, just like Billye.",
+        "full": "Push and turn, exactly as Billye did."
+      }
+    },
+    {
+      "name": {
+        "easy": "Bolt and lid",
+        "full": "A box with a bolt"
+      },
+      "steps": ["slide", "push", "left", "left", "pull"],
+      "hints": [
+        {
+          "easy": "Something is stopping the lid from moving. Look for a bar.",
+          "full": "A bar runs across the lid. That has to move first."
+        },
+        {
+          "easy": "Slide the bolt. Then push down.",
+          "full": "Slide the bolt across, and then push down."
+        },
+        {
+          "easy": "Slide, push, left, left, pull.",
+          "full": "Slide, push, turn left twice, and pull."
+        }
+      ],
+      "why": {
+        "easy": "You did it one step at a time. That is how to solve puzzles.",
+        "full": "You broke a big problem into small steps, in the right order."
+      }
+    }
+  ],
+  "acts": {
+    "push": {
+      "easy": "Push down",
+      "full": "Push down"
+    },
+    "left": {
+      "easy": "Turn left",
+      "full": "Turn left"
+    },
+    "right": {
+      "easy": "Turn right",
+      "full": "Turn right"
+    },
+    "slide": {
+      "easy": "Slide the bolt",
+      "full": "Slide the bolt"
+    },
+    "pull": {
+      "easy": "Pull up",
+      "full": "Pull up"
+    }
+  },
+  "good": {
+    "easy": "Something moved!",
+    "full": "Something moved. Keep going."
+  },
+  "stuck": {
+    "easy": "Nothing moves. Try something else.",
+    "full": "Nothing moves. The lid stays as it was, so try something else."
+  },
+  "tight": {
+    "easy": "That way makes it tighter. Try the other way.",
+    "full": "That tightens it again. Try the other way."
+  },
+  "open": {
+    "easy": "It is open! Fish for lunch.",
+    "full": "It is open, and the fish is yours."
+  },
+  "jar": {
+    "easy": "The jar",
+    "full": "The puzzle"
+  },
+  "progress": {
+    "easy": "Steps done",
+    "full": "Steps done"
+  }
+}

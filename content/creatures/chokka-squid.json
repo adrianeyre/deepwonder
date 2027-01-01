@@ -1,0 +1,194 @@
+{
+  "id": "chokka-squid",
+  "name": "Chokka squid",
+  "species": "Loligo reynaudii",
+  "site": "sardinerun",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.4,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as your arm.",
+      "full": "In a big male, the body alone can be 40 centimetres long, without its arms. Females are smaller, up to 24 centimetres."
+    },
+    "source": "m-sanbi-chokka"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 9,
+    "depth": [16, 60],
+    "speed": 0.9,
+    "shy": 2,
+    "special": ["jet"]
+  },
+  "look": {
+    "easy": "It is long and thin, with red-brown spots and big silver eyes. It has a fin on each side.",
+    "full": "A slim, pearly squid with red-brown spots, large silver eyes, eight arms, two long tentacles and a diamond-shaped pair of fins."
+  },
+  "hint": {
+    "easy": "Look for a group of long, shiny animals with big eyes.",
+    "full": "Look above the sand for a group of slim animals that may swim backwards."
+  },
+  "facts": [
+    {
+      "id": "colour",
+      "text": {
+        "easy": "It can change from red to almost see-through.",
+        "full": "Tiny spots of colour in its skin let it change from dark red to almost see-through."
+      },
+      "source": "m-sanbi-chokka"
+    },
+    {
+      "id": "group",
+      "behaviour": "school",
+      "text": {
+        "easy": "Lots of them meet in one place to lay their eggs.",
+        "full": "Chokka squid gather in dense groups to breed. Their sausage-shaped bundles of eggs lie in bunches on the seabed."
+      },
+      "source": "m-w-chokka"
+    },
+    {
+      "id": "arms",
+      "text": {
+        "easy": "It has eight short arms and two long ones.",
+        "full": "It has eight short arms and two long tentacles, all with suckers."
+      },
+      "source": "m-w-chokka"
+    },
+    {
+      "id": "travel",
+      "text": {
+        "easy": "It can swim a very long way to lay its eggs.",
+        "full": "Between places where they breed, these squid may travel as far as 200 kilometres."
+      },
+      "source": "m-sanbi-chokka"
+    },
+    {
+      "id": "food-for",
+      "text": {
+        "easy": "Seals, dolphins, sharks and birds all eat it.",
+        "full": "It is food for many animals: seals, dolphins, seabirds, sharks, rays and large fish."
+      },
+      "source": "m-sanbi-chokka"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, shrimps and worms.",
+      "full": "It eats young fish, crustaceans, worms and other squid. Adults feed mostly at night."
+    },
+    "source": "m-sanbi-chokka"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast of southern Africa.",
+      "full": "It lives from Namibia in the west to the Wild Coast of South Africa in the east."
+    },
+    "source": "m-sanbi-offshore-users"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that there are plenty of them.",
+      "full": "Least Concern, which means that it is not thought to be at risk at present."
+    },
+    "source": "m-w-chokka"
+  },
+  "quiz": [
+    {
+      "id": "change",
+      "ask": {
+        "easy": "What can it change?",
+        "full": "What can a chokka squid change?"
+      },
+      "options": [
+        {
+          "easy": "Its eyes",
+          "full": "The number of its arms"
+        },
+        {
+          "easy": "Its shape",
+          "full": "The length of its tail"
+        },
+        {
+          "easy": "Its colour",
+          "full": "The colour of its skin"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It can be red.",
+        "full": "It can be dark red, and then nearly clear."
+      },
+      "why": {
+        "easy": "It can change its colour.",
+        "full": "Spots in its skin let it turn from dark red to almost clear."
+      },
+      "source": "m-sanbi-chokka"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where are its eggs?",
+        "full": "Where does it lay its eggs?"
+      },
+      "options": [
+        {
+          "easy": "On the sea floor",
+          "full": "In bunches on the seabed"
+        },
+        {
+          "easy": "In a tree",
+          "full": "In a shell that it carries"
+        },
+        {
+          "easy": "On a beach",
+          "full": "In a hole on the beach"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look down.",
+        "full": "Divers look down to see them."
+      },
+      "why": {
+        "easy": "The eggs lie on the sea floor.",
+        "full": "Its bundles of eggs lie in bunches on the seabed."
+      },
+      "source": "m-w-chokka"
+    },
+    {
+      "id": "two",
+      "ask": {
+        "easy": "How many long tentacles does it have?",
+        "full": "It has eight short arms. How many long tentacles does it have?"
+      },
+      "options": [
+        {
+          "easy": "Ten",
+          "full": "Ten"
+        },
+        {
+          "easy": "Two",
+          "full": "Two"
+        },
+        {
+          "easy": "None",
+          "full": "None"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You have this many hands.",
+        "full": "Count your own arms."
+      },
+      "why": {
+        "easy": "It has two long ones.",
+        "full": "It has eight arms and two long tentacles."
+      },
+      "source": "m-w-chokka"
+    }
+  ],
+  "eats": ["small fish", "crustaceans", "worm", "squid"],
+  "traits": ["has eight arms", "has two tentacles", "has a soft body", "changes colour", "lives in a group"]
+}

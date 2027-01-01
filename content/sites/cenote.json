@@ -1,0 +1,50 @@
+{
+  "id": "cenote",
+  "name": "Mexican cenote",
+  "place": "Yucatán, Mexico",
+  "release": "1.0",
+  "position": [-87.45, 20.3],
+  "ways": ["scuba"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "cavern",
+    "seed": 173,
+    "half": 55,
+    "shallow": 5,
+    "deep": 24
+  },
+  "depthScale": [[30, 30]],
+  "water": {
+    "colour": "#1a7f8f",
+    "visibility": 60,
+    "sky": "forest"
+  },
+  "flora": [
+    {
+      "kind": "stalactite",
+      "count": 160,
+      "depth": [0, 24]
+    },
+    {
+      "kind": "rock",
+      "count": 120,
+      "depth": [4, 24]
+    }
+  ],
+  "props": ["caves", "halocline", "ceiling"],
+  "sound": "cave",
+  "about": {
+    "easy": "This is a cave full of clear water. Follow the lights to find the way out.",
+    "full": "A flooded limestone cave. Where fresh water sits on salty water, the light bends and shimmers. A lit line always shows the way out."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Real cave diving is only for divers with special training. They always follow a line to the way out.",
+        "full": "Real cave diving needs special training and equipment. Cave divers always follow a guide line that leads back to open water."
+      },
+      "source": "wikipedia-cave-diving"
+    }
+  ],
+  "source": "wikipedia-cenote"
+}

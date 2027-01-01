@@ -1,0 +1,658 @@
+{
+  "ui": {
+    "choose": {
+      "easy": "Choose a lesson",
+      "full": "Choose a lesson"
+    },
+    "topic": {
+      "easy": "Curriculum topic",
+      "full": "Curriculum topic"
+    },
+    "years": {
+      "easy": "Years {a}",
+      "full": "Years {a}"
+    },
+    "year": {
+      "easy": "Year {a}",
+      "full": "Year {a}"
+    },
+    "time": {
+      "easy": "{n} minutes",
+      "full": "{n} minutes"
+    },
+    "aim": {
+      "easy": "By the end, children can",
+      "full": "By the end, children can"
+    },
+    "ready": {
+      "easy": "Before the lesson",
+      "full": "Before the lesson"
+    },
+    "plan": {
+      "easy": "The lesson",
+      "full": "The lesson"
+    },
+    "talk": {
+      "easy": "Questions to ask",
+      "full": "Questions to ask"
+    },
+    "support": {
+      "easy": "More support",
+      "full": "More support"
+    },
+    "stretch": {
+      "easy": "More challenge",
+      "full": "More challenge"
+    },
+    "link": {
+      "easy": "Link for the class",
+      "full": "Link for the class"
+    },
+    "linkNote": {
+      "easy": "This link opens the right place without an account. It holds nothing about any child.",
+      "full": "This link opens the right place without an account. It holds nothing about any child."
+    },
+    "sheet": {
+      "easy": "Lesson plan: {name}",
+      "full": "Lesson plan: {name}"
+    },
+    "status": {
+      "easy": "These plans have not been checked by a teacher yet.",
+      "full": "These plans have not been reviewed by a practising teacher yet. Please adapt them to your class."
+    },
+    "claim": {
+      "easy": "deepwonder supports the curriculum but does not claim to cover it.",
+      "full": "deepwonder supports the curriculum but does not claim to cover it."
+    },
+    "mins": {
+      "easy": "{n} min",
+      "full": "{n} min"
+    },
+    "in": {
+      "easy": "In deepwonder",
+      "full": "In deepwonder"
+    }
+  },
+  "source": {
+    "text": {
+      "easy": "Topics are from the science programme of study for Key Stage 2 in England.",
+      "full": "Topics are taken from the science programmes of study for Key Stage 2 in England."
+    },
+    "fact": true,
+    "source": "d-ks2"
+  },
+  "plans": [
+    {
+      "id": "class",
+      "name": {
+        "easy": "Sort the sea",
+        "full": "Sort the sea"
+      },
+      "topic": {
+        "easy": "Classification",
+        "full": "Classification"
+      },
+      "years": "4, 6",
+      "time": 60,
+      "site": "rockpools",
+      "open": "F33",
+      "aim": [
+        {
+          "easy": "group living things by what they can observe",
+          "full": "group living things by what they can observe"
+        },
+        {
+          "easy": "use and make a simple key with yes or no questions",
+          "full": "use and make a simple key with yes or no questions"
+        }
+      ],
+      "ready": [
+        {
+          "easy": "Open the class link once on each device.",
+          "full": "Open the class link once on each device."
+        },
+        {
+          "easy": "Print the Beach checklist, one between two.",
+          "full": "Print the Beach checklist, one between two."
+        },
+        {
+          "easy": "Cut out ten animal pictures from the checklist for each group.",
+          "full": "Cut out ten animal pictures from the checklist for each group."
+        }
+      ],
+      "plan": [
+        [
+          5,
+          {
+            "easy": "Show three animals: a crab, a fish and a starfish. Ask which is the odd one out, and why. Accept every reason that can be seen.",
+            "full": "Show three animals: a crab, a fish and a starfish. Ask which is the odd one out, and why. Accept every reason that can be seen."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Explore the Rock pools Dive Site in pairs. Scan at least four Creatures, and note one thing that can be seen on each.",
+            "full": "Explore the Rock pools Dive Site in pairs. Scan at least four Creatures, and note one thing that can be seen on each."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Play the Sorting game together. Agree on what each group has in common.",
+            "full": "Play the Sorting game together. Agree on what each group has in common."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "In groups, sort the ten pictures with yes or no questions, such as: does it have legs? Draw the questions as a key.",
+            "full": "In groups, sort the ten pictures with yes or no questions, such as: does it have legs? Draw the questions as a key."
+          }
+        ],
+        [
+          5,
+          {
+            "easy": "Swap keys with another group, and use theirs to name one animal.",
+            "full": "Swap keys with another group, and use theirs to name one animal."
+          }
+        ]
+      ],
+      "talk": [
+        {
+          "easy": "Which question split the group most evenly?",
+          "full": "Which question split the group most evenly?"
+        },
+        {
+          "easy": "Why is colour not always a good way to sort?",
+          "full": "Why is colour not always a good way to sort?"
+        },
+        {
+          "easy": "Where would you put a sea anemone, and why?",
+          "full": "Where would you put a sea anemone, and why?"
+        }
+      ],
+      "support": {
+        "easy": "Give the first question of the key, and use six pictures.",
+        "full": "Give the first question of the key, and use six pictures."
+      },
+      "stretch": {
+        "easy": "Add an animal that breaks the key, and change a question so that it fits.",
+        "full": "Add an animal that breaks the key, and change a question so that it fits."
+      }
+    },
+    {
+      "id": "food",
+      "name": {
+        "easy": "Who eats whom?",
+        "full": "Who eats whom?"
+      },
+      "topic": {
+        "easy": "Habitats and food chains",
+        "full": "Habitats and food chains"
+      },
+      "years": "4",
+      "time": 60,
+      "site": "kelp",
+      "open": "F32",
+      "aim": [
+        {
+          "easy": "describe a habitat and what lives there",
+          "full": "describe a habitat and what lives there"
+        },
+        {
+          "easy": "make a food chain with a producer, predators and prey",
+          "full": "make a food chain with a producer, predators and prey"
+        },
+        {
+          "easy": "say what may happen when one link changes",
+          "full": "say what may happen when one link changes"
+        }
+      ],
+      "ready": [
+        {
+          "easy": "Open the class link once on each device.",
+          "full": "Open the class link once on each device."
+        },
+        {
+          "easy": "Have long strips of paper and pencils ready.",
+          "full": "Have long strips of paper and pencils ready."
+        }
+      ],
+      "plan": [
+        [
+          5,
+          {
+            "easy": "Ask what a kelp forest and a wood have in common. List what animals find there: food, shelter and places to hide.",
+            "full": "Ask what a kelp forest and a wood have in common. List what animals find there: food, shelter and places to hide."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Explore the Kelp forest Dive Site in pairs. Find the sea otter and the purple sea urchin, and read what each one eats.",
+            "full": "Explore the Kelp forest Dive Site in pairs. Find the sea otter and the purple sea urchin, and read what each one eats."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Solve the Food web puzzle. Point out that the arrows show where the energy goes.",
+            "full": "Solve the Food web puzzle. Point out that the arrows show where the energy goes."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "Draw a chain from kelp to sea otter. Then use the Reef builder to see what too much of one thing does to a habitat.",
+            "full": "Draw a chain from kelp to sea otter. Then use the Reef builder to see what too much of one thing does to a habitat."
+          }
+        ],
+        [
+          5,
+          {
+            "easy": "Each pair finishes the sentence: if there were no sea otters, then…",
+            "full": "Each pair finishes the sentence: if there were no sea otters, then…"
+          }
+        ]
+      ],
+      "talk": [
+        {
+          "easy": "Where does the energy at the start of the chain come from?",
+          "full": "Where does the energy at the start of the chain come from?"
+        },
+        {
+          "easy": "What could happen to the kelp if there were too many urchins?",
+          "full": "What could happen to the kelp if there were too many urchins?"
+        },
+        {
+          "easy": "Which animals are both predator and prey?",
+          "full": "Which animals are both predator and prey?"
+        }
+      ],
+      "support": {
+        "easy": "Give the names on cards to put in order.",
+        "full": "Give the names on cards to put in order."
+      },
+      "stretch": {
+        "easy": "Join two chains into a web, and explain who would be affected by a change.",
+        "full": "Join two chains into a web, and explain who would be affected by a change."
+      }
+    },
+    {
+      "id": "life",
+      "name": {
+        "easy": "From egg to adult",
+        "full": "From egg to adult"
+      },
+      "topic": {
+        "easy": "Life cycles",
+        "full": "Life cycles"
+      },
+      "years": "5",
+      "time": 60,
+      "site": "reef",
+      "open": "F25",
+      "aim": [
+        {
+          "easy": "describe the stages in the life of a sea animal",
+          "full": "describe the stages in the life of a sea animal"
+        },
+        {
+          "easy": "compare two life cycles, and say what is the same and what is different",
+          "full": "compare two life cycles, and say what is the same and what is different"
+        }
+      ],
+      "ready": [
+        {
+          "easy": "Open the class link once on each device.",
+          "full": "Open the class link once on each device."
+        },
+        {
+          "easy": "Fold a sheet of paper into six boxes for each child.",
+          "full": "Fold a sheet of paper into six boxes for each child."
+        }
+      ],
+      "plan": [
+        [
+          5,
+          {
+            "easy": "Ask the children to name the stages in the life of a butterfly or a frog.",
+            "full": "Ask the children to name the stages in the life of a butterfly or a frog."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "Explore Life cycles in pairs. Choose two different animals, and note each stage.",
+            "full": "Explore Life cycles in pairs. Choose two different animals, and note each stage."
+          }
+        ],
+        [
+          10,
+          {
+            "easy": "Play Whose egg? together. Talk about why eggs look so different.",
+            "full": "Play Whose egg? together. Talk about why eggs look so different."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "Draw the two life cycles in the six boxes. Colour the stages that match.",
+            "full": "Draw the two life cycles in the six boxes. Colour the stages that match."
+          }
+        ],
+        [
+          5,
+          {
+            "easy": "Share one difference with the class.",
+            "full": "Share one difference with the class."
+          }
+        ]
+      ],
+      "talk": [
+        {
+          "easy": "Why do some animals lay thousands of eggs?",
+          "full": "Why do some animals lay thousands of eggs?"
+        },
+        {
+          "easy": "What does a parent do in each life cycle?",
+          "full": "What does a parent do in each life cycle?"
+        },
+        {
+          "easy": "Which stage is the most dangerous, and why?",
+          "full": "Which stage is the most dangerous, and why?"
+        }
+      ],
+      "support": {
+        "easy": "Give the names of the stages to match to pictures.",
+        "full": "Give the names of the stages to match to pictures."
+      },
+      "stretch": {
+        "easy": "Compare a mammal with a fish, and explain the difference in the number of young.",
+        "full": "Compare a mammal with a fish, and explain the difference in the number of young."
+      }
+    },
+    {
+      "id": "adapt",
+      "name": {
+        "easy": "Built for the place",
+        "full": "Built for the place"
+      },
+      "topic": {
+        "easy": "Adaptation",
+        "full": "Adaptation"
+      },
+      "years": "6",
+      "time": 60,
+      "site": "antarctic",
+      "open": "F121",
+      "aim": [
+        {
+          "easy": "name features that help an animal to live in its habitat",
+          "full": "name features that help an animal to live in its habitat"
+        },
+        {
+          "easy": "explain how a feature helps, with evidence from a test",
+          "full": "explain how a feature helps, with evidence from a test"
+        }
+      ],
+      "ready": [
+        {
+          "easy": "Print Kitchen science: A glove of blubber.",
+          "full": "Print Kitchen science: A glove of blubber."
+        },
+        {
+          "easy": "Have bowls, ice, food bags and vegetable fat ready. Check for allergies.",
+          "full": "Have bowls, ice, food bags and vegetable fat ready. Check for allergies."
+        }
+      ],
+      "plan": [
+        [
+          5,
+          {
+            "easy": "Show an emperor penguin and a clownfish. Ask what would happen if they swapped homes.",
+            "full": "Show an emperor penguin and a clownfish. Ask what would happen if they swapped homes."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Explore the Antarctic Peninsula Dive Site. Note one feature of each Creature, and what it is for.",
+            "full": "Explore the Antarctic Peninsula Dive Site. Note one feature of each Creature, and what it is for."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "Test the glove of blubber in groups. Predict first, then compare the two hands. Hands come out as soon as they feel too cold.",
+            "full": "Test the glove of blubber in groups. Predict first, then compare the two hands. Hands come out as soon as they feel too cold."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Design a creature for one Zone of the sea in the Design a creature activity, and give a reason for each part.",
+            "full": "Design a creature for one Zone of the sea in the Design a creature activity, and give a reason for each part."
+          }
+        ],
+        [
+          5,
+          {
+            "easy": "Point to one feature on a partner’s creature, and ask how it helps.",
+            "full": "Point to one feature on a partner’s creature, and ask how it helps."
+          }
+        ]
+      ],
+      "talk": [
+        {
+          "easy": "Is the penguin warm because it chose to grow blubber? How do such features come about?",
+          "full": "Is the penguin warm because it chose to grow blubber? How do such features come about?"
+        },
+        {
+          "easy": "Which feature would be a problem somewhere else?",
+          "full": "Which feature would be a problem somewhere else?"
+        },
+        {
+          "easy": "How was our test fair, and how was it not?",
+          "full": "How was our test fair, and how was it not?"
+        }
+      ],
+      "support": {
+        "easy": "Offer a list of features to match to jobs.",
+        "full": "Offer a list of features to match to jobs."
+      },
+      "stretch": {
+        "easy": "Explain how small differences between parents and young can lead to change over a very long time.",
+        "full": "Explain how small differences between parents and young can lead to change over a very long time."
+      }
+    },
+    {
+      "id": "light",
+      "name": {
+        "easy": "Light, water and pushes",
+        "full": "Light, water and pushes"
+      },
+      "topic": {
+        "easy": "Light and forces",
+        "full": "Light and forces"
+      },
+      "years": "5, 6",
+      "time": 60,
+      "site": "deep",
+      "open": "F172",
+      "aim": [
+        {
+          "easy": "describe how water resistance slows things that move",
+          "full": "describe how water resistance slows things that move"
+        },
+        {
+          "easy": "explain why a red animal looks dark in deep water",
+          "full": "explain why a red animal looks dark in deep water"
+        }
+      ],
+      "ready": [
+        {
+          "easy": "Open the class link once on each device.",
+          "full": "Open the class link once on each device."
+        },
+        {
+          "easy": "Have a deep tray of water, modelling clay and string ready, with towels.",
+          "full": "Have a deep tray of water, modelling clay and string ready, with towels."
+        }
+      ],
+      "plan": [
+        [
+          5,
+          {
+            "easy": "Pull a hand through water, first flat and then sideways. Ask which was harder.",
+            "full": "Pull a hand through water, first flat and then sideways. Ask which was harder."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Shape equal lumps of clay in three ways. Pull each one through the tray, and compare.",
+            "full": "Shape equal lumps of clay in three ways. Pull each one through the tray, and compare."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "Test shapes in the Submarine designer. Change one thing at a time, and write down the top speed.",
+            "full": "Test shapes in the Submarine designer. Change one thing at a time, and write down the top speed."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Open the Photo editor and look at the practice picture. Bring back the red, and read how much light is left at that depth.",
+            "full": "Open the Photo editor and look at the practice picture. Bring back the red, and read how much light is left at that depth."
+          }
+        ],
+        [
+          5,
+          {
+            "easy": "Finish the sentence: a red animal is hard to see in deep water because…",
+            "full": "Finish the sentence: a red animal is hard to see in deep water because…"
+          }
+        ]
+      ],
+      "talk": [
+        {
+          "easy": "What shape do fast swimmers have in common?",
+          "full": "What shape do fast swimmers have in common?"
+        },
+        {
+          "easy": "Which colour of light goes deepest?",
+          "full": "Which colour of light goes deepest?"
+        },
+        {
+          "easy": "Why is it a good idea to change only one thing at a time?",
+          "full": "Why is it a good idea to change only one thing at a time?"
+        }
+      ],
+      "support": {
+        "easy": "Record results in a table that is already drawn.",
+        "full": "Record results in a table that is already drawn."
+      },
+      "stretch": {
+        "easy": "Plot shape against speed, and explain a result that was a surprise.",
+        "full": "Plot shape against speed, and explain a result that was a surprise."
+      }
+    },
+    {
+      "id": "change",
+      "name": {
+        "easy": "A changing sea",
+        "full": "A changing sea"
+      },
+      "topic": {
+        "easy": "Changing environments",
+        "full": "Changing environments"
+      },
+      "years": "4",
+      "time": 60,
+      "site": "arctic",
+      "open": "F177",
+      "aim": [
+        {
+          "easy": "explain that habitats can change, and that this can harm living things",
+          "full": "explain that habitats can change, and that this can harm living things"
+        },
+        {
+          "easy": "describe one thing that people do that helps",
+          "full": "describe one thing that people do that helps"
+        }
+      ],
+      "ready": [
+        {
+          "easy": "Print Pledge cards, one sheet between two.",
+          "full": "Print Pledge cards, one sheet between two."
+        },
+        {
+          "easy": "Prepare the shell in vinegar from Kitchen science the day before.",
+          "full": "Prepare the shell in vinegar from Kitchen science the day before."
+        }
+      ],
+      "plan": [
+        [
+          5,
+          {
+            "easy": "Look at the shell that stood in vinegar. Ask what has changed.",
+            "full": "Look at the shell that stood in vinegar. Ask what has changed."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Explore the Arctic sea ice Dive Site. Note which animals need the ice, and what for.",
+            "full": "Explore the Arctic sea ice Dive Site. Note which animals need the ice, and what for."
+          }
+        ],
+        [
+          20,
+          {
+            "easy": "Use the Reef builder. Make a change, let some years pass, and describe what happened and why.",
+            "full": "Use the Reef builder. Make a change, let some years pass, and describe what happened and why."
+          }
+        ],
+        [
+          15,
+          {
+            "easy": "Read about people who help in People and the sea. Choose or write a pledge.",
+            "full": "Read about people who help in People and the sea. Choose or write a pledge."
+          }
+        ],
+        [
+          5,
+          {
+            "easy": "Put the pledges on the wall. Nobody has to share theirs.",
+            "full": "Put the pledges on the wall. Nobody has to share theirs."
+          }
+        ]
+      ],
+      "talk": [
+        {
+          "easy": "Which changes are natural, and which are caused by people?",
+          "full": "Which changes are natural, and which are caused by people?"
+        },
+        {
+          "easy": "Who else is affected when one animal moves away?",
+          "full": "Who else is affected when one animal moves away?"
+        },
+        {
+          "easy": "What is already getting better?",
+          "full": "What is already getting better?"
+        }
+      ],
+      "support": {
+        "easy": "Use sentence starters: at first…, then…, because…",
+        "full": "Use sentence starters: at first…, then…, because…"
+      },
+      "stretch": {
+        "easy": "Write advice for the keeper of a reef, with evidence from the Reef builder.",
+        "full": "Write advice for the keeper of a reef, with evidence from the Reef builder."
+      }
+    }
+  ]
+}

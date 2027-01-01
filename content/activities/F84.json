@@ -1,0 +1,140 @@
+{
+  "ui": {
+    "note": {
+      "easy": "Clips and films stay on this device and are never sent anywhere.",
+      "full": "Clips and films stay on this device and are never sent anywhere."
+    },
+    "clips": {
+      "easy": "Your clips and pictures",
+      "full": "Your clips and pictures"
+    },
+    "none": {
+      "easy": "You have no clips yet. Record one on a Dive, or start with a picture.",
+      "full": "You have no clips yet. Record one during a Dive, or start with one of your pictures."
+    },
+    "clip": {
+      "easy": "Clip from {site}, {n} seconds",
+      "full": "Clip from {site}, {n} seconds"
+    },
+    "add": {
+      "easy": "Add to the film: {name}",
+      "full": "Add to the film: {name}"
+    },
+    "addClip": {
+      "easy": "Add to the film",
+      "full": "Add to the film"
+    },
+    "film": {
+      "easy": "Your film",
+      "full": "Your film"
+    },
+    "empty": {
+      "easy": "The film is empty. Add a clip or a picture.",
+      "full": "The film is empty. Add a clip or a picture."
+    },
+    "title": {
+      "easy": "Name of the film",
+      "full": "Name of the film"
+    },
+    "caption": {
+      "easy": "Caption for part {n}",
+      "full": "Caption for part {n}"
+    },
+    "earlier": {
+      "easy": "Move part {n} earlier",
+      "full": "Move part {n} earlier"
+    },
+    "later": {
+      "easy": "Move part {n} later",
+      "full": "Move part {n} later"
+    },
+    "out": {
+      "easy": "Take part {n} out of the film",
+      "full": "Take part {n} out of the film"
+    },
+    "play": {
+      "easy": "Play the film",
+      "full": "Play the film"
+    },
+    "stop": {
+      "easy": "Stop",
+      "full": "Stop"
+    },
+    "space": {
+      "easy": "Your clips use {mb} MB on this device.",
+      "full": "Your clips use {mb} MB on this device."
+    },
+    "del": {
+      "easy": "Delete this clip",
+      "full": "Delete this clip"
+    },
+    "sure": {
+      "easy": "Delete this clip for good?",
+      "full": "Delete this clip for good?"
+    },
+    "yes": {
+      "easy": "Yes, delete",
+      "full": "Yes, delete"
+    },
+    "no": {
+      "easy": "Keep it",
+      "full": "Keep it"
+    },
+    "export": {
+      "easy": "Save the film as a file (for a Grown-up)",
+      "full": "Save the film as a file (for a Grown-up)"
+    },
+    "exportNote": {
+      "easy": "The film is saved as a video file on this device. Think about who will see it before you share it.",
+      "full": "The film is saved as a video file on this device. Think about who will see it before you share it."
+    },
+    "make": {
+      "easy": "Make the video file",
+      "full": "Make the video file"
+    },
+    "making": {
+      "easy": "Making the video. It takes as long as the film: {n}%",
+      "full": "Making the video. It takes as long as the film: {n}%"
+    },
+    "ready": {
+      "easy": "The video file is ready.",
+      "full": "The video file is ready."
+    },
+    "cannot": {
+      "easy": "This browser cannot make video files. You can still play the film here.",
+      "full": "This browser cannot make video files. You can still play the film here."
+    },
+    "gone": {
+      "easy": "This clip has been deleted.",
+      "full": "This clip has been deleted."
+    },
+    "picture": {
+      "easy": "Picture: {name}",
+      "full": "Picture: {name}"
+    },
+    "screen": {
+      "easy": "The film: {title}. Part {n} of {all}. {caption}",
+      "full": "The film: {title}. Part {n} of {all}. {caption}"
+    },
+    "untitled": {
+      "easy": "My ocean film",
+      "full": "My ocean film"
+    },
+    "by": {
+      "easy": "A film made by a Player",
+      "full": "A film made by a Player"
+    },
+    "addPic": {
+      "easy": "Add a picture",
+      "full": "Add a picture"
+    },
+    "tips": {
+      "easy": "Good films start with a question. What will people wonder?",
+      "full": "A good documentary starts with a question, shows what the animal does, and ends with something to think about."
+    },
+    "full": {
+      "easy": "Your film has 24 parts. That is the most it can hold.",
+      "full": "Your film has 24 parts. That is the most it can hold."
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "mariana-snailfish",
+  "name": "Mariana snailfish",
+  "species": "Pseudoliparis swirei",
+  "site": "mariana",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.22,
+    "measure": "long",
+    "text": {
+      "easy": "The biggest are no longer than a ruler.",
+      "full": "Our sources disagree. The largest reach between 23 and 29 centimetres, not counting the tail fin."
+    },
+    "source": "wikipedia-pseudoliparis-swirei"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 6,
+    "depth": [6200, 8000],
+    "speed": 0.5,
+    "shy": 1.5,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is pale and soft. It looks like a big tadpole.",
+    "full": "A pale, tadpole-shaped fish with a large head and a thin tail."
+  },
+  "hint": {
+    "easy": "Look for a pale shape like a tadpole, long before the very bottom.",
+    "full": "Look on the way down, between 6,200 and 8,000 metres, for something pale and tadpole-shaped."
+  },
+  "facts": [
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It is one of the deepest living fish of all.",
+        "full": "It lives about 6,200 to 8,000 metres down, making it one of the deepest-living fish known."
+      },
+      "source": "wikipedia-pseudoliparis-swirei"
+    },
+    {
+      "id": "top",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats tiny animals. Few bigger hunters live so deep.",
+        "full": "It seems to be the top hunter in parts of the trench, where it feeds on tiny crustaceans."
+      },
+      "source": "wikipedia-pseudoliparis-swirei"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "Its eggs are big for a fish. Each is almost 1 cm wide.",
+        "full": "Its eggs are very large for a fish, at almost 1 centimetre across."
+      },
+      "source": "wikipedia-pseudoliparis-swirei"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals that look like shrimps.",
+      "full": "It feeds on small crustaceans, including swarms of amphipods."
+    },
+    "source": "fishbase-pseudoliparis-swirei"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Mariana Trench.",
+      "full": "It is known from the Mariana Trench in the western Pacific Ocean."
+    },
+    "source": "wikipedia-pseudoliparis-swirei"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked how many there are. Scientists see lots of them.",
+      "full": "Not Evaluated, although scientists describe it as abundant in its deep home."
+    },
+    "source": "fishbase-pseudoliparis-swirei"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "Where does this fish live?",
+        "full": "Where was this snailfish discovered?"
+      },
+      "options": [
+        {
+          "easy": "A very deep trench",
+          "full": "The Mariana Trench"
+        },
+        {
+          "easy": "A pond",
+          "full": "A pond"
+        },
+        {
+          "easy": "A coral reef",
+          "full": "A coral reef"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very dark there.",
+        "full": "It is the deepest trench in the sea."
+      },
+      "why": {
+        "easy": "It lives in the Mariana Trench.",
+        "full": "It is known from the Mariana Trench."
+      },
+      "source": "wikipedia-pseudoliparis-swirei"
+    },
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What does it look like?",
+        "full": "Which animal does its shape remind you of?"
+      },
+      "options": [
+        {
+          "easy": "A crab",
+          "full": "A crab"
+        },
+        {
+          "easy": "A tadpole",
+          "full": "A tadpole"
+        },
+        {
+          "easy": "A horse",
+          "full": "A horse"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has a big head and a thin tail.",
+        "full": "Think of a baby frog."
+      },
+      "why": {
+        "easy": "Its head is big and its tail is thin.",
+        "full": "It is pale and shaped like a tadpole."
+      },
+      "source": "wikipedia-pseudoliparis-swirei"
+    },
+    {
+      "id": "egg",
+      "ask": {
+        "easy": "What is special about its eggs?",
+        "full": "What is special about its eggs?"
+      },
+      "options": [
+        {
+          "easy": "They are square",
+          "full": "They are square"
+        },
+        {
+          "easy": "They glow green",
+          "full": "They glow green"
+        },
+        {
+          "easy": "They are very big",
+          "full": "They are very large for a fish"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think about size.",
+        "full": "Think about size."
+      },
+      "why": {
+        "easy": "Each is almost 1 cm wide.",
+        "full": "They are almost 1 centimetre across."
+      },
+      "source": "wikipedia-pseudoliparis-swirei"
+    }
+  ],
+  "eats": ["amphipods"],
+  "traits": ["has fins", "lives in the deep sea", "is pale", "lives in the dark"]
+}

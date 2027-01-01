@@ -1,0 +1,184 @@
+{
+  "id": "european-eel",
+  "name": "European eel",
+  "species": "Anguilla anguilla",
+  "site": "sargasso",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.6,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 60 cm long. That is as long as your arm.",
+      "full": "Adults are typically 45 to 65 centimetres long."
+    },
+    "source": "wikipedia-european-eel"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [10, 40],
+    "speed": 0.7,
+    "shy": 1.8
+  },
+  "look": {
+    "easy": "It is long like a snake. Its sides are silver when it comes here.",
+    "full": "A long, smooth, snake-like fish. Those that return to the sea to breed have silver sides and large eyes."
+  },
+  "hint": {
+    "easy": "Look below the seaweed for something long and silver.",
+    "full": "Look deep below the weed for a long, silvery shape that has come a very long way."
+  },
+  "facts": [
+    {
+      "id": "trip",
+      "text": {
+        "easy": "It swims all the way from Europe to this sea.",
+        "full": "Adult eels leave the rivers of Europe and swim thousands of kilometres to breed in the Sargasso Sea."
+      },
+      "source": "wikipedia-european-eel"
+    },
+    {
+      "id": "river",
+      "text": {
+        "easy": "It lives in rivers for years. Then it goes back to the sea.",
+        "full": "Eels begin life in the ocean and spend most of their lives in rivers and coastal waters. They return to the sea to breed."
+      },
+      "source": "wikipedia-european-eel"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "It changes as it grows up.",
+        "full": "It passes through five stages: larva, glass eel, elver, yellow eel and silver eel."
+      },
+      "source": "wikipedia-european-eel"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Its eyes grow bigger before its long trip.",
+        "full": "When it is ready to breed, its eyes grow larger and its sides turn silver."
+      },
+      "source": "wikipedia-european-eel"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "In rivers it eats worms, fish and small animals.",
+      "full": "In fresh water it eats worms, fish, molluscs and crustaceans, mostly at night."
+    },
+    "source": "wikipedia-european-eel"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Europe's rivers. It lays its eggs in the Sargasso Sea.",
+      "full": "It lives in rivers and coasts around Europe, and breeds in the Sargasso Sea."
+    },
+    "source": "wikipedia-european-eel"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "There are very few now. Dams and fishing make life hard for it.",
+      "full": "Critically Endangered. Dams block its rivers, too many are caught, and a parasite harms it."
+    },
+    "source": "wikipedia-european-eel"
+  },
+  "quiz": [
+    {
+      "id": "trip",
+      "ask": {
+        "easy": "Where does it come from?",
+        "full": "From where do these eels travel to breed?"
+      },
+      "options": [
+        {
+          "easy": "Rivers in Europe",
+          "full": "The rivers of Europe"
+        },
+        {
+          "easy": "The Moon",
+          "full": "Antarctica"
+        },
+        {
+          "easy": "A pond in China",
+          "full": "The deserts of Africa"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name is a clue.",
+        "full": "Its name is a clue."
+      },
+      "why": {
+        "easy": "It swims a very long way.",
+        "full": "They leave the rivers of Europe and cross the Atlantic."
+      },
+      "source": "wikipedia-european-eel"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "What happens to its eyes?",
+        "full": "How do its eyes change when it is ready to breed?"
+      },
+      "options": [
+        {
+          "easy": "They close",
+          "full": "They close up"
+        },
+        {
+          "easy": "They get bigger",
+          "full": "They grow larger"
+        },
+        {
+          "easy": "They turn pink",
+          "full": "They disappear"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has a long, dark trip ahead.",
+        "full": "It has a long, dark trip ahead."
+      },
+      "why": {
+        "easy": "They get bigger before the trip.",
+        "full": "Its eyes grow larger and its sides turn silver."
+      },
+      "source": "wikipedia-european-eel"
+    },
+    {
+      "id": "why",
+      "ask": {
+        "easy": "Why does it come to this sea?",
+        "full": "Why does it swim to the Sargasso Sea?"
+      },
+      "options": [
+        {
+          "easy": "To find snow",
+          "full": "To find ice"
+        },
+        {
+          "easy": "To sleep",
+          "full": "To shelter from rain"
+        },
+        {
+          "easy": "To lay eggs",
+          "full": "To breed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is about babies.",
+        "full": "It is about babies."
+      },
+      "why": {
+        "easy": "It lays its eggs here.",
+        "full": "It breeds in this sea."
+      },
+      "source": "wikipedia-european-eel"
+    }
+  ],
+  "eats": ["worms", "small fish", "crustaceans"],
+  "traits": ["has fins", "is long and thin", "travels very far", "is silver"]
+}

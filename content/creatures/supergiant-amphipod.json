@@ -1,0 +1,187 @@
+{
+  "id": "supergiant-amphipod",
+  "name": "Supergiant amphipod",
+  "species": "Alicella gigantea",
+  "site": "mariana",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.28,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 34 cm long. Its cousins on the beach are smaller than your fingernail!",
+      "full": "It is the largest amphipod in the world, and can reach 34 centimetres."
+    },
+    "source": "d-supergiant"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 6,
+    "depth": [6000, 6800],
+    "speed": 0.35,
+    "shy": 1.2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is white and looks like a giant shrimp with a round back.",
+    "full": "A large, white animal like a shrimp, with a smooth, curved body made of overlapping plates."
+  },
+  "hint": {
+    "easy": "Look near the food on the seabed for something white and much too big.",
+    "full": "Look near the bait on the seabed for a white, shrimp-like animal as long as a ruler."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "No other amphipod is as big.",
+        "full": "It is the world’s largest amphipod, a group of animals like sandhoppers."
+      },
+      "source": "sealifebase-alicella-gigantea"
+    },
+    {
+      "id": "scraps",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats dead animals that sink from above.",
+        "full": "It is mostly a scavenger, and eats dead animals that sink to the seabed."
+      },
+      "source": "d-supergiant"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It lives from 4 to 9 kilometres down.",
+        "full": "It has been found from 3,890 to 8,931 metres down."
+      },
+      "source": "d-supergiant"
+    },
+    {
+      "id": "pouch",
+      "text": {
+        "easy": "The mother carries her eggs in a pouch.",
+        "full": "The female carries her eggs in a pouch."
+      },
+      "source": "d-supergiant"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats dead animals.",
+      "full": "It feeds mostly on dead animals."
+    },
+    "source": "d-supergiant"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deepest parts of many oceans.",
+      "full": "It lives in the deep of all the major oceans. More than half of the seabed of the world may suit it."
+    },
+    "source": "d-supergiant"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-alicella-gigantea"
+  },
+  "quiz": [
+    {
+      "id": "big",
+      "ask": {
+        "easy": "Why is it called supergiant?",
+        "full": "Why is it called supergiant?"
+      },
+      "options": [
+        {
+          "easy": "It is much bigger than its cousins",
+          "full": "It is much bigger than its cousins"
+        },
+        {
+          "easy": "It can lift a car",
+          "full": "It can lift a car"
+        },
+        {
+          "easy": "It is as big as a whale",
+          "full": "It is as big as a whale"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Most amphipods are tiny.",
+        "full": "Most amphipods are tiny."
+      },
+      "why": {
+        "easy": "It is the biggest amphipod in the world.",
+        "full": "It is the biggest amphipod in the world."
+      },
+      "source": "d-supergiant"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What does it eat most?"
+      },
+      "options": [
+        {
+          "easy": "Dead animals",
+          "full": "Dead animals"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Live whales",
+          "full": "Live whales"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They sink down from above.",
+        "full": "They sink down from above."
+      },
+      "why": {
+        "easy": "It eats dead animals that fall to the seabed.",
+        "full": "It eats dead animals that fall to the seabed."
+      },
+      "source": "d-supergiant"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where does the mother keep her eggs?",
+        "full": "Where does the mother keep her eggs?"
+      },
+      "options": [
+        {
+          "easy": "In a pouch",
+          "full": "In a pouch"
+        },
+        {
+          "easy": "In a nest",
+          "full": "In a nest"
+        },
+        {
+          "easy": "Under a rock",
+          "full": "Under a rock"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "A kangaroo has one too.",
+        "full": "A kangaroo has one too."
+      },
+      "why": {
+        "easy": "She carries them in a pouch.",
+        "full": "She carries them in a pouch."
+      },
+      "source": "d-supergiant"
+    }
+  ],
+  "eats": ["dead animals"],
+  "traits": ["has a hard skin", "is white", "lives in the deep", "lives in the dark"],
+  "say": "AM-fi-pod"
+}

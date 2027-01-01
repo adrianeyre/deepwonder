@@ -1,0 +1,189 @@
+{
+  "id": "leopard-seal",
+  "name": "Leopard seal",
+  "species": "Hydrurga leptonyx",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 metres long. That is longer than a table-tennis table.",
+      "full": "Females average about 3 metres in length, and males about 2.8 metres."
+    },
+    "source": "aad-leopard-seal"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [1, 60],
+    "speed": 2,
+    "shy": 4,
+    "breath": 75,
+    "special": ["hunt"],
+    "haulsOut": true,
+    "hunts": "adelie-penguin"
+  },
+  "look": {
+    "easy": "It is long and grey with dark spots, like a leopard. Its head is big.",
+    "full": "A long, slim body, silver below and dark grey above, with leopard-like spots and a large head."
+  },
+  "hint": {
+    "easy": "Look near the edge of the ice for a long, spotty swimmer.",
+    "full": "Search the water at the edge of the ice, where a long, spotted shape may be waiting quietly."
+  },
+  "facts": [
+    {
+      "id": "hunt",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It is a skilled hunter. It waits by the ice and catches penguins to eat.",
+        "full": "It waits near the edge of the ice, almost completely under water, and catches penguins as they swim. This is how it gets some of its food."
+      },
+      "source": "w-leopard-seal"
+    },
+    {
+      "id": "krill",
+      "text": {
+        "easy": "It eats tiny krill too. Its back teeth work like a sieve.",
+        "full": "Its back teeth lock together to make a sieve. It sucks in krill and strains them from the water."
+      },
+      "source": "hocking-2017-feeding"
+    },
+    {
+      "id": "song",
+      "text": {
+        "easy": "In summer it sings under the water. Sometimes it sings upside down!",
+        "full": "Leopard seals make trills and hoots under water in summer. When singing, they hang upside down and rock from side to side."
+      },
+      "source": "w-leopard-seal"
+    },
+    {
+      "id": "alone",
+      "text": {
+        "easy": "It lives alone most of the time.",
+        "full": "Leopard seals spend most of their lives alone, except for mothers with a new pup."
+      },
+      "source": "adw-leopard-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill, fish, squid, penguins and other seals.",
+      "full": "Krill, fish, squid, penguins and other seals. Young ones eat mostly krill, squid and fish."
+    },
+    "source": "w-leopard-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the icy sea around Antarctica.",
+      "full": "The pack ice around Antarctica, although a few wander further north."
+    },
+    "source": "aad-leopard-seal"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are many of them, but they are hard to count.",
+      "full": "Least Concern. They are hard to count, because they spend so much time under water."
+    },
+    "source": "w-leopard-seal"
+  },
+  "quiz": [
+    {
+      "id": "krill",
+      "ask": {
+        "easy": "What are its back teeth good for?",
+        "full": "How do its back teeth help it to eat krill?"
+      },
+      "options": [
+        {
+          "easy": "They light up",
+          "full": "They glow"
+        },
+        {
+          "easy": "They are a sieve",
+          "full": "They work as a sieve"
+        },
+        {
+          "easy": "They sing",
+          "full": "They make sounds"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Water goes out, and food stays in.",
+        "full": "Think of draining peas."
+      },
+      "why": {
+        "easy": "Water goes out and the krill stay in.",
+        "full": "They lock together to strain krill from the water."
+      },
+      "source": "hocking-2017-feeding"
+    },
+    {
+      "id": "song",
+      "ask": {
+        "easy": "How does it sing?",
+        "full": "What is unusual about the way it sings?"
+      },
+      "options": [
+        {
+          "easy": "Standing on the ice",
+          "full": "Standing on its tail"
+        },
+        {
+          "easy": "Inside a shell",
+          "full": "With its nose in the sand"
+        },
+        {
+          "easy": "Upside down in the water",
+          "full": "Hanging upside down under water"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its tail is up!",
+        "full": "Imagine singing in a handstand."
+      },
+      "why": {
+        "easy": "It hangs upside down and rocks from side to side.",
+        "full": "It hangs upside down and rocks as it sings."
+      },
+      "source": "w-leopard-seal"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why is it called a leopard seal?",
+        "full": "Which feature gives it its name?"
+      },
+      "options": [
+        {
+          "easy": "It has dark spots",
+          "full": "Its dark spots"
+        },
+        {
+          "easy": "It climbs trees",
+          "full": "Its climbing"
+        },
+        {
+          "easy": "It has a long tail",
+          "full": "Its long tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its coat.",
+        "full": "A leopard's coat has the same pattern."
+      },
+      "why": {
+        "easy": "Its spots look like a leopard's.",
+        "full": "Its coat has a leopard-like pattern of dark spots."
+      },
+      "source": "nhm-leopard-seal"
+    }
+  ],
+  "eats": ["krill", "small fish", "squid", "adelie-penguin", "emperor-penguin", "weddell-seal"],
+  "traits": ["breathes air", "is a mammal", "has flippers", "has spots", "lives in cold water", "lives alone"]
+}

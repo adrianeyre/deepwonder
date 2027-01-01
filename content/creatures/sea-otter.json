@@ -1,0 +1,196 @@
+{
+  "id": "sea-otter",
+  "name": "Sea otter",
+  "species": "Enhydra lutris",
+  "site": "kelp",
+  "group": "mammal",
+  "size": {
+    "metres": 1.3,
+    "measure": "long",
+    "text": {
+      "easy": "A sea otter is a bit more than 1 m long.",
+      "full": "Males are usually 1.2 to 1.5 metres long, and females are 1 to 1.4 metres."
+    },
+    "source": "wikipedia-sea-otter"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [1, 20],
+    "speed": 1.2,
+    "shy": 2,
+    "breath": 60,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has thick brown fur, a round face and whiskers.",
+    "full": "Thick, dark brown fur, a round whiskered face, and webbed back feet."
+  },
+  "hint": {
+    "easy": "Look up. Someone furry may be lying on their back at the top.",
+    "full": "Look towards the surface, where the kelp spreads out. Someone furry may be floating there on its back."
+  },
+  "facts": [
+    {
+      "id": "fur",
+      "text": {
+        "easy": "It has the most tightly packed fur of any animal. The fur keeps it warm.",
+        "full": "A sea otter has the densest fur of any animal. Unlike other marine mammals it has no thick layer of blubber, so its fur keeps it warm."
+      },
+      "source": "mba-sea-otter"
+    },
+    {
+      "id": "float",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It floats on its back at the top of the water.",
+        "full": "At the surface, a sea otter usually floats on its back and paddles with its feet and tail."
+      },
+      "source": "wikipedia-sea-otter"
+    },
+    {
+      "id": "tool",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can use a rock to open a hard shell.",
+        "full": "A sea otter may use a rock to crack open prey such as clams and crabs. Few other mammals use tools."
+      },
+      "source": "wikipedia-sea-otter"
+    },
+    {
+      "id": "pocket",
+      "text": {
+        "easy": "It has a pocket of loose skin under each arm. It keeps food there.",
+        "full": "Loose skin under each forearm works like a pocket. The otter stores food there during a dive, which leaves its paws free."
+      },
+      "source": "mba-sea-otter"
+    },
+    {
+      "id": "kelp",
+      "text": {
+        "easy": "Otters eat urchins, and urchins eat kelp. So otters help the kelp to grow.",
+        "full": "Sea otters eat the urchins that graze on kelp. Where otters are healthy, kelp forests can flourish."
+      },
+      "source": "mba-sea-otter"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, snails, urchins, clams and mussels.",
+      "full": "Sea otters eat invertebrates such as crabs, snails, urchins, clams, abalone and mussels."
+    },
+    "source": "mba-sea-otter"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives along the coast of the North Pacific Ocean.",
+      "full": "Sea otters live along the northern and eastern coasts of the North Pacific, from Russia to California."
+    },
+    "source": "wikipedia-sea-otter"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "People once hunted them for their fur. Now they need our care.",
+      "full": "Endangered. Hunting for fur left only 1,000 to 2,000 by 1911. Numbers have grown since hunting was banned."
+    },
+    "source": "wikipedia-sea-otter"
+  },
+  "quiz": [
+    {
+      "id": "warm",
+      "ask": {
+        "easy": "What keeps a sea otter warm?",
+        "full": "How does a sea otter stay warm in cold water?"
+      },
+      "options": [
+        {
+          "easy": "Thick fur",
+          "full": "Its very dense fur"
+        },
+        {
+          "easy": "Feathers",
+          "full": "A coat of feathers"
+        },
+        {
+          "easy": "A shell",
+          "full": "A hard shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is soft and fluffy.",
+        "full": "Think of something soft that traps air."
+      },
+      "why": {
+        "easy": "It has the most tightly packed fur of any animal.",
+        "full": "It has the densest fur in the animal kingdom, instead of thick blubber."
+      },
+      "source": "mba-sea-otter"
+    },
+    {
+      "id": "rock",
+      "ask": {
+        "easy": "What can a sea otter do with a rock?",
+        "full": "Why might a sea otter pick up a rock?"
+      },
+      "options": [
+        {
+          "easy": "Sleep on it",
+          "full": "To sleep on"
+        },
+        {
+          "easy": "Open a shell",
+          "full": "To crack open its food"
+        },
+        {
+          "easy": "Build a house",
+          "full": "To build a nest"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Its food can be very hard outside.",
+        "full": "Clams and crabs have hard coverings."
+      },
+      "why": {
+        "easy": "The rock helps it to open its food.",
+        "full": "It uses the rock as a tool to open hard-shelled prey."
+      },
+      "source": "mba-sea-otter"
+    },
+    {
+      "id": "kelp",
+      "ask": {
+        "easy": "How do sea otters help the kelp?",
+        "full": "How do sea otters help a kelp forest?"
+      },
+      "options": [
+        {
+          "easy": "They water it",
+          "full": "They water it"
+        },
+        {
+          "easy": "They plant it",
+          "full": "They plant seeds"
+        },
+        {
+          "easy": "They eat urchins",
+          "full": "They eat the urchins that graze on it"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Something spiny eats the kelp.",
+        "full": "A spiny animal eats a lot of kelp."
+      },
+      "why": {
+        "easy": "Fewer urchins means more kelp.",
+        "full": "By eating urchins, otters stop them from clearing the kelp."
+      },
+      "source": "mba-sea-otter"
+    }
+  ],
+  "eats": ["purple-sea-urchin", "crab", "clam", "snail"],
+  "traits": ["has fur", "breathes air", "floats on its back", "uses tools", "lives in cold water"]
+}

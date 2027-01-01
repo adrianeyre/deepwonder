@@ -1,0 +1,241 @@
+{
+  "first": {
+    "easy": "This harbour is made up.",
+    "full": "The harbour of Marisel is invented. Real sunken towns gave us the idea."
+  },
+  "courses": [
+    {
+      "id": "marisel",
+      "name": {
+        "easy": "The harbour of Marisel",
+        "full": "The harbour of Marisel"
+      },
+      "about": {
+        "easy": "Swim through an old town under the sea.",
+        "full": "Swim along the quay, through a gate and past fallen columns."
+      },
+      "label": {
+        "easy": "An invented harbour",
+        "full": "An invented harbour"
+      },
+      "site": "scotland",
+      "way": "scuba",
+      "start": [-20, 4.4, 40],
+      "face": 0,
+      "bare": true,
+      "flora": ["rock", "wrack"],
+      "water": {
+        "colour": "#14719c",
+        "visibility": 38,
+        "sky": "sun"
+      },
+      "only": ["cuckoo-wrasse"],
+      "pads": [[-20, 16, 30, -8]],
+      "props": [
+        {
+          "name": "harbour-wall",
+          "at": [-38, 1.1, 26],
+          "scale": 7,
+          "solid": 1.2
+        },
+        {
+          "name": "harbour-wall",
+          "at": [-31, 1.1, 26],
+          "scale": 7,
+          "solid": 1.2
+        },
+        {
+          "name": "harbour-wall",
+          "at": [-10, 1.1, 26],
+          "scale": 7,
+          "solid": 1.2
+        },
+        {
+          "name": "harbour-wall",
+          "at": [-3, 1.1, 26],
+          "scale": 7,
+          "solid": 1.2
+        },
+        {
+          "name": "arch",
+          "at": [-20, 3.1, 26],
+          "scale": 6.4
+        },
+        {
+          "name": "column",
+          "at": [-28, 2.4, 17],
+          "scale": 5.2,
+          "solid": 0.6
+        },
+        {
+          "name": "column",
+          "at": [-28, 2.4, 9],
+          "scale": 5.2,
+          "solid": 0.6
+        },
+        {
+          "name": "column",
+          "at": [-12, 2.4, 17],
+          "scale": 5.2,
+          "solid": 0.6
+        },
+        {
+          "name": "column",
+          "at": [-12, 2.4, 9],
+          "scale": 5.2,
+          "solid": 0.6
+        },
+        {
+          "name": "column-broken",
+          "at": [-12, 0.5, 1],
+          "turn": 20,
+          "scale": 5
+        },
+        {
+          "name": "column-broken",
+          "at": [-27, 0.5, 2],
+          "turn": 100,
+          "scale": 5
+        },
+        {
+          "name": "amphora",
+          "at": [-17, 0.5, 6],
+          "scale": 1.1
+        },
+        {
+          "name": "amphora",
+          "at": [-16, 0.3, 5],
+          "tilt": 80,
+          "turn": 40,
+          "scale": 1
+        },
+        {
+          "name": "amphora",
+          "at": [-24.4, 0.5, 12],
+          "scale": 1.1
+        },
+        {
+          "name": "anchor",
+          "at": [-8, 1, 18],
+          "tilt": 50,
+          "scale": 2.2
+        },
+        {
+          "name": "harbour-wall",
+          "at": [-20, 1.1, -6],
+          "scale": 8,
+          "solid": 1.2
+        }
+      ],
+      "visitors": [
+        {
+          "creature": "cuckoo-wrasse",
+          "at": [-20, 2.4, 12],
+          "radius": 12
+        },
+        {
+          "creature": "loggerhead-turtle",
+          "at": [-16, 4, 8],
+          "count": 1,
+          "radius": 14
+        },
+        {
+          "creature": "common-dolphin",
+          "at": [-20, 5, 0],
+          "count": 4,
+          "radius": 26
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-20, 2.6, 26],
+          "text": {
+            "easy": "Swim through the gate.",
+            "full": "Swim through the arch. Boats once passed beside it."
+          },
+          "radius": 3
+        },
+        {
+          "kind": "go",
+          "at": [-20, 2.6, 13],
+          "text": {
+            "easy": "You are in the middle of the town.",
+            "full": "You are between the columns of a market. Look for the grooves cut into the stone."
+          },
+          "radius": 3.4
+        },
+        {
+          "kind": "photo",
+          "at": [-17, 0.5, 6],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "Find a tall jar with two handles. Take its photo.",
+            "full": "Find the tall jars that once held oil or wine. Photograph one, and leave it standing."
+          },
+          "hint": {
+            "easy": "Look near the fallen column.",
+            "full": "Look on the sand, just past the columns."
+          }
+        },
+        {
+          "kind": "photo",
+          "at": [-8, 1, 18],
+          "quiet": true,
+          "radius": 8,
+          "text": {
+            "easy": "Find the anchor. Take its photo.",
+            "full": "Find the anchor by the quay, and photograph it where it lies."
+          },
+          "hint": {
+            "easy": "Look to the east, near the wall.",
+            "full": "It is east of the gate, just inside the wall."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Everything stays where it is. That is how we learn the story of a town.",
+          "full": "Everything stays where it lies. The place where a thing is found is part of its story."
+        },
+        "source": "d-heritage",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Pavlopetri in Greece is a real sunken town. It is about 5,000 years old.",
+        "full": "Pavlopetri, in Greece, is about 5,000 years old. Its streets and buildings can still be traced in 3 to 4 metres of water."
+      },
+      "source": "d-pavlopetri",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Thonis-Heracleion was a real port in Egypt. It sank into the sea.",
+        "full": "Thonis-Heracleion was a great port at the mouth of the Nile, with a large temple at its centre. It now lies under the sea."
+      },
+      "source": "d-heracleion",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Part of Baiae in Italy sank slowly. Now it is a park under the sea.",
+        "full": "The land under Baiae, a Roman town in Italy, sank slowly because of volcanic activity. Its fine buildings are now protected in an underwater park."
+      },
+      "source": "d-baiae",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "An earthquake sank part of Port Royal in 1692.",
+        "full": "Port Royal in Jamaica was destroyed by an earthquake and a tsunami on 7 June 1692."
+      },
+      "source": "d-portroyal",
+      "fact": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-all
+.cache
+test-results
+playwright-report
+*.local
+.DS_Store
+bench-results
+.impeccable
+.sizes
+__pycache__

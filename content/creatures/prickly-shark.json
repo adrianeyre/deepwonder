@@ -1,0 +1,185 @@
+{
+  "id": "prickly-shark",
+  "name": "Prickly shark",
+  "species": "Echinorhinus cookei",
+  "site": "seamount",
+  "group": "shark or ray",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 4 m long. That is as long as a car.",
+      "full": "It can grow to 4 metres long."
+    },
+    "source": "wikipedia-prickly-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 3,
+    "depth": [100, 200],
+    "speed": 0.7,
+    "shy": 3,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is dark and thick, with tiny prickles all over.",
+    "full": "A stout, dark shark covered with tiny thorn-like scales, with two small fins far back near its tail."
+  },
+  "hint": {
+    "easy": "Go down to the dark, cool part. Look near the bottom.",
+    "full": "Take the Submarine below 100 metres, and look near the bottom for a slow, dark shape."
+  },
+  "facts": [
+    {
+      "id": "prickles",
+      "text": {
+        "easy": "Its skin has tiny prickles, like thorns.",
+        "full": "Its skin is covered with tiny thorn-like scales called denticles, which give it its name."
+      },
+      "source": "wikipedia-prickly-shark"
+    },
+    {
+      "id": "cool",
+      "text": {
+        "easy": "It likes cool, deep water.",
+        "full": "It prefers cool water. In warm parts of the world it is mostly found below 100 metres."
+      },
+      "source": "wikipedia-prickly-shark"
+    },
+    {
+      "id": "slow",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It is slow. It may suck its food into its mouth.",
+        "full": "It moves slowly, so scientists think that it catches food by sucking it into its mouth."
+      },
+      "source": "wikipedia-prickly-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and octopus.",
+      "full": "It eats many kinds of fish, including other sharks, as well as octopus and squid."
+    },
+    "source": "fishbase-echinorhinus-cookei"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Pacific Ocean. It lives near Cocos Island.",
+      "full": "It lives in the Pacific Ocean. Scientists in submarines have seen it at Cocos Island."
+    },
+    "source": "long-2011-prickly-shark"
+  },
+  "status": {
+    "code": "DD",
+    "text": {
+      "easy": "Scientists do not know enough about it yet.",
+      "full": "Data Deficient. Scientists do not yet know enough to say how it is doing."
+    },
+    "source": "wikipedia-prickly-shark"
+  },
+  "quiz": [
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "What is its skin like?",
+        "full": "What covers its skin?"
+      },
+      "options": [
+        {
+          "easy": "Prickly",
+          "full": "Tiny thorn-like scales"
+        },
+        {
+          "easy": "Fluffy",
+          "full": "Soft fur"
+        },
+        {
+          "easy": "Wet leaves",
+          "full": "Feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name tells you.",
+        "full": "Its name tells you."
+      },
+      "why": {
+        "easy": "It has tiny prickles.",
+        "full": "Its thorn-like scales are called denticles."
+      },
+      "source": "wikipedia-prickly-shark"
+    },
+    {
+      "id": "water",
+      "ask": {
+        "easy": "What kind of water does it like?",
+        "full": "Which kind of water does it prefer?"
+      },
+      "options": [
+        {
+          "easy": "Hot",
+          "full": "Warm, shallow pools"
+        },
+        {
+          "easy": "Cool and deep",
+          "full": "Cool, deep water"
+        },
+        {
+          "easy": "Frozen",
+          "full": "Fast rivers"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You had to go down to find it.",
+        "full": "You had to go down to find it."
+      },
+      "why": {
+        "easy": "It likes cool, deep water.",
+        "full": "In warm regions it mostly stays below 100 metres."
+      },
+      "source": "wikipedia-prickly-shark"
+    },
+    {
+      "id": "know",
+      "ask": {
+        "easy": "What do scientists still need to do?",
+        "full": "What does \"Data Deficient\" mean?"
+      },
+      "options": [
+        {
+          "easy": "Give it a hat",
+          "full": "It is a robot"
+        },
+        {
+          "easy": "Teach it to swim",
+          "full": "It is very common"
+        },
+        {
+          "easy": "Learn more about it",
+          "full": "Scientists need to learn more"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "There is a lot we do not know.",
+        "full": "There is a lot we do not know."
+      },
+      "why": {
+        "easy": "No one knows how many there are.",
+        "full": "There is not enough information to judge how it is doing."
+      },
+      "source": "wikipedia-prickly-shark"
+    }
+  ],
+  "eats": ["fish", "squid", "octopus"],
+  "traits": [
+    "has fins",
+    "has prickly skin",
+    "lives in deep water",
+    "lives in cool water",
+    "longer than a grown-up"
+  ]
+}

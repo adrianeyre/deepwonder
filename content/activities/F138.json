@@ -1,0 +1,191 @@
+{
+  "ui": {
+    "days": {
+      "easy": "Days in the water",
+      "full": "Days in the water"
+    },
+    "day": {
+      "easy": "Day {n}",
+      "full": "Day {n}"
+    },
+    "today": {
+      "easy": "Sea water today",
+      "full": "Sea water today"
+    },
+    "future": {
+      "easy": "More acid sea water",
+      "full": "Sea water in 2100, if nothing changes"
+    },
+    "ph": {
+      "easy": "pH {n}",
+      "full": "pH {n}"
+    },
+    "pic": {
+      "easy": "Two sea butterfly shells after {n} days. The shell in today’s sea water is whole. The other is {s}.",
+      "full": "Two sea butterfly shells after {n} days. In today’s sea water the shell is clear and whole. In more acidic water it is {s}."
+    },
+    "whole": {
+      "easy": "still whole",
+      "full": "still whole"
+    },
+    "cloudy": {
+      "easy": "cloudy",
+      "full": "turning cloudy and rough"
+    },
+    "holes": {
+      "easy": "full of holes",
+      "full": "thin and worn, with ragged edges"
+    },
+    "acid": {
+      "easy": "How acid is it?",
+      "full": "Amount of acid"
+    },
+    "x1": {
+      "easy": "as today",
+      "full": "as today"
+    },
+    "x2": {
+      "easy": "{n} times today",
+      "full": "{n} times today"
+    },
+    "shell": {
+      "easy": "Shell",
+      "full": "Shell"
+    },
+    "cause": {
+      "easy": "Why is the sea changing?",
+      "full": "Why is the sea changing?"
+    },
+    "next": {
+      "easy": "Next",
+      "full": "Next"
+    },
+    "back": {
+      "easy": "Back",
+      "full": "Back"
+    },
+    "hope": {
+      "easy": "What people are doing",
+      "full": "What people are doing"
+    },
+    "causePic": {
+      "easy": "A picture of step {n}: {what}",
+      "full": "A picture of step {n}: {what}"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "We put a tiny shell in more acid sea water for 45 days. What will happen?",
+      "full": "Scientists put a tiny shell in more acidic sea water for 45 days. What will happen to it?"
+    },
+    "options": [
+      {
+        "easy": "Nothing",
+        "full": "Nothing"
+      },
+      {
+        "easy": "It will grow",
+        "full": "It will grow"
+      },
+      {
+        "easy": "It will slowly dissolve",
+        "full": "It will slowly wear away"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said nothing. Move the days and look.",
+        "full": "You predicted no change. Move through the 45 days, and compare."
+      },
+      {
+        "easy": "You said it will grow. Move the days and look.",
+        "full": "You predicted growth. Move through the 45 days, and compare."
+      },
+      {
+        "easy": "You said it will wear away. Move the days and look.",
+        "full": "You predicted that it would wear away. Move through the 45 days, and compare."
+      }
+    ]
+  },
+  "ph": [8.1, 7.8],
+  "result": {
+    "text": {
+      "easy": "This was a real test. After 45 days at pH 7.8, the shell was wearing away.",
+      "full": "This was a real experiment, using empty shells of sea butterflies. The water had a pH of 7.8, which is what is expected for the year 2100 if carbon dioxide keeps rising. After 45 days, the shells were dissolving."
+    },
+    "source": "a-webb-acid",
+    "fact": true
+  },
+  "steps": [
+    {
+      "id": "air",
+      "source": "a-noaa-acid",
+      "text": {
+        "easy": "Cars, ships and factories burn fuel. That puts a gas called carbon dioxide into the air.",
+        "full": "Burning coal, oil and gas puts carbon dioxide into the air."
+      }
+    },
+    {
+      "id": "soak",
+      "source": "a-noaa-acid",
+      "text": {
+        "easy": "The sea soaks up about a third of it.",
+        "full": "The sea soaks up about 30 per cent of the carbon dioxide that is released."
+      }
+    },
+    {
+      "id": "acid",
+      "source": "a-noaa-acid",
+      "text": {
+        "easy": "In the water, the gas makes a weak acid. That makes the sea a little more acid.",
+        "full": "In the water it forms a weak acid. The sea is not turning into strong acid, but it is becoming a little more acidic."
+      }
+    },
+    {
+      "id": "shell",
+      "source": "a-noaa-acid",
+      "text": {
+        "easy": "Now there is less of the stuff that shells are made from. Building a shell gets harder.",
+        "full": "This uses up carbonate, which animals need to build shells and coral skeletons. Building them gets harder, and thin shells can start to dissolve."
+      }
+    }
+  ],
+  "hope": [
+    {
+      "text": {
+        "easy": "Scientists from 66 countries test the sea together, and share what they find.",
+        "full": "Scientists from 66 countries work together to measure the sea’s acidity, and share what they find."
+      },
+      "source": "a-noaa-fish-acid",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "If we make less carbon dioxide, the sea will change less. People all over the world are working on it.",
+        "full": "The best help is to put less carbon dioxide into the air. People all over the world are working on that, with cleaner energy, and ways to travel that use less fuel."
+      },
+      "source": "a-noaa-fish-acid",
+      "fact": true
+    }
+  ],
+  "end": {
+    "easy": "The sea butterfly still has a future. What people do now makes a difference.",
+    "full": "None of this is settled yet. The year 2100 is a long way off, and what people do now makes a difference."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "pH tells you how acid something is. A small step down means a lot more acid.",
+        "full": "A lower pH means more acid. Each whole step is 10 times as much, so going from 8.1 to 7.8 doubles the amount of acid."
+      },
+      "source": "a-webb-acid",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "The days in between are our guess. Scientists saw the start and the end.",
+      "full": "The start and the end follow the experiment. The look of the shell on the days in between is an estimate. The shell in today’s sea water is shown for comparison."
+    }
+  }
+}

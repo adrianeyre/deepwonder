@@ -1,0 +1,279 @@
+{
+  "courses": [
+    {
+      "id": "station",
+      "name": {
+        "easy": "Visit the station",
+        "full": "Visit the station"
+      },
+      "about": {
+        "easy": "Swim to a house under the sea and go inside.",
+        "full": "Swim to a research station on the reef, and come up inside through a pool in its floor."
+      },
+      "label": {
+        "easy": "An invented station, like the real Aquarius",
+        "full": "An invented station, like the real Aquarius"
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [14, 11, 8],
+      "face": 60,
+      "pads": [[32, 0, 13, -19]],
+      "props": [
+        {
+          "name": "station",
+          "at": [32, 2.9, 0],
+          "turn": 90,
+          "scale": 14,
+          "solid": 2.1
+        },
+        {
+          "name": "flora-soft",
+          "at": [25, 0.7, 5],
+          "scale": 1.1
+        },
+        {
+          "name": "flora-table",
+          "at": [40, 0.6, -6],
+          "scale": 2.4
+        },
+        {
+          "name": "coral-brain",
+          "at": [24, 0.5, -5],
+          "scale": 1.4
+        }
+      ],
+      "visitors": [
+        {
+          "creature": "parrotfish",
+          "at": [32, 4, 4],
+          "radius": 9
+        },
+        {
+          "creature": "octopus",
+          "at": [26, 0.3, 4],
+          "count": 1
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [24, 4, 4],
+          "text": {
+            "easy": "Swim to the yellow house.",
+            "full": "Swim towards the lit windows of the station."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "open",
+          "at": [33.4, 0.9, 3.4],
+          "radius": 2.6,
+          "panel": "F66:inside",
+          "mark": "lamp",
+          "text": {
+            "easy": "Swim under the floor. There is a pool that leads inside.",
+            "full": "Swim under the floor to the light. A pool there leads inside, and the air pressure keeps the sea out."
+          },
+          "done": {
+            "text": {
+              "easy": "Welcome aboard!",
+              "full": "Welcome aboard. Leave your fins by the pool."
+            }
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "A real station like this is called Aquarius. It is 20 metres down.",
+          "full": "The real Aquarius station lies 20 metres down beside a coral reef in Florida. Scientists have lived there for about ten days at a time."
+        },
+        "source": "d-aquarius",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "The air inside pushes back on the sea. So the pool does not fill the room.",
+        "full": "The station has an open pool in its floor. The air inside is at the same pressure as the water outside, so the sea does not come in."
+      },
+      "source": "d-habitat",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "People can stay under water for days or weeks.",
+        "full": "After about a day, the body has taken in as much gas as it can hold. Divers can then stay for days or weeks, and need only one slow return to the surface."
+      },
+      "source": "d-aquarius",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "In 1970, Sylvia Earle led a team of women who lived under the sea.",
+        "full": "In the Tektite II project, Sylvia Earle led a team made up entirely of women, who lived and worked under the sea."
+      },
+      "source": "d-tektite",
+      "fact": true
+    }
+  ],
+  "inside": {
+    "text": {
+      "easy": "You are inside! Drag to look around.",
+      "full": "You are inside the station. Drag, or use the arrow keys, to look around."
+    },
+    "looks": [
+      {
+        "id": "pool",
+        "name": {
+          "easy": "The pool",
+          "full": "The pool"
+        },
+        "text": {
+          "easy": "This pool is the front door.",
+          "full": "This is the moon pool. It is the front door, and it never closes."
+        },
+        "source": "d-moonpool",
+        "fact": true
+      },
+      {
+        "id": "bunks",
+        "name": {
+          "easy": "The beds",
+          "full": "The beds"
+        },
+        "text": {
+          "easy": "Six people can sleep here.",
+          "full": "The real station has room for six: four scientists and two technicians."
+        },
+        "source": "d-aquarius",
+        "fact": true
+      },
+      {
+        "id": "window",
+        "name": {
+          "easy": "The window",
+          "full": "The window"
+        },
+        "text": {
+          "easy": "Fish look in at you!",
+          "full": "From here the fish seem to be looking in at you."
+        }
+      },
+      {
+        "id": "desk",
+        "name": {
+          "easy": "The desk",
+          "full": "The desk"
+        },
+        "text": {
+          "easy": "Scientists can work outside for hours each day.",
+          "full": "Living here lets scientists spend far longer at work on the reef than divers who come down from the surface."
+        },
+        "source": "d-aquarius",
+        "fact": true
+      }
+    ],
+    "air": {
+      "ask": {
+        "easy": "Push the air in. What happens to the water in the pool?",
+        "full": "Change the air pressure inside. What happens to the water in the pool?"
+      },
+      "low": {
+        "easy": "Too little air. The sea comes up into the room.",
+        "full": "The pressure is too low, so the sea pushes up into the room."
+      },
+      "right": {
+        "easy": "Just right. The water stays in the pool.",
+        "full": "The air presses down as hard as the sea presses up, so the water stays level."
+      },
+      "high": {
+        "easy": "Too much air. Bubbles escape through the pool.",
+        "full": "The pressure is too high, so bubbles escape through the pool."
+      }
+    },
+    "spot": {
+      "easy": "Look out of the window. Which animal is it?",
+      "full": "Watch the window, and name each animal that swims past."
+    },
+    "day": {
+      "name": {
+        "easy": "Stay for a day",
+        "full": "Stay for a day and a night"
+      },
+      "ask": {
+        "easy": "What do people do all day under the sea? Pick a time.",
+        "full": "People stay here for days at a time. Choose a time of day, and see how they live."
+      },
+      "times": [
+        {
+          "id": "morning",
+          "name": {
+            "easy": "Morning",
+            "full": "Morning"
+          },
+          "text": {
+            "easy": "Breakfast! There is a fridge, hot water and a microwave.",
+            "full": "Breakfast is simple. The real station has a fridge, a sink, instant hot water and a microwave."
+          },
+          "source": "gg-aquarius-fiu",
+          "fact": true
+        },
+        {
+          "id": "day",
+          "name": {
+            "easy": "Daytime",
+            "full": "Daytime"
+          },
+          "text": {
+            "easy": "Time to work on the reef. People who live here can dive for 6 to 9 hours a day.",
+            "full": "Out to work. People who live here can dive for 6 to 9 hours a day. A visitor from the surface has less than about 80 minutes."
+          },
+          "source": "gg-aquarius-noaa",
+          "fact": true
+        },
+        {
+          "id": "evening",
+          "name": {
+            "easy": "Evening",
+            "full": "Evening"
+          },
+          "text": {
+            "easy": "How is there air and light? A big buoy floats above. It makes power and pumps down air.",
+            "full": "Where do the air and the light come from? A buoy floats above the station. It has generators for power, and compressors that pump air down."
+          },
+          "source": "gg-aquarius-noaa",
+          "fact": true
+        },
+        {
+          "id": "night",
+          "name": {
+            "easy": "Night",
+            "full": "Night"
+          },
+          "text": {
+            "easy": "Bedtime. There are six beds. People on land keep watch all night.",
+            "full": "Time to sleep, in one of six bunks. On land, a team watches over the station all day and all night."
+          },
+          "source": "gg-aquarius-about",
+          "fact": true
+        },
+        {
+          "id": "home",
+          "name": {
+            "easy": "Going home",
+            "full": "Going home"
+          },
+          "text": {
+            "easy": "Going home is slow. First they wait inside for 17 hours, so their bodies are ready. Then they swim up.",
+            "full": "Nobody can just swim up. The pressure inside is lowered slowly for 17 hours, while the body lets go of the extra gas. Then everyone swims to the surface."
+          },
+          "source": "gg-aquarius-noaa",
+          "fact": true
+        }
+      ]
+    }
+  }
+}

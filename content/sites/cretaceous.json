@@ -1,0 +1,69 @@
+{
+  "id": "cretaceous",
+  "name": "Late Cretaceous sea",
+  "place": "North America, about 80 million years ago",
+  "release": "1.0",
+  "position": [-99, 39],
+  "ways": ["submarine"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "shelf",
+    "seed": 71,
+    "half": 130,
+    "shallow": 20,
+    "deep": 70
+  },
+  "depthScale": [[70, 180]],
+  "water": {
+    "colour": "#1c6b78",
+    "visibility": 34,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "inoceramid",
+      "count": 2800,
+      "depth": [15, 75]
+    }
+  ],
+  "props": [],
+  "sound": "open",
+  "about": {
+    "easy": "This is a sea from long ago. Scientists worked out how it looked from fossils.",
+    "full": "A reconstruction of the Western Interior Seaway, which once covered the middle of North America. Scientists worked it out from fossils."
+  },
+  "source": "wikipedia-western-interior-seaway",
+  "reconstruction": true,
+  "ago": 80,
+  "facts": [
+    {
+      "id": "not-dinosaurs",
+      "when": "arrive",
+      "text": {
+        "easy": "The big reptiles here look like dinosaurs, but they are not. They were sea reptiles. Dinosaurs were a different group.",
+        "full": "The mosasaur and the elasmosaur were marine reptiles, not dinosaurs. Dinosaurs were a separate group of reptiles that lived at the same time."
+      },
+      "source": "wikipedia-plesiosaur"
+    },
+    {
+      "id": "together",
+      "text": {
+        "easy": "All the animals here lived in this sea at the same time.",
+        "full": "Fossils show that mosasaurs, elasmosaurs, Archelon and ammonites all lived in this sea about 80 million years ago."
+      },
+      "source": "wikipedia-elasmosaurus"
+    },
+    {
+      "id": "clams",
+      "text": {
+        "easy": "The seabed was soft mud. Huge, flat clams lay on it.",
+        "full": "The seabed was soft mud, and few kinds of animal lived on it. Most of it was covered by huge, flat clams called inoceramids, with oysters growing on their shells."
+      },
+      "source": "wikipedia-elasmosaurus"
+    }
+  ],
+  "whyNotScuba": {
+    "easy": "This Dive goes back in time, so we use the Submarine.",
+    "full": "This is an imagined journey back in time, so we travel in the Submarine."
+  }
+}

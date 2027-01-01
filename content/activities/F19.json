@@ -1,0 +1,132 @@
+{
+  "courses": [
+    {
+      "id": "manta",
+      "name": {
+        "easy": "Glide with a manta ray",
+        "full": "Glide with a manta ray"
+      },
+      "about": {
+        "easy": "Swim beside a manta ray. Keep a little space.",
+        "full": "Glide beside a manta ray as it circles over the reef."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [0, 12, -6],
+      "face": 0,
+      "visitors": [
+        {
+          "creature": "manta-ray",
+          "at": [0, 14, -26],
+          "count": 1,
+          "radius": 24
+        }
+      ],
+      "steps": [
+        {
+          "kind": "with",
+          "creature": "manta-ray",
+          "at": [0, 14, -26],
+          "seconds": 30,
+          "radius": 11,
+          "text": {
+            "easy": "Swim beside the manta. You can tap it and we will follow it.",
+            "full": "Swim beside the manta ray and match its speed. You can also tap it, and we will keep pace."
+          },
+          "hint": {
+            "easy": "Follow the arrow. Swim slowly.",
+            "full": "Follow the arrow and swim slowly. If you crowd it, it will move away for a while and then come back."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "A manta must keep swimming. That is how it breathes.",
+          "full": "You kept pace with a manta ray. It has to swim all the time, because that is what pushes water over its gills."
+        },
+        "source": "d-oceanic-manta",
+        "fact": true
+      }
+    },
+    {
+      "id": "humpback",
+      "name": {
+        "easy": "Travel with a humpback whale",
+        "full": "Travel with a humpback whale"
+      },
+      "about": {
+        "easy": "Swim beside a very big whale.",
+        "full": "Travel beside an animal as long as a bus. We stay well clear of its tail."
+      },
+      "site": "antarctic",
+      "way": "scuba",
+      "start": [0, 30, -6],
+      "face": 0,
+      "visitors": [
+        {
+          "creature": "humpback-whale",
+          "at": [0, 40, -34],
+          "count": 1,
+          "radius": 34
+        }
+      ],
+      "steps": [
+        {
+          "kind": "with",
+          "creature": "humpback-whale",
+          "at": [0, 40, -34],
+          "seconds": 40,
+          "radius": 18,
+          "text": {
+            "easy": "Swim beside the whale. You can tap it and we will follow it.",
+            "full": "Swim beside the whale and match its speed. You can also tap it, and we will keep pace."
+          },
+          "hint": {
+            "easy": "Follow the arrow. Swim slowly.",
+            "full": "Follow the arrow and swim slowly. If you crowd it, it will move away for a while and then come back."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Real people must stay about 90 metres away from whales.",
+          "full": "What a journey. In real life, the advice in the USA is to stay at least 100 yards, about 90 metres, from most whales. This is only possible in a game."
+        },
+        "source": "d-noaa-distance",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "We never touch or ride an animal. Touching can hurt it or scare it.",
+        "full": "We never touch or ride an animal, here or in the real sea."
+      }
+    },
+    {
+      "text": {
+        "easy": "A manta ray can swim at 24 kilometres an hour when it wants to.",
+        "full": "A giant manta ray can swim at up to 24 kilometres an hour. It slows right down to feed or to be cleaned."
+      },
+      "source": "d-oceanic-manta",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A humpback whale swims at about 8 to 15 kilometres an hour.",
+        "full": "A humpback whale cruises at about 8 to 15 kilometres an hour. Ours has slowed down for you."
+      },
+      "source": "w-humpback",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Keep back from sea animals. Do not touch them.",
+        "full": "Watch marine animals from a safe, respectful distance, and do not approach or touch them."
+      },
+      "source": "d-noaa-distance",
+      "fact": true
+    }
+  ]
+}

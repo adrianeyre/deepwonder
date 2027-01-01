@@ -1,0 +1,415 @@
+{
+  "how": {
+    "easy": "Press an animal. Then press the group it belongs to. Take as long as you like.",
+    "full": "Choose a Creature, then choose its group. A wrong guess only gets you a clue."
+  },
+  "next": {
+    "easy": "Next set",
+    "full": "Next set"
+  },
+  "set": {
+    "easy": "Choose a set",
+    "full": "Choose a set"
+  },
+  "sets": [
+    {
+      "easy": "First set",
+      "full": "First set"
+    },
+    {
+      "easy": "Tricky ones",
+      "full": "Tricky ones"
+    },
+    {
+      "easy": "Very odd ones",
+      "full": "Very odd ones"
+    }
+  ],
+  "bins": [
+    {
+      "id": "fish",
+      "name": {
+        "easy": "Fish",
+        "full": "Fish"
+      }
+    },
+    {
+      "id": "mammal",
+      "name": {
+        "easy": "Mammals",
+        "full": "Mammals"
+      }
+    },
+    {
+      "id": "bird",
+      "name": {
+        "easy": "Birds",
+        "full": "Birds"
+      }
+    },
+    {
+      "id": "reptile",
+      "name": {
+        "easy": "Reptiles",
+        "full": "Reptiles"
+      }
+    },
+    {
+      "id": "none",
+      "name": {
+        "easy": "No backbone",
+        "full": "Invertebrates (no backbone)"
+      }
+    }
+  ],
+  "items": [
+    [
+      {
+        "id": "clownfish",
+        "creature": "clownfish",
+        "name": {
+          "easy": "Clownfish",
+          "full": "Clownfish"
+        },
+        "bin": "fish",
+        "hint": {
+          "easy": "Look for fins, and gills for breathing in water.",
+          "full": "Does it have gills, fins and a backbone?"
+        },
+        "why": {
+          "easy": "It is a fish. It has gills, fins and scales.",
+          "full": "A clownfish is a bony fish, with gills, fins and scales."
+        },
+        "source": "wikipedia-clownfish"
+      },
+      {
+        "id": "humpback-whale",
+        "creature": "humpback-whale",
+        "name": {
+          "easy": "Humpback whale",
+          "full": "Humpback whale"
+        },
+        "bin": "mammal",
+        "hint": {
+          "easy": "It looks like a fish. But it has to come up to breathe air!",
+          "full": "It has a blowhole, so it must come up for air. What does that tell you?"
+        },
+        "why": {
+          "easy": "Surprise! A whale is a mammal. It breathes air and its babies drink milk.",
+          "full": "A whale is a mammal, not a fish. It breathes air through a blowhole and feeds its calf with milk."
+        },
+        "source": "w-humpback"
+      },
+      {
+        "id": "emperor-penguin",
+        "creature": "emperor-penguin",
+        "name": {
+          "easy": "Emperor penguin",
+          "full": "Emperor penguin"
+        },
+        "bin": "bird",
+        "hint": {
+          "easy": "It cannot fly, but it does have feathers.",
+          "full": "It cannot fly, but look at what covers its body."
+        },
+        "why": {
+          "easy": "A penguin is a bird. It has feathers and lays eggs.",
+          "full": "A penguin is a bird. It has feathers and lays eggs, and its wings work as flippers."
+        },
+        "source": "w-emperor-penguin"
+      },
+      {
+        "id": "green-turtle",
+        "creature": "green-turtle",
+        "name": {
+          "easy": "Green turtle",
+          "full": "Green turtle"
+        },
+        "bin": "reptile",
+        "hint": {
+          "easy": "It breathes air and lays eggs. It has scales, but no fins.",
+          "full": "It breathes air with lungs, and has scaly skin."
+        },
+        "why": {
+          "easy": "A turtle is a reptile. It breathes air and lays eggs on a beach.",
+          "full": "A turtle is a reptile. It has lungs, and females come ashore to lay eggs."
+        },
+        "source": "w-green-turtle"
+      },
+      {
+        "id": "octopus",
+        "creature": "octopus",
+        "name": {
+          "easy": "Octopus",
+          "full": "Octopus"
+        },
+        "bin": "none",
+        "hint": {
+          "easy": "Feel for a backbone. It has none!",
+          "full": "Think about its insides. It has no backbone."
+        },
+        "why": {
+          "easy": "An octopus has no bones at all. It can squeeze into tiny gaps.",
+          "full": "An octopus is a mollusc, a relative of snails. It has no skeleton, so it can squeeze through small gaps."
+        },
+        "source": "w-octopus"
+      },
+      {
+        "id": "shore-crab",
+        "creature": "shore-crab",
+        "name": {
+          "easy": "Shore crab",
+          "full": "Shore crab"
+        },
+        "bin": "none",
+        "hint": {
+          "easy": "Its hard part is on the outside.",
+          "full": "It has a hard case outside, and no bones inside."
+        },
+        "why": {
+          "easy": "A crab has a shell on the outside, and no backbone inside.",
+          "full": "A crab is a crustacean. Its skeleton is on the outside, so it has no backbone."
+        },
+        "source": "marlin-shore-crab"
+      }
+    ],
+    [
+      {
+        "id": "seahorse",
+        "creature": "seahorse",
+        "name": {
+          "easy": "Seahorse",
+          "full": "Seahorse"
+        },
+        "bin": "fish",
+        "hint": {
+          "easy": "It swims standing up. But look for its small fins.",
+          "full": "It has a strange shape, but it breathes with gills and has small fins."
+        },
+        "why": {
+          "easy": "Surprise! A seahorse is a fish. It has gills and little fins.",
+          "full": "A seahorse is a bony fish. It has gills and fins, but bony plates instead of scales."
+        },
+        "source": "w-seahorse"
+      },
+      {
+        "id": "orca",
+        "creature": "orca",
+        "name": {
+          "easy": "Orca",
+          "full": "Orca"
+        },
+        "bin": "mammal",
+        "hint": {
+          "easy": "Does it breathe air, and feed its babies milk?",
+          "full": "It breathes air, and mothers feed their young with milk."
+        },
+        "why": {
+          "easy": "An orca is a mammal. It is the biggest kind of dolphin.",
+          "full": "An orca is a mammal, and the largest member of the dolphin family."
+        },
+        "source": "w-orca"
+      },
+      {
+        "id": "manta-ray",
+        "creature": "manta-ray",
+        "name": {
+          "easy": "Reef manta ray",
+          "full": "Reef manta ray"
+        },
+        "bin": "fish",
+        "hint": {
+          "easy": "It is flat, and it breathes with gills.",
+          "full": "It looks as though it is flying, but it breathes with gills."
+        },
+        "why": {
+          "easy": "A manta ray is a fish. It is a flat cousin of the sharks.",
+          "full": "A manta is a fish related to sharks. Its skeleton is made of cartilage, not bone."
+        },
+        "source": "w-manta"
+      },
+      {
+        "id": "marine-iguana",
+        "creature": "marine-iguana",
+        "name": {
+          "easy": "Marine iguana",
+          "full": "Marine iguana"
+        },
+        "bin": "reptile",
+        "hint": {
+          "easy": "It breathes air and lays eggs. It has scales, but no fins.",
+          "full": "It breathes air with lungs, and has scaly skin."
+        },
+        "why": {
+          "easy": "This is a lizard that swims! Lizards are reptiles.",
+          "full": "It is the only lizard that feeds in the sea, and lizards are reptiles."
+        },
+        "source": "wikipedia-marine-iguana"
+      },
+      {
+        "id": "atlantic-puffin",
+        "creature": "atlantic-puffin",
+        "name": {
+          "easy": "Atlantic puffin",
+          "full": "Atlantic puffin"
+        },
+        "bin": "bird",
+        "hint": {
+          "easy": "Look for feathers.",
+          "full": "It has feathers and lays eggs."
+        },
+        "why": {
+          "easy": "A puffin is a bird. It can fly, and it can swim too.",
+          "full": "A puffin is a bird that flies in the air and also swims under water with its wings."
+        },
+        "source": "wikipedia-atlantic-puffin"
+      },
+      {
+        "id": "common-starfish",
+        "creature": "common-starfish",
+        "name": {
+          "easy": "Common starfish",
+          "full": "Common starfish"
+        },
+        "bin": "none",
+        "hint": {
+          "easy": "It is not really a fish! Feel for a backbone.",
+          "full": "Ignore its name. Does it have a backbone?"
+        },
+        "why": {
+          "easy": "A starfish is not a fish. It has no backbone, and no gills like a fish has.",
+          "full": "Despite its name, a starfish is an echinoderm, related to sea urchins. It has no backbone."
+        },
+        "source": "wikipedia-common-starfish"
+      }
+    ],
+    [
+      {
+        "id": "west-indian-manatee",
+        "creature": "west-indian-manatee",
+        "name": {
+          "easy": "West Indian manatee",
+          "full": "West Indian manatee"
+        },
+        "bin": "mammal",
+        "hint": {
+          "easy": "Does it breathe air, and feed its babies milk?",
+          "full": "It breathes air, and mothers feed their young with milk."
+        },
+        "why": {
+          "easy": "A manatee is a mammal. It comes up for air.",
+          "full": "A manatee is a plant-eating mammal that must come up to breathe."
+        },
+        "source": "wikipedia-west-indian-manatee"
+      },
+      {
+        "id": "european-eel",
+        "creature": "european-eel",
+        "name": {
+          "easy": "European eel",
+          "full": "European eel"
+        },
+        "bin": "fish",
+        "hint": {
+          "easy": "It is long like a snake. But it has gills and a fin.",
+          "full": "It has a snake’s shape, but it has gills and one long fin."
+        },
+        "why": {
+          "easy": "An eel looks like a snake, but it is a fish.",
+          "full": "An eel is a bony fish with a very long body. It breathes with gills."
+        },
+        "source": "wikipedia-european-eel"
+      },
+      {
+        "id": "upside-down-jellyfish",
+        "creature": "upside-down-jellyfish",
+        "name": {
+          "easy": "Upside-down jellyfish",
+          "full": "Upside-down jellyfish"
+        },
+        "bin": "none",
+        "hint": {
+          "easy": "It is soft all through.",
+          "full": "It has no bones, brain or shell."
+        },
+        "why": {
+          "easy": "A jellyfish is not a fish. It has no bones at all.",
+          "full": "A jellyfish is a cnidarian, related to corals and anemones. It has no backbone."
+        },
+        "source": "wikipedia-cassiopea"
+      },
+      {
+        "id": "whale-shark",
+        "creature": "whale-shark",
+        "name": {
+          "easy": "Whale shark",
+          "full": "Whale shark"
+        },
+        "bin": "fish",
+        "hint": {
+          "easy": "It is as big as a whale. But look for gills.",
+          "full": "It has “whale” in its name, but look for gill slits."
+        },
+        "why": {
+          "easy": "A whale shark is a shark, and sharks are fish. It is the biggest fish of all.",
+          "full": "A whale shark is not a whale. It is the largest fish alive, and breathes with gills."
+        },
+        "source": "wikipedia-whale-shark"
+      },
+      {
+        "id": "giant-clam",
+        "creature": "giant-clam",
+        "name": {
+          "easy": "Giant clam",
+          "full": "Giant clam"
+        },
+        "bin": "none",
+        "hint": {
+          "easy": "Feel for a backbone. It has none!",
+          "full": "Think about its insides. It has no backbone."
+        },
+        "why": {
+          "easy": "A clam has two shells and a soft body, with no bones.",
+          "full": "A clam is a mollusc, with a soft body between two shells."
+        },
+        "source": "w-giant-clam"
+      },
+      {
+        "id": "galapagos-penguin",
+        "creature": "galapagos-penguin",
+        "name": {
+          "easy": "Galápagos penguin",
+          "full": "Galápagos penguin"
+        },
+        "bin": "bird",
+        "hint": {
+          "easy": "Look for feathers.",
+          "full": "It has feathers and lays eggs."
+        },
+        "why": {
+          "easy": "It lives where it is hot, but it is still a penguin, and a bird.",
+          "full": "It lives near the equator, but it is a penguin all the same, and penguins are birds."
+        },
+        "source": "wikipedia-galapagos-penguin"
+      },
+      {
+        "id": "loggerhead-turtle",
+        "creature": "loggerhead-turtle",
+        "name": {
+          "easy": "Loggerhead turtle",
+          "full": "Loggerhead turtle"
+        },
+        "bin": "reptile",
+        "hint": {
+          "easy": "It breathes air and lays eggs. It has scales, but no fins.",
+          "full": "It breathes air with lungs, and has scaly skin."
+        },
+        "why": {
+          "easy": "A sea turtle is a reptile, even though it lives in the sea.",
+          "full": "Sea turtles are reptiles. They live at sea, but breathe air with lungs."
+        },
+        "source": "wikipedia-loggerhead-sea-turtle"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "humpback-whale",
+  "name": "Humpback whale",
+  "species": "Megaptera novaeangliae",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 14.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is longer than a bus.",
+      "full": "Adults are generally 14 to 15 metres long, and can weigh up to 40 tonnes."
+    },
+    "source": "w-humpback"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 120],
+    "speed": 1.8,
+    "shy": 4,
+    "breath": 95,
+    "special": ["lunge", "fluke"],
+    "seasons": ["spring", "summer", "autumn"],
+    "feedsOn": "krill"
+  },
+  "season": {
+    "text": {
+      "easy": "In winter it swims to warm seas to have its babies.",
+      "full": "It feeds here in the warmer months. Its winter breeding grounds are far away, around the equator."
+    },
+    "source": "ausmus-humpback"
+  },
+  "look": {
+    "easy": "It is huge and dark. It has very long flippers and bumps on its head.",
+    "full": "A huge, dark whale with knobbly bumps on its head and very long flippers, often white underneath."
+  },
+  "hint": {
+    "easy": "Look for a cloud of krill. Someone very big is hungry.",
+    "full": "Find the krill, then wait. Something enormous may come up beneath them."
+  },
+  "facts": [
+    {
+      "id": "lunge",
+      "behaviour": "lunge",
+      "text": {
+        "easy": "It opens its huge mouth and gulps in krill and water. Then it pushes the water out.",
+        "full": "It takes in a huge mouthful of water and food, then pushes the water out through plates called baleen, which hold back the krill."
+      },
+      "source": "noaa-humpback"
+    },
+    {
+      "id": "fluke",
+      "behaviour": "fluke",
+      "text": {
+        "easy": "Its tail comes up when it dives. Every tail is different.",
+        "full": "A humpback usually lifts its tail, called a fluke, as it dives. The pattern on each fluke is different, so scientists can tell whales apart."
+      },
+      "source": "w-humpback"
+    },
+    {
+      "id": "song",
+      "text": {
+        "easy": "Male humpbacks sing long songs.",
+        "full": "Males sing complicated songs. Each one usually lasts less than 10 minutes, but it can be repeated many times."
+      },
+      "source": "aad-humpback"
+    },
+    {
+      "id": "journey",
+      "text": {
+        "easy": "It swims a very long way. It eats in cold seas and has its babies in warm seas.",
+        "full": "Humpbacks feed in cold seas near the poles, then travel to warm seas near the equator to breed."
+      },
+      "source": "noaa-humpback"
+    },
+    {
+      "id": "bubbles",
+      "text": {
+        "easy": "Sometimes humpbacks blow bubbles in a ring. It is like a net for their food.",
+        "full": "Groups may swim in a shrinking circle while blowing bubbles. The bubbles act as a net that holds the food together."
+      },
+      "source": "ausmus-humpback"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill and small fish.",
+      "full": "Mostly krill and small fish."
+    },
+    "source": "noaa-humpback"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in every ocean.",
+      "full": "Oceans all around the world. Many feed along the Antarctic Peninsula."
+    },
+    "source": "w-humpback"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are many more humpbacks now than when people hunted them.",
+      "full": "Least Concern. Numbers have partly recovered, to about 135,000. Fishing gear, ships and noise are still a danger."
+    },
+    "source": "w-humpback"
+  },
+  "quiz": [
+    {
+      "id": "krill",
+      "ask": {
+        "easy": "What does it catch in its huge mouth?",
+        "full": "What do humpbacks near Antarctica mostly eat?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Penguins",
+          "full": "Penguins"
+        },
+        {
+          "easy": "Krill",
+          "full": "Krill"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are tiny and there are lots.",
+        "full": "They are small, and live in swarms."
+      },
+      "why": {
+        "easy": "A giant whale eats tiny krill.",
+        "full": "It strains krill from the water with its baleen."
+      },
+      "source": "noaa-humpback"
+    },
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "How do scientists know which whale is which?",
+        "full": "How can scientists tell one humpback from another?"
+      },
+      "options": [
+        {
+          "easy": "By its tail",
+          "full": "By the pattern on its fluke"
+        },
+        {
+          "easy": "By its hat",
+          "full": "By the length of its nose"
+        },
+        {
+          "easy": "By its smell",
+          "full": "By its footprints"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at what comes up when it dives.",
+        "full": "You see it when the whale dives."
+      },
+      "why": {
+        "easy": "Every tail has its own pattern.",
+        "full": "No two flukes have the same markings."
+      },
+      "source": "noaa-humpback"
+    },
+    {
+      "id": "net",
+      "ask": {
+        "easy": "What do humpbacks use to make a net?",
+        "full": "What can a humpback's net be made of?"
+      },
+      "options": [
+        {
+          "easy": "Rope",
+          "full": "Rope"
+        },
+        {
+          "easy": "Bubbles",
+          "full": "Bubbles"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are full of air and they pop.",
+        "full": "The whales blow them."
+      },
+      "why": {
+        "easy": "A ring of bubbles keeps the food together.",
+        "full": "A shrinking ring of bubbles gathers the food."
+      },
+      "source": "ausmus-humpback"
+    }
+  ],
+  "eats": ["krill", "small fish"],
+  "traits": [
+    "breathes air",
+    "is a mammal",
+    "has a blowhole",
+    "filters its food",
+    "lives in cold water",
+    "longer than a bus"
+  ]
+}

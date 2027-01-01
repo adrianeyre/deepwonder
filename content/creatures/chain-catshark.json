@@ -1,0 +1,206 @@
+{
+  "id": "chain-catshark",
+  "name": "Chain catshark",
+  "species": "Scyliorhinus retifer",
+  "site": "deep",
+  "group": "shark or ray",
+  "size": {
+    "metres": 0.42,
+    "measure": "long",
+    "text": {
+      "easy": "Most are less than half a metre long. That is a small shark!",
+      "full": "It is a small shark. Most grow no longer than about 48 centimetres."
+    },
+    "source": "m-adw-chain-catshark"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 4,
+    "depth": [600, 745],
+    "speed": 0.35,
+    "shy": 1.2,
+    "hugsBottom": true,
+    "special": ["rest"],
+    "night": {
+      "style": "patrol",
+      "special": []
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "In an aquarium it rests by day. At night it swims about.",
+      "full": "In aquariums it lies on the bottom for most of the day, and becomes very active at night."
+    },
+    "source": "m-w-chain-catshark"
+  },
+  "look": {
+    "easy": "It is a small, slim, sandy shark. Dark lines cover it like a chain.",
+    "full": "A small, slender shark, pale brown, with dark lines that join up like the links of a chain. Its eyes are like those of a cat."
+  },
+  "hint": {
+    "easy": "Look on the seabed, where it first gets deep and dark. Find a pattern like a chain.",
+    "full": "Search the shallowest part of the deep seabed. Look for a small shark with a pattern like a chain, lying very still."
+  },
+  "facts": [
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It likes to lie still on the seabed, next to rocks.",
+        "full": "It is not a very active shark. It usually lies still among rocks and other things on the seabed, and swims when it hunts."
+      },
+      "source": "m-adw-chain-catshark"
+    },
+    {
+      "id": "glow",
+      "text": {
+        "easy": "Blue light makes its skin shine green. Other catsharks can see it!",
+        "full": "Its skin takes in the blue light of the deep sea and gives it back as bright green. Catsharks can see this green glow, and it may help them to signal to each other."
+      },
+      "source": "m-eurekalert-catshark"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its science name means that it carries a net. Look at its lines!",
+        "full": "The second part of its scientific name, retifer, means \"net bearer\". It was named for the pattern of lines on its skin."
+      },
+      "source": "m-fishbase-chain-catshark"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "The mum lays two eggs in tough cases. Long strings tie them to the seabed.",
+        "full": "A mother lays two egg cases at a time. Each has long strings at its corners, and she swims round a sponge or a coral until they wrap round it."
+      },
+      "source": "m-adw-chain-catshark"
+    },
+    {
+      "id": "hatch",
+      "text": {
+        "easy": "A baby takes a very long time to hatch. It can take a whole year.",
+        "full": "The young shark grows inside its egg case for about 250 days in a laboratory. In the cold sea it may take up to a year."
+      },
+      "source": "m-adw-chain-catshark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats squid, small fish, worms and shrimps.",
+      "full": "It is known to eat squid, bony fish, worms and crustaceans."
+    },
+    "source": "m-w-chain-catshark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives deep in the sea near America, from the north of the United States to Nicaragua.",
+      "full": "It lives in the western Atlantic, from New England to Florida, and in the Gulf of Mexico and the western Caribbean."
+    },
+    "source": "m-fishbase-chain-catshark"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger.",
+      "full": "Least Concern. It lives deep down, and nobody fishes for it on purpose."
+    },
+    "source": "m-fishbase-chain-catshark"
+  },
+  "quiz": [
+    {
+      "id": "pattern",
+      "ask": {
+        "easy": "What do the lines on its skin look like?",
+        "full": "What does the pattern on its skin look like?"
+      },
+      "options": [
+        {
+          "easy": "Big round spots",
+          "full": "Large round spots"
+        },
+        {
+          "easy": "A chain",
+          "full": "The links of a chain"
+        },
+        {
+          "easy": "Flowers",
+          "full": "The petals of a flower"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "The answer is in its name.",
+        "full": "Think of its name."
+      },
+      "why": {
+        "easy": "Dark lines cover it like a chain.",
+        "full": "Dark lines join up on its skin like the links of a chain, or a net."
+      },
+      "source": "m-fishbase-chain-catshark"
+    },
+    {
+      "id": "glow",
+      "ask": {
+        "easy": "What colour does its skin shine?",
+        "full": "What happens when blue light falls on its skin?"
+      },
+      "options": [
+        {
+          "easy": "It shines red",
+          "full": "It turns invisible"
+        },
+        {
+          "easy": "It shines black",
+          "full": "It shines bright red"
+        },
+        {
+          "easy": "It shines green",
+          "full": "It shines bright green"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Grass is this colour.",
+        "full": "Leaves are the same colour."
+      },
+      "why": {
+        "easy": "Blue light makes its skin shine green.",
+        "full": "Its skin takes in blue light and gives it back as bright green."
+      },
+      "source": "m-eurekalert-catshark"
+    },
+    {
+      "id": "strings",
+      "ask": {
+        "easy": "What holds its eggs in place?",
+        "full": "What holds its egg cases in place?"
+      },
+      "options": [
+        {
+          "easy": "Long strings",
+          "full": "Long strings at the corners"
+        },
+        {
+          "easy": "A pile of sand",
+          "full": "A heap of sand on top"
+        },
+        {
+          "easy": "Dad's fins",
+          "full": "The fins of the male"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You could tie a knot with them.",
+        "full": "They wrap round a sponge or a coral."
+      },
+      "why": {
+        "easy": "Long strings tie the eggs to the seabed.",
+        "full": "The strings wrap round a sponge or a coral and hold the case there."
+      },
+      "source": "m-adw-chain-catshark"
+    }
+  ],
+  "eats": ["squid", "fish", "worms", "crustaceans"],
+  "traits": ["has fins", "lays eggs", "lives on the bottom", "is busy at night", "is long and thin"]
+}

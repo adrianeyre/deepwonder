@@ -1,0 +1,194 @@
+{
+  "id": "atlantic-flyingfish",
+  "name": "Atlantic flyingfish",
+  "species": "Cheilopogon melanurus",
+  "site": "sargasso",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 25 cm long. That is as long as your foot and a bit more.",
+      "full": "It is commonly 25 centimetres long, and can reach 32 centimetres."
+    },
+    "source": "m-fishbase-atlantic-flyingfish"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 14,
+    "depth": [0.6, 6],
+    "speed": 1.6,
+    "shy": 3,
+    "special": ["glide"]
+  },
+  "look": {
+    "easy": "It is blue on top and silver below. Its side fins open like wings.",
+    "full": "A slim blue and silver fish with large eyes. Its long front fins open like wings, and it has a smaller pair behind them."
+  },
+  "hint": {
+    "easy": "Stay near the top. Watch for a fish in the air!",
+    "full": "Stay near the surface and watch the waves. A whole shoal may burst out at once."
+  },
+  "facts": [
+    {
+      "id": "glide",
+      "behaviour": "glide",
+      "text": {
+        "easy": "It jumps out of the sea and glides on its fins!",
+        "full": "It bursts out of the water and holds its fins out stiff to glide. It does not flap them like a bird. Flyingfish can go up to 200 metres."
+      },
+      "source": "m-nwf-flying-fish"
+    },
+    {
+      "id": "fold",
+      "text": {
+        "easy": "When it swims, it keeps its wings shut.",
+        "full": "Under water it holds its long fins flat against its sides."
+      },
+      "source": "m-nwf-flying-fish"
+    },
+    {
+      "id": "tail",
+      "text": {
+        "easy": "The bottom half of its tail is longer. It beats the water to push off.",
+        "full": "The lower half of its tail is longer than the top. It beats the water with it to get into the air."
+      },
+      "source": "m-natgeo-flying-fish"
+    },
+    {
+      "id": "escape",
+      "text": {
+        "easy": "It flies to get away from bigger fish.",
+        "full": "Scientists think that flyingfish glide to escape from hunters such as tuna, swordfish and marlin."
+      },
+      "source": "m-natgeo-flying-fish"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "Flyingfish eggs stick to seaweed.",
+        "full": "A flyingfish lays eggs with sticky threads. They hold on to seaweed and other things that float."
+      },
+      "source": "m-nwf-flying-fish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals and plants in the water.",
+      "full": "Flyingfish eat mostly plankton, and sometimes small crustaceans."
+    },
+    "source": "m-nwf-flying-fish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the warm Atlantic Ocean.",
+      "full": "It lives in the western Atlantic from the Gulf Stream off Massachusetts to southern Brazil, and off western Africa."
+    },
+    "source": "m-fishbase-atlantic-flyingfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger.",
+      "full": "Least Concern. It was last checked in 2013."
+    },
+    "source": "m-fishbase-atlantic-flyingfish"
+  },
+  "quiz": [
+    {
+      "id": "air",
+      "ask": {
+        "easy": "How does it stay in the air?",
+        "full": "How does a flyingfish stay in the air?"
+      },
+      "options": [
+        {
+          "easy": "It flaps and flaps",
+          "full": "It flaps its fins like a bird"
+        },
+        {
+          "easy": "It glides on its fins",
+          "full": "It glides with its fins held out stiff"
+        },
+        {
+          "easy": "It fills up with air",
+          "full": "It fills its body with air"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Its fins stay still.",
+        "full": "Think of a paper plane."
+      },
+      "why": {
+        "easy": "It holds its fins out and glides.",
+        "full": "It holds its fins out stiff and glides. It does not flap."
+      },
+      "source": "m-nwf-flying-fish"
+    },
+    {
+      "id": "why",
+      "ask": {
+        "easy": "Why does it jump out?",
+        "full": "Why do flyingfish leave the water?"
+      },
+      "options": [
+        {
+          "easy": "To get away",
+          "full": "To escape from bigger fish"
+        },
+        {
+          "easy": "To sleep",
+          "full": "To find a place to sleep"
+        },
+        {
+          "easy": "To see the moon",
+          "full": "To warm up in the sun"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Something bigger is coming!",
+        "full": "Tuna and marlin are close behind."
+      },
+      "why": {
+        "easy": "It gets away from bigger fish.",
+        "full": "Scientists think that it glides to escape from hunters."
+      },
+      "source": "m-natgeo-flying-fish"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where do its eggs go?",
+        "full": "What holds flyingfish eggs in place?"
+      },
+      "options": [
+        {
+          "easy": "In a nest on land",
+          "full": "A nest on an island"
+        },
+        {
+          "easy": "In its mouth",
+          "full": "The mouth of the father"
+        },
+        {
+          "easy": "On seaweed",
+          "full": "Sticky threads on seaweed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It floats in this sea.",
+        "full": "Look at what floats all round you here."
+      },
+      "why": {
+        "easy": "They stick to seaweed.",
+        "full": "Sticky threads hold the eggs on seaweed and floating things."
+      },
+      "source": "m-nwf-flying-fish"
+    }
+  ],
+  "eats": ["plankton", "small crustaceans"],
+  "traits": ["has fins", "has scales", "lives in warm water", "swims in groups", "has big side fins"]
+}

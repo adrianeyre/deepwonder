@@ -1,0 +1,178 @@
+{
+  "id": "king-angelfish",
+  "name": "King angelfish",
+  "species": "Holacanthus passer",
+  "site": "galapagos",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It can grow to about 35 cm. That is longer than a ruler.",
+      "full": "Adults can grow to about 35 centimetres long."
+    },
+    "source": "wikipedia-holacanthus-passer"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 6,
+    "depth": [4, 30],
+    "speed": 0.8,
+    "shy": 1.2,
+    "special": ["clean", "feed"]
+  },
+  "look": {
+    "easy": "It is dark blue with one white stripe. Its tail is yellow.",
+    "full": "Dark blue, with one white stripe down its side and a yellow tail."
+  },
+  "hint": {
+    "easy": "Look near rocks for a dark fish with one white line and a sunny tail.",
+    "full": "Search rocky cracks for a dark, flat-sided fish with one pale stripe and a bright tail."
+  },
+  "facts": [
+    {
+      "id": "clean",
+      "behaviour": "clean",
+      "text": {
+        "easy": "It picks scraps off other fish. This keeps them clean.",
+        "full": "It sometimes works as a cleaner, picking food from the bodies of other fish."
+      },
+      "source": "wikipedia-holacanthus-passer"
+    },
+    {
+      "id": "pair",
+      "text": {
+        "easy": "A male and a female often stay together.",
+        "full": "These fish often live in pairs that stay together."
+      },
+      "source": "fishbase-holacanthus-passer"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "Young ones have blue stripes. They change as they grow.",
+        "full": "Young king angelfish have blue stripes across the body, which disappear as they grow up."
+      },
+      "source": "wikipedia-holacanthus-passer"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats sponges and tiny sea animals.",
+      "full": "It feeds by day on sponges, algae, plankton and small animals fixed to the rocks."
+    },
+    "source": "wikipedia-holacanthus-passer"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on warm reefs from Mexico to Peru.",
+      "full": "It lives on eastern Pacific reefs from the Gulf of California to Peru, including the Galápagos."
+    },
+    "source": "fishbase-holacanthus-passer"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-holacanthus-passer"
+  },
+  "quiz": [
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "What colour is its tail?",
+        "full": "What colour is the tail of an adult?"
+      },
+      "options": [
+        {
+          "easy": "Yellow",
+          "full": "Yellow"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of the sun.",
+        "full": "It is a sunny colour."
+      },
+      "why": {
+        "easy": "Its tail is bright yellow.",
+        "full": "Adults have a yellow tail."
+      },
+      "source": "wikipedia-holacanthus-passer"
+    },
+    {
+      "id": "job",
+      "ask": {
+        "easy": "How does it help other fish?",
+        "full": "What useful job does it sometimes do?"
+      },
+      "options": [
+        {
+          "easy": "It builds nests for them",
+          "full": "It builds nests for them"
+        },
+        {
+          "easy": "It cleans them",
+          "full": "It cleans other fish"
+        },
+        {
+          "easy": "It sings to them",
+          "full": "It sings to them"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It picks off scraps.",
+        "full": "It gets a meal while it helps."
+      },
+      "why": {
+        "easy": "It picks scraps off their skin.",
+        "full": "It picks food from their bodies, so both benefit."
+      },
+      "source": "wikipedia-holacanthus-passer"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Which of these does it eat?",
+        "full": "Which food does it eat a lot of?"
+      },
+      "options": [
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        },
+        {
+          "easy": "Apples",
+          "full": "Apples"
+        },
+        {
+          "easy": "Sponges",
+          "full": "Sponges"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They grow on rocks.",
+        "full": "This animal grows on rocks and is full of holes."
+      },
+      "why": {
+        "easy": "It eats sponges from the rocks.",
+        "full": "Sponges are an important part of its diet."
+      },
+      "source": "fishbase-holacanthus-passer"
+    }
+  ],
+  "eats": ["sponges", "algae", "plankton"],
+  "traits": ["has fins", "has scales", "has a stripe", "is blue", "lives in warm water"]
+}

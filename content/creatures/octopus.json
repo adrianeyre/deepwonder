@@ -1,0 +1,196 @@
+{
+  "id": "octopus",
+  "name": "Day octopus",
+  "species": "Octopus cyanea",
+  "site": "reef",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.8,
+    "measure": "long",
+    "text": {
+      "easy": "Each arm can be 80 cm long. That is about as long as a baseball bat.",
+      "full": "Its body grows to 16 centimetres, with arms of at least 80 centimetres."
+    },
+    "source": "w-octopus-cyanea"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [2, 22],
+    "speed": 0.8,
+    "shy": 2,
+    "special": ["camouflage", "jet"],
+    "when": "day"
+  },
+  "night": {
+    "text": {
+      "easy": "It hunts in the day. At night it is not out on the reef.",
+      "full": "It hunts by day, and is busiest at dawn and dusk. Most other kinds of octopus come out at night instead."
+    },
+    "source": "w-octopus-cyanea"
+  },
+  "look": {
+    "easy": "It has eight arms and soft skin. It can change colour in a blink.",
+    "full": "Eight arms, a soft body, and skin that changes its colour, pattern and texture."
+  },
+  "hint": {
+    "easy": "Look at the rocks. Did one of them just blink?",
+    "full": "Look closely at the coral rubble. One lump may be changing colour as it moves."
+  },
+  "facts": [
+    {
+      "id": "camouflage",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "It can look just like a rock or coral. Its skin changes colour in a flash.",
+        "full": "It changes the colour, pattern and texture of its skin to match the seabed. One researcher counted about 1,000 changes in seven hours."
+      },
+      "source": "marinebio-day-octopus"
+    },
+    {
+      "id": "jet",
+      "behaviour": "jet",
+      "text": {
+        "easy": "It squirts out water to zoom away.",
+        "full": "An octopus can push water out through a tube called a siphon, and the jet drives it along."
+      },
+      "source": "waikiki-octopus"
+    },
+    {
+      "id": "day",
+      "text": {
+        "easy": "It looks for food in the day. Its name fits!",
+        "full": "It hunts by day, so its name suits it well."
+      },
+      "source": "sealifebase-octopus-cyanea"
+    },
+    {
+      "id": "den",
+      "text": {
+        "easy": "It has a home called a den. It drops empty shells outside.",
+        "full": "It returns to a den, such as a hole among the corals. Empty shells pile up outside in a heap called a midden."
+      },
+      "source": "marinebio-day-octopus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats crabs, shrimps and fish.",
+      "full": "Fish, crabs and shrimps."
+    },
+    "source": "w-octopus-cyanea"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on reefs from Africa to Hawaii.",
+      "full": "Reefs and shallow water from the Red Sea and East Africa across to Hawaii."
+    },
+    "source": "w-octopus-cyanea"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think there are plenty of them.",
+      "full": "Least Concern, which means that it is not thought to be at risk at present."
+    },
+    "source": "sealifebase-octopus-cyanea"
+  },
+  "quiz": [
+    {
+      "id": "skin",
+      "ask": {
+        "easy": "How does the octopus hide?",
+        "full": "How does a day octopus match the seabed?"
+      },
+      "options": [
+        {
+          "easy": "It turns off the light",
+          "full": "It waits until night"
+        },
+        {
+          "easy": "It wears a leaf",
+          "full": "It covers itself in leaves"
+        },
+        {
+          "easy": "Its skin changes colour",
+          "full": "It changes the colour and texture of its skin"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Look at its skin.",
+        "full": "Its skin does the work."
+      },
+      "why": {
+        "easy": "Its skin can change to look like a rock.",
+        "full": "Its skin changes in an instant to match what is around it."
+      },
+      "source": "marinebio-day-octopus"
+    },
+    {
+      "id": "jet",
+      "ask": {
+        "easy": "How does an octopus zoom away?",
+        "full": "What does an octopus use to jet through the water?"
+      },
+      "options": [
+        {
+          "easy": "It squirts water",
+          "full": "A jet of water from its siphon"
+        },
+        {
+          "easy": "It flaps wings",
+          "full": "Flapping fins"
+        },
+        {
+          "easy": "It kicks its feet",
+          "full": "Kicking legs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a water pistol.",
+        "full": "It pushes something out through a tube."
+      },
+      "why": {
+        "easy": "The water goes one way and the octopus goes the other.",
+        "full": "Water pushed out of the siphon drives it along."
+      },
+      "source": "waikiki-octopus"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "What is an octopus's home called?",
+        "full": "What is a day octopus's home called?"
+      },
+      "options": [
+        {
+          "easy": "A nest",
+          "full": "A nest"
+        },
+        {
+          "easy": "A den",
+          "full": "A den"
+        },
+        {
+          "easy": "A web",
+          "full": "A web"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Foxes have one too.",
+        "full": "Foxes and bears use the same word."
+      },
+      "why": {
+        "easy": "It goes home to its den.",
+        "full": "It comes back to its den after looking for food."
+      },
+      "source": "mba-day-octopus"
+    }
+  ],
+  "eats": ["crab", "shrimp", "small fish", "shellfish"],
+  "traits": ["has eight arms", "has a soft body", "changes colour", "lives in warm water", "lives in a den"],
+  "hides": true
+}

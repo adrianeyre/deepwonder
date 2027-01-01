@@ -1,0 +1,156 @@
+{
+  "intro": {
+    "easy": "Pip was hurt, and a rescue team looked after her. One wing did not mend, so she cannot fly far or find her own food. That is why she lives with us.",
+    "full": "Pip was found with a broken wing. A rescue centre cared for her, but the wing never healed well enough for the wild. She cannot be released, so she has a safe home here."
+  },
+  "made": {
+    "easy": "Pip is made up for the game.",
+    "full": "Pip is a made-up gull, but centres really do care for injured birds."
+  },
+  "tell": {
+    "easy": "Tell Pip about…",
+    "full": "Tell Pip about a discovery"
+  },
+  "none": {
+    "easy": "Scan a Creature on a Dive. Then come and tell Pip.",
+    "full": "You have not Scanned anything yet. Pip is happy to wait. Come back after a Dive."
+  },
+  "sound": {
+    "easy": "Pip’s sounds",
+    "full": "Pip’s sounds"
+  },
+  "move": {
+    "easy": "Pip’s movements",
+    "full": "Pip’s movements"
+  },
+  "moveNote": {
+    "easy": "With this off, Pip sits still.",
+    "full": "With this off, Pip sits still."
+  },
+  "soundNote": {
+    "easy": "With this off, Pip is quiet. You can always read what she says.",
+    "full": "With this off, Pip makes no noise. Her calls are always written down too."
+  },
+  "scene": {
+    "easy": "Pip the gull on the rail of the Boat, with the sea behind her.",
+    "full": "Pip the gull on the rail of the Boat, with the sea behind her."
+  },
+  "call": {
+    "easy": "Kyow!",
+    "full": "Kyow!"
+  },
+  "calls": {
+    "long": {
+      "easy": "Kyow, kyow, kyow!",
+      "full": "Kyow, kyow, kyow!"
+    },
+    "soft": {
+      "easy": "Kek?",
+      "full": "Kek?"
+    },
+    "mew": {
+      "easy": "Mee-yow.",
+      "full": "Mee-yow."
+    }
+  },
+  "sees": {
+    "easy": "Pip looks at you.",
+    "full": "Pip looks at you."
+  },
+  "facts": {
+    "easy": "About real gulls",
+    "full": "About real gulls"
+  },
+  "wild": {
+    "easy": "Wild gulls are not pets",
+    "full": "Wild gulls are not pets"
+  },
+  "moods": [
+    {
+      "id": "food",
+      "groups": ["bony fish", "crustacean", "mollusc"],
+      "call": "long",
+      "text": {
+        "easy": "Pip looks at her empty bowl. She thinks you said lunch.",
+        "full": "Pip looks hopefully at her bowl. She seems to think you are describing lunch."
+      }
+    },
+    {
+      "id": "big",
+      "groups": ["shark or ray", "mammal"],
+      "call": "soft",
+      "text": {
+        "easy": "Pip pulls in her neck and makes herself small. Then she wants to hear it again.",
+        "full": "Pip tucks in her neck and makes herself small. A moment later she leans forward to hear more."
+      }
+    },
+    {
+      "id": "bird",
+      "groups": ["bird"],
+      "call": "long",
+      "text": {
+        "easy": "Pip stands tall and lifts her beak. Another bird!",
+        "full": "Pip stretches up tall and throws back her head. Another bird! This is important news."
+      }
+    },
+    {
+      "id": "odd",
+      "groups": [
+        "reptile",
+        "cnidarian",
+        "echinoderm",
+        "jawless fish",
+        "amphibian",
+        "sea spider",
+        "single cell"
+      ],
+      "call": "mew",
+      "text": {
+        "easy": "Pip tips her head to one side. She has never seen one of those.",
+        "full": "Pip tips her head to one side, then to the other. That is a new one."
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Herring gulls are in trouble. There are fewer than there used to be.",
+        "full": "Herring gulls are on the Red List in the UK, because their numbers keep falling."
+      },
+      "fact": true,
+      "source": "c-rspb-gull"
+    },
+    {
+      "text": {
+        "easy": "There is no bird called a seagull. There are many kinds of gull.",
+        "full": "There is no such bird as a seagull. Several kinds of gull live in the UK, and some live far from the sea."
+      },
+      "fact": true,
+      "source": "c-rspca-gulls"
+    }
+  ],
+  "wildNotes": [
+    {
+      "text": {
+        "easy": "Do not feed wild gulls. They are good at finding their own food.",
+        "full": "Do not feed wild gulls. They are perfectly able to find their own food, and fed gulls may learn to snatch."
+      },
+      "fact": true,
+      "source": "c-rspb-feeding"
+    },
+    {
+      "text": {
+        "easy": "The law protects gulls, their chicks and their nests.",
+        "full": "Gulls, their chicks and their nests are protected by law, so nobody may take one home."
+      },
+      "fact": true,
+      "source": "c-rspca-gulls"
+    },
+    {
+      "text": {
+        "easy": "If you find a hurt gull, do not pick it up. Tell a grown-up, who can call an animal charity.",
+        "full": "If you find an injured gull, leave it where it is and tell a Grown-up, who can phone an animal charity for advice."
+      }
+    }
+  ]
+}

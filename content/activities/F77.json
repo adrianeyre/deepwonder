@@ -1,0 +1,382 @@
+{
+  "pickEvent": {
+    "easy": "Choose an event",
+    "full": "Choose an event"
+  },
+  "go": {
+    "easy": "Go",
+    "full": "Start"
+  },
+  "again": {
+    "easy": "See it again",
+    "full": "See it again"
+  },
+  "pick": {
+    "easy": "Who should take part? Pick up to four. The person always joins in.",
+    "full": "Choose up to four animals to take part. The person is in every event."
+  },
+  "ask": {
+    "easy": "Who do you think will win?",
+    "full": "Who do you think will come first?"
+  },
+  "est": {
+    "easy": "Estimate",
+    "full": "Estimate"
+  },
+  "measured": {
+    "easy": "Measured",
+    "full": "Measured"
+  },
+  "estNote": {
+    "easy": "An estimate is a careful guess. Fast animals are hard to measure.",
+    "full": "An estimate is a careful guess by scientists. Speed at sea is hard to measure, so different sources give different figures."
+  },
+  "results": {
+    "easy": "Results",
+    "full": "Results in words"
+  },
+  "fair": {
+    "easy": "It is not a contest that anyone can lose. Each body fits its own life.",
+    "full": "No animal is better than another. Each body suits the life it leads."
+  },
+  "events": [
+    {
+      "id": "speed",
+      "name": {
+        "easy": "Speed",
+        "full": "Speed"
+      },
+      "unit": {
+        "easy": "km/h",
+        "full": "km/h"
+      },
+      "order": {
+        "easy": "Fastest first",
+        "full": "Fastest first"
+      },
+      "label": {
+        "easy": "Swimmers race from left to right at their true speeds, all slowed down by the same amount.",
+        "full": "Lanes in the sea. Each swimmer crosses at its own top speed, and all are slowed down by the same amount."
+      },
+      "list": [
+        {
+          "id": "human",
+          "name": {
+            "easy": "Person swimming",
+            "full": "Person swimming"
+          },
+          "v": 8.6,
+          "est": false,
+          "text": {
+            "easy": "César Cielo swam 50 metres in 20.91 seconds. That is about 8.6 km/h.",
+            "full": "César Cielo swam 50 metres in 20.91 seconds in 2009, an average of about 8.6 km/h."
+          },
+          "source": "b-cielo"
+        },
+        {
+          "id": "sailfish",
+          "name": {
+            "easy": "Sailfish",
+            "full": "Sailfish"
+          },
+          "v": 35,
+          "est": true,
+          "text": {
+            "easy": "People used to say 125. New studies say 35 to 55 at most.",
+            "full": "Old books say 125 km/h. Studies from 2015 and 2016 suggest that 35 to 55 km/h is the limit. We used 35."
+          },
+          "source": "b-sailfish",
+          "pic": "white-marlin"
+        },
+        {
+          "id": "orca",
+          "name": {
+            "easy": "Orca",
+            "full": "Orca"
+          },
+          "v": 56,
+          "est": true,
+          "text": {
+            "easy": "An orca can reach up to 56 km/h for a short time.",
+            "full": "Orcas can reach up to 56 km/h in short bursts."
+          },
+          "source": "w-orca",
+          "pic": "orca"
+        },
+        {
+          "id": "mako",
+          "name": {
+            "easy": "Shortfin mako shark",
+            "full": "Shortfin mako shark"
+          },
+          "v": 74,
+          "est": true,
+          "text": {
+            "easy": "The fastest shark may reach 74 km/h in a short burst.",
+            "full": "The fastest shark known. Bursts of up to 74 km/h are reported."
+          },
+          "source": "b-mako",
+          "pic": "blue-shark"
+        },
+        {
+          "id": "gentoo",
+          "name": {
+            "easy": "Gentoo penguin",
+            "full": "Gentoo penguin"
+          },
+          "v": 36,
+          "est": true,
+          "text": {
+            "easy": "The fastest penguin can reach 36 km/h.",
+            "full": "The fastest swimmer of all the penguins, at up to 36 km/h."
+          },
+          "source": "b-gentoo",
+          "pic": "adelie-penguin"
+        },
+        {
+          "id": "dolphin",
+          "name": {
+            "easy": "Bottlenose dolphin",
+            "full": "Bottlenose dolphin"
+          },
+          "v": 35,
+          "est": true,
+          "text": {
+            "easy": "A dolphin can sprint at up to 35 km/h.",
+            "full": "Bursts of 29 to 35 km/h, though 5 to 11 is more usual."
+          },
+          "source": "w-bottlenose",
+          "pic": "bottlenose-dolphin"
+        },
+        {
+          "id": "turtle",
+          "name": {
+            "easy": "Green turtle",
+            "full": "Green turtle"
+          },
+          "v": 3,
+          "est": true,
+          "text": {
+            "easy": "A green turtle swims slowly, at about 3 km/h. It is not in a hurry.",
+            "full": "Usually swims at 2.5 to 3 km/h, which saves energy on long journeys."
+          },
+          "source": "w-green-turtle",
+          "pic": "green-turtle"
+        }
+      ]
+    },
+    {
+      "id": "dive",
+      "name": {
+        "easy": "Deepest dive",
+        "full": "Deepest dive"
+      },
+      "unit": {
+        "easy": "m",
+        "full": "m"
+      },
+      "order": {
+        "easy": "Deepest first",
+        "full": "Deepest first"
+      },
+      "label": {
+        "easy": "Divers going down side by side. The deepest goes furthest down the picture.",
+        "full": "A slice through the sea. Each diver goes down to its own record depth."
+      },
+      "list": [
+        {
+          "id": "human",
+          "name": {
+            "easy": "Person diving on one breath",
+            "full": "Person diving on one breath"
+          },
+          "v": 214,
+          "est": false,
+          "text": {
+            "easy": "Herbert Nitsch went down 214 metres on one breath. A heavy sled pulled him down.",
+            "full": "Herbert Nitsch reached 214 metres on one breath in 2007, pulled down by a weighted sled. This is very dangerous, even for experts."
+          },
+          "source": "b-nitsch"
+        },
+        {
+          "id": "cuvier",
+          "name": {
+            "easy": "Cuvier’s beaked whale",
+            "full": "Cuvier’s beaked whale"
+          },
+          "v": 2992,
+          "est": false,
+          "text": {
+            "easy": "This whale has the record. It dived 2,992 metres.",
+            "full": "The deepest dive recorded for any mammal: 2,992 metres, measured with a tag in 2014."
+          },
+          "source": "b-cuvier",
+          "pic": "beluga"
+        },
+        {
+          "id": "eseal",
+          "name": {
+            "easy": "Southern elephant seal",
+            "full": "Southern elephant seal"
+          },
+          "v": 2388,
+          "est": false,
+          "text": {
+            "easy": "One seal dived 2,388 metres.",
+            "full": "The deepest dive recorded for any seal: 2,388 metres."
+          },
+          "source": "b-elephant-seal",
+          "pic": "weddell-seal"
+        },
+        {
+          "id": "sperm",
+          "name": {
+            "easy": "Sperm whale",
+            "full": "Sperm whale"
+          },
+          "v": 2250,
+          "est": true,
+          "text": {
+            "easy": "Sperm whales can dive about 2,250 metres.",
+            "full": "Sperm whales can go down to about 2,250 metres after squid."
+          },
+          "source": "w-sperm-whale",
+          "pic": "sperm-whale"
+        },
+        {
+          "id": "leather",
+          "name": {
+            "easy": "Leatherback turtle",
+            "full": "Leatherback turtle"
+          },
+          "v": 1280,
+          "est": false,
+          "text": {
+            "easy": "This turtle dived 1,280 metres.",
+            "full": "Leatherbacks have been recorded as deep as 1,280 metres."
+          },
+          "source": "b-leatherback",
+          "pic": "loggerhead-turtle"
+        },
+        {
+          "id": "weddell",
+          "name": {
+            "easy": "Weddell seal",
+            "full": "Weddell seal"
+          },
+          "v": 600,
+          "est": false,
+          "text": {
+            "easy": "Weddell seals can dive more than 600 metres down.",
+            "full": "They can dive deeper than 600 metres, for up to an hour."
+          },
+          "source": "w-weddell-seal",
+          "pic": "weddell-seal"
+        },
+        {
+          "id": "emperor",
+          "name": {
+            "easy": "Emperor penguin",
+            "full": "Emperor penguin"
+          },
+          "v": 535,
+          "est": false,
+          "text": {
+            "easy": "An emperor penguin dived 535 metres.",
+            "full": "The deepest-diving bird here, at 535 metres."
+          },
+          "source": "w-emperor-penguin",
+          "pic": "emperor-penguin"
+        }
+      ]
+    },
+    {
+      "id": "jump",
+      "name": {
+        "easy": "High jump",
+        "full": "High jump"
+      },
+      "unit": {
+        "easy": "m",
+        "full": "m"
+      },
+      "order": {
+        "easy": "Highest first",
+        "full": "Highest first"
+      },
+      "label": {
+        "easy": "Jumpers leaping out of the water to their own heights, beside a ruler in metres.",
+        "full": "Each jumper leaps to its own height, beside a scale in metres."
+      },
+      "list": [
+        {
+          "id": "human",
+          "name": {
+            "easy": "Person, high jump",
+            "full": "Person, high jump"
+          },
+          "v": 2.45,
+          "est": false,
+          "text": {
+            "easy": "Javier Sotomayor jumped over a bar at 2.45 metres.",
+            "full": "Javier Sotomayor cleared 2.45 metres in 1993, on land and with a run-up."
+          },
+          "source": "b-high-jump"
+        },
+        {
+          "id": "dolphin",
+          "name": {
+            "easy": "Bottlenose dolphin",
+            "full": "Bottlenose dolphin"
+          },
+          "v": 6,
+          "est": true,
+          "text": {
+            "easy": "A dolphin can jump about 6 metres. That is as high as a house!",
+            "full": "Bottlenose dolphins can jump about 6 metres, straight out of the water."
+          },
+          "source": "w-bottlenose",
+          "pic": "bottlenose-dolphin"
+        },
+        {
+          "id": "flying",
+          "name": {
+            "easy": "Flying fish",
+            "full": "Flying fish"
+          },
+          "v": 6,
+          "est": true,
+          "text": {
+            "easy": "A flying fish can glide up to 6 metres high.",
+            "full": "Flying fish glide rather than jump, and may rise as high as 6 metres."
+          },
+          "source": "b-flying-fish",
+          "pic": "sardine"
+        },
+        {
+          "id": "devil",
+          "name": {
+            "easy": "Devil ray",
+            "full": "Devil ray"
+          },
+          "v": 2,
+          "est": true,
+          "text": {
+            "easy": "Devil rays leap about 2 metres and land with a splash.",
+            "full": "Devil rays leap about 2 metres and fall back with a loud slap."
+          },
+          "source": "b-mobula",
+          "pic": "manta-ray"
+        }
+      ]
+    }
+  ],
+  "human": {
+    "easy": "A person",
+    "full": "A person"
+  },
+  "standin": {
+    "easy": "The picture shows a close relative.",
+    "full": "Picture: a similar Creature from the game."
+  }
+}

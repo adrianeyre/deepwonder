@@ -1,0 +1,537 @@
+{
+  "ui": {
+    "which": {
+      "easy": "Which Creature?",
+      "full": "Which Creature?"
+    },
+    "mode": {
+      "easy": "What are you doing?",
+      "full": "What are you doing?"
+    },
+    "draw": {
+      "easy": "Draw",
+      "full": "Draw"
+    },
+    "label": {
+      "easy": "Label",
+      "full": "Label"
+    },
+    "pad": {
+      "easy": "A page of the sketchbook with a {name} to trace. The pencil is at {x} across and {y} down.",
+      "full": "A page of the sketchbook with a {name} to trace. The pencil is at {x} across and {y} down."
+    },
+    "guide": {
+      "easy": "Show the picture to trace",
+      "full": "Show the picture to trace"
+    },
+    "undo": {
+      "easy": "Undo",
+      "full": "Undo"
+    },
+    "clear": {
+      "easy": "Clear the page",
+      "full": "Clear the page"
+    },
+    "colour": {
+      "easy": "Pencil colour",
+      "full": "Pencil colour"
+    },
+    "thick": {
+      "easy": "Pencil width",
+      "full": "Pencil width"
+    },
+    "c0": {
+      "easy": "Grey pencil",
+      "full": "Grey pencil"
+    },
+    "c1": {
+      "easy": "Blue",
+      "full": "Blue"
+    },
+    "c2": {
+      "easy": "Brown",
+      "full": "Brown"
+    },
+    "c3": {
+      "easy": "Green",
+      "full": "Green"
+    },
+    "c4": {
+      "easy": "Orange",
+      "full": "Orange"
+    },
+    "down": {
+      "easy": "Put the pencil down",
+      "full": "Put the pencil down"
+    },
+    "lift": {
+      "easy": "Lift the pencil",
+      "full": "Lift the pencil"
+    },
+    "keys": {
+      "easy": "Draw with a finger, a pen or a mouse. You can also use the arrow buttons.",
+      "full": "Draw with a finger, stylus or mouse. With a keyboard, move with the arrow keys and press Space to put the pencil down or lift it."
+    },
+    "part": {
+      "easy": "Which part?",
+      "full": "Which part?"
+    },
+    "place": {
+      "easy": "Put the label here",
+      "full": "Put the label here"
+    },
+    "placed": {
+      "easy": "{part}: that is the right place.",
+      "full": "{part}: that is the right place."
+    },
+    "hint": {
+      "easy": "Not quite there. {hint}",
+      "full": "Not quite there. {hint}"
+    },
+    "move": {
+      "easy": "Tap the picture, or use the arrow keys, to move the pointer. Then press the button.",
+      "full": "Tap the picture, or use the arrow keys, to move the pointer. Then press the button."
+    },
+    "up": {
+      "easy": "Up",
+      "full": "Up"
+    },
+    "dn": {
+      "easy": "Down",
+      "full": "Down"
+    },
+    "left": {
+      "easy": "Left",
+      "full": "Left"
+    },
+    "right": {
+      "easy": "Right",
+      "full": "Right"
+    },
+    "all": {
+      "easy": "Every part is labelled. That is a page worth keeping.",
+      "full": "Every part is labelled. That is a page worth keeping."
+    },
+    "saved": {
+      "easy": "Your sketch is kept with your Profile.",
+      "full": "Your sketch is kept with your Profile."
+    },
+    "title": {
+      "easy": "Field sketch: {name}",
+      "full": "Field sketch: {name}"
+    },
+    "date": {
+      "easy": "Seen at: {site}",
+      "full": "Seen at: {site}"
+    },
+    "own": {
+      "easy": "My notes",
+      "full": "My notes"
+    },
+    "full": {
+      "easy": "This page is full. Undo a line, or clear it to go on.",
+      "full": "This page is full of pencil lines. Undo a few to add more."
+    }
+  },
+  "subjects": [
+    {
+      "id": "clownfish",
+      "parts": [
+        {
+          "id": "eye",
+          "name": {
+            "easy": "Eye",
+            "full": "Eye"
+          },
+          "at": [0.18, 0.48],
+          "hint": {
+            "easy": "Look near the front of the head.",
+            "full": "Look near the front of the head."
+          }
+        },
+        {
+          "id": "mouth",
+          "name": {
+            "easy": "Mouth",
+            "full": "Mouth"
+          },
+          "at": [0.05, 0.55],
+          "hint": {
+            "easy": "It is at the very front.",
+            "full": "It is at the very front."
+          }
+        },
+        {
+          "id": "dorsal",
+          "name": {
+            "easy": "Dorsal fin",
+            "full": "Dorsal fin"
+          },
+          "at": [0.4, 0.18],
+          "hint": {
+            "easy": "It is along the top of the back.",
+            "full": "It is along the top of the back."
+          },
+          "also": [[0.65, 0.23]]
+        },
+        {
+          "id": "pectoral",
+          "name": {
+            "easy": "Pectoral fin",
+            "full": "Pectoral fin"
+          },
+          "at": [0.45, 0.62],
+          "hint": {
+            "easy": "It is on the side, behind the head.",
+            "full": "It is on the side, behind the head."
+          }
+        },
+        {
+          "id": "pelvic",
+          "name": {
+            "easy": "Pelvic fin",
+            "full": "Pelvic fin"
+          },
+          "at": [0.43, 0.8],
+          "hint": {
+            "easy": "It is underneath, below the side fin.",
+            "full": "It is underneath, below the side fin."
+          }
+        },
+        {
+          "id": "tail",
+          "name": {
+            "easy": "Tail fin",
+            "full": "Tail fin"
+          },
+          "at": [0.88, 0.43],
+          "hint": {
+            "easy": "It is at the back, and pushes the fish along.",
+            "full": "It is at the back, and pushes the fish along."
+          }
+        }
+      ],
+      "source": "d-w-anatomy"
+    },
+    {
+      "id": "blacktip-reef-shark",
+      "parts": [
+        {
+          "id": "dorsal",
+          "name": {
+            "easy": "Dorsal fin",
+            "full": "Dorsal fin"
+          },
+          "at": [0.41, 0.4],
+          "hint": {
+            "easy": "It is the tall one on the back.",
+            "full": "It is the tall one on the back."
+          }
+        },
+        {
+          "id": "snout",
+          "name": {
+            "easy": "Snout",
+            "full": "Snout"
+          },
+          "at": [0.05, 0.6],
+          "hint": {
+            "easy": "It is at the very front.",
+            "full": "It is at the very front."
+          }
+        },
+        {
+          "id": "pectoral",
+          "name": {
+            "easy": "Pectoral fin",
+            "full": "Pectoral fin"
+          },
+          "at": [0.44, 0.64],
+          "hint": {
+            "easy": "It is low on the side, near the middle.",
+            "full": "It is low on the side, near the middle."
+          }
+        },
+        {
+          "id": "tail",
+          "name": {
+            "easy": "Tail fin",
+            "full": "Tail fin"
+          },
+          "at": [0.88, 0.47],
+          "hint": {
+            "easy": "It is at the back.",
+            "full": "It is at the back."
+          }
+        },
+        {
+          "id": "second",
+          "name": {
+            "easy": "Second dorsal fin",
+            "full": "Second dorsal fin"
+          },
+          "at": [0.68, 0.5],
+          "hint": {
+            "easy": "It is the small one on the back, close to the tail.",
+            "full": "It is the small one on the back, close to the tail."
+          }
+        }
+      ],
+      "source": "d-w-anatomy"
+    },
+    {
+      "id": "orca",
+      "parts": [
+        {
+          "id": "dorsal",
+          "name": {
+            "easy": "Dorsal fin",
+            "full": "Dorsal fin"
+          },
+          "at": [0.47, 0.2],
+          "hint": {
+            "easy": "It is the tall one on the back.",
+            "full": "It is the tall one on the back."
+          }
+        },
+        {
+          "id": "flipper",
+          "name": {
+            "easy": "Flipper",
+            "full": "Flipper"
+          },
+          "at": [0.41, 0.77],
+          "hint": {
+            "easy": "It is low down, behind the head.",
+            "full": "It is low down, behind the head."
+          }
+        },
+        {
+          "id": "patch",
+          "name": {
+            "easy": "Eye patch",
+            "full": "Eye patch"
+          },
+          "at": [0.2, 0.64],
+          "hint": {
+            "easy": "It is a white oval on the head.",
+            "full": "It is a white oval on the head."
+          }
+        },
+        {
+          "id": "fluke",
+          "name": {
+            "easy": "Tail fluke",
+            "full": "Tail fluke"
+          },
+          "at": [0.93, 0.77],
+          "hint": {
+            "easy": "It is at the very back.",
+            "full": "It is at the very back."
+          }
+        },
+        {
+          "id": "mouth",
+          "name": {
+            "easy": "Mouth",
+            "full": "Mouth"
+          },
+          "at": [0.07, 0.68],
+          "hint": {
+            "easy": "It is at the front, low down.",
+            "full": "It is at the front, low down."
+          }
+        }
+      ]
+    },
+    {
+      "id": "green-turtle",
+      "parts": [
+        {
+          "id": "shell",
+          "name": {
+            "easy": "Shell, or carapace",
+            "full": "Shell, or carapace"
+          },
+          "at": [0.45, 0.32],
+          "hint": {
+            "easy": "It covers the back.",
+            "full": "It covers the back."
+          }
+        },
+        {
+          "id": "head",
+          "name": {
+            "easy": "Head",
+            "full": "Head"
+          },
+          "at": [0.09, 0.62],
+          "hint": {
+            "easy": "It sticks out at the front.",
+            "full": "It sticks out at the front."
+          }
+        },
+        {
+          "id": "front",
+          "name": {
+            "easy": "Front flipper",
+            "full": "Front flipper"
+          },
+          "at": [0.45, 0.82],
+          "hint": {
+            "easy": "It is the long one that pulls the turtle along.",
+            "full": "It is the long one that pulls the turtle along."
+          },
+          "also": [[0.13, 0.28]]
+        },
+        {
+          "id": "back",
+          "name": {
+            "easy": "Back flipper",
+            "full": "Back flipper"
+          },
+          "at": [0.87, 0.45],
+          "hint": {
+            "easy": "It is the shorter one, used for steering.",
+            "full": "It is the shorter one, used for steering."
+          },
+          "also": [[0.63, 0.14]]
+        }
+      ]
+    },
+    {
+      "id": "shore-crab",
+      "parts": [
+        {
+          "id": "claw",
+          "name": {
+            "easy": "Claw, or pincer",
+            "full": "Claw, or pincer"
+          },
+          "at": [0.15, 0.4],
+          "hint": {
+            "easy": "It is at the front, for gripping.",
+            "full": "It is at the front, for gripping."
+          },
+          "also": [[0.375, 0.655]]
+        },
+        {
+          "id": "shell",
+          "name": {
+            "easy": "Shell, or carapace",
+            "full": "Shell, or carapace"
+          },
+          "at": [0.46, 0.42],
+          "hint": {
+            "easy": "It covers the middle of the body.",
+            "full": "It covers the middle of the body."
+          }
+        },
+        {
+          "id": "legs",
+          "name": {
+            "easy": "Walking leg",
+            "full": "Walking leg"
+          },
+          "at": [0.84, 0.55],
+          "hint": {
+            "easy": "There are four on each side.",
+            "full": "There are four on each side."
+          },
+          "also": [
+            [0.76, 0.67],
+            [0.65, 0.71],
+            [0.55, 0.79],
+            [0.25, 0.19],
+            [0.3, 0.155],
+            [0.375, 0.14],
+            [0.455, 0.17]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emperor-penguin",
+      "parts": [
+        {
+          "id": "beak",
+          "name": {
+            "easy": "Beak",
+            "full": "Beak"
+          },
+          "at": [0.07, 0.73],
+          "hint": {
+            "easy": "It is the thin point at the front.",
+            "full": "It is the thin point at the front."
+          }
+        },
+        {
+          "id": "flipper",
+          "name": {
+            "easy": "Flipper",
+            "full": "Flipper"
+          },
+          "at": [0.75, 0.5],
+          "hint": {
+            "easy": "It is the wing on its side.",
+            "full": "It is the wing on its side."
+          }
+        },
+        {
+          "id": "feet",
+          "name": {
+            "easy": "Feet",
+            "full": "Feet"
+          },
+          "at": [0.95, 0.48],
+          "hint": {
+            "easy": "They are at the back when it swims.",
+            "full": "They are at the back when it swims."
+          }
+        },
+        {
+          "id": "belly",
+          "name": {
+            "easy": "White belly",
+            "full": "White belly"
+          },
+          "at": [0.45, 0.64],
+          "hint": {
+            "easy": "It is the pale part underneath.",
+            "full": "It is the pale part underneath."
+          }
+        },
+        {
+          "id": "tail",
+          "name": {
+            "easy": "Tail",
+            "full": "Tail"
+          },
+          "at": [0.9, 0.27],
+          "hint": {
+            "easy": "It is short and stiff, at the back.",
+            "full": "It is short and stiff, at the back."
+          }
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "text": {
+        "easy": "A fish’s tail fin pushes it along.",
+        "full": "The fins of a fish have different jobs, and the tail fin is also called the caudal fin."
+      },
+      "fact": true,
+      "source": "d-w-anatomy"
+    },
+    {
+      "text": {
+        "easy": "Most fish have a line along each side that feels movement in the water.",
+        "full": "A fish’s lateral line is a row of sense organs along each side that detects movement and vibration in the water."
+      },
+      "fact": true,
+      "source": "d-w-lateral"
+    }
+  ]
+}

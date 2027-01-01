@@ -1,0 +1,107 @@
+{
+  "l-gbif-cocos-silvertip-shark": {
+    "title": "Records of Carcharhinus albimarginatus round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2418003&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-carcharhinus-albimarginatus": {
+    "title": "Carcharhinus albimarginatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-albimarginatus.html"
+  },
+  "l-fishbase-carcharhinus-limbatus": {
+    "title": "Carcharhinus limbatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carcharhinus-limbatus.html"
+  },
+  "l-fishbase-mobula-birostris": {
+    "title": "Mobula birostris",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Mobula-birostris.html"
+  },
+  "l-fishbase-mobula-tarapacana": {
+    "title": "Mobula tarapacana",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Mobula-tarapacana.html"
+  },
+  "l-gbif-cocos-rainbow-runner": {
+    "title": "Records of Elagatis bipinnulata round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5210446&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-elagatis-bipinnulata": {
+    "title": "Elagatis bipinnulata",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Elagatis-bipinnulata.html"
+  },
+  "l-gbif-cocos-almaco-jack": {
+    "title": "Records of Seriola rivoliana round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5961682&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-seriola-rivoliana": {
+    "title": "Seriola rivoliana",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Seriola-rivoliana.html"
+  },
+  "l-gbif-cocos-pacific-creolefish": {
+    "title": "Records of Paranthias colonus round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2387693&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-paranthias-colonus": {
+    "title": "Paranthias colonus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Paranthias-colonus.html"
+  },
+  "l-gbif-cocos-rosy-lipped-batfish": {
+    "title": "Records of Ogcocephalus porrectus round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=5214843&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-ogcocephalus-porrectus": {
+    "title": "Ogcocephalus porrectus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Ogcocephalus-porrectus.html"
+  },
+  "l-gbif-cocos-leather-bass": {
+    "title": "Records of Dermatolepis dermatolepis round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2389130&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-dermatolepis-dermatolepis": {
+    "title": "Dermatolepis dermatolepis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Dermatolepis-dermatolepis.html"
+  },
+  "l-gbif-cocos-blue-and-gold-snapper": {
+    "title": "Records of Lutjanus viridis round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2384958&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-lutjanus-viridis": {
+    "title": "Lutjanus viridis",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lutjanus-viridis.html"
+  },
+  "l-gbif-cocos-barberfish": {
+    "title": "Records of Johnrandallia nigrirostris round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2385671&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-johnrandallia-nigrirostris": {
+    "title": "Johnrandallia nigrirostris",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Johnrandallia-nigrirostris.html"
+  },
+  "l-gbif-cocos-giant-hawkfish": {
+    "title": "Records of Cirrhitus rivulatus round Cocos Island, 4 to 7 N and 85.5 to 88.5 W",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?taxonKey=2375087&decimalLatitude=4,7&decimalLongitude=-88.5,-85.5&limit=5"
+  },
+  "l-fishbase-cirrhitus-rivulatus": {
+    "title": "Cirrhitus rivulatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Cirrhitus-rivulatus.html"
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "how": {
+    "easy": "Look at the shape of the marks. Is there a line in the middle?",
+    "full": "Look at the shape of each mark, whether they come in pairs, and whether something was dragged along."
+  },
+  "beach": {
+    "easy": "Marks in the sand",
+    "full": "Marks in the sand"
+  },
+  "wide": {
+    "easy": "How wide",
+    "full": "Width"
+  },
+  "sizes": {
+    "loggerhead": {
+      "easy": "about 90 cm",
+      "full": "about 90 cm"
+    },
+    "green": {
+      "easy": "about 120 cm",
+      "full": "about 120 cm"
+    },
+    "leatherback": {
+      "easy": "about 2 metres",
+      "full": "about 2 metres"
+    },
+    "seal": {
+      "easy": "wider than a person",
+      "full": "wider than a person"
+    },
+    "hermit": {
+      "easy": "about as wide as your thumb",
+      "full": "a few centimetres"
+    },
+    "ghost": {
+      "easy": "as wide as your hand",
+      "full": "about a hand’s width"
+    },
+    "gull": {
+      "easy": "each foot is as long as your finger",
+      "full": "each print is about a finger long"
+    },
+    "moon": {
+      "easy": "as wide as your finger",
+      "full": "about a finger’s width"
+    },
+    "penguin": {
+      "easy": "narrow, like a small bird’s",
+      "full": "narrow, with short steps"
+    }
+  },
+  "looks": {
+    "loggerhead": {
+      "easy": "Curved marks, first on one side and then on the other. The middle is smooth.",
+      "full": "Curved marks, first on one side and then on the other. The middle is smooth."
+    },
+    "green": {
+      "easy": "Matching marks, side by side. A thin line runs down the middle.",
+      "full": "Matching marks, side by side. A thin line runs down the middle."
+    },
+    "leatherback": {
+      "easy": "A very wide trail. Matching marks side by side, with long sweeps at the edges.",
+      "full": "A very wide trail. Matching marks side by side, with long sweeps at the edges."
+    },
+    "seal": {
+      "easy": "A wide, smooth dip, with a row of claw marks on each side.",
+      "full": "A wide, smooth dip, with a row of claw marks on each side."
+    },
+    "hermit": {
+      "easy": "A line that wanders. Tiny dots run along both sides, and one side is wider.",
+      "full": "A line that wanders. Tiny dots run along both sides, and one side is wider."
+    },
+    "ghost": {
+      "easy": "Groups of small, sharp points. There is no line in the middle.",
+      "full": "Groups of small, sharp points. There is no line in the middle."
+    },
+    "gull": {
+      "easy": "Prints with three toes. The toes are joined by skin.",
+      "full": "Prints with three toes. The toes are joined by skin."
+    },
+    "moon": {
+      "easy": "A shallow, curving groove that ends in a low bump.",
+      "full": "A shallow, curving groove that ends in a low bump."
+    },
+    "penguin": {
+      "easy": "Small arrow shapes close together, with scratches from the toes.",
+      "full": "Small arrow shapes close together, with scratches from the toes."
+    }
+  },
+  "list": [
+    {
+      "id": "loggerhead",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Loggerhead turtle",
+          "full": "Loggerhead turtle"
+        },
+        {
+          "easy": "Seagull",
+          "full": "Seagull"
+        },
+        {
+          "easy": "Ghost crab",
+          "full": "Ghost crab"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "Someone heavy pulled itself along.",
+          "full": "Something heavy hauled itself up the beach."
+        },
+        {
+          "easy": "It moved left, right, left, right.",
+          "full": "It moved one side and then the other, like a crawling baby."
+        }
+      ],
+      "why": {
+        "easy": "A loggerhead turtle. It moves its flippers one after the other.",
+        "full": "A loggerhead turtle. She moves her flippers one after the other, which leaves comma-shaped marks on alternate sides of a smooth middle."
+      },
+      "source": "b-nps-turtle-tracks"
+    },
+    {
+      "id": "gull",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Penguin",
+          "full": "Penguin"
+        },
+        {
+          "easy": "Seal",
+          "full": "Seal"
+        },
+        {
+          "easy": "Gull",
+          "full": "Gull"
+        }
+      ],
+      "answer": 2,
+      "hints": [
+        {
+          "easy": "It has two feet and walks on tiptoe.",
+          "full": "Two feet, and light steps."
+        },
+        {
+          "easy": "Skin joins its toes, for swimming.",
+          "full": "Webbing between the toes means that it swims."
+        }
+      ],
+      "why": {
+        "easy": "A gull. Its webbed feet leave triangle shapes.",
+        "full": "A gull. It has webbed feet for paddling, so the print is a triangle. Shorebirds without webs leave three separate toes."
+      },
+      "source": "b-bhic-tracks"
+    },
+    {
+      "id": "hermit",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Hermit crab",
+          "full": "Hermit crab"
+        },
+        {
+          "easy": "Grey seal",
+          "full": "Grey seal"
+        },
+        {
+          "easy": "Green turtle",
+          "full": "Green turtle"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It is small, and it is dragging something.",
+          "full": "A small walker was dragging something hard."
+        },
+        {
+          "easy": "It carries its home on its back.",
+          "full": "What it dragged was its home."
+        }
+      ],
+      "why": {
+        "easy": "A hermit crab. The line is from its shell, and the dots are from its legs.",
+        "full": "A hermit crab. The groove is made by its borrowed shell, and the big claw makes one side of the trail wider."
+      },
+      "source": "b-vinp-tracks"
+    },
+    {
+      "id": "green",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Loggerhead turtle",
+          "full": "Loggerhead turtle"
+        },
+        {
+          "easy": "Green turtle",
+          "full": "Green turtle"
+        },
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "Look at both sides. Do they match?",
+          "full": "Compare the left side with the right."
+        },
+        {
+          "easy": "Both flippers push at the same time.",
+          "full": "Both front flippers moved together, like butterfly stroke."
+        }
+      ],
+      "why": {
+        "easy": "A green turtle. Both flippers push together, and its tail draws the line.",
+        "full": "A green turtle. It moves both front flippers together, so the marks match. The thin line is where its tail dragged."
+      },
+      "source": "b-nps-turtle-tracks"
+    },
+    {
+      "id": "ghost",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Hermit crab",
+          "full": "Hermit crab"
+        },
+        {
+          "easy": "Ghost crab",
+          "full": "Ghost crab"
+        },
+        {
+          "easy": "Loggerhead turtle",
+          "full": "Loggerhead turtle"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "Look at the pointy marks.",
+          "full": "Every mark is a sharp point."
+        },
+        {
+          "easy": "Nothing was dragged. It ran sideways!",
+          "full": "There is no drag line, and the trail goes sideways."
+        }
+      ],
+      "why": {
+        "easy": "A ghost crab. It runs sideways on its pointy toes.",
+        "full": "A ghost crab. It scurries sideways on pointed legs and holds its body off the sand, so nothing drags."
+      },
+      "source": "b-vinp-tracks"
+    },
+    {
+      "id": "seal",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        },
+        {
+          "easy": "Gull",
+          "full": "Gull"
+        },
+        {
+          "easy": "Seal",
+          "full": "Seal"
+        }
+      ],
+      "answer": 2,
+      "hints": [
+        {
+          "easy": "It looks like a truck drove by. It was not a truck.",
+          "full": "It looks like the track of a machine, but an animal made it."
+        },
+        {
+          "easy": "It slid along on its tummy.",
+          "full": "The wide dip was made by a heavy belly."
+        }
+      ],
+      "why": {
+        "easy": "A seal. It drags its tummy, and its claws make the marks.",
+        "full": "A seal. It drags its belly along, which makes the trench, and the claws of its front flippers leave a row of marks on each side."
+      },
+      "source": "b-forvie-tracks"
+    },
+    {
+      "id": "moon",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Moon snail",
+          "full": "Moon snail"
+        },
+        {
+          "easy": "Penguin",
+          "full": "Penguin"
+        },
+        {
+          "easy": "Ghost crab",
+          "full": "Ghost crab"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "There are no feet at all.",
+          "full": "There are no footprints at all."
+        },
+        {
+          "easy": "Look at the bump. Someone is under there.",
+          "full": "Something is hiding under the bump at the end."
+        }
+      ],
+      "why": {
+        "easy": "A moon snail. It slides under the sand to look for clams.",
+        "full": "A moon snail. It ploughs along just under the sand, hunting for shellfish, and stops beneath the bump."
+      },
+      "source": "b-tybee-trails"
+    },
+    {
+      "id": "leatherback",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Leatherback turtle",
+          "full": "Leatherback turtle"
+        },
+        {
+          "easy": "Hermit crab",
+          "full": "Hermit crab"
+        },
+        {
+          "easy": "Gull",
+          "full": "Gull"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "It is as wide as a bed.",
+          "full": "The trail is about 2 metres across."
+        },
+        {
+          "easy": "It is the biggest turtle in the world.",
+          "full": "The largest of all turtles has very long front flippers."
+        }
+      ],
+      "why": {
+        "easy": "A leatherback turtle. Its long front flippers sweep out wide.",
+        "full": "A leatherback turtle. It moves both sides together, like a green turtle, but its long front flippers make the track up to 2 metres wide."
+      },
+      "source": "b-nps-turtle-tracks"
+    },
+    {
+      "id": "penguin",
+      "ask": {
+        "easy": "Who made this trail?",
+        "full": "Who made this trail?"
+      },
+      "options": [
+        {
+          "easy": "Gull",
+          "full": "Gull"
+        },
+        {
+          "easy": "Little penguin",
+          "full": "Little penguin"
+        },
+        {
+          "easy": "Seal",
+          "full": "Seal"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "It is a bird. It is not a gull.",
+          "full": "It is a bird, but look how closely the toes point forward."
+        },
+        {
+          "easy": "It walks from the sea to its burrow at night.",
+          "full": "It walks straight between the sea and its burrow."
+        }
+      ],
+      "why": {
+        "easy": "A little penguin. It has small feet with claws, and drags its toes.",
+        "full": "A little penguin. It walks flat-footed with its toes turned in a little, and drags its claws between steps. Flipper tips sometimes brush the sand too."
+      },
+      "source": "b-penguin-tracks"
+    }
+  ]
+}

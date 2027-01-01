@@ -1,0 +1,197 @@
+{
+  "id": "chinstrap-penguin",
+  "name": "Chinstrap penguin",
+  "species": "Pygoscelis antarcticus",
+  "site": "antarctic",
+  "group": "bird",
+  "size": {
+    "metres": 0.72,
+    "measure": "tall",
+    "text": {
+      "easy": "It is about 72 cm tall. That is taller than two rulers.",
+      "full": "It stands about 72 centimetres tall."
+    },
+    "source": "adw-pygoscelis-antarcticus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 8,
+    "depth": [1, 60],
+    "speed": 2.3,
+    "shy": 2,
+    "breath": 50,
+    "haulsOut": true,
+    "ashore": 3,
+    "group": true
+  },
+  "look": {
+    "easy": "It is black and white. A thin black line goes under its chin.",
+    "full": "A black and white penguin with a white face and a narrow black band under its chin."
+  },
+  "hint": {
+    "easy": "Look for a thin black line under a white chin.",
+    "full": "Look at the faces. A thin black band under the chin tells you who it is."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "The line under its chin looks like the strap of a helmet.",
+        "full": "It is named after the thin black band under its head, which makes it look as if it wears a helmet."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    {
+      "id": "nap",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It takes 10,000 tiny naps a day. Each nap is only four seconds!",
+        "full": "It falls asleep more than 10,000 times a day, for about four seconds each time."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    {
+      "id": "far",
+      "text": {
+        "easy": "It can swim 80 km from land to find food.",
+        "full": "It swims up to 80 kilometres out to sea each day to find food."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "Mum and Dad take turns to keep two eggs warm.",
+        "full": "Both parents take turns to keep the two eggs warm, for about six days at a time."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill, small fish and squid.",
+      "full": "It eats krill, shrimps, small fish and squid."
+    },
+    "source": "wikipedia-chinstrap-penguin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Antarctica and on islands near it.",
+      "full": "It breeds in Antarctica and on islands of the far south."
+    },
+    "source": "wikipedia-chinstrap-penguin"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-chinstrap-penguin"
+  },
+  "quiz": [
+    {
+      "id": "strap",
+      "ask": {
+        "easy": "Where is its black line?",
+        "full": "Where is its black line?"
+      },
+      "options": [
+        {
+          "easy": "Under its chin",
+          "full": "Under its chin"
+        },
+        {
+          "easy": "On its foot",
+          "full": "On its foot"
+        },
+        {
+          "easy": "Round its tummy",
+          "full": "Round its tummy"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of the strap of a helmet.",
+        "full": "Think of the strap of a helmet."
+      },
+      "why": {
+        "easy": "It goes under its chin.",
+        "full": "It goes under its chin."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    {
+      "id": "nap",
+      "ask": {
+        "easy": "How long is each of its naps?",
+        "full": "How long is each of its naps?"
+      },
+      "options": [
+        {
+          "easy": "Four seconds",
+          "full": "Four seconds"
+        },
+        {
+          "easy": "All day",
+          "full": "All day"
+        },
+        {
+          "easy": "A whole winter",
+          "full": "A whole winter"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You would hardly notice!",
+        "full": "You would hardly notice!"
+      },
+      "why": {
+        "easy": "Each nap is about four seconds long.",
+        "full": "Each nap is about four seconds long."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    },
+    {
+      "id": "egg",
+      "ask": {
+        "easy": "Who keeps the eggs warm?",
+        "full": "Who keeps the eggs warm?"
+      },
+      "options": [
+        {
+          "easy": "Both parents",
+          "full": "Both parents"
+        },
+        {
+          "easy": "Only the mother",
+          "full": "Only the mother"
+        },
+        {
+          "easy": "The sun",
+          "full": "The sun"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They take turns.",
+        "full": "They take turns."
+      },
+      "why": {
+        "easy": "Both parents take turns.",
+        "full": "Both parents take turns."
+      },
+      "source": "wikipedia-chinstrap-penguin"
+    }
+  ],
+  "eats": ["krill", "small fish", "squid"],
+  "traits": [
+    "has feathers",
+    "breathes air",
+    "lays eggs",
+    "cannot fly",
+    "is black and white",
+    "comes onto land",
+    "lives in cold water"
+  ]
+}

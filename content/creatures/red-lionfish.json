@@ -1,0 +1,186 @@
+{
+  "id": "red-lionfish",
+  "name": "Red lionfish",
+  "species": "Pterois volitans",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.3,
+    "measure": "long",
+    "text": {
+      "easy": "It can grow to 47 cm. That is about as long as your arm.",
+      "full": "Adults can grow to 47 centimetres long."
+    },
+    "source": "wikipedia-red-lionfish"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [4, 25],
+    "speed": 0.25,
+    "shy": 0.5,
+    "special": ["hunt"]
+  },
+  "look": {
+    "easy": "It has red and white stripes, and fins like feathers.",
+    "full": "Red, brown and white bands, with long spines and fins that spread like feathers."
+  },
+  "hint": {
+    "easy": "Look under ledges for stripes and a fan of long fins.",
+    "full": "Look near ledges for a striped fish that hangs still with its fins spread wide."
+  },
+  "facts": [
+    {
+      "id": "venom",
+      "text": {
+        "easy": "The spines on its back have venom. They keep other animals away.",
+        "full": "It has venomous spines on its back, belly and tail-end fins. It uses them only to defend itself."
+      },
+      "source": "wikipedia-red-lionfish"
+    },
+    {
+      "id": "hunt",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It spreads its big fins to trap a fish in a corner. Then it gulps it down whole.",
+        "full": "It corners prey with its large fins, then sucks it in and swallows it whole."
+      },
+      "source": "wikipedia-red-lionfish"
+    },
+    {
+      "id": "upside",
+      "text": {
+        "easy": "If something scares it, it points its spines at it. It may even swim upside down.",
+        "full": "When threatened it turns its spines towards the attacker, even if that means swimming upside down."
+      },
+      "source": "wikipedia-red-lionfish"
+    },
+    {
+      "id": "invader",
+      "text": {
+        "easy": "People let some go in the Atlantic Ocean, where they do not belong. They eat too many of the fish there.",
+        "full": "It has spread to the Caribbean and the east coast of the United States, where it harms reefs because little eats it."
+      },
+      "source": "wikipedia-red-lionfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish and shrimps.",
+      "full": "It hunts small fish and invertebrates, mostly from late afternoon to dawn."
+    },
+    "source": "wikipedia-red-lionfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It comes from warm reefs in the Indian and Pacific oceans.",
+      "full": "It is native to the Indo-Pacific region, and has invaded the western Atlantic."
+    },
+    "source": "wikipedia-red-lionfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-red-lionfish"
+  },
+  "quiz": [
+    {
+      "id": "spines",
+      "ask": {
+        "easy": "What are its spines for?",
+        "full": "What are its spines for?"
+      },
+      "options": [
+        {
+          "easy": "To keep it safe",
+          "full": "To keep it safe"
+        },
+        {
+          "easy": "To comb its fins",
+          "full": "To comb its fins"
+        },
+        {
+          "easy": "To dig in sand",
+          "full": "To dig in sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They have venom in them.",
+        "full": "They have venom in them."
+      },
+      "why": {
+        "easy": "Its spines have venom and keep other animals away.",
+        "full": "It uses its venomous spines only for defence."
+      },
+      "source": "wikipedia-red-lionfish"
+    },
+    {
+      "id": "swallow",
+      "ask": {
+        "easy": "How does it eat a fish?",
+        "full": "How does it eat its prey?"
+      },
+      "options": [
+        {
+          "easy": "It swallows it whole",
+          "full": "It swallows it whole"
+        },
+        {
+          "easy": "It chews it slowly",
+          "full": "It chews it slowly"
+        },
+        {
+          "easy": "It shares it",
+          "full": "It shares it"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "One quick gulp!",
+        "full": "One quick gulp!"
+      },
+      "why": {
+        "easy": "It gulps the fish down in one go.",
+        "full": "It sucks the prey in and swallows it whole."
+      },
+      "source": "wikipedia-red-lionfish"
+    },
+    {
+      "id": "when",
+      "ask": {
+        "easy": "When does it hunt most?",
+        "full": "When does it hunt most?"
+      },
+      "options": [
+        {
+          "easy": "In the dark",
+          "full": "In the dark"
+        },
+        {
+          "easy": "At midday",
+          "full": "At midday"
+        },
+        {
+          "easy": "Only in winter",
+          "full": "Only in winter"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The sun has gone down.",
+        "full": "The sun has gone down."
+      },
+      "why": {
+        "easy": "It hunts from late afternoon until dawn.",
+        "full": "It hunts from late afternoon until dawn."
+      },
+      "source": "wikipedia-red-lionfish"
+    }
+  ],
+  "eats": ["small fish", "shrimp"],
+  "traits": ["has fins", "has stripes", "can sting", "lives in warm water"]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "magnificent-frigatebird",
+  "name": "Magnificent frigatebird",
+  "species": "Fregata magnificens",
+  "site": "galapagos",
+  "group": "bird",
+  "size": {
+    "metres": 1.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 1 metre long, with wings more than 2 metres wide.",
+      "full": "It is 89 to 114 centimetres long, and its wings measure more than 2 metres across."
+    },
+    "source": "galapagos-w-frigatebird"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [0, 1],
+    "speed": 3,
+    "shy": 2.5,
+    "air": [6, 14]
+  },
+  "look": {
+    "easy": "It is black, with long thin wings and a forked tail. The male has a red throat.",
+    "full": "A black bird with long, narrow wings and a deeply forked tail. The male has a scarlet pouch at its throat."
+  },
+  "hint": {
+    "easy": "Look high up for a black bird with a tail like scissors.",
+    "full": "Look high in the sky for a dark bird with bent wings and a forked tail."
+  },
+  "facts": [
+    {
+      "id": "balloon",
+      "text": {
+        "easy": "The male blows up his red throat like a balloon.",
+        "full": "In the breeding season the male blows up his red throat pouch like a balloon."
+      },
+      "source": "galapagos-w-frigatebird"
+    },
+    {
+      "id": "steal",
+      "text": {
+        "easy": "It sometimes steals food. It chases other birds until they drop it.",
+        "full": "It sometimes chases other birds to make them give up their fish."
+      },
+      "source": "galapagos-w-frigatebird"
+    },
+    {
+      "id": "wet",
+      "text": {
+        "easy": "It catches fish but does not land on the sea.",
+        "full": "It takes fish from the top of the water as it flies, and dips only about 15 centimetres, to keep its feathers dry."
+      },
+      "source": "adw-fregata-magnificens"
+    },
+    {
+      "id": "days",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It can fly all day and all night.",
+        "full": "It spends days and nights on the wing."
+      },
+      "source": "galapagos-w-frigatebird"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish. It loves flying fish.",
+      "full": "It eats fish that it catches near the surface, often flying fish."
+    },
+    "source": "galapagos-w-frigatebird"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by warm seas round America.",
+      "full": "It lives over warm seas on both sides of America, and on the Galápagos Islands."
+    },
+    "source": "galapagos-w-frigatebird"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "galapagos-w-frigatebird"
+  },
+  "quiz": [
+    {
+      "id": "balloon",
+      "ask": {
+        "easy": "What does the male blow up?",
+        "full": "What does the male blow up?"
+      },
+      "options": [
+        {
+          "easy": "His throat",
+          "full": "His throat"
+        },
+        {
+          "easy": "His feet",
+          "full": "His feet"
+        },
+        {
+          "easy": "His wings",
+          "full": "His wings"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is red.",
+        "full": "It is red."
+      },
+      "why": {
+        "easy": "He blows up his red throat like a balloon.",
+        "full": "He blows up his red throat like a balloon."
+      },
+      "source": "galapagos-w-frigatebird"
+    },
+    {
+      "id": "steal",
+      "ask": {
+        "easy": "How does it sometimes get food?",
+        "full": "How does it sometimes get food?"
+      },
+      "options": [
+        {
+          "easy": "It steals it",
+          "full": "It steals it"
+        },
+        {
+          "easy": "It buys it",
+          "full": "It buys it"
+        },
+        {
+          "easy": "It grows it",
+          "full": "It grows it"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Other birds do not like it.",
+        "full": "Other birds do not like it."
+      },
+      "why": {
+        "easy": "It chases other birds until they drop their fish.",
+        "full": "It chases other birds until they drop their fish."
+      },
+      "source": "galapagos-w-frigatebird"
+    },
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "What shape is its tail?",
+        "full": "What shape is its tail?"
+      },
+      "options": [
+        {
+          "easy": "A fork",
+          "full": "A fork"
+        },
+        {
+          "easy": "A circle",
+          "full": "A circle"
+        },
+        {
+          "easy": "A square",
+          "full": "A square"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has two points.",
+        "full": "It has two points."
+      },
+      "why": {
+        "easy": "It has a deep fork, like open scissors.",
+        "full": "It has a deep fork, like open scissors."
+      },
+      "source": "adw-fregata-magnificens"
+    }
+  ],
+  "eats": ["flying fish", "squid"],
+  "traits": ["has feathers", "can fly", "breathes air", "lays eggs", "lives in warm water"],
+  "say": "mag-NIF-i-sent FRIG-it-bird"
+}

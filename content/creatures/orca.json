@@ -1,0 +1,202 @@
+{
+  "id": "orca",
+  "name": "Orca",
+  "species": "Orcinus orca",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 6.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is longer than a big car.",
+      "full": "Females are usually 5 to 7 metres long, and males 6 to 8 metres."
+    },
+    "source": "nammco-killer-whale"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [2, 90],
+    "speed": 2.5,
+    "shy": 4,
+    "breath": 70,
+    "group": true
+  },
+  "look": {
+    "easy": "It is black and white, with a tall fin on its back.",
+    "full": "Black and white, with a pale patch behind each eye and a tall fin on its back, which can reach 1.8 metres on a male. Some in Antarctica look grey, or a little yellow."
+  },
+  "hint": {
+    "easy": "Look for tall black fins. The whole family swims together.",
+    "full": "Watch the surface for tall fins that rise together. Listen for clicks, too."
+  },
+  "facts": [
+    {
+      "id": "dolphin",
+      "text": {
+        "easy": "An orca is the biggest dolphin of all.",
+        "full": "Orcas are also called killer whales, but they belong to the dolphin family, and are its largest members."
+      },
+      "source": "noaa-killer-whale"
+    },
+    {
+      "id": "surface",
+      "behaviour": "surface",
+      "text": {
+        "easy": "An orca is a mammal. It comes up to breathe air.",
+        "full": "Orcas are mammals, not fish. Like all whales and dolphins, they have lungs and must come to the surface for air."
+      },
+      "source": "w-cetacea"
+    },
+    {
+      "id": "family",
+      "text": {
+        "easy": "Orcas live in families called pods. Older ones teach the young ones.",
+        "full": "Many orcas live in close family groups called pods. Each group has its own calls and ways of hunting, which are passed down through the generations."
+      },
+      "source": "noaa-killer-whale"
+    },
+    {
+      "id": "clicks",
+      "text": {
+        "easy": "It makes clicks and listens for the echo. That helps it to find things.",
+        "full": "Orcas find their way and their food by echolocation. They send out clicks and listen for the echoes."
+      },
+      "source": "nammco-killer-whale"
+    },
+    {
+      "id": "wave",
+      "text": {
+        "easy": "Some orcas swim side by side to make a wave. It washes seals off the ice.",
+        "full": "Some Antarctic orcas swim together to make a wave that washes a seal off floating ice. It takes careful teamwork."
+      },
+      "source": "nhm-wave-washing"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Different families eat different things, such as fish, seals and penguins.",
+      "full": "Fish, squid, seals, seabirds and whales. Different groups of orcas often have different foods."
+    },
+    "source": "nammco-killer-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in every ocean.",
+      "full": "Every ocean, from the Arctic to the Antarctic. It is most common in cooler, coastal water."
+    },
+    "source": "sealifebase-orca"
+  },
+  "status": {
+    "code": "DD",
+    "text": {
+      "easy": "Scientists need to learn more about orcas to know how they are doing.",
+      "full": "Data Deficient. There may be more than one species of orca, so scientists cannot yet give a single answer."
+    },
+    "source": "morin-2024-orca-taxonomy"
+  },
+  "quiz": [
+    {
+      "id": "family",
+      "ask": {
+        "easy": "Which family does the orca belong to?",
+        "full": "Which animal family does the orca belong to?"
+      },
+      "options": [
+        {
+          "easy": "Sharks",
+          "full": "The sharks"
+        },
+        {
+          "easy": "Dolphins",
+          "full": "The dolphins"
+        },
+        {
+          "easy": "Penguins",
+          "full": "The seals"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They leap, click and breathe air.",
+        "full": "It is the largest member of a family known for clicks and leaps."
+      },
+      "why": {
+        "easy": "It is the biggest dolphin.",
+        "full": "It is the largest member of the dolphin family."
+      },
+      "source": "noaa-killer-whale"
+    },
+    {
+      "id": "pod",
+      "ask": {
+        "easy": "What is an orca family called?",
+        "full": "What is a family group of orcas called?"
+      },
+      "options": [
+        {
+          "easy": "A pod",
+          "full": "A pod"
+        },
+        {
+          "easy": "A herd",
+          "full": "A flock"
+        },
+        {
+          "easy": "A pack of cards",
+          "full": "A hive"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Peas live in one.",
+        "full": "It is also where you would find peas."
+      },
+      "why": {
+        "easy": "Orcas live in pods.",
+        "full": "A pod is a group that lives and travels together."
+      },
+      "source": "noaa-killer-whale"
+    },
+    {
+      "id": "echo",
+      "ask": {
+        "easy": "How do orcas find things in dark water?",
+        "full": "How do orcas use sound to find food?"
+      },
+      "options": [
+        {
+          "easy": "They shout for help",
+          "full": "They sing to call fish over"
+        },
+        {
+          "easy": "They turn on a light",
+          "full": "They tap on rocks"
+        },
+        {
+          "easy": "They click and listen",
+          "full": "They click and listen for echoes"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Their ears help.",
+        "full": "The sound bounces back."
+      },
+      "why": {
+        "easy": "The click bounces back and tells them what is there.",
+        "full": "This is called echolocation."
+      },
+      "source": "nammco-killer-whale"
+    }
+  ],
+  "eats": ["large fish", "squid", "weddell-seal", "emperor-penguin"],
+  "traits": [
+    "breathes air",
+    "is a mammal",
+    "is black and white",
+    "lives in a group",
+    "has a blowhole",
+    "lives in cold water"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "dugong",
+  "name": "Dugong",
+  "species": "Dugong dugon",
+  "site": "reef",
+  "group": "mammal",
+  "size": {
+    "metres": 2.7,
+    "measure": "long",
+    "text": {
+      "easy": "It is up to 3 metres long. That is as long as a small car.",
+      "full": "Adults are rarely more than 3 metres long."
+    },
+    "source": "wikipedia-dugong"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [2, 12],
+    "speed": 0.8,
+    "shy": 2.4,
+    "breath": 90,
+    "hugsBottom": true,
+    "grazes": true,
+    "eats": "seagrass",
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is fat and grey, with a bristly nose and a tail like a dolphin’s.",
+    "full": "A large, grey mammal with paddle-shaped front flippers, a downturned, bristly snout and a tail like a whale’s."
+  },
+  "hint": {
+    "easy": "Look over the sandy bottom for a big, slow animal that leaves a trail.",
+    "full": "Watch sandy, shallow places for a large, slow grazer with a tail like a whale’s."
+  },
+  "facts": [
+    {
+      "id": "grass",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats seagrass, roots and all.",
+        "full": "It eats whole seagrass plants, with their roots, and leaves trails across the seabed."
+      },
+      "source": "wikipedia-dugong"
+    },
+    {
+      "id": "family",
+      "text": {
+        "easy": "The manatee is its cousin.",
+        "full": "It is one of four living kinds of sea cow. The other three are manatees."
+      },
+      "source": "wikipedia-dugong"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It is not a fish. It has to come up to breathe. A mother pushes her new baby up for its first breath.",
+        "full": "It is a mammal and breathes air. A mother pushes her newborn calf to the surface for its first breath."
+      },
+      "source": "wikipedia-dugong"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "It can live for 50 years or more.",
+        "full": "Dugongs may live for 50 years or more, but females have only a few calves."
+      },
+      "source": "wikipedia-dugong"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats seagrass.",
+      "full": "It eats seagrass, and algae when there is little seagrass."
+    },
+    "source": "wikipedia-dugong"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near the coast, from Africa to Australia.",
+      "full": "It lives in warm coastal waters from eastern Africa to the western Pacific."
+    },
+    "source": "wikipedia-dugong"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before. People hunted them, and they lost their seagrass.",
+      "full": "Vulnerable. Hunting and other human activities are the main threats."
+    },
+    "source": "adw-dugong-dugon"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Seagrass",
+          "full": "Seagrass"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It grows on the seabed like a lawn.",
+        "full": "It grows on the seabed like a lawn."
+      },
+      "why": {
+        "easy": "It eats seagrass, like a cow in a field.",
+        "full": "It grazes on seagrass."
+      },
+      "source": "wikipedia-dugong"
+    },
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which animal is its cousin?",
+        "full": "Which animal is its closest living relative here?"
+      },
+      "options": [
+        {
+          "easy": "A manatee",
+          "full": "A manatee"
+        },
+        {
+          "easy": "A shark",
+          "full": "A shark"
+        },
+        {
+          "easy": "A walrus",
+          "full": "A walrus"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is another slow plant eater.",
+        "full": "It is another slow plant eater."
+      },
+      "why": {
+        "easy": "Dugongs and manatees are both sea cows.",
+        "full": "Dugongs and manatees are both sea cows."
+      },
+      "source": "wikipedia-dugong"
+    },
+    {
+      "id": "breathe",
+      "ask": {
+        "easy": "Why does it swim up to the top?",
+        "full": "Why does it swim up to the top?"
+      },
+      "options": [
+        {
+          "easy": "To breathe",
+          "full": "To breathe"
+        },
+        {
+          "easy": "To look for birds",
+          "full": "To look for birds"
+        },
+        {
+          "easy": "To get warm",
+          "full": "To get warm"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a mammal, like you.",
+        "full": "It is a mammal, like you."
+      },
+      "why": {
+        "easy": "It breathes air, so it has to come up.",
+        "full": "It is a mammal and breathes air."
+      },
+      "source": "wikipedia-dugong"
+    }
+  ],
+  "eats": ["seagrass", "algae"],
+  "traits": ["breathes air", "is a mammal", "has flippers", "eats plants", "lives in warm water"],
+  "say": "DOO-gong"
+}

@@ -1,0 +1,237 @@
+{
+  "l-noaa-blake-dives": {
+    "title": "Windows to the Deep 2021: dives of the remotely operated vehicle",
+    "publisher": "NOAA National Centers for Environmental Information",
+    "url": "https://www.ncei.noaa.gov/waf/okeanos-rov-cruises/ex2107/"
+  },
+  "l-noaa-deep-discoverer": {
+    "title": "Remotely Operated Vehicle Deep Discoverer",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/technology/subs-deep-discoverer/"
+  },
+  "l-gehrmann-tag": {
+    "title": "Marine mineral exploration with controlled source electromagnetics at the TAG hydrothermal field, 26°N Mid-Atlantic Ridge (Geophysical Research Letters, 2019)",
+    "publisher": "NERC Open Research Archive",
+    "url": "https://nora.nerc.ac.uk/id/eprint/524660/1/Gehrmann_et_al-2019-Geophysical_Research_Letters.pdf"
+  },
+  "l-deepsurveycam": {
+    "title": "DeepSurveyCam: a deep ocean optical mapping system (Sensors, 2016)",
+    "publisher": "MDPI",
+    "url": "https://www.mdpi.com/1424-8220/16/2/164"
+  },
+  "l-palmer-gliders": {
+    "title": "Autonomous Underwater Vehicles",
+    "publisher": "Palmer Long-Term Ecological Research, Rutgers University",
+    "url": "https://pallter.marine.rutgers.edu/research/research-groups/autonomous-underwater-vehicles/"
+  },
+  "l-dual-submersible": {
+    "title": "Dual DeepWorker: a submersible for a pilot and a passenger",
+    "publisher": "Nuytco Research",
+    "url": "https://nuytco.com/products/dual-deepworker/"
+  },
+  "l-schmidt-mariana": {
+    "title": "Expanding Mariana Trench Perspectives: cruise report",
+    "publisher": "Schmidt Ocean Institute",
+    "url": "https://schmidtocean.org/wp-content/uploads/expanding-mariana-trench.pdf"
+  },
+  "l-gbr-bruvs": {
+    "title": "Deep-Reef Fish Communities of the Great Barrier Reef Shelf-Break (Diversity, 2019)",
+    "publisher": "MDPI",
+    "url": "https://www.mdpi.com/1424-2818/11/2/26"
+  },
+  "l-bruv-manual": {
+    "title": "Marine sampling field manual for benthic stereo BRUVS",
+    "publisher": "NESP Marine Biodiversity Hub",
+    "url": "https://marineecology.io/files/FieldManuals_NESPMarineHub_Chapter5_BRUV_v1.pdf"
+  },
+  "l-azores-cruise": {
+    "title": "Multidisciplinary Scientific Cruise to the Northern Mid-Atlantic Ridge and Azores Archipelago (2020)",
+    "publisher": "Frontiers in Marine Science",
+    "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2020.568035/full"
+  },
+  "l-baikal-juday-net": {
+    "title": "Computer Vision-Assisted Semiautomatic Analysis of Zooplankton in a Longitudinal Study of the Ecological State of Lake Baikal",
+    "publisher": "PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13162673/"
+  },
+  "l-barrow-strait-recorder": {
+    "title": "Seasonal presence of belugas and narwhals in Barrow Strait, Nunavut, from long-term acoustic monitoring data (Polar Biology, 2026)",
+    "publisher": "Springer Nature",
+    "url": "https://link.springer.com/article/10.1007/s00300-026-03575-x"
+  },
+  "l-narwhal-moorings": {
+    "title": "Repeated narwhal interactions with moorings challenge safety assumptions of passive acoustic monitoring in the Arctic (Communications Biology, 2025)",
+    "publisher": "Nature Portfolio",
+    "url": "https://www.nature.com/articles/s42003-025-09106-4"
+  },
+  "l-ndbc-south-bermuda": {
+    "title": "Station 41049, South Bermuda",
+    "publisher": "NOAA National Data Buoy Center",
+    "url": "https://www.ndbc.noaa.gov/station_page.php?station=41049"
+  },
+  "l-azores-argo": {
+    "title": "Argo floats deployed by the Hydrographic Institute collect environmental data in the Azores region",
+    "publisher": "Instituto Hidrográfico, Portugal",
+    "url": "https://www.hidrografico.pt/en/news/noticias-do-antigo-site/argo-throated-floaters-by-ih-collect-environmental-in-agreement-data/"
+  },
+  "l-w-argo": {
+    "title": "Argo (oceanography)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Argo_(oceanography)"
+  },
+  "l-nlb-buoys": {
+    "title": "Physical Aids to Navigation",
+    "publisher": "Northern Lighthouse Board",
+    "url": "https://www.nlb.org.uk/navigation/physical-and-electronic-aids-to-navigation/"
+  },
+  "l-iala-buoyage": {
+    "title": "The IALA Maritime Buoyage System (Recommendation R1001)",
+    "publisher": "IALA, at Irish Lights",
+    "url": "https://www.irishlights.ie/media/62985/R1001-Ed20-The-IALA-Maritime-Buoyage-System.pdf"
+  },
+  "l-blake-ridge-core": {
+    "title": "Deep circulation in the western Atlantic from sediment core 51GGC (Geophysical Research Letters, 2018)",
+    "publisher": "NSF Public Access Repository",
+    "url": "https://par.nsf.gov/servlets/purl/10110049"
+  },
+  "l-gravity-corer": {
+    "title": "Gravity Corer",
+    "publisher": "Ocean Scientific International",
+    "url": "https://osil.com/product/gravity-corer/"
+  },
+  "l-gbr-coral-nursery": {
+    "title": "Coral growth, survivorship and return-on-effort within nurseries at high-value sites on the Great Barrier Reef (PLOS ONE, 2021)",
+    "publisher": "PLOS",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0244961"
+  },
+  "l-abaco-reef-balls": {
+    "title": "Reef balls at Mermaid's Reef, Abaco, Bahamas",
+    "publisher": "Friends of the Environment, at the Reef Ball Foundation",
+    "url": "https://www.reefball.org/album/bahamas/abacoislands/marshharbour/friendsoftheenvironment/news/reefballsatmerma.pdf"
+  },
+  "l-w-reef-ball": {
+    "title": "Reef Ball Foundation",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Reef_ball"
+  },
+  "l-w-diving-cylinder": {
+    "title": "Diving cylinder",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diving_cylinder"
+  },
+  "l-w-scuba-set": {
+    "title": "Scuba set",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scuba_set"
+  },
+  "l-scuba-assembly": {
+    "title": "Gear Assembly and Disassembly",
+    "publisher": "Sunken Treasure Scuba Center",
+    "url": "http://www.divestsc.com/gear-assembly-disassembly"
+  },
+  "l-scuba-assembly-2": {
+    "title": "Scuba Unit Assembly",
+    "publisher": "Harry's Dive Shop",
+    "url": "https://www.harrysdiveshop.com/how2/assembly/"
+  },
+  "l-w-diving-regulator": {
+    "title": "Diving regulator",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diving_regulator"
+  },
+  "l-w-dive-computer": {
+    "title": "Dive computer",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dive_computer"
+  },
+  "l-w-snorkel": {
+    "title": "Snorkel (swimming)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Snorkel_(swimming)"
+  },
+  "l-w-swimfin": {
+    "title": "Swimfin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Swimfin"
+  },
+  "l-w-underwater-photography": {
+    "title": "Underwater photography",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Underwater_photography"
+  },
+  "l-w-dive-light": {
+    "title": "Dive light",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dive_light"
+  },
+  "l-galapagos-smb": {
+    "title": "Diving in the Galapagos: surface safety devices",
+    "publisher": "Galapagos Sky",
+    "url": "https://galapagossky.com/how-we-dive/"
+  },
+  "l-w-surface-marker-buoy": {
+    "title": "Surface marker buoy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Surface_marker_buoy"
+  },
+  "l-w-dpv": {
+    "title": "Diver propulsion vehicle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diver_propulsion_vehicle"
+  },
+  "l-colreg-divers": {
+    "title": "A vessel engaged in diving operations (COLREGs, Rule 27)",
+    "publisher": "eCOLREGs",
+    "url": "https://ecolregs.com/index.php?Itemid=505&id=358%3Aa-vessel-engaged-in-diving-operations-sign&lang=en&option=com_k2&view=item"
+  },
+  "l-dive-slate": {
+    "title": "Dive slate explained",
+    "publisher": "Bluerides",
+    "url": "https://www.bluerides.com/glossary/dive-slate"
+  },
+  "l-weight-belt-release": {
+    "title": "Donning gear",
+    "publisher": "Scuba Tutor",
+    "url": "https://scuba-tutor.com/diving-skills/donning-gear/"
+  },
+  "l-w-diving-weights": {
+    "title": "Diving weighting system",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Diving_weighting_system"
+  },
+  "l-lsa-code": {
+    "title": "International Life-Saving Appliance Code",
+    "publisher": "International Maritime Organization, copy at Racing Yacht Management",
+    "url": "https://www.racingyachtmanagement.com/misc/lsa_code.pdf"
+  },
+  "l-glider-g1": {
+    "title": "Teledyne Webb Research Slocum G1 glider, NERC Vocabulary Server",
+    "publisher": "British Oceanographic Data Centre",
+    "url": "https://vocab.nerc.ac.uk/collection/B76/current/B7600013/"
+  },
+  "l-rosette-frame": {
+    "title": "Rosette station for 24 bottles",
+    "publisher": "KC Denmark",
+    "url": "https://www.kc-denmark.dk/products/rosette-and-racks/rosette-station-24-bottles.aspx"
+  },
+  "l-binoculars-size": {
+    "title": "Sizes of a 7x50 marine binocular",
+    "publisher": "Opticron",
+    "url": "https://www.opticronusa.com/our-products/binoculars/marine-binoculars/marine-3-7x50"
+  },
+  "l-scooter-size": {
+    "title": "Sizes of a diver propulsion vehicle",
+    "publisher": "Dive Right in Scuba",
+    "url": "https://www.diverightinscuba.com/xk1-scooter.html"
+  },
+  "l-dive-computer-size": {
+    "title": "Sizes of a round wrist dive computer",
+    "publisher": "Divernet",
+    "url": "https://divernet.com/scuba-gear/unboxing-the-mares-puck-4-dive-computer/"
+  },
+  "l-w-binoculars": {
+    "title": "Binoculars",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Binoculars"
+  }
+}

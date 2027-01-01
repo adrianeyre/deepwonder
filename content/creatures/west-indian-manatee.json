@@ -1,0 +1,197 @@
+{
+  "id": "west-indian-manatee",
+  "name": "West Indian manatee",
+  "species": "Trichechus manatus",
+  "say": "MAN-uh-tee",
+  "site": "mangrove",
+  "group": "mammal",
+  "size": {
+    "metres": 3,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 m long.",
+      "full": "It is usually 2.7 to 3.5 metres long, and can weigh as much as 600 kilograms."
+    },
+    "source": "wikipedia-west-indian-manatee"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [1, 6],
+    "speed": 1,
+    "shy": 1.5,
+    "breath": 100,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is big, round and grey, with a flat tail.",
+    "full": "A large, rounded grey body with two front flippers and a flat, paddle-shaped tail."
+  },
+  "hint": {
+    "easy": "Look over the seagrass for someone big, grey and slow.",
+    "full": "Search the seagrass for a large grey grazer that rises now and then to breathe."
+  },
+  "facts": [
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It is a mammal. It comes up to breathe air.",
+        "full": "A manatee is a mammal, so it breathes air and feeds its young on milk."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    },
+    {
+      "id": "grass",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats lots of seagrass.",
+        "full": "Seagrass is one of its main foods along the coast."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    },
+    {
+      "id": "lip",
+      "text": {
+        "easy": "Its nose and lip can grab plants.",
+        "full": "Its bendy snout can grip plants and bring them to its mouth, a little like an elephant's trunk."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Old teeth fall out at the front. New teeth move up from the back.",
+        "full": "Its teeth wear down, so new ones form at the back and slowly move forwards. They are nicknamed marching molars."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    },
+    {
+      "id": "elephant",
+      "text": {
+        "easy": "Elephants are its cousins.",
+        "full": "Manatees are related to elephants."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats seagrass and other water plants.",
+      "full": "Manatees eat seagrass and other water plants."
+    },
+    "source": "wikipedia-west-indian-manatee"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm water near Florida, the Bahamas and the Caribbean.",
+      "full": "It lives in warm coastal waters and rivers from Florida and the Bahamas to South America."
+    },
+    "source": "wikipedia-west-indian-manatee"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "Boats can hurt them, so boats need to go slowly.",
+      "full": "Vulnerable. Losing its habitat and being hit by boats are dangers."
+    },
+    "source": "wikipedia-west-indian-manatee"
+  },
+  "quiz": [
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "What does a manatee eat?",
+        "full": "What is one of a manatee's main foods?"
+      },
+      "options": [
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        },
+        {
+          "easy": "Seagrass",
+          "full": "Seagrass"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is green.",
+        "full": "It is a green plant that grows on the seabed."
+      },
+      "why": {
+        "easy": "It eats lots of seagrass.",
+        "full": "It grazes on seagrass and other plants."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    },
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which big land animal is its cousin?",
+        "full": "Which land animal is related to the manatee?"
+      },
+      "options": [
+        {
+          "easy": "The elephant",
+          "full": "The elephant"
+        },
+        {
+          "easy": "The lion",
+          "full": "The lion"
+        },
+        {
+          "easy": "The frog",
+          "full": "The kangaroo"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has a trunk.",
+        "full": "Its bendy trunk is a clue."
+      },
+      "why": {
+        "easy": "Elephants and manatees are related.",
+        "full": "Manatees and elephants are relatives, although they look very different."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What happens to its old teeth?",
+        "full": "What happens when a manatee's teeth wear down?"
+      },
+      "options": [
+        {
+          "easy": "They turn blue",
+          "full": "They turn into shells"
+        },
+        {
+          "easy": "They fall out and new ones come",
+          "full": "New ones move forward to replace them"
+        },
+        {
+          "easy": "Nothing",
+          "full": "They never change"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "New ones are waiting at the back.",
+        "full": "Think of a slow line of marching teeth."
+      },
+      "why": {
+        "easy": "New teeth keep moving forward.",
+        "full": "New teeth form at the back and move forwards."
+      },
+      "source": "wikipedia-west-indian-manatee"
+    }
+  ],
+  "eats": ["seagrass", "plants"],
+  "traits": ["breathes air", "eats plants", "has flippers", "lives in warm water", "moves slowly"]
+}

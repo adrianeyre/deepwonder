@@ -1,0 +1,981 @@
+[
+  {
+    "kind": "animal",
+    "id": "tiger-shark",
+    "name": "Tiger shark",
+    "species": "Galeocerdo cuvier",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 507 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-tiger-shark"
+    },
+    "size": {
+      "metres": 3.5,
+      "measure": "long",
+      "source": "wikipedia-tiger-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/28477844",
+        "checked": "Side on the sand: dark bars and broken spots on the flank, blunt head, where the front fin sits"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/100014437",
+        "checked": "Whole shark beside a diver: how deep the body is, first back fin, faint bars of an adult, long upper lobe of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/188491909",
+        "checked": "Head: very blunt snout, wide mouth with a long fold at its corner, round dark eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/264739677",
+        "checked": "Young shark from the side: every fin, and strong spots that join into bars"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [6, 60],
+      "speed": 1.1,
+      "shy": 3,
+      "rare": true,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "whitetip-reef-shark",
+    "name": "Whitetip reef shark",
+    "species": "Triaenodon obesus",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 1,533 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-whitetip-reef-shark"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "long",
+      "source": "l-wikipedia-whitetip-reef-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/19054395",
+        "checked": "Whole side: slim body, white tips of the first back fin and tail, short broad head"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/50129646",
+        "checked": "Heads: ridge over the eye, pale slit of an eye, flaps beside the nostrils"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/189590741",
+        "checked": "From the front and above: wide front fins, and how they rest together on sand"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [8, 40],
+      "speed": 0.7,
+      "shy": 1.8,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "patrol",
+        "special": ["hunt"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    },
+    "when": {
+      "note": "It rests in caves for most of the day and hunts at night.",
+      "source": "l-wikipedia-whitetip-reef-shark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "grey-reef-shark",
+    "name": "Grey reef shark",
+    "species": "Carcharhinus amblyrhynchos",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 54,717 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-grey-reef-shark"
+    },
+    "size": {
+      "metres": 1.7,
+      "measure": "long",
+      "source": "l-wikipedia-grey-reef-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/436934",
+        "checked": "Whole side: shape of every fin, dark rear edge of the tail, grey above and white below"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/64430546",
+        "checked": "Head and front half: round eye, five gill slits, mouth, and dark tip of the front fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/195326761",
+        "checked": "Head from the side: long snout, pale eye"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 5,
+      "depth": [10, 60],
+      "speed": 1.2,
+      "shy": 2.2,
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "epaulette-shark",
+    "name": "Epaulette shark",
+    "species": "Hemiscyllium ocellatum",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 140 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-epaulette-shark"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "long",
+      "source": "wikipedia-epaulette-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/236873555",
+        "checked": "Large black spot with a white ring behind the gills, paddle-shaped front fin with a pale edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/27596019",
+        "checked": "Whole side: small mouth at the tip of the snout, two back fins far back, long tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/245021158",
+        "checked": "How it stands and walks on its fins over sand"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [0.5, 12],
+      "speed": 0.25,
+      "shy": 1,
+      "hugsBottom": true,
+      "special": ["rest", "hide", "crawl"],
+      "night": {
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    },
+    "when": {
+      "note": "It hides by day and looks for food on the reef flat at night.",
+      "source": "wikipedia-epaulette-shark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "tasselled-wobbegong",
+    "name": "Tasselled wobbegong",
+    "species": "Eucrossorhinus dasypogon",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 18 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-tasselled-wobbegong"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "long",
+      "source": "wikipedia-tasselled-wobbegong"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/4837764",
+        "checked": "From above in a sponge: wide flat disc of a head and front fins, pale dots and dark net, tail curled up"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/186251755",
+        "checked": "From the front on sand: fringe of branched tassels round the head, very wide front fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/335092546",
+        "checked": "Side: short thick tail with two back fins near its end"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [3, 40],
+      "speed": 0.3,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["camouflage", "rest", "hide"],
+      "night": {
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7,
+      "camouflage": true
+    },
+    "when": {
+      "note": "It lies still by day and hunts at night.",
+      "source": "wikipedia-tasselled-wobbegong"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "zebra-shark",
+    "name": "Zebra shark",
+    "species": "Stegostoma tigrinum",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 66 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E, under its older name Stegostoma fasciatum.",
+      "source": "l-gbif-reef-zebra-shark"
+    },
+    "size": {
+      "metres": 2.2,
+      "measure": "long",
+      "source": "l-wikipedia-zebra-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/131884267",
+        "checked": "Resting on sand: ridges along the body, leopard spots, tail as long as the body"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/67243045",
+        "checked": "Front half from the side: small eye, blunt head, back fin that starts far forward"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/8007864",
+        "checked": "From below: white belly, small straight mouth, broad round front fins"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [5, 40],
+      "speed": 0.6,
+      "shy": 1.4,
+      "hugsBottom": true,
+      "special": ["rest"],
+      "night": {
+        "style": "patrol",
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    },
+    "when": {
+      "note": "It rests on the seabed by day and looks for food at night.",
+      "source": "l-wikipedia-zebra-shark"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ribbontail-ray",
+    "name": "Blue-spotted ribbontail ray",
+    "species": "Taeniura lymma",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 357 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-ribbontail-ray"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "l-fishbase-ribbontail-ray"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/255913829",
+        "checked": "From above: oval disc, blue spots of many sizes, raised yellow eyes, blue stripes along the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/284526669",
+        "checked": "On sand from the front: how high its eyes stand, thickness of the disc"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/269449199",
+        "checked": "Side and above: length of the tail against the disc, fold of skin under its end"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [1, 20],
+      "speed": 0.6,
+      "shy": 1.6,
+      "hugsBottom": true,
+      "special": ["hide", "rest"],
+      "night": {
+        "style": "patrol",
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 1.3
+    },
+    "when": {
+      "note": "It hides under ledges by day and feeds over the sand at night.",
+      "source": "l-wikipedia-ribbontail-ray"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "spotted-eagle-ray",
+    "name": "Spotted eagle ray",
+    "species": "Aetobatus ocellatus",
+    "site": "reef",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF holds 86 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-spotted-eagle-ray"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "wide",
+      "source": "l-fishbase-spotted-eagle-ray"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/138663610",
+        "checked": "From above: pointed wings, white spots over dark skin, small belly fins and back fin at the root of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/69656519",
+        "checked": "From below: white belly, flat snout like a bill, gill slits"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/308649753",
+        "checked": "Whole ray: very long whip of a tail, several times the length of the body"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [3, 30],
+      "speed": 1.1,
+      "shy": 2.5,
+      "group": true
+    },
+    "look": {
+      "motion": "wings",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "dugong",
+    "name": "Dugong",
+    "species": "Dugong dugon",
+    "site": "reef",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF holds 1,708 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-dugong"
+    },
+    "size": {
+      "metres": 2.7,
+      "measure": "long",
+      "source": "wikipedia-dugong"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/72603891",
+        "checked": "Feeding: heavy head bent down, broad bristly snout, small eye, paddle flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/35408927",
+        "checked": "Whole side: smooth barrel of a body, tail with two flukes like a whale"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/20912454",
+        "checked": "From the front: two round nostrils on top of the snout, wide upper lip with bristles"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [2, 12],
+      "speed": 0.8,
+      "shy": 2.4,
+      "breath": 90,
+      "hugsBottom": true,
+      "grazes": true,
+      "eats": "seagrass",
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "whale",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "olive-sea-snake",
+    "name": "Olive sea snake",
+    "species": "Aipysurus laevis",
+    "site": "reef",
+    "group": "reptile",
+    "lives": {
+      "note": "GBIF holds 128 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-olive-sea-snake"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "long",
+      "source": "l-reefguide-aipysurus-laevis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/106100470",
+        "checked": "Head: large plates on top, scales round the lips, dark eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/26793171",
+        "checked": "Neck: big smooth scales that overlap, each with a paler middle"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/236681273",
+        "checked": "Whole snake: thickness along its length, and its flat tail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 30],
+      "speed": 0.5,
+      "shy": 0.8,
+      "breath": 110,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "eel",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "humphead-wrasse",
+    "name": "Humphead wrasse",
+    "species": "Cheilinus undulatus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 647 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-humphead-wrasse"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "long",
+      "source": "wikipedia-humphead-wrasse"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/38649593",
+        "checked": "Head: maze of fine lines, two dark lines behind the eye, thick lips, small turning eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/66698457",
+        "checked": "Whole side: hump, tall streaks on each scale, round tail with a pale edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/110830715",
+        "checked": "Front and side: blue face, yellow-green body, shape of the lips"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [3, 50],
+      "speed": 0.7,
+      "shy": 1.8,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "potato-grouper",
+    "name": "Potato grouper",
+    "species": "Epinephelus tukula",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 94 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-potato-grouper"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "long",
+      "source": "l-wikipedia-potato-grouper"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/102528557",
+        "checked": "Whole side: separate dark blotches, spotted fins, height of each part of the back fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/80683230",
+        "checked": "Head: streaks that spread from the eye, lower jaw that sticks out"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/47426238",
+        "checked": "From the front: width of the head and mouth, how the front fins are held"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [10, 60],
+      "speed": 0.5,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-trevally",
+    "name": "Giant trevally",
+    "species": "Caranx ignobilis",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 3,996 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-giant-trevally"
+    },
+    "size": {
+      "metres": 1.1,
+      "measure": "long",
+      "source": "l-wikipedia-giant-trevally"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/232650014",
+        "checked": "Whole side: steep head, long curved front fin, hard plates before the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/379312621",
+        "checked": "Swimming: pale bars near the back, small dark specks, sickle-shaped second back and belly fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/8860997",
+        "checked": "Dark adult: body depth, forked tail"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 3,
+      "depth": [2, 40],
+      "speed": 1.9,
+      "shy": 2,
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "coral-trout",
+    "name": "Coral trout",
+    "species": "Plectropomus leopardus",
+    "site": "reef",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF holds 28,907 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-coral-trout"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "long",
+      "source": "l-wikipedia-coral-trout"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/208216524",
+        "checked": "Head: tiny blue spots, blue ring round the eye, large mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/137238691",
+        "checked": "Whole side: long body, red colour, tail whose edge curves in"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/107289570",
+        "checked": "Teeth at the front of the jaws, spines of the back fin"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [3, 35],
+      "speed": 0.6,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["hunt"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "greater-blue-ringed-octopus",
+    "name": "Greater blue-ringed octopus",
+    "species": "Hapalochlaena lunulata",
+    "site": "reef",
+    "group": "mollusc",
+    "lives": {
+      "note": "The Western Australian Museum gives its range in Australia as Shark Bay in the west round the north to Hervey Bay in Queensland, which takes in the whole Great Barrier Reef.",
+      "source": "l-wam-hapalochlaena-lunulata"
+    },
+    "size": {
+      "metres": 0.1,
+      "measure": "long",
+      "source": "wikipedia-greater-blue-ringed-octopus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/52655981",
+        "checked": "Whole side while it crawls: long bag with a pointed end, large rings that get smaller on the arms"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/250259826",
+        "checked": "Close: warts on the skin, dark edge of each blue ring"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/76101315",
+        "checked": "From the front: eyes, number of rings, short arms"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [1, 20],
+      "speed": 0.12,
+      "shy": 0.6,
+      "hugsBottom": true,
+      "special": ["hide", "feed", "camouflage"]
+    },
+    "look": {
+      "motion": "octopus",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "chambered-nautilus",
+    "name": "Chambered nautilus",
+    "species": "Nautilus pompilius",
+    "site": "reef",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF holds 46 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-chambered-nautilus"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "long",
+      "source": "wikipedia-chambered-nautilus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/36699396",
+        "checked": "Whole side: shape of the shell, red-brown flames, hood, simple eye like a pinhole"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/69217848",
+        "checked": "Alive, from the front: warty hood, many thin arms and their sheaths"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/17615858",
+        "checked": "Empty shell: white lower half, black patch by the coil"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 2,
+      "depth": [110, 190],
+      "speed": 0.2,
+      "shy": 1,
+      "special": ["jet", "fold"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "bigfin-reef-squid",
+    "name": "Bigfin reef squid",
+    "species": "Sepioteuthis lessoniana",
+    "site": "reef",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF holds 86 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-bigfin-reef-squid"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "l-wikipedia-bigfin-reef-squid"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/163876645",
+        "checked": "Group from the side: fin that runs the length of the body, pale dots on dark skin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/204057965",
+        "checked": "Head: very large eye with blue and green shine, gold spots"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/70746948",
+        "checked": "Whole squid by day: see-through fin, length of the arms"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 7,
+      "depth": [2, 25],
+      "speed": 0.7,
+      "shy": 1.8,
+      "group": true,
+      "special": ["jet"]
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.7,
+      "clear": 0.12
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "spanish-dancer",
+    "name": "Spanish dancer",
+    "species": "Hexabranchus sanguineus",
+    "site": "reef",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF holds 20 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-spanish-dancer"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "l-wikipedia-spanish-dancer"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/363110253",
+        "checked": "Crawling: flat red body with a rolled edge, six gill tufts in a ring"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/330716885",
+        "checked": "From above: two feelers at the front, smooth skin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/327964916",
+        "checked": "Swimming: wide frilled edge with a pale border, opened like a skirt"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 1,
+      "depth": [3, 40],
+      "speed": 0.06,
+      "shy": 0.5,
+      "hugsBottom": true,
+      "when": "night",
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 0.5
+    },
+    "when": {
+      "note": "By day it hides from the light in holes in the reef, and it comes out only late at night.",
+      "source": "l-wikipedia-spanish-dancer"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "painted-spiny-lobster",
+    "name": "Painted spiny lobster",
+    "species": "Panulirus versicolor",
+    "site": "reef",
+    "group": "crustacean",
+    "lives": {
+      "note": "GBIF holds 76 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-painted-spiny-lobster"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "l-wikipedia-painted-spiny-lobster"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/98176898",
+        "checked": "Front: pink bases of the long white feelers, spines over the eyes, white lines on dark blue"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/50882876",
+        "checked": "From above: white bands across the tail, blue and yellow-green tail fan"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/34492365",
+        "checked": "Side: how it stands on ten thin legs with white stripes"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [2, 16],
+      "speed": 0.18,
+      "shy": 1.4,
+      "hugsBottom": true,
+      "special": ["hide"],
+      "night": {
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    },
+    "when": {
+      "note": "It hides in holes by day and comes out to feed at night.",
+      "source": "l-wikipedia-painted-spiny-lobster"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "crown-of-thorns-starfish",
+    "name": "Crown-of-thorns starfish",
+    "species": "Acanthaster planci",
+    "site": "reef",
+    "group": "echinoderm",
+    "lives": {
+      "note": "GBIF holds 2,088 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E. Most are entered as Acanthaster planci, the name this species had before the group was split.",
+      "source": "l-gbif-reef-crown-of-thorns-starfish"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "wide",
+      "source": "wikipedia-crown-of-thorns-starfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/154551865",
+        "checked": "From above: number of arms, wide disc, grey-green with red between the spines"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/82528298",
+        "checked": "Spines: thick bases, orange tips, small red gills between them"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/36181879",
+        "checked": "How the spines stand and how the arms follow the coral below"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [2, 25],
+      "speed": 0.006,
+      "shy": 0.2,
+      "hugsBottom": true,
+      "special": ["feed"],
+      "eats": "coral"
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-sea-star",
+    "name": "Blue sea star",
+    "species": "Linckia laevigata",
+    "site": "reef",
+    "group": "echinoderm",
+    "lives": {
+      "note": "GBIF holds 540 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-blue-sea-star"
+    },
+    "size": {
+      "metres": 0.28,
+      "measure": "wide",
+      "source": "l-wikipedia-blue-sea-star"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/145378586",
+        "checked": "From above: five round arms of nearly the same width, small disc, paler dots"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/20713962",
+        "checked": "Close: plates of the skin and the groove between them"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/2712258",
+        "checked": "How the arms bend over the reef, round tips"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 5,
+      "depth": [1, 20],
+      "speed": 0.002,
+      "shy": 0.2,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0
+    }
+  }
+]

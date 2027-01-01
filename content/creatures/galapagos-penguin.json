@@ -1,0 +1,190 @@
+{
+  "id": "galapagos-penguin",
+  "name": "Galápagos penguin",
+  "species": "Spheniscus mendiculus",
+  "site": "galapagos",
+  "group": "bird",
+  "size": {
+    "metres": 0.49,
+    "measure": "tall",
+    "text": {
+      "easy": "It is about 50 cm tall. That is as tall as a bedside table.",
+      "full": "It stands about 48 to 50 centimetres tall and weighs around 2 to 4 kilograms."
+    },
+    "source": "wikipedia-galapagos-penguin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [1, 20],
+    "speed": 1.4,
+    "shy": 1.5,
+    "breath": 60,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has a black back and a white tummy. A thin white line curves round its face.",
+    "full": "Black above and white below, with a thin white stripe curving from the eye to the chin."
+  },
+  "hint": {
+    "easy": "Look near the top. A small bird is swimming there, but it cannot fly.",
+    "full": "Watch the shallows near the rocks for a small black and white bird that flies only under water."
+  },
+  "facts": [
+    {
+      "id": "north",
+      "text": {
+        "easy": "It is the only penguin that lives north of the middle of the Earth.",
+        "full": "It is the only penguin found north of the equator."
+      },
+      "source": "wikipedia-galapagos-penguin"
+    },
+    {
+      "id": "cool",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It gets hot on land. It pants and shades its feet with its wings.",
+        "full": "On hot rocks it pants to cool down. It also holds out its flippers so that they shade its feet."
+      },
+      "source": "wikipedia-galapagos-penguin"
+    },
+    {
+      "id": "fish",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Penguins often hunt in a group. They catch small fish.",
+        "full": "Galápagos penguins usually hunt in groups, seizing small fish with their beaks."
+      },
+      "source": "adw-galapagos-penguin"
+    },
+    {
+      "id": "mate",
+      "text": {
+        "easy": "A penguin keeps the same partner.",
+        "full": "Each penguin keeps only one mate. The pair hides its eggs from the hot sun in caves and cracks in the rock."
+      },
+      "source": "wikipedia-galapagos-penguin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, such as sardines.",
+      "full": "It eats small shoaling fish such as mullet, sardines and anchovies, and sometimes crustaceans."
+    },
+    "source": "wikipedia-galapagos-penguin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in the Galápagos Islands. Cool water flows there.",
+      "full": "It lives only in the Galápagos, mostly around Fernandina and Isabela islands, where cool currents bring food."
+    },
+    "source": "wikipedia-galapagos-penguin"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are not many left. People are working to protect them.",
+      "full": "Endangered. There are only a small number, and warm El Niño years leave them with little food."
+    },
+    "source": "wikipedia-galapagos-penguin"
+  },
+  "quiz": [
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Which special place does it live in?",
+        "full": "What is special about where this penguin lives?"
+      },
+      "options": [
+        {
+          "easy": "Some live north of the middle of the Earth",
+          "full": "Some live north of the equator"
+        },
+        {
+          "easy": "At the North Pole",
+          "full": "At the North Pole"
+        },
+        {
+          "easy": "High in the mountains",
+          "full": "High in the mountains"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think about the line round the middle of the Earth.",
+        "full": "Think about the equator."
+      },
+      "why": {
+        "easy": "No other penguin lives so far north.",
+        "full": "It is the only penguin found north of the equator."
+      },
+      "source": "wikipedia-galapagos-penguin"
+    },
+    {
+      "id": "cool",
+      "ask": {
+        "easy": "How does it keep cool?",
+        "full": "How does it cool down on hot rocks?"
+      },
+      "options": [
+        {
+          "easy": "It digs in snow",
+          "full": "It digs in snow"
+        },
+        {
+          "easy": "It pants",
+          "full": "It pants"
+        },
+        {
+          "easy": "It takes off its feathers",
+          "full": "It takes off its feathers"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Dogs do this too.",
+        "full": "A dog does the same on a hot day."
+      },
+      "why": {
+        "easy": "Panting helps heat to escape.",
+        "full": "Panting lets water evaporate and cools its throat."
+      },
+      "source": "wikipedia-galapagos-penguin"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does a Galápagos penguin mainly eat?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Fruit",
+          "full": "Fruit"
+        },
+        {
+          "easy": "Small fish",
+          "full": "Small fish"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They swim in groups.",
+        "full": "Its food swims in shoals."
+      },
+      "why": {
+        "easy": "It catches small fish with its beak.",
+        "full": "It eats small shoaling fish such as sardines."
+      },
+      "source": "wikipedia-galapagos-penguin"
+    }
+  ],
+  "eats": ["small fish", "crustaceans"],
+  "traits": ["has feathers", "breathes air", "is black and white", "lives in warm water", "lays eggs"]
+}

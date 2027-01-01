@@ -1,0 +1,195 @@
+{
+  "id": "copper-shark",
+  "name": "Copper shark",
+  "species": "Carcharhinus brachyurus",
+  "site": "sardinerun",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.4,
+    "measure": "long",
+    "text": {
+      "easy": "It can grow to about 3 m long.",
+      "full": "The largest reach 3.3 metres. The ones here are shown at 2.4 metres."
+    },
+    "source": "wikipedia-copper-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 5,
+    "depth": [4, 55],
+    "speed": 2,
+    "shy": 2.5,
+    "special": ["hunt"],
+    "hunts": "sardine",
+    "seasons": ["winter"]
+  },
+  "season": {
+    "text": {
+      "easy": "It follows the sardines here each winter.",
+      "full": "Every winter, groups of these sharks follow the sardine run along this coast."
+    },
+    "source": "wikipedia-copper-shark"
+  },
+  "look": {
+    "easy": "It is a big, smooth shark. It shines like copper.",
+    "full": "A large, streamlined shark, bronze to olive-grey above with a metallic shine, and white below."
+  },
+  "hint": {
+    "easy": "Look below the shoal for a bronze shine.",
+    "full": "Look around the edge of the shoal for a large, bronze-coloured swimmer."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its skin shines like metal. That is how it got its name.",
+        "full": "It is named after its bronze colour, and is also called the bronze whaler."
+      },
+      "source": "wikipedia-copper-shark"
+    },
+    {
+      "id": "follow",
+      "text": {
+        "easy": "It follows the sardines each winter.",
+        "full": "Every winter, groups of copper sharks follow the sardine run along the South African coast."
+      },
+      "source": "wikipedia-copper-shark"
+    },
+    {
+      "id": "team",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "Sometimes many hunt together.",
+        "full": "Copper sharks mostly live alone, but they sometimes hunt in large groups."
+      },
+      "source": "wikipedia-copper-shark"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its top teeth are thin and hooked.",
+        "full": "Its narrow, hooked upper teeth help to tell it apart from similar sharks."
+      },
+      "source": "wikipedia-copper-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid. Here it eats sardines.",
+      "full": "It eats fish, squid and octopus. Off South Africa, sardines are most of its diet."
+    },
+    "source": "wikipedia-copper-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in mild seas around the world.",
+      "full": "It lives in mild seas in many parts of the world, including around southern Africa."
+    },
+    "source": "wikipedia-copper-shark"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It grows slowly, so it needs care.",
+      "full": "Vulnerable. It grows and breeds slowly, so fishing can quickly reduce its numbers."
+    },
+    "source": "wikipedia-copper-shark"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "How did it get its name?",
+        "full": "Why is it called the copper shark?"
+      },
+      "options": [
+        {
+          "easy": "It eats coins",
+          "full": "It eats metal"
+        },
+        {
+          "easy": "Its shiny colour",
+          "full": "Its shiny bronze colour"
+        },
+        {
+          "easy": "It is noisy",
+          "full": "It rings like a bell"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look at its skin.",
+        "full": "Think about what copper looks like."
+      },
+      "why": {
+        "easy": "It shines like copper.",
+        "full": "Its bronze skin has a metallic shine."
+      },
+      "source": "wikipedia-copper-shark"
+    },
+    {
+      "id": "follow",
+      "ask": {
+        "easy": "What does it follow in winter?",
+        "full": "What do copper sharks follow along the coast each winter?"
+      },
+      "options": [
+        {
+          "easy": "Sardines",
+          "full": "Shoals of sardines"
+        },
+        {
+          "easy": "Boats",
+          "full": "Sailing boats"
+        },
+        {
+          "easy": "The moon",
+          "full": "Icebergs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are small silver fish.",
+        "full": "They travel in enormous shoals."
+      },
+      "why": {
+        "easy": "It follows its food.",
+        "full": "They follow the sardine run."
+      },
+      "source": "wikipedia-copper-shark"
+    },
+    {
+      "id": "alone",
+      "ask": {
+        "easy": "Does it hunt alone or with others?",
+        "full": "How do copper sharks sometimes hunt?"
+      },
+      "options": [
+        {
+          "easy": "With people",
+          "full": "With people"
+        },
+        {
+          "easy": "With crabs",
+          "full": "With crabs"
+        },
+        {
+          "easy": "With other sharks",
+          "full": "In large groups of sharks"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They help each other.",
+        "full": "There can be strength in numbers."
+      },
+      "why": {
+        "easy": "Many sharks may hunt together.",
+        "full": "They are often alone, but can hunt in large groups."
+      },
+      "source": "wikipedia-copper-shark"
+    }
+  ],
+  "eats": ["sardine", "fish", "squid"],
+  "traits": ["has fins", "has sharp teeth", "bigger than a grown-up", "is shiny", "follows the sardines"]
+}

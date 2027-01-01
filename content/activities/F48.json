@@ -1,0 +1,78 @@
+{
+  "scene": {
+    "easy": "Young staghorn corals grow on frames in a coral nursery",
+    "full": "Young staghorn corals grow on frames in a coral nursery"
+  },
+  "plant": {
+    "easy": "Hang the broken pieces on the frame",
+    "full": "Hang the broken pieces on the frame"
+  },
+  "one": {
+    "easy": "1 year has passed",
+    "full": "1 year has passed"
+  },
+  "age": {
+    "easy": "{n} years have passed",
+    "full": "{n} years have passed"
+  },
+  "zero": {
+    "easy": "Planted today",
+    "full": "Planted today"
+  },
+  "next": {
+    "easy": "Come back after your next Dive. One Dive here is one year.",
+    "full": "Come back after your next Dive. For this coral, each Dive you make counts as one real year."
+  },
+  "see": {
+    "easy": "Look ahead",
+    "full": "Look ahead"
+  },
+  "years": {
+    "easy": "Years",
+    "full": "Years"
+  },
+  "size": {
+    "easy": "About {n} centimetres tall",
+    "full": "About {n} centimetres tall"
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Only trained divers do this job. They use pieces that had already broken off. We never break living coral.",
+        "full": "Trained divers do this work with permission. They use pieces that storms have already broken off, and hold them by the bare base. Living coral on the reef is not touched."
+      }
+    },
+    {
+      "text": {
+        "easy": "Elkhorn coral, a close relative, grows 5 to 10 centimetres in a year. That is fast for a coral!",
+        "full": "Elkhorn coral, a close relative, is one of the fastest corals. Its branches grow 5 to 10 centimetres a year. We use 7 centimetres a year here, so the picture is an estimate."
+      },
+      "source": "d-elkhorn",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "It takes about 10 years to grow big.",
+        "full": "A colony reaches its full size in about 10 to 12 years."
+      },
+      "source": "d-elkhorn",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The biggest danger to coral is the warm sea.",
+        "full": "Perhaps the biggest danger to coral reefs is that the sea is getting warmer. Planted corals suffer from the heat too."
+      },
+      "source": "d-restoration",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Planting coral helps a little. But it cannot fix warm seas. People everywhere must make less pollution too.",
+        "full": "Restoration alone cannot fix warming seas. Scientists say that people also have to cut the gases that warm the planet, to give planted reefs time to live."
+      },
+      "source": "c-un-reefs",
+      "fact": true
+    }
+  ]
+}

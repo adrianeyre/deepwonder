@@ -1,0 +1,185 @@
+{
+  "id": "mexican-tetra",
+  "name": "Yucatán tetra",
+  "species": "Astyanax altior",
+  "site": "cenote",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.05,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as your thumb.",
+      "full": "It can reach about 6 centimetres long, not counting its tail fin."
+    },
+    "source": "wikipedia-astyanax-altior"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 40,
+    "depth": [1, 10],
+    "speed": 0.7,
+    "shy": 0.8,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is small and silver. It has a dark spot near its tail.",
+    "full": "A small, deep-bodied, silver fish with a grey line along its side and a dark patch near its tail."
+  },
+  "hint": {
+    "easy": "Look near the light for lots of little silver fish.",
+    "full": "Look near the sunlit opening for a shoal of small silver fish."
+  },
+  "facts": [
+    {
+      "id": "school",
+      "behaviour": "school",
+      "text": {
+        "easy": "These fish swim in groups, mostly when they are young.",
+        "full": "These fish form schools, especially when they are young."
+      },
+      "source": "wikipedia-astyanax-altior"
+    },
+    {
+      "id": "home",
+      "text": {
+        "easy": "It lives in cenotes with clear water.",
+        "full": "It lives mostly in cenotes, and prefers the ones with clear water."
+      },
+      "source": "wikipedia-astyanax-altior"
+    },
+    {
+      "id": "cousin",
+      "text": {
+        "easy": "It has eyes. A cousin in other caves has none!",
+        "full": "This fish can see. Some populations of its cousin, the Mexican tetra, live in dark caves in north-eastern Mexico and have lost their eyes."
+      },
+      "source": "wikipedia-mexican-tetra"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats plants and tiny animals.",
+      "full": "It eats small water animals and some plant material. Young fish eat plankton."
+    },
+    "source": "wikipedia-astyanax-altior"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in one part of Mexico.",
+      "full": "It lives only in the northern part of the Yucatán Peninsula, in Mexico."
+    },
+    "source": "wikipedia-astyanax-altior"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It lives in only a few places. It needs clean water.",
+      "full": "Vulnerable. It lives in a small area, and even sunscreen and oil can pollute its water."
+    },
+    "source": "wikipedia-astyanax-altior"
+  },
+  "quiz": [
+    {
+      "id": "group",
+      "ask": {
+        "easy": "How do these fish swim?",
+        "full": "How do young Yucatán tetras usually swim?"
+      },
+      "options": [
+        {
+          "easy": "In a group",
+          "full": "In a school"
+        },
+        {
+          "easy": "Upside down",
+          "full": "Upside down"
+        },
+        {
+          "easy": "On the back of a crab",
+          "full": "On the back of a crab"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You saw more than one.",
+        "full": "You saw more than one."
+      },
+      "why": {
+        "easy": "They swim together.",
+        "full": "They form schools."
+      },
+      "source": "wikipedia-astyanax-altior"
+    },
+    {
+      "id": "home",
+      "ask": {
+        "easy": "What kind of water does it like?",
+        "full": "Which cenotes does it prefer?"
+      },
+      "options": [
+        {
+          "easy": "Muddy water",
+          "full": "Ones full of mud"
+        },
+        {
+          "easy": "Clear water",
+          "full": "Ones with clear water"
+        },
+        {
+          "easy": "Frozen water",
+          "full": "Ones that freeze"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You could see a long way.",
+        "full": "You could see a long way."
+      },
+      "why": {
+        "easy": "It likes clear water.",
+        "full": "It prefers clear cenotes."
+      },
+      "source": "wikipedia-astyanax-altior"
+    },
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "What is missing from its cave cousin?",
+        "full": "What have some cave-living Mexican tetras lost?"
+      },
+      "options": [
+        {
+          "easy": "A mouth",
+          "full": "Their mouths"
+        },
+        {
+          "easy": "Fins",
+          "full": "Their fins"
+        },
+        {
+          "easy": "Eyes",
+          "full": "Their eyes"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is dark in the cave.",
+        "full": "It is dark in the cave."
+      },
+      "why": {
+        "easy": "It lives in the dark.",
+        "full": "They live in darkness, and have lost their eyes."
+      },
+      "source": "wikipedia-mexican-tetra"
+    }
+  ],
+  "eats": ["small animals", "plants", "plankton"],
+  "traits": [
+    "has fins",
+    "has scales",
+    "is silver",
+    "lives in fresh water",
+    "lives in groups",
+    "smaller than your hand"
+  ]
+}

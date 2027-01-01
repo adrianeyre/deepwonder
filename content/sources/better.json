@@ -1,0 +1,307 @@
+{
+  "fao-compagno-sharks": {
+    "title": "Sharks of the World, FAO Species Catalogue Vol. 4: Carcharhinidae (Compagno, 1984)",
+    "publisher": "Food and Agriculture Organization of the United Nations",
+    "url": "https://www.fao.org/docrep/pdf/009/ad123e/ad123e28.pdf"
+  },
+  "flmnh-blacktip-reef-shark": {
+    "title": "Blacktip Reef Shark",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/blacktip-reef-shark/"
+  },
+  "adw-tridacna-gigas": {
+    "title": "Tridacna gigas",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Tridacna_gigas/"
+  },
+  "mba-giant-clam": {
+    "title": "Giant clam",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/giant-clam"
+  },
+  "marinebio-green-turtle": {
+    "title": "Green Sea Turtles, Chelonia mydas",
+    "publisher": "MarineBio",
+    "url": "https://www.marinebio.org/species/green-sea-turtles/chelonia-mydas/"
+  },
+  "mba-green-turtle": {
+    "title": "Green turtle",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/green-turtle"
+  },
+  "swot-green-turtle-status": {
+    "title": "The Conservation Status of Green Turtle Populations Worldwide",
+    "publisher": "The State of the World's Sea Turtles (with the IUCN-SSC Marine Turtle Specialist Group)",
+    "url": "https://www.seaturtlestatus.org/articles/conservation-status-of-green-turtle-populations-worldwide"
+  },
+  "plos-jaine-2012": {
+    "title": "When Giants Turn Up: Sighting Trends, Environmental Influences and Habitat Use of the Manta Ray Manta alfredi at a Coral Reef",
+    "publisher": "PLOS ONE (Jaine et al., 2012)",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0046170"
+  },
+  "adw-manta-alfredi": {
+    "title": "Manta alfredi",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Manta_alfredi/"
+  },
+  "fishbase-mobula-alfredi": {
+    "title": "Mobula alfredi, reef manta ray",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Mobula-alfredi.html"
+  },
+  "cms-manta-alfredi": {
+    "title": "Manta alfredi",
+    "publisher": "Convention on Migratory Species (UNEP/CMS)",
+    "url": "https://www.cms.int/species/manta-alfredi"
+  },
+  "fishes-of-australia-mobula-alfredi": {
+    "title": "Mobula alfredi",
+    "publisher": "Fishes of Australia, Museums Victoria",
+    "url": "https://fishesofaustralia.net.au/home/species/2738"
+  },
+  "marinebio-day-octopus": {
+    "title": "Day Octopuses, Octopus cyanea",
+    "publisher": "MarineBio",
+    "url": "https://www.marinebio.org/species/day-octopuses/octopus-cyanea/"
+  },
+  "waikiki-octopus": {
+    "title": "Octopus",
+    "publisher": "Waikiki Aquarium, University of Hawaii",
+    "url": "https://www.waikikiaquarium.org/experience/animal-guide/invertebrates/molluscs/octopus/"
+  },
+  "sealifebase-octopus-cyanea": {
+    "title": "Octopus cyanea, big blue octopus",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Octopus-cyanea.html"
+  },
+  "mba-day-octopus": {
+    "title": "Day octopus",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/day-octopus"
+  },
+  "nhm-parrotfish-sand": {
+    "title": "The unusual link between parrotfish and sand",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/parrotfish-and-sand.html"
+  },
+  "exeter-parrotfish-islands": {
+    "title": "New study shows parrotfish are critical to coral reef island building",
+    "publisher": "University of Exeter",
+    "url": "https://news-archive.exeter.ac.uk/2015/april/title_448166_en.html"
+  },
+  "adw-scaridae": {
+    "title": "Scaridae (parrotfishes)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Scaridae/"
+  },
+  "nhm-seahorses": {
+    "title": "Are seahorses the ocean's quirkiest fish?",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/are-seahorses-the-quirkiest-fish.html"
+  },
+  "adw-hippocampus-kuda": {
+    "title": "Hippocampus kuda",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Hippocampus_kuda/"
+  },
+  "seahorse-husbandry-manual": {
+    "title": "Syngnathid Husbandry in Public Aquariums: 2005 Manual",
+    "publisher": "Project Seahorse (ed. Koldewey)",
+    "url": "https://projectseahorse.org/wp-content/uploads/2024/05/2005-Koldewey-Syngnathid_Husbandry_Manual.pdf"
+  },
+  "fishbase-hippocampus-kuda": {
+    "title": "Hippocampus kuda, spotted seahorse",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hippocampus-kuda.html"
+  },
+  "aad-emperor-breeding": {
+    "title": "Emperor penguin breeding cycle",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/"
+  },
+  "iucn-emperor-2026": {
+    "title": "Emperor penguin and Antarctic fur seal now Endangered due to climate change (press release, 9 April 2026)",
+    "publisher": "IUCN",
+    "url": "https://iucn.org/press-release/202604/emperor-penguin-and-antarctic-fur-seal-now-endangered-due-climate-change-iucn"
+  },
+  "aad-mawson-2014": {
+    "title": "This week at Mawson: 26 September 2014",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/news/stations/mawson/2014/this-week-at-mawson-26-september-2014/"
+  },
+  "ausmus-humpback": {
+    "title": "Humpback Whale",
+    "publisher": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/mammals/humpback-whale/"
+  },
+  "nhm-icefish": {
+    "title": "Life in Earth's most extreme environments",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/life-in-earths-most-extreme-environments.html"
+  },
+  "kim-2019-icefish-genome": {
+    "title": "Antarctic blackfin icefish genome reveals adaptations to extreme environments",
+    "publisher": "Nature Ecology & Evolution",
+    "url": "https://www.nature.com/articles/s41559-019-0812-7"
+  },
+  "adw-antarctic-krill": {
+    "title": "Euphausia superba (Antarctic krill)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Euphausia_superba/"
+  },
+  "whoi-krill": {
+    "title": "Critter of the Day: Krill (Dive and Discover)",
+    "publisher": "Woods Hole Oceanographic Institution",
+    "url": "https://divediscover.whoi.edu/archives/expedition10/daily/critter/krill.html"
+  },
+  "aad-krill": {
+    "title": "Antarctic krill",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/krill/"
+  },
+  "plos-krill-habitat": {
+    "title": "Habitat partitioning in Antarctic krill: Spawning hotspots and nursery areas",
+    "publisher": "PLOS ONE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0219325"
+  },
+  "hocking-2017-feeding": {
+    "title": "A behavioural framework for the evolution of feeding in predatory aquatic mammals",
+    "publisher": "Proceedings of the Royal Society B (Monash University open copy)",
+    "url": "https://researchmgt.monash.edu/ws/portalfiles/portal/283141948/28254664_oa.pdf"
+  },
+  "adw-leopard-seal": {
+    "title": "Hydrurga leptonyx (leopard seal)",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Hydrurga_leptonyx/"
+  },
+  "nhm-leopard-seal": {
+    "title": "Are leopard seals dangerous?",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/are-leopard-seals-dangerous.html"
+  },
+  "noaa-killer-whale": {
+    "title": "Killer Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/killer-whale"
+  },
+  "nammco-killer-whale": {
+    "title": "Killer whale",
+    "publisher": "North Atlantic Marine Mammal Commission (NAMMCO)",
+    "url": "https://nammco.no/killer-whale/"
+  },
+  "nhm-wave-washing": {
+    "title": "Whales Making Waves",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/wpy/gallery/2023-whales-making-waves"
+  },
+  "sealifebase-orca": {
+    "title": "Orcinus orca, Killer whale",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Orcinus-orca.html"
+  },
+  "morin-2024-orca-taxonomy": {
+    "title": "Revised taxonomy of eastern North Pacific killer whales",
+    "publisher": "Royal Society Open Science (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10966402/"
+  },
+  "mbari-deep-sea-anglerfish": {
+    "title": "Deep-sea anglerfish",
+    "publisher": "Monterey Bay Aquarium Research Institute",
+    "url": "https://www.mbari.org/animal/deep-sea-anglerfish/"
+  },
+  "uw-anglerfish-immune": {
+    "title": "Deep-sea anglerfishes have evolved a new type of immune system",
+    "publisher": "University of Washington",
+    "url": "https://www.washington.edu/news/2020/07/30/deep-sea-anglerfishes-have-evolved-a-new-type-of-immune-system/"
+  },
+  "noaa-oe-cephalopods": {
+    "title": "How are Cephalopods Adapted to the Dark, Deep World Below 1,000 Meters?",
+    "publisher": "NOAA Ocean Exploration",
+    "url": "https://oceanexplorer.noaa.gov/expedition-feature/19biolum-background-cephalopods/"
+  },
+  "nhm-giant-isopods": {
+    "title": "Giant isopods: curious crustaceans on the ocean floor",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/giant-isopods-curious-crustaceans-on-the-ocean-floor.html"
+  },
+  "aop-giant-isopod": {
+    "title": "Giant Isopod",
+    "publisher": "Aquarium of the Pacific",
+    "url": "https://www.aquariumofpacific.org/onlinelearningcenter/species/giant_isopod"
+  },
+  "squid-eye-allometry": {
+    "title": "Allometry indicates giant eyes of giant squid are not exceptional",
+    "publisher": "BMC Evolutionary Biology (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3661360/"
+  },
+  "kahaku-giant-squid": {
+    "title": "Giant squid: a deep-sea mystery (in Japanese)",
+    "publisher": "National Museum of Nature and Science, Japan",
+    "url": "https://www.kahaku.go.jp/pickup-science/nid00000994.html"
+  },
+  "tepapa-giant-squid": {
+    "title": "Giant squid Architeuthis dux",
+    "publisher": "Museum of New Zealand Te Papa Tongarewa",
+    "url": "https://collections.tepapa.govt.nz/topic/1240"
+  },
+  "nhm-giant-colossal-squid": {
+    "title": "Giant and colossal squid: revealing the secrets of the largest invertebrates",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/giant-and-colossal-squid-revealing-secrets-largest-invertebrates.html"
+  },
+  "frontiers-lanternfish": {
+    "title": "Illuminating the Living Lanterns of Antarctica",
+    "publisher": "Frontiers for Young Minds",
+    "url": "https://kids.frontiersin.org/articles/10.3389/frym.2023.926063"
+  },
+  "myctophiformes-mitogenome": {
+    "title": "Mitogenomic sequences and evidence from unique gene rearrangements corroborate evolutionary relationships of myctophiformes",
+    "publisher": "BMC Evolutionary Biology (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3682873/"
+  },
+  "am-lanternfishes": {
+    "title": "Classification, Diversity and Biology of Lanternfishes",
+    "publisher": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/fishes/classification-diversity-and-biology-of-lanternfishes/"
+  },
+  "doc-sperm-whale-kaikoura": {
+    "title": "Sperm whale watching off Kaikoura, New Zealand (Science for Conservation 219)",
+    "publisher": "Department of Conservation, New Zealand",
+    "url": "https://www.doc.govt.nz/documents/science-and-technical/sfc219.pdf"
+  },
+  "noaa-sperm-whale-clicks": {
+    "title": "Diving Deep into Sperm Whale Clicks",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/science-blog/diving-deep-sperm-whale-clicks"
+  },
+  "scirep-sperm-whale": {
+    "title": "Age and interpulse interval relation from newborn to adult sperm whale off Mauritius",
+    "publisher": "Scientific Reports",
+    "url": "https://www.nature.com/articles/s41598-024-51194-5"
+  },
+  "wikipedia-arctic-ocean": {
+    "title": "Arctic Ocean",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arctic_Ocean"
+  },
+  "fao-blacktip-reef-shark": {
+    "title": "Sharks of the world: Carcharhinus",
+    "publisher": "Food and Agriculture Organization",
+    "url": "https://www.fao.org/4/ad123e/ad123e28.pdf"
+  },
+  "ausmus-humpback-blackdevil": {
+    "title": "Humpback Blackdevil, Melanocetus johnsonii",
+    "publisher": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/fishes/humpback-blackdevil-melanocetus-johnsonii-gunther-1864/"
+  },
+  "aad-humpback": {
+    "title": "Humpback whale",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/whales/humpback-whale/"
+  },
+  "rlss-winter-water-safety": {
+    "title": "Winter water safety",
+    "publisher": "Royal Life Saving Society UK",
+    "url": "https://www.rlss.org.uk/winter-water-safety"
+  }
+}

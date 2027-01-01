@@ -1,0 +1,142 @@
+{
+  "ui": {
+    "free": {
+      "easy": "These are holograms. They are made of light. The real animals are free in the sea.",
+      "full": "These are holograms, made of light from your Scans. The real animals are still free in the sea."
+    },
+    "pick": {
+      "easy": "Choose a hologram",
+      "full": "Choose a hologram"
+    },
+    "where": {
+      "easy": "Which habitat does it belong in?",
+      "full": "Which habitat does it belong in?"
+    },
+    "auto": {
+      "easy": "Arrange them all by where I Scanned them",
+      "full": "Arrange them all by where I Scanned them"
+    },
+    "clear": {
+      "easy": "Put them all back",
+      "full": "Put them all back"
+    },
+    "shelf": {
+      "easy": "Holograms still to place",
+      "full": "Holograms still to place"
+    },
+    "none": {
+      "easy": "All of your holograms have a place.",
+      "full": "All of your holograms have a place."
+    },
+    "tank": {
+      "easy": "Habitat to look at",
+      "full": "Habitat to look at"
+    },
+    "empty": {
+      "easy": "No holograms here yet.",
+      "full": "No holograms here yet."
+    },
+    "view": {
+      "easy": "Holograms in this habitat: {names}",
+      "full": "Holograms in this habitat: {names}"
+    },
+    "size": {
+      "easy": "Compare at true size",
+      "full": "Compare at true size"
+    },
+    "choose": {
+      "easy": "Choose up to four to stand side by side",
+      "full": "Choose up to four to stand side by side"
+    },
+    "compare": {
+      "easy": "{names}, side by side at true size",
+      "full": "{names}, side by side at true size"
+    },
+    "scale": {
+      "easy": "Each square is {m} across.",
+      "full": "Each square is {m} across."
+    },
+    "metres": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "cm": {
+      "easy": "{n} cm",
+      "full": "{n} cm"
+    },
+    "home": {
+      "easy": "You Scanned this Creature in: {site}.",
+      "full": "You Scanned this Creature in: {site}."
+    },
+    "arrange": {
+      "easy": "Arrange",
+      "full": "Arrange"
+    },
+    "look": {
+      "easy": "Look",
+      "full": "Look"
+    },
+    "hologram": {
+      "easy": "Hologram",
+      "full": "Hologram"
+    },
+    "diver": {
+      "easy": "Stand a diver beside them",
+      "full": "Stand a diver beside them"
+    },
+    "withDiver": {
+      "easy": "a diver, 1.8 m tall",
+      "full": "a diver, 1.8 m tall"
+    }
+  },
+  "habitats": [
+    {
+      "id": "reef",
+      "name": {
+        "easy": "Reefs and seaweed forests",
+        "full": "Reefs and seaweed forests"
+      },
+      "sites": ["reef", "kelp", "scotland", "galapagos", "seamount"]
+    },
+    {
+      "id": "shore",
+      "name": {
+        "easy": "Shores and shallows",
+        "full": "Shores and shallows"
+      },
+      "sites": ["rockpools", "mangrove"]
+    },
+    {
+      "id": "open",
+      "name": {
+        "easy": "Open water",
+        "full": "Open water"
+      },
+      "sites": ["bluewater", "sardinerun", "sargasso", "cretaceous"]
+    },
+    {
+      "id": "polar",
+      "name": {
+        "easy": "Icy seas",
+        "full": "Icy seas"
+      },
+      "sites": ["antarctic", "arctic"]
+    },
+    {
+      "id": "deep",
+      "name": {
+        "easy": "The deep",
+        "full": "The deep"
+      },
+      "sites": ["deep", "vents", "mariana"]
+    },
+    {
+      "id": "fresh",
+      "name": {
+        "easy": "Rivers, lakes and caves",
+        "full": "Rivers, lakes and caves"
+      },
+      "sites": ["amazon", "baikal", "cenote"]
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "blue-whale",
+  "name": "Blue whale",
+  "species": "Balaenoptera musculus",
+  "site": "bluewater",
+  "group": "mammal",
+  "size": {
+    "metres": 23,
+    "measure": "long",
+    "text": {
+      "easy": "It can be as long as two buses. It is the biggest animal ever known.",
+      "full": "Blue whales in the northern half of the world are old enough to breed at about 20 to 23 metres long. The longest confirmed anywhere was about 30 metres."
+    },
+    "source": "wikipedia-blue-whale"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [2, 200],
+    "speed": 2,
+    "shy": 8,
+    "breath": 110,
+    "special": ["lunge", "fluke"]
+  },
+  "look": {
+    "easy": "It is long and blue-grey, with a tiny fin near its tail.",
+    "full": "An enormous, slender, blue-grey whale with a broad, flat head and a tiny fin far down its back."
+  },
+  "hint": {
+    "easy": "Wait in the blue. The biggest shape of all may pass by.",
+    "full": "Wait quietly in the open blue for a shape much longer than the Submarine."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "No bigger animal has ever been found.",
+        "full": "It is the largest animal known to have ever existed, and can weigh as much as 200 tonnes."
+      },
+      "source": "wikipedia-blue-whale"
+    },
+    {
+      "id": "lunge",
+      "behaviour": "lunge",
+      "text": {
+        "easy": "It opens its huge mouth and swims into its food.",
+        "full": "It swims quickly into a cloud of krill with its mouth wide open, then squeezes the water out through its baleen plates."
+      },
+      "source": "wikipedia-blue-whale"
+    },
+    {
+      "id": "loud",
+      "text": {
+        "easy": "It is one of the loudest animals.",
+        "full": "It is one of the loudest animals on Earth. Other whales may hear its calls from about 1,600 kilometres away."
+      },
+      "source": "noaa-blue-whale"
+    },
+    {
+      "id": "heart",
+      "text": {
+        "easy": "Its heart can beat very slowly.",
+        "full": "When it dives deep, its heart can slow to just 2 beats a minute."
+      },
+      "source": "wikipedia-blue-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill. They look like tiny shrimps.",
+      "full": "It eats almost nothing but krill, small animals that look like shrimps."
+    },
+    "source": "wikipedia-blue-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in most of the oceans. It visits the Azores.",
+      "full": "It swims through most of the oceans. In the North Atlantic, some visit the waters around the Azores."
+    },
+    "source": "wikipedia-blue-whale"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "People once hunted too many. Now the law protects it.",
+      "full": "Endangered. Whaling left very few, and it is now protected."
+    },
+    "source": "noaa-blue-whale"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does the biggest animal eat?",
+        "full": "What does a blue whale eat?"
+      },
+      "options": [
+        {
+          "easy": "Tiny krill",
+          "full": "Krill"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        },
+        {
+          "easy": "Boats",
+          "full": "Seals"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They look like little shrimps.",
+        "full": "They look like little shrimps."
+      },
+      "why": {
+        "easy": "It eats lots and lots of krill.",
+        "full": "It eats almost nothing but krill."
+      },
+      "source": "wikipedia-blue-whale"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "How big is a blue whale?",
+        "full": "How does it compare with all other animals?"
+      },
+      "options": [
+        {
+          "easy": "As big as a car",
+          "full": "It is about as big as a car"
+        },
+        {
+          "easy": "The biggest animal ever",
+          "full": "It is the largest known"
+        },
+        {
+          "easy": "As big as a cow",
+          "full": "It is smaller than an elephant"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is very, very big.",
+        "full": "It is very, very big."
+      },
+      "why": {
+        "easy": "No bigger animal has been found.",
+        "full": "It is the largest animal known to have existed."
+      },
+      "source": "wikipedia-blue-whale"
+    },
+    {
+      "id": "heart",
+      "ask": {
+        "easy": "What does its heart do on a deep dive?",
+        "full": "What happens to its heart on a deep dive?"
+      },
+      "options": [
+        {
+          "easy": "It speeds up",
+          "full": "It speeds up"
+        },
+        {
+          "easy": "It sings",
+          "full": "It sings"
+        },
+        {
+          "easy": "It slows down",
+          "full": "It slows down"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The whale is saving its air.",
+        "full": "The whale is saving its air."
+      },
+      "why": {
+        "easy": "It can beat just twice in a minute.",
+        "full": "It can slow to 2 beats a minute."
+      },
+      "source": "wikipedia-blue-whale"
+    }
+  ],
+  "eats": ["krill"],
+  "traits": ["breathes air", "is very big", "has flippers", "has baleen", "is blue"]
+}

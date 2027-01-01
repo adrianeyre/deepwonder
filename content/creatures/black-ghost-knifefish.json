@@ -1,0 +1,243 @@
+{
+  "id": "black-ghost-knifefish",
+  "name": "Black ghost knifefish",
+  "species": "Apteronotus albifrons",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.45,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 45 cm long. That is as long as your arm.",
+      "full": "It grows to between 45 and 50 centimetres long. The one here is 45 centimetres."
+    },
+    "source": "m-wikipedia-knifefish"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 3,
+    "depth": [2, 8],
+    "speed": 0.5,
+    "shy": 1.5,
+    "hugsBottom": true,
+    "special": ["hide"],
+    "night": {
+      "special": ["feed"]
+    }
+  },
+  "look": {
+    "easy": "It is all black, with two white rings on its thin tail. One long fin runs along its tummy.",
+    "full": "A velvet black fish with a humped back, one long fin along its belly, and two white rings round its thin tail."
+  },
+  "hint": {
+    "easy": "Look low down in the dark places. Two white rings may give it away.",
+    "full": "Search close to the river bed for a black shape. The two white rings on its tail are the easiest part to see."
+  },
+  "facts": [
+    {
+      "id": "ribbon",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It swims by waving the long fin under its body.",
+        "full": "It moves mostly by waving the long fin under its body, while the rest of it stays quite still."
+      },
+      "source": "m-wikipedia-knifefish"
+    },
+    {
+      "id": "ways",
+      "text": {
+        "easy": "It can swim forwards, backwards and sideways.",
+        "full": "By changing the way the wave runs along its fin, it can swim forwards, backwards and sideways."
+      },
+      "source": "m-hkbm-knifefish"
+    },
+    {
+      "id": "electric",
+      "text": {
+        "easy": "It makes a little bit of electricity. This helps it to feel what is near.",
+        "full": "It makes a weak electric signal, and senses how nearby things change it. That is how it finds its way in the dark."
+      },
+      "source": "m-hkbm-knifefish"
+    },
+    {
+      "id": "night",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It looks for food at night.",
+        "full": "It hunts at night in cloudy water, and finds tiny animals with its electric sense."
+      },
+      "source": "m-hkbm-knifefish"
+    },
+    {
+      "id": "rings",
+      "text": {
+        "easy": "It is black, but for the white rings and a white mark on its nose.",
+        "full": "It is black all over, except for two white rings on its tail and a white mark on its nose, which can run down its back."
+      },
+      "source": "m-wikipedia-knifefish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats young insects and tiny water animals.",
+      "full": "It eats insect larvae and tiny crustaceans."
+    },
+    "source": "m-hkbm-knifefish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers in South America.",
+      "full": "It lives in the rivers and floodplains of the Amazon and the Orinoco, in South America."
+    },
+    "source": "m-hkbm-knifefish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern. It is not thought to be in danger of dying out."
+    },
+    "source": "m-fishbase-knifefish"
+  },
+  "night": {
+    "text": {
+      "easy": "In the day it hides. At night it comes out to eat.",
+      "full": "It is active at night. By day it stays hidden near the river bed, and after dark it hunts with its electric sense."
+    },
+    "source": "m-wikipedia-knifefish"
+  },
+  "quiz": [
+    {
+      "id": "fin",
+      "ask": {
+        "easy": "What does it wave to swim?",
+        "full": "How does this fish push itself along?"
+      },
+      "options": [
+        {
+          "easy": "Its ears",
+          "full": "By flapping its ears"
+        },
+        {
+          "easy": "A long fin",
+          "full": "By waving one long fin"
+        },
+        {
+          "easy": "Its tongue",
+          "full": "By pushing with its tongue"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is under its body.",
+        "full": "Look under its body."
+      },
+      "why": {
+        "easy": "It waves the long fin under its body.",
+        "full": "The long fin under its body waves, while the rest stays quite still."
+      },
+      "source": "m-wikipedia-knifefish"
+    },
+    {
+      "id": "dark",
+      "ask": {
+        "easy": "How does it find things in the dark?",
+        "full": "How does it sense things in dark water?"
+      },
+      "options": [
+        {
+          "easy": "With electricity",
+          "full": "With a weak electric signal"
+        },
+        {
+          "easy": "With a torch",
+          "full": "With a glowing light on its head"
+        },
+        {
+          "easy": "With its tail",
+          "full": "By tapping things with its tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "A torch needs this too.",
+        "full": "Batteries store the same thing."
+      },
+      "why": {
+        "easy": "It makes a little electricity and feels what is near.",
+        "full": "It senses how nearby things change its electric signal."
+      },
+      "source": "m-hkbm-knifefish"
+    },
+    {
+      "id": "back",
+      "ask": {
+        "easy": "Which way can it swim?",
+        "full": "Which ways can it swim?"
+      },
+      "options": [
+        {
+          "easy": "Only forwards",
+          "full": "Only forwards"
+        },
+        {
+          "easy": "Only downwards",
+          "full": "Only downwards"
+        },
+        {
+          "easy": "Backwards too",
+          "full": "Forwards, backwards and sideways"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It can do more than most fish.",
+        "full": "Its fin can wave in more than one direction."
+      },
+      "why": {
+        "easy": "It can swim forwards, backwards and sideways.",
+        "full": "Changing the wave along its fin changes the way it goes."
+      },
+      "source": "m-hkbm-knifefish"
+    },
+    {
+      "id": "rings",
+      "ask": {
+        "easy": "What is white on this fish?",
+        "full": "Where are the two white rings of this fish?"
+      },
+      "options": [
+        {
+          "easy": "Its eyes",
+          "full": "Round its eyes"
+        },
+        {
+          "easy": "Its tummy",
+          "full": "Round its belly"
+        },
+        {
+          "easy": "The rings on its tail",
+          "full": "Round its tail"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Look at the very back.",
+        "full": "Look at the thinnest part of its body."
+      },
+      "why": {
+        "easy": "It has two white rings on its tail.",
+        "full": "It is black, but it has two white rings on its tail."
+      },
+      "source": "m-wikipedia-knifefish"
+    }
+  ],
+  "eats": ["insect larvae", "tiny crustaceans"],
+  "traits": [
+    "has fins",
+    "lives in fresh water",
+    "lives in warm water",
+    "has a long tail",
+    "lives near the bottom"
+  ]
+}

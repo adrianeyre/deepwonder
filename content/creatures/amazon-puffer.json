@@ -1,0 +1,194 @@
+{
+  "id": "amazon-puffer",
+  "name": "Amazon puffer",
+  "species": "Colomesus asellus",
+  "site": "amazon",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.13,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 13 cm long. It would fit in a grown-up's hand.",
+      "full": "It grows to about 13 centimetres long, which is about as long as a teaspoon."
+    },
+    "source": "m-fishbase-puffer"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [1, 5],
+    "speed": 0.5,
+    "shy": 1.1,
+    "special": ["feed", "fold"]
+  },
+  "look": {
+    "easy": "It is a small, round fish. It is yellow-green with black stripes, and it has a white tummy.",
+    "full": "A small, stout fish, yellow-green with thick black bands over its back, and white below. Its eyes are large and golden."
+  },
+  "hint": {
+    "easy": "Look for small fish with black and yellow stripes. They swim slowly.",
+    "full": "Search the upper water for small, slow fish with thick black bands over a yellow-green back."
+  },
+  "facts": [
+    {
+      "id": "puff",
+      "behaviour": "fold",
+      "text": {
+        "easy": "When it is scared, it blows up like a ball. Then it is hard to swallow. If you see this, move back and give it room.",
+        "full": "If it feels threatened, it swells up until it is much larger, and hard for a predator to hold or swallow. That is a sign to move back and give it room."
+      },
+      "source": "m-wikipedia-puffer"
+    },
+    {
+      "id": "water",
+      "text": {
+        "easy": "It fills its tummy with lots of water to do this.",
+        "full": "A pufferfish swells by gulping a great deal of water into its stretchy stomach."
+      },
+      "source": "m-natgeo-puffer"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its teeth never stop growing. Hard food keeps them short.",
+        "full": "Its teeth grow very fast, even for a pufferfish. Crunchy food helps to wear them down."
+      },
+      "source": "m-wikipedia-puffer"
+    },
+    {
+      "id": "sea",
+      "text": {
+        "easy": "Most puffers live in the sea. This one lives in a river.",
+        "full": "It lives in the fresh water of rivers, although it can also live where the water is slightly salty."
+      },
+      "source": "m-wikipedia-puffer"
+    },
+    {
+      "id": "babies",
+      "text": {
+        "easy": "The tiny babies float down the river.",
+        "full": "It lays many small eggs in the rainy season, and the young drift down the river with the water."
+      },
+      "source": "m-wikipedia-puffer"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small water animals and some plants.",
+      "full": "It eats crustaceans from the river bed, small drifting animals, fish and plants."
+    },
+    "source": "m-wikipedia-puffer"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the Amazon River and other rivers near it.",
+      "full": "It lives in the Amazon from Peru to the sea, and in the Orinoco and Essequibo rivers."
+    },
+    "source": "m-fishbase-puffer"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern. It is not thought to be in danger of dying out."
+    },
+    "source": "m-fishbase-puffer"
+  },
+  "quiz": [
+    {
+      "id": "puff",
+      "ask": {
+        "easy": "What does it do when it is scared?",
+        "full": "What does this fish do if it feels threatened?"
+      },
+      "options": [
+        {
+          "easy": "It sings",
+          "full": "It sings loudly"
+        },
+        {
+          "easy": "It climbs a tree",
+          "full": "It climbs out of the water"
+        },
+        {
+          "easy": "It blows up like a ball",
+          "full": "It swells up until it is much larger"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It gets bigger.",
+        "full": "It becomes very hard to swallow."
+      },
+      "why": {
+        "easy": "It blows up, so it is hard to swallow.",
+        "full": "When it is larger, a predator finds it hard to hold or swallow."
+      },
+      "source": "m-wikipedia-puffer"
+    },
+    {
+      "id": "fill",
+      "ask": {
+        "easy": "What does it fill up with?",
+        "full": "What does a pufferfish swallow to swell up?"
+      },
+      "options": [
+        {
+          "easy": "Water",
+          "full": "A lot of water"
+        },
+        {
+          "easy": "Sand",
+          "full": "A lot of sand"
+        },
+        {
+          "easy": "Leaves",
+          "full": "A lot of leaves"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is all around the fish.",
+        "full": "It never has to look far to find this."
+      },
+      "why": {
+        "easy": "It fills its tummy with water.",
+        "full": "It gulps water into its stretchy stomach."
+      },
+      "source": "m-natgeo-puffer"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What is odd about its teeth?",
+        "full": "What is unusual about its teeth?"
+      },
+      "options": [
+        {
+          "easy": "They glow",
+          "full": "They glow in the dark"
+        },
+        {
+          "easy": "They keep growing",
+          "full": "They grow very fast"
+        },
+        {
+          "easy": "They are soft",
+          "full": "They are as soft as jelly"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Your nails do this too.",
+        "full": "Your fingernails do this too, but more slowly."
+      },
+      "why": {
+        "easy": "Its teeth never stop growing.",
+        "full": "They grow fast, and crunchy food helps to wear them down."
+      },
+      "source": "m-wikipedia-puffer"
+    }
+  ],
+  "eats": ["crustaceans", "zooplankton", "plants"],
+  "traits": ["has fins", "lives in fresh water", "lives in warm water", "has stripes", "lives in groups"]
+}

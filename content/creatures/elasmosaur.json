@@ -1,0 +1,199 @@
+{
+  "id": "elasmosaur",
+  "name": "Elasmosaur",
+  "species": "Elasmosaurus platyurus",
+  "say": "el-LAZ-mo-sor",
+  "site": "cretaceous",
+  "group": "reptile",
+  "size": {
+    "metres": 10.3,
+    "measure": "long",
+    "text": {
+      "easy": "It was about 10 m long. Most of that was neck!",
+      "full": "Elasmosaurus was about 10.3 metres long, and its neck made up about 7 metres of that."
+    },
+    "source": "wikipedia-elasmosaurus"
+  },
+  "lived": { "ago": [80.6, 77], "source": "wikipedia-elasmosaurus" },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [2, 120],
+    "speed": 1.4,
+    "shy": 3,
+    "breath": 100,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It had a very long neck, a small head and four paddles.",
+    "full": "A small head on an extremely long neck, a smooth body, four paddles and a short tail."
+  },
+  "hint": {
+    "easy": "Look for a very, very long neck.",
+    "full": "Look for four paddles, and a neck that is longer than the rest of the body."
+  },
+  "facts": [
+    {
+      "id": "neck",
+      "text": {
+        "easy": "It had 72 bones in its neck!",
+        "full": "Elasmosaurus had 72 neck bones, one of the highest numbers known in any animal."
+      },
+      "source": "wikipedia-elasmosaurus"
+    },
+    {
+      "id": "not",
+      "text": {
+        "easy": "It was a sea reptile, not a dinosaur.",
+        "full": "Elasmosaurs were plesiosaurs, which were marine reptiles. They were not dinosaurs."
+      },
+      "source": "wikipedia-plesiosaur"
+    },
+    {
+      "id": "stiff",
+      "text": {
+        "easy": "Its neck did not bend very much.",
+        "full": "Scientists think that its neck was not very flexible, and could not be held high out of the water."
+      },
+      "source": "wikipedia-elasmosaurus",
+      "interpretation": true
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It came up to breathe air.",
+        "full": "Plesiosaurs breathed air, so an elasmosaur had to return to the surface."
+      },
+      "source": "wikipedia-plesiosaur",
+      "interpretation": true
+    },
+    {
+      "id": "mistake",
+      "text": {
+        "easy": "A scientist once put its head on the wrong end!",
+        "full": "When it was first pieced together, the scientist Edward Cope put its skull on the end of its tail by mistake."
+      },
+      "source": "wikipedia-elasmosaurus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It probably ate small fish and other small sea animals.",
+      "full": "It probably ate small fish and marine invertebrates, which it caught with its long teeth."
+    },
+    "source": "wikipedia-elasmosaurus"
+  },
+  "range": {
+    "text": {
+      "easy": "Its fossils were found in Kansas, in North America.",
+      "full": "Its fossils were found in western Kansas, in rock that formed on the bottom of an ancient sea."
+    },
+    "source": "wikipedia-elasmosaurus"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It died out long ago.",
+      "full": "Extinct. Elasmosaurus lived about 80 million years ago."
+    },
+    "source": "wikipedia-elasmosaurus"
+  },
+  "quiz": [
+    {
+      "id": "neck",
+      "ask": {
+        "easy": "What was special about it?",
+        "full": "Which part of an elasmosaur was extremely long?"
+      },
+      "options": [
+        {
+          "easy": "Its ears",
+          "full": "Its ears"
+        },
+        {
+          "easy": "Its tail",
+          "full": "Its tail"
+        },
+        {
+          "easy": "Its neck",
+          "full": "Its neck"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is between the head and the body.",
+        "full": "It joins the head to the body."
+      },
+      "why": {
+        "easy": "Its neck was about 7 m long.",
+        "full": "Its neck was about 7 metres long."
+      },
+      "source": "wikipedia-elasmosaurus"
+    },
+    {
+      "id": "oops",
+      "ask": {
+        "easy": "Where did a scientist put the head by mistake?",
+        "full": "Where did Edward Cope place its skull by mistake?"
+      },
+      "options": [
+        {
+          "easy": "On its tail",
+          "full": "On the end of its tail"
+        },
+        {
+          "easy": "On its foot",
+          "full": "On one of its paddles"
+        },
+        {
+          "easy": "On its tummy",
+          "full": "On its stomach"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It was the wrong end!",
+        "full": "It was at the opposite end."
+      },
+      "why": {
+        "easy": "He put the head on the tail!",
+        "full": "He thought that the long neck was the tail."
+      },
+      "source": "wikipedia-elasmosaurus"
+    },
+    {
+      "id": "group",
+      "ask": {
+        "easy": "What kind of animal was it?",
+        "full": "What kind of animal was an elasmosaur?"
+      },
+      "options": [
+        {
+          "easy": "A dinosaur",
+          "full": "A dinosaur"
+        },
+        {
+          "easy": "A sea reptile",
+          "full": "A marine reptile"
+        },
+        {
+          "easy": "A whale",
+          "full": "A whale"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It was not a dinosaur.",
+        "full": "It lived at the same time as dinosaurs, but was not one."
+      },
+      "why": {
+        "easy": "It was a sea reptile.",
+        "full": "It was a plesiosaur, which was a marine reptile."
+      },
+      "source": "wikipedia-plesiosaur"
+    }
+  ],
+  "eats": ["fish", "ammonite", "squid"],
+  "traits": ["is extinct", "breathes air", "has flippers", "was not a dinosaur", "longer than a car"]
+}

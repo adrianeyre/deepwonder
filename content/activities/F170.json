@@ -1,0 +1,467 @@
+{
+  "choose": {
+    "easy": "Choose a story",
+    "full": "Choose a story"
+  },
+  "compare": {
+    "easy": "Endings that you have found",
+    "full": "Compare your endings"
+  },
+  "hidden": {
+    "easy": "Another ending is waiting.",
+    "full": "An ending that you have not found yet"
+  },
+  "effect": {
+    "easy": "What it changed",
+    "full": "What it changed"
+  },
+  "none": {
+    "easy": "No ending is wrong. Each one changes something different.",
+    "full": "None of these endings is wrong. Each choice changes something different."
+  },
+  "stories": [
+    {
+      "id": "turtles",
+      "name": {
+        "easy": "The bright beach",
+        "full": "The bright beach"
+      },
+      "pic": "green-turtle",
+      "start": "s",
+      "nodes": {
+        "s": {
+          "title": {
+            "easy": "The bright beach",
+            "full": "The bright beach"
+          },
+          "creature": "green-turtle",
+          "text": {
+            "easy": "Your family is staying by a beach. Baby turtles will hatch here soon. The lights are very bright. Bright lights can send baby turtles the wrong way.",
+            "full": "Your family is staying at a small hotel beside a nesting beach. The eggs are about to hatch. Bright lights can confuse hatchlings, and draw them away from the sea."
+          },
+          "fact": true,
+          "source": "c-noaa-turtles",
+          "choices": [
+            {
+              "text": {
+                "easy": "Turn off your own light",
+                "full": "Turn off the light in your own room"
+              },
+              "to": "a"
+            },
+            {
+              "text": {
+                "easy": "Talk to the owner",
+                "full": "Ask to speak to the owner"
+              },
+              "to": "b"
+            }
+          ]
+        },
+        "a": {
+          "title": {
+            "easy": "Your window",
+            "full": "Your window"
+          },
+          "text": {
+            "easy": "Your window is dark now. The next window is still bright.",
+            "full": "Your window goes dark. Beyond it, eleven more are still shining."
+          },
+          "choices": [
+            {
+              "text": {
+                "easy": "Make a sign for the others",
+                "full": "Draw a sign for the other guests"
+              },
+              "to": "e1"
+            },
+            {
+              "text": {
+                "easy": "Ask a turtle helper",
+                "full": "Ring the turtle volunteers"
+              },
+              "to": "e2"
+            }
+          ]
+        },
+        "b": {
+          "title": {
+            "easy": "The owner",
+            "full": "The owner"
+          },
+          "text": {
+            "easy": "The owner listens. “I need some light, or people will trip on the steps.”",
+            "full": "The owner listens. “I want to help. But my guests need to see the steps at night.”"
+          },
+          "choices": [
+            {
+              "text": {
+                "easy": "Ask for low, red lights on the steps",
+                "full": "Suggest small, shaded lights by the steps"
+              },
+              "to": "e3"
+            },
+            {
+              "text": {
+                "easy": "Ask a turtle helper",
+                "full": "Suggest a talk by the turtle volunteers"
+              },
+              "to": "e2"
+            }
+          ]
+        },
+        "e1": {
+          "title": {
+            "easy": "Lights out",
+            "full": "Lights out"
+          },
+          "text": {
+            "easy": "Eight windows go dark. The babies on that side go straight to the sea.",
+            "full": "By bedtime, eight of the twelve windows are dark. On that side of the beach, the hatchlings head straight for the waves."
+          },
+          "ending": {
+            "easy": "A kind sign",
+            "full": "A kind sign"
+          },
+          "effect": {
+            "easy": "Eight windows are dark, this week.",
+            "full": "Quick, and free. It lasts as long as these guests stay."
+          }
+        },
+        "e2": {
+          "title": {
+            "easy": "Turtle night",
+            "full": "Turtle night"
+          },
+          "text": {
+            "easy": "The helpers come. They block the light with a sheet. The babies crawl down to the sea.",
+            "full": "The volunteers hang sheets to screen the light, and everyone watches quietly from far back. The hatchlings crawl down to the brightest thing left: the sea."
+          },
+          "fact": true,
+          "source": "c-noaa-turtles",
+          "ending": {
+            "easy": "Turtle night",
+            "full": "Turtle night"
+          },
+          "effect": {
+            "easy": "The nest is safe, and people learned something.",
+            "full": "One nest is well protected, and thirty people now know why it matters."
+          }
+        },
+        "e3": {
+          "title": {
+            "easy": "New lights",
+            "full": "New lights"
+          },
+          "text": {
+            "easy": "It takes three weeks. Then the hotel has small, low lights. They stay for every turtle after that.",
+            "full": "It takes three weeks, and misses this nest, so the owner turns off the big light for now. After that the low, shaded lamps are there every summer."
+          },
+          "ending": {
+            "easy": "New lights",
+            "full": "New lights"
+          },
+          "effect": {
+            "easy": "It is slow, but it helps every year.",
+            "full": "It costs money and takes time, but it helps every nest from now on."
+          }
+        }
+      }
+    },
+    {
+      "id": "net",
+      "name": {
+        "easy": "The lost net",
+        "full": "The lost net"
+      },
+      "pic": "loggerhead-turtle",
+      "start": "s",
+      "nodes": {
+        "s": {
+          "title": {
+            "easy": "The lost net",
+            "full": "The lost net"
+          },
+          "text": {
+            "easy": "You see an old net on the seabed. Lost nets can keep on catching animals.",
+            "full": "On a dive you spot an old fishing net, caught on the rocks. Lost gear can go on trapping animals for years."
+          },
+          "fact": true,
+          "source": "noaa-derelict-gear",
+          "choices": [
+            {
+              "text": {
+                "easy": "Tell the Captain at once",
+                "full": "Signal to the Captain"
+              },
+              "to": "a"
+            },
+            {
+              "text": {
+                "easy": "Swim closer to look",
+                "full": "Look from a safe distance"
+              },
+              "to": "b"
+            }
+          ]
+        },
+        "a": {
+          "title": {
+            "easy": "The Captain",
+            "full": "The Captain"
+          },
+          "text": {
+            "easy": "The Captain says, “Well done for telling me. A net can catch a diver too. What next?”",
+            "full": "“Good. Never touch a net: it can trap a diver as well. We have its position. What shall we do?”"
+          },
+          "choices": [
+            {
+              "text": {
+                "easy": "Call the net team",
+                "full": "Call a trained recovery team"
+              },
+              "to": "e1"
+            },
+            {
+              "text": {
+                "easy": "Ask the fishers",
+                "full": "Ask the fishing boats who lost it"
+              },
+              "to": "e2"
+            }
+          ]
+        },
+        "b": {
+          "title": {
+            "easy": "A closer look",
+            "full": "A closer look"
+          },
+          "creature": "brown-crab",
+          "text": {
+            "easy": "You stay two metres away. A crab sits on the net. You take a photo.",
+            "full": "You stay well clear and take photographs. A crab is sitting on the floats, quite at home."
+          },
+          "choices": [
+            {
+              "text": {
+                "easy": "Give the photo to the net team",
+                "full": "Send the photographs to a recovery team"
+              },
+              "to": "e1"
+            },
+            {
+              "text": {
+                "easy": "Show the photo to everyone",
+                "full": "Add it to a public map of lost gear"
+              },
+              "to": "e3"
+            }
+          ]
+        },
+        "e1": {
+          "title": {
+            "easy": "Up it comes",
+            "full": "Up it comes"
+          },
+          "text": {
+            "easy": "Trained divers lift the net with air bags. The rocks are clear again.",
+            "full": "Trained divers cut the net free and float it up with air bags. By evening the rocks are clear, and the net will be made into something new."
+          },
+          "ending": {
+            "easy": "The clear reef",
+            "full": "The clear reef"
+          },
+          "effect": {
+            "easy": "This net has gone.",
+            "full": "One net is gone for good. It took six people and a whole day."
+          }
+        },
+        "e2": {
+          "title": {
+            "easy": "Found it!",
+            "full": "Found it!"
+          },
+          "text": {
+            "easy": "A fisher knows the net. “I looked for that for weeks!” She adds name tags to all her nets.",
+            "full": "A fisher recognises it. “That cost me a month’s money!” She helps to bring it up, and marks all her gear so that it can be found next time."
+          },
+          "ending": {
+            "easy": "Marked nets",
+            "full": "Marked nets"
+          },
+          "effect": {
+            "easy": "The net goes home, and new ones will be easier to find.",
+            "full": "The net is used again, and marked gear is less likely to be lost."
+          }
+        },
+        "e3": {
+          "title": {
+            "easy": "A dot on the map",
+            "full": "A dot on the map"
+          },
+          "text": {
+            "easy": "The net is on the map. Soon there are 14 dots. The team knows where to go first.",
+            "full": "Your photograph becomes a dot on the map. Other divers add more. When the team plans its summer, it can start where the need is greatest."
+          },
+          "ending": {
+            "easy": "The map",
+            "full": "The map"
+          },
+          "effect": {
+            "easy": "The net stays for now, but the map helps everywhere.",
+            "full": "This net waits until summer, but the map helps to find many more."
+          }
+        }
+      }
+    },
+    {
+      "id": "shell",
+      "name": {
+        "easy": "The empty shell",
+        "full": "The empty shell"
+      },
+      "pic": "hermit-crab",
+      "start": "s",
+      "nodes": {
+        "s": {
+          "title": {
+            "easy": "The empty shell",
+            "full": "The empty shell"
+          },
+          "creature": "hermit-crab",
+          "text": {
+            "easy": "You find a lovely shell in a rockpool. It is empty. A hermit crab needs shells like this for a home.",
+            "full": "You find a beautiful empty shell in a rockpool. Nearby is a hermit crab, in a shell that looks rather tight. Hermit crabs need larger shells as they grow."
+          },
+          "fact": true,
+          "source": "adw-pagurus-bernhardus",
+          "choices": [
+            {
+              "text": {
+                "easy": "Leave it by the crab",
+                "full": "Put the shell down near the crab"
+              },
+              "to": "a"
+            },
+            {
+              "text": {
+                "easy": "Hold on to it for now",
+                "full": "Keep it in your hand for now"
+              },
+              "to": "b"
+            }
+          ]
+        },
+        "a": {
+          "title": {
+            "easy": "Waiting",
+            "full": "Waiting"
+          },
+          "text": {
+            "easy": "You sit very still. Nothing happens. The tide is coming in.",
+            "full": "You sit back and keep still. The crab does nothing at all. The tide has turned."
+          },
+          "choices": [
+            {
+              "text": {
+                "easy": "Wait for one more minute",
+                "full": "Wait a little longer"
+              },
+              "to": "e1"
+            },
+            {
+              "text": {
+                "easy": "Go and tell your friends",
+                "full": "Leave it in peace, and go"
+              },
+              "to": "e2"
+            }
+          ]
+        },
+        "b": {
+          "title": {
+            "easy": "In your hand",
+            "full": "In your hand"
+          },
+          "text": {
+            "easy": "It is so shiny! Your friend wants to see it too.",
+            "full": "It is as shiny as a teacup. Your friend asks whether you will take it home."
+          },
+          "choices": [
+            {
+              "text": {
+                "easy": "Draw it, then put it back",
+                "full": "Draw it, then put it back"
+              },
+              "to": "e3"
+            },
+            {
+              "text": {
+                "easy": "Put it by the crab",
+                "full": "Give it to the crab after all"
+              },
+              "to": "e1"
+            }
+          ]
+        },
+        "e1": {
+          "title": {
+            "easy": "Moving day",
+            "full": "Moving day"
+          },
+          "creature": "hermit-crab",
+          "text": {
+            "easy": "The crab feels the shell. Pop! It has moved in.",
+            "full": "The crab feels the shell all over. Then, quick as a wink, it hops across. Its soft body is safe in a roomier home."
+          },
+          "fact": true,
+          "source": "adw-pagurus-bernhardus",
+          "ending": {
+            "easy": "Moving day",
+            "full": "Moving day"
+          },
+          "effect": {
+            "easy": "One crab has a new home, and you saw it.",
+            "full": "One crab has more room to grow, and you saw it move."
+          }
+        },
+        "e2": {
+          "title": {
+            "easy": "A quiet pool",
+            "full": "A quiet pool"
+          },
+          "text": {
+            "easy": "You do not see what happens. In the morning the shell has gone. Somebody is using it!",
+            "full": "You never see what happens. But the next day the shell has gone, and there is a smaller one in its place."
+          },
+          "ending": {
+            "easy": "A quiet pool",
+            "full": "A quiet pool"
+          },
+          "effect": {
+            "easy": "The pool was left in peace.",
+            "full": "You saw less, but the pool was left in peace."
+          }
+        },
+        "e3": {
+          "title": {
+            "easy": "The drawing",
+            "full": "The drawing"
+          },
+          "text": {
+            "easy": "You have a drawing for your wall. The shell is back in the pool.",
+            "full": "Your drawing goes on the wall, with every stripe in place. The shell goes back to the pool, for whoever needs it next."
+          },
+          "ending": {
+            "easy": "The drawing",
+            "full": "The drawing"
+          },
+          "effect": {
+            "easy": "You have a picture, and the crab has a choice.",
+            "full": "You take the shell home on paper, and the real one stays useful."
+          }
+        }
+      }
+    }
+  ]
+}

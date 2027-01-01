@@ -1,0 +1,72 @@
+{
+  "scene": {
+    "easy": "A pufferfish makes a circle in the sand, off Amami Ōshima in Japan",
+    "full": "A pufferfish makes a circle in the sand, off Amami Ōshima in Japan"
+  },
+  "day": {
+    "easy": "Day {n} of 9",
+    "full": "Day {n} of 9"
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "This small fish lives near Amami Ōshima, in Japan. He starts to draw in the sand.",
+        "full": "Off the island of Amami Ōshima in Japan, a small male pufferfish begins to shape the sand. We are watching from far enough away that he does not notice us."
+      },
+      "source": "d-puffer",
+      "fact": true
+    },
+    {
+      "from": 0.25,
+      "text": {
+        "easy": "He pushes the sand with his fins. He makes ridges and dips.",
+        "full": "He swims in towards the middle again and again. His fins plough valleys through the sand and leave ridges between them."
+      },
+      "source": "d-puffer",
+      "fact": true
+    },
+    {
+      "from": 0.6,
+      "text": {
+        "easy": "The circle is 2 metres wide. That is huge for such a small fish!",
+        "full": "The finished circle is about 2 metres across, yet the fish is only about 10 centimetres long."
+      },
+      "source": "d-puffer",
+      "fact": true
+    },
+    {
+      "from": 0.8,
+      "text": {
+        "easy": "He puts bits of shell on the ridges.",
+        "full": "He decorates the ridges with pieces of shell. The whole job takes 7 to 9 days."
+      },
+      "source": "d-puffer",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "This film is very fast. Nine days pass in less than a minute.",
+        "full": "This is shown much faster than real life. Nine days pass in less than a minute."
+      }
+    },
+    {
+      "text": {
+        "easy": "Why? He hopes a female will like it. She lays her eggs in the middle.",
+        "full": "Why does he do it? The circle attracts a female. If she chooses it, she lays her eggs in the soft sand at the centre."
+      },
+      "source": "d-puffer",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "He makes a new circle each time.",
+        "full": "A male does not use a circle twice. He builds a new one each time."
+      },
+      "source": "d-puffer",
+      "fact": true
+    }
+  ]
+}

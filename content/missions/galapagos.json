@@ -1,0 +1,116 @@
+[
+  {
+    "id": "galapagos-swimming-lizard",
+    "site": "galapagos",
+    "title": {
+      "easy": "The swimming lizard",
+      "full": "The lizard that swims"
+    },
+    "brief": {
+      "easy": "A lizard here swims in the sea! Can you find it?",
+      "full": "One lizard in the world feeds in the sea. Find it, and see what it does under water."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "marine-iguana",
+        "count": 1,
+        "text": {
+          "easy": "Scan a marine iguana.",
+          "full": "Scan a marine iguana."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "marine-iguana",
+        "count": 1,
+        "text": {
+          "easy": "See a marine iguana eat.",
+          "full": "See a marine iguana feeding."
+        },
+        "behaviour": "feed"
+      }
+    ],
+    "done": {
+      "easy": "You found it! It was eating seaweed.",
+      "full": "Well spotted. Few people have seen a lizard graze under the sea."
+    },
+    "reward": 1
+  },
+  {
+    "id": "galapagos-sea-walker",
+    "site": "galapagos",
+    "title": {
+      "easy": "The fish that walks",
+      "full": "The fish that walks"
+    },
+    "brief": {
+      "easy": "Look on the sand. One fish walks there.",
+      "full": "Somewhere on the sand is a fish that would rather walk than swim."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "red-lipped-batfish",
+        "count": 1,
+        "text": {
+          "easy": "Scan a red-lipped batfish.",
+          "full": "Scan a red-lipped batfish."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "red-lipped-batfish",
+        "count": 1,
+        "text": {
+          "easy": "See it walk.",
+          "full": "See it walk along the seabed."
+        },
+        "behaviour": "crawl"
+      }
+    ],
+    "done": {
+      "easy": "What a funny walk! Good looking.",
+      "full": "Superb searching. It walks on fins that work like legs."
+    },
+    "reward": 1
+  },
+  {
+    "id": "galapagos-hammer-school",
+    "site": "galapagos",
+    "title": {
+      "easy": "Shapes in the blue",
+      "full": "Shapes in the blue"
+    },
+    "brief": {
+      "easy": "Sharks with wide heads swim here. Count how many you see.",
+      "full": "Hammerheads gather in the deeper blue. Watch them quietly, then take a photo of the school."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "scalloped-hammerhead",
+        "count": 1,
+        "text": {
+          "easy": "See the hammerheads swim together.",
+          "full": "See the hammerheads schooling."
+        },
+        "behaviour": "school"
+      },
+      {
+        "kind": "photo",
+        "creature": "scalloped-hammerhead",
+        "count": 1,
+        "text": {
+          "easy": "Take a photo of a hammerhead.",
+          "full": "Take a photo of a hammerhead."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What a sight! Thank you for being so calm.",
+      "full": "A wonderful sight. Calm explorers see the most."
+    },
+    "reward": 2
+  }
+]

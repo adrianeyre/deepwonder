@@ -1,0 +1,60 @@
+{
+  "scene": {
+    "easy": "Beluga whales from above",
+    "full": "Beluga whales from above"
+  },
+  "how": {
+    "easy": "Fly the drone along. Count every beluga that you can see.",
+    "full": "Fly the drone along the bay and count the belugas. White ones are adults, and they are easiest to see."
+  },
+  "move": {
+    "easy": "Where the drone is",
+    "full": "Where the drone is"
+  },
+  "height": {
+    "easy": "Height: {n} metres",
+    "full": "Height: {n} metres"
+  },
+  "count": {
+    "easy": "Your count",
+    "full": "Your count"
+  },
+  "check": {
+    "easy": "Check the count",
+    "full": "Check the count"
+  },
+  "right": {
+    "easy": "Your count matches the checked count: {n}.",
+    "full": "Your count matches the checked count: {n}."
+  },
+  "near": {
+    "easy": "The checked count is {n}. You counted {m}. Scientists count again too!",
+    "full": "The checked count is {n}, and you counted {m}. Scientists often have two people count, and then compare."
+  },
+  "another": {
+    "easy": "Survey another bay",
+    "full": "Survey another bay"
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "The drone stays 60 metres up. Lower down, it could upset the whales.",
+        "full": "This drone stays at 60 metres or more. When researchers tested drones over belugas, the whales could react to flights below about 25 metres."
+      },
+      "source": "d-raincoast",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Counting shows if there are more whales or fewer.",
+        "full": "Counting the same place each year shows whether a group of whales is growing or shrinking. Some whales are always below the surface, so every count is an estimate."
+      }
+    },
+    {
+      "text": {
+        "easy": "Only trained people with a permit may fly over whales.",
+        "full": "Flying over whales needs training, and in many countries a permit as well."
+      }
+    }
+  ]
+}

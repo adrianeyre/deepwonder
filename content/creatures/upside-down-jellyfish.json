@@ -1,0 +1,185 @@
+{
+  "id": "upside-down-jellyfish",
+  "name": "Upside-down jellyfish",
+  "species": "Cassiopea xamachana",
+  "site": "mangrove",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.25,
+    "measure": "wide",
+    "text": {
+      "easy": "It can be 25 cm wide, like a dinner plate.",
+      "full": "Its bell can grow to about 25 centimetres across."
+    },
+    "source": "wikipedia-cassiopea-xamachana"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 30,
+    "depth": [0.8, 5],
+    "speed": 0,
+    "shy": 0.5
+  },
+  "look": {
+    "easy": "It lies on its back with frilly arms on top. It can look blue, green or brown.",
+    "full": "It lies with its flat bell on the seabed and its frilly arms pointing up. It is often bluish-grey or bluish-green."
+  },
+  "hint": {
+    "easy": "Look down. What seems to be a frilly plant may be an animal.",
+    "full": "Look at the seabed in sunny, shallow water for something that seems to be a frilly plant."
+  },
+  "facts": [
+    {
+      "id": "upside",
+      "behaviour": "hold",
+      "text": {
+        "easy": "It lies upside down on the bottom.",
+        "full": "Unlike most jellyfish, it spends most of its life lying upside down on the seabed."
+      },
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "sun",
+      "text": {
+        "easy": "Tiny algae live inside it. They use sunlight to make food.",
+        "full": "Tiny algae live inside its body and use sunlight to make food. About 90 per cent of the jellyfish's food comes from them."
+      },
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "sleep",
+      "text": {
+        "easy": "It has no brain, but it can sleep!",
+        "full": "It has no brain, yet scientists have seen upside-down jellyfish in a state like sleep."
+      },
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "sting",
+      "text": {
+        "easy": "It can sting, so we keep our distance.",
+        "full": "It can sting, and some kinds of upside-down jellyfish release stinging cells into the water."
+      },
+      "source": "wikipedia-cassiopea"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Algae inside it make most of its food. It also catches tiny animals.",
+      "full": "Most of its food comes from the algae inside it. It also catches small prey with its arms."
+    },
+    "source": "wikipedia-cassiopea"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm, shallow water near America.",
+      "full": "It lives in warm parts of the western Atlantic, the Caribbean Sea and the Gulf of Mexico."
+    },
+    "source": "wikipedia-cassiopea-xamachana"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-cassiopea-xamachana"
+  },
+  "quiz": [
+    {
+      "id": "way",
+      "ask": {
+        "easy": "How does this jellyfish lie?",
+        "full": "What is unusual about how this jellyfish lives?"
+      },
+      "options": [
+        {
+          "easy": "Upside down",
+          "full": "It lies upside down"
+        },
+        {
+          "easy": "In a tree",
+          "full": "It hangs from trees"
+        },
+        {
+          "easy": "In a shell",
+          "full": "It lives in a shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Listen to its name.",
+        "full": "Its name gives it away."
+      },
+      "why": {
+        "easy": "It lies on its back.",
+        "full": "It lies with its bell on the seabed and its arms pointing up."
+      },
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What helps to make its food?",
+        "full": "What lives inside it and makes food?"
+      },
+      "options": [
+        {
+          "easy": "Little fish",
+          "full": "Small fish"
+        },
+        {
+          "easy": "Tiny algae",
+          "full": "Tiny algae"
+        },
+        {
+          "easy": "Bees",
+          "full": "Sand grains"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They love sunlight.",
+        "full": "Like plants, they need sunlight."
+      },
+      "why": {
+        "easy": "Algae use the sun to make food.",
+        "full": "The algae use sunlight and share their food with the jellyfish."
+      },
+      "source": "wikipedia-cassiopea"
+    },
+    {
+      "id": "brain",
+      "ask": {
+        "easy": "What does it not have?",
+        "full": "What does it do, even though it has no brain?"
+      },
+      "options": [
+        {
+          "easy": "Arms",
+          "full": "It reads"
+        },
+        {
+          "easy": "A body",
+          "full": "It sings"
+        },
+        {
+          "easy": "A brain",
+          "full": "It sleeps"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You use yours to think.",
+        "full": "You do it every night."
+      },
+      "why": {
+        "easy": "It has no brain, but it still sleeps.",
+        "full": "It rests in a state like sleep."
+      },
+      "source": "wikipedia-cassiopea"
+    }
+  ],
+  "eats": ["algae", "tiny animals"],
+  "traits": ["has no bones", "can sting", "lives in warm water", "lives on the bottom", "has helpful algae"]
+}

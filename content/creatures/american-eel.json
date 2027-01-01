@@ -1,0 +1,210 @@
+{
+  "id": "american-eel",
+  "name": "American eel",
+  "species": "Anguilla rostrata",
+  "site": "sargasso",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.05,
+    "measure": "long",
+    "text": {
+      "easy": "This is a baby. It is about 5 cm long. That is as long as your finger.",
+      "full": "Young larvae like these slowly grow to 5 or 6 centimetres long. Grown-up American eels are commonly about 50 centimetres."
+    },
+    "source": "m-asmfc-american-eel"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 14,
+    "depth": [8, 140],
+    "speed": 0.3,
+    "shy": 1,
+    "special": ["feed"],
+    "night": {
+      "depth": [3, 60]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "At night the babies swim up, nearer the top.",
+      "full": "Larger larvae stay in the top 100 metres at night, and go deeper by day."
+    },
+    "source": "m-cms-sargasso-eels"
+  },
+  "look": {
+    "easy": "It is a baby eel. It is flat and clear, like a leaf made of glass.",
+    "full": "The larva of an eel: flat, see-through and shaped like a willow leaf, with a tiny pointed head and dark eyes."
+  },
+  "hint": {
+    "easy": "Look for a tiny glass leaf with two black eyes.",
+    "full": "Come close and look for a leaf that swims. It is so clear that its eyes may be all you see."
+  },
+  "facts": [
+    {
+      "id": "leaf",
+      "text": {
+        "easy": "A baby eel looks like a leaf, not like a snake.",
+        "full": "A young eel is called a leptocephalus. It is flat from side to side, and shaped like a willow leaf."
+      },
+      "source": "m-asmfc-american-eel"
+    },
+    {
+      "id": "snow",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats tiny soft bits that float in the sea.",
+        "full": "It feeds on marine snow: soft, tiny bits of material that drift through the water."
+      },
+      "source": "m-cms-sargasso-eels"
+    },
+    {
+      "id": "drift",
+      "text": {
+        "easy": "Baby eels ride the sea all the way to America.",
+        "full": "The larvae drift towards the coast of North America. The trip can take up to 18 months."
+      },
+      "source": "m-adw-american-eel"
+    },
+    {
+      "id": "change",
+      "text": {
+        "easy": "Then the flat leaf turns into a thin, clear eel.",
+        "full": "Near the edge of the land the leaf shape changes into a tiny, see-through eel, called a glass eel."
+      },
+      "source": "m-asmfc-american-eel"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mother eel can lay millions of eggs.",
+        "full": "One female can lay up to 4 million eggs. They float in the sea."
+      },
+      "source": "m-adw-american-eel"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Babies eat tiny floating bits. Big eels eat insects, worms and fish.",
+      "full": "Larvae eat marine snow. Eels that live in fresh water eat young insects, snails, worms, shrimp-like animals and fish."
+    },
+    "source": "m-fishbase-american-eel"
+  },
+  "range": {
+    "text": {
+      "easy": "Grown-up eels live in rivers in America. They come back to this sea to lay eggs.",
+      "full": "Adults live from Greenland to Trinidad, mostly in rivers and lakes. In autumn they migrate to the Sargasso Sea to breed."
+    },
+    "source": "m-fishbase-american-eel"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "Endangered. There are fewer of them than before.",
+      "full": "Endangered. This is how the Red List describes the risk to the American eel."
+    },
+    "source": "m-fishbase-american-eel"
+  },
+  "quiz": [
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What does a baby eel look like?",
+        "full": "What shape is a young American eel?"
+      },
+      "options": [
+        {
+          "easy": "A leaf",
+          "full": "A willow leaf"
+        },
+        {
+          "easy": "A ball",
+          "full": "A ball of jelly"
+        },
+        {
+          "easy": "A star",
+          "full": "A star with five arms"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You can find this shape on a tree.",
+        "full": "Think of a willow tree."
+      },
+      "why": {
+        "easy": "It is flat like a leaf.",
+        "full": "The larva is flat from side to side, and shaped like a willow leaf."
+      },
+      "source": "m-asmfc-american-eel"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does a baby eel eat?",
+        "full": "What do eel larvae feed on?"
+      },
+      "options": [
+        {
+          "easy": "Big fish",
+          "full": "Flyingfish"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "The leaves of sargassum"
+        },
+        {
+          "easy": "Tiny floating bits",
+          "full": "Marine snow"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its food is very small.",
+        "full": "It drifts down through the water."
+      },
+      "why": {
+        "easy": "It eats tiny soft bits that float.",
+        "full": "It feeds on marine snow, tiny bits that drift in the water."
+      },
+      "source": "m-cms-sargasso-eels"
+    },
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Where do the babies drift to?",
+        "full": "Where do the larvae drift to?"
+      },
+      "options": [
+        {
+          "easy": "The South Pole",
+          "full": "Antarctica"
+        },
+        {
+          "easy": "America",
+          "full": "North America"
+        },
+        {
+          "easy": "They stay here",
+          "full": "Nowhere. They stay in the weed"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Grown-up eels live in rivers there.",
+        "full": "The trip can take up to 18 months."
+      },
+      "why": {
+        "easy": "The sea takes them to America.",
+        "full": "They drift towards the coast of North America."
+      },
+      "source": "m-adw-american-eel"
+    }
+  ],
+  "eats": ["marine snow"],
+  "traits": [
+    "has fins",
+    "is see-through",
+    "smaller than your hand",
+    "lives in warm water",
+    "travels very far"
+  ]
+}

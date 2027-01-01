@@ -1,0 +1,196 @@
+{
+  "id": "lanternfish",
+  "name": "Spotted lanternfish",
+  "species": "Myctophum punctatum",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.1,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 10 cm long. That is as long as a crayon.",
+      "full": "A small fish that can reach 11 centimetres in length."
+    },
+    "source": "fishbase-spotted-lanternfish"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 60,
+    "depth": [320, 700],
+    "speed": 0.9,
+    "shy": 2,
+    "special": ["glow"],
+    "night": {
+      "depth": [15, 100]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "At night it swims up near the top of the sea to eat.",
+      "full": "At dusk lanternfish rise from the deep to feed, and most spend the night between 10 and 100 metres down."
+    },
+    "source": "w-lanternfish"
+  },
+  "look": {
+    "easy": "It is a small, silvery fish. It has rows of tiny lights.",
+    "full": "A small, silvery fish with large eyes and rows of light organs along its body."
+  },
+  "hint": {
+    "easy": "Look for lots of tiny lights that swim together.",
+    "full": "Look for a crowd of small blue-green sparks in the twilight Zone."
+  },
+  "facts": [
+    {
+      "id": "lights",
+      "behaviour": "glow",
+      "text": {
+        "easy": "Tiny lights on its body shine blue, green or yellow.",
+        "full": "Rows of light organs on its body give a weak blue, green or yellow light. Each species has its own pattern."
+      },
+      "source": "w-lanternfish"
+    },
+    {
+      "id": "journey",
+      "text": {
+        "easy": "It swims up at night to eat. It goes back down when the sun comes up.",
+        "full": "At dusk it swims up towards the surface to feed, and by daybreak it is back in the deep."
+      },
+      "source": "w-lanternfish"
+    },
+    {
+      "id": "hidden-light",
+      "text": {
+        "easy": "The lights on its tummy help it to hide from animals below.",
+        "full": "The lights along its belly match the faint light from above. From below, this makes its outline hard to see."
+      },
+      "source": "frontiers-lanternfish"
+    },
+    {
+      "id": "many",
+      "text": {
+        "easy": "There are so many lanternfish! They live in deep seas all over the world.",
+        "full": "Lanternfish may make up as much as 65 per cent of the weight of all deep-sea fish."
+      },
+      "source": "myctophiformes-mitogenome"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals in the sea.",
+      "full": "Copepods, krill and other tiny animals."
+    },
+    "source": "fishbase-spotted-lanternfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the North Atlantic Ocean and the Mediterranean Sea.",
+      "full": "The North Atlantic Ocean and the Mediterranean Sea, down to 1,000 metres."
+    },
+    "source": "fishbase-spotted-lanternfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots of them.",
+      "full": "Least Concern. It is one of the main fish in the middle depths of the ocean near the Mid-Atlantic Ridge."
+    },
+    "source": "w-spotted-lanternfish"
+  },
+  "quiz": [
+    {
+      "id": "night",
+      "ask": {
+        "easy": "When does it swim up to eat?",
+        "full": "When do most lanternfish swim up towards the surface?"
+      },
+      "options": [
+        {
+          "easy": "At night",
+          "full": "At dusk, to feed by night"
+        },
+        {
+          "easy": "At lunch time",
+          "full": "At noon"
+        },
+        {
+          "easy": "Never",
+          "full": "Only in spring"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You are in bed then.",
+        "full": "It is safer to go up when it is dark."
+      },
+      "why": {
+        "easy": "The dark helps to keep it safe while it eats.",
+        "full": "It follows its food upwards in the dark."
+      },
+      "source": "w-lanternfish"
+    },
+    {
+      "id": "tummy",
+      "ask": {
+        "easy": "How do the lights on its tummy help?",
+        "full": "What do the lights along its belly do?"
+      },
+      "options": [
+        {
+          "easy": "They keep it warm",
+          "full": "They keep it warm"
+        },
+        {
+          "easy": "They cook its food",
+          "full": "They help it to swim faster"
+        },
+        {
+          "easy": "They help it to hide",
+          "full": "They hide its outline from below"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Another animal may be looking up.",
+        "full": "Think about what an animal below it can see."
+      },
+      "why": {
+        "easy": "Its light matches the light above, so it is hard to see.",
+        "full": "Its light blends in with the faint light from above."
+      },
+      "source": "frontiers-lanternfish"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why is it called a lanternfish?",
+        "full": "How did lanternfish get their name?"
+      },
+      "options": [
+        {
+          "easy": "It carries a lamp",
+          "full": "They follow ships' lamps"
+        },
+        {
+          "easy": "Its body has lights",
+          "full": "Their bodies give out light"
+        },
+        {
+          "easy": "It is yellow",
+          "full": "They are yellow"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "A lantern shines in the dark.",
+        "full": "A lantern does the same thing."
+      },
+      "why": {
+        "easy": "It has its own tiny lights.",
+        "full": "They have rows of light organs."
+      },
+      "source": "am-lanternfishes"
+    }
+  ],
+  "eats": ["plankton", "krill"],
+  "traits": ["has fins", "glows", "lives in a group", "lives in the deep", "smaller than your hand"]
+}

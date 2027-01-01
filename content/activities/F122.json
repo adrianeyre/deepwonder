@@ -1,0 +1,256 @@
+{
+  "ui": {
+    "show": {
+      "easy": "What to show",
+      "full": "Show"
+    },
+    "both": {
+      "easy": "Both",
+      "full": "Both"
+    },
+    "gills": {
+      "easy": "Fish: gills",
+      "full": "Gills (a fish)"
+    },
+    "lungs": {
+      "easy": "Whale: lungs",
+      "full": "Lungs (a whale)"
+    },
+    "next": {
+      "easy": "Next step",
+      "full": "Next step"
+    },
+    "back": {
+      "easy": "Step before",
+      "full": "Step before"
+    },
+    "step": {
+      "easy": "Step {n} of {all}",
+      "full": "Step {n} of {all}"
+    },
+    "picG": {
+      "easy": "A fish, with a path for water through its mouth and gills. {what}",
+      "full": "A fish, with a path for water through its mouth and gills. {what}"
+    },
+    "picL": {
+      "easy": "A whale at the surface, with a path for air through its blowhole and lungs. {what}",
+      "full": "A whale at the surface, with a path for air through its blowhole and lungs. {what}"
+    },
+    "flow": {
+      "easy": "Try the gill trick",
+      "full": "Try it: which way should the blood flow?"
+    },
+    "same": {
+      "easy": "The same way as the water",
+      "full": "The same way as the water"
+    },
+    "against": {
+      "easy": "The other way, against the water",
+      "full": "The other way, against the water"
+    },
+    "picF": {
+      "easy": "Water and blood pass side by side in a gill. The blood picks up {n} per cent of the oxygen.",
+      "full": "Water and blood pass side by side in a gill. The blood picks up {n} per cent of the oxygen."
+    },
+    "got": {
+      "easy": "Oxygen picked up by the blood",
+      "full": "Oxygen picked up by the blood"
+    },
+    "pc": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "water": {
+      "easy": "Water",
+      "full": "Water"
+    },
+    "blood": {
+      "easy": "Blood",
+      "full": "Blood"
+    },
+    "length": {
+      "easy": "Along the gill",
+      "full": "Along the gill"
+    },
+    "compare": {
+      "easy": "Side by side",
+      "full": "Side by side"
+    },
+    "q": {
+      "easy": "What are we comparing?",
+      "full": "Question"
+    },
+    "oxygen": {
+      "easy": "Oxygen",
+      "full": "Oxygen"
+    }
+  },
+  "lead": {
+    "easy": "Follow the white dots. They are oxygen.",
+    "full": "Follow the oxygen, shown as white dots, through a fish and through a whale."
+  },
+  "stepsG": [
+    {
+      "text": {
+        "easy": "The fish gulps water. The water holds a little oxygen.",
+        "full": "The fish takes in water through its mouth. The water has oxygen dissolved in it."
+      }
+    },
+    {
+      "text": {
+        "easy": "The water flows over the gills.",
+        "full": "The water flows over the gills, which are made of rows of thin, feathery threads."
+      }
+    },
+    {
+      "text": {
+        "easy": "Oxygen passes into the blood.",
+        "full": "Oxygen passes through the thin gill walls into the blood."
+      }
+    },
+    {
+      "text": {
+        "easy": "Blood carries it round the body.",
+        "full": "Blood carries the oxygen around the body."
+      }
+    },
+    {
+      "text": {
+        "easy": "The used water goes out at the side.",
+        "full": "The used water leaves through the gill opening at the side of the head. Water flows one way only."
+      }
+    }
+  ],
+  "stepsL": [
+    {
+      "text": {
+        "easy": "The whale comes up and breathes air through its blowhole.",
+        "full": "The whale comes to the surface and breathes in air through its blowhole."
+      }
+    },
+    {
+      "text": {
+        "easy": "The air goes down a tube to the lungs.",
+        "full": "Air goes down the windpipe, which divides into smaller and smaller tubes in the lungs."
+      }
+    },
+    {
+      "text": {
+        "easy": "Oxygen passes into the blood.",
+        "full": "In tiny air sacs called alveoli, oxygen passes into the blood."
+      }
+    },
+    {
+      "text": {
+        "easy": "Blood carries it round the body.",
+        "full": "Blood carries the oxygen around the body."
+      }
+    },
+    {
+      "text": {
+        "easy": "The used air goes back out the way it came.",
+        "full": "The used air goes back out the same way. We see it as the whale’s blow."
+      }
+    }
+  ],
+  "table": [
+    {
+      "q": {
+        "easy": "What goes in?",
+        "full": "What goes in?"
+      },
+      "g": {
+        "easy": "Water",
+        "full": "Water"
+      },
+      "l": {
+        "easy": "Air",
+        "full": "Air"
+      }
+    },
+    {
+      "q": {
+        "easy": "Which way does it go?",
+        "full": "Which way does it go?"
+      },
+      "g": {
+        "easy": "In at the mouth, out at the side",
+        "full": "In at the mouth, out at the side"
+      },
+      "l": {
+        "easy": "In and out the same way",
+        "full": "In and out the same way"
+      }
+    },
+    {
+      "q": {
+        "easy": "Where does oxygen reach the blood?",
+        "full": "Where does oxygen reach the blood?"
+      },
+      "g": {
+        "easy": "In thin gill threads",
+        "full": "In thin gill threads"
+      },
+      "l": {
+        "easy": "In tiny air sacs",
+        "full": "In tiny air sacs"
+      }
+    },
+    {
+      "q": {
+        "easy": "Can it breathe under water?",
+        "full": "Can it breathe under water?"
+      },
+      "g": {
+        "easy": "Yes",
+        "full": "Yes"
+      },
+      "l": {
+        "easy": "No. It holds its breath",
+        "full": "No. It holds its breath"
+      }
+    }
+  ],
+  "flowWhy": {
+    "easy": "Blood that goes against the water always meets water with more oxygen in it. So it can keep picking oxygen up, all the way along.",
+    "full": "When blood flows against the water, it always meets water with more oxygen than it has, so it keeps collecting all the way along. Flowing the same way, the two become equal and it stops at half."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Fish gills work this way. They can take in more than 80 per cent of the oxygen in the water.",
+        "full": "Fish gills use this trick, called counter-current exchange. They can take in more than 80 per cent of the oxygen in the water."
+      },
+      "source": "a-w-gill",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Whales have lungs, like us. Oxygen moves from their lungs into their blood.",
+        "full": "Whales are mammals with lungs like ours. Oxygen passes from the air sacs in their lungs into their blood."
+      },
+      "source": "a-bal-breath",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Your lungs have millions of tiny air sacs.",
+        "full": "A person’s lungs have 300 to 500 million of these air sacs."
+      },
+      "source": "a-w-lung",
+      "fact": true
+    }
+  ],
+  "why": {
+    "text": {
+      "easy": "Lungs cannot take oxygen from water. That is why a whale must come up for air.",
+      "full": "Lungs work only with air. A whale cannot take oxygen from sea water, so however deep it dives, it must return to the surface to breathe."
+    }
+  },
+  "model": {
+    "text": {
+      "easy": "The diagrams are simple ones, and not to scale. The gill trick uses a simple sum.",
+      "full": "These diagrams are simplified and not to scale. The gill experiment uses the standard equations for exchange between two equal flows."
+    }
+  }
+}

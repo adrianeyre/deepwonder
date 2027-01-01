@@ -1,0 +1,197 @@
+{
+  "id": "brydes-whale",
+  "name": "Bryde's whale",
+  "species": "Balaenoptera brydei",
+  "say": "BROO-dus",
+  "site": "sardinerun",
+  "group": "mammal",
+  "size": {
+    "metres": 13,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 13 m long. That is longer than a bus.",
+      "full": "Off South Africa, adults that live near the coast are about 13 to 14 metres long."
+    },
+    "source": "wikipedia-brydes-whale"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [2, 50],
+    "speed": 2.3,
+    "shy": 4,
+    "breath": 115,
+    "special": ["lunge"]
+  },
+  "look": {
+    "easy": "It is a long, smooth, grey whale. It has three ridges on top of its head.",
+    "full": "A long, smooth whale, dark grey above and paler below, with three ridges along the top of its head."
+  },
+  "hint": {
+    "easy": "Look for a giant shape under the shoal.",
+    "full": "Look below the shoal for a huge grey shape rising towards the sardines."
+  },
+  "facts": [
+    {
+      "id": "gulp",
+      "behaviour": "lunge",
+      "text": {
+        "easy": "It opens its huge mouth and gulps in lots of fish.",
+        "full": "It lunges at shoals of small fish with its mouth wide open."
+      },
+      "source": "wikipedia-brydes-whale"
+    },
+    {
+      "id": "ridges",
+      "text": {
+        "easy": "It has three ridges on its head. Whales like it have only one.",
+        "full": "It has three ridges on its head, while similar whales have only one."
+      },
+      "source": "noaa-brydes-whale"
+    },
+    {
+      "id": "baleen",
+      "text": {
+        "easy": "It has no teeth. It has baleen, which works like a comb.",
+        "full": "Instead of teeth, it has two rows of baleen plates with bristles, which trap small animals."
+      },
+      "source": "wikipedia-brydes-whale"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It breathes air. It can hold its breath for up to 20 minutes.",
+        "full": "It breathes air, and its dives usually last 5 to 15 minutes, with a maximum of 20."
+      },
+      "source": "noaa-brydes-whale"
+    },
+    {
+      "id": "say",
+      "text": {
+        "easy": "You say its name \"BROO-dus\".",
+        "full": "It is named after Johan Bryde, a Norwegian who worked in South Africa. The name is said \"BROO-dus\"."
+      },
+      "source": "noaa-brydes-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish and krill.",
+      "full": "It eats small shoaling fish, such as sardines and anchovies, and also krill."
+    },
+    "source": "wikipedia-brydes-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas.",
+      "full": "It lives in warm waters of the Atlantic, Pacific and Indian Oceans."
+    },
+    "source": "wikipedia-brydes-whale"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still many of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-brydes-whale"
+  },
+  "quiz": [
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What does it have instead of teeth?",
+        "full": "What does a Bryde's whale have instead of teeth?"
+      },
+      "options": [
+        {
+          "easy": "Baleen",
+          "full": "Baleen plates"
+        },
+        {
+          "easy": "Spoons",
+          "full": "Suckers"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Tiny claws"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It works like a comb.",
+        "full": "It traps food like a comb or a sieve."
+      },
+      "why": {
+        "easy": "Baleen traps its food.",
+        "full": "Its baleen plates trap small animals."
+      },
+      "source": "wikipedia-brydes-whale"
+    },
+    {
+      "id": "ridges",
+      "ask": {
+        "easy": "How many ridges are on its head?",
+        "full": "How many ridges does it have on top of its head?"
+      },
+      "options": [
+        {
+          "easy": "One",
+          "full": "One"
+        },
+        {
+          "easy": "Three",
+          "full": "Three"
+        },
+        {
+          "easy": "Ten",
+          "full": "Ten"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is more than two.",
+        "full": "Similar whales have two fewer."
+      },
+      "why": {
+        "easy": "It has three ridges.",
+        "full": "Three ridges set it apart from similar whales."
+      },
+      "source": "noaa-brydes-whale"
+    },
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "How does it eat lots of fish at once?",
+        "full": "How does it catch a shoal of small fish?"
+      },
+      "options": [
+        {
+          "easy": "It nibbles",
+          "full": "It picks them up one by one"
+        },
+        {
+          "easy": "It uses a net",
+          "full": "It traps them in seaweed"
+        },
+        {
+          "easy": "It gulps them",
+          "full": "It lunges with its mouth open"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It has a huge mouth.",
+        "full": "It opens its enormous mouth."
+      },
+      "why": {
+        "easy": "It takes one big gulp.",
+        "full": "It lunges forward with its mouth wide open."
+      },
+      "source": "wikipedia-brydes-whale"
+    }
+  ],
+  "eats": ["sardine", "fish", "krill"],
+  "traits": ["breathes air", "has baleen", "longer than a bus", "has live young", "lives in warm water"]
+}

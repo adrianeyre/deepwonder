@@ -1,0 +1,138 @@
+{
+  "ui": {
+    "site": {
+      "easy": "Dive Site",
+      "full": "Dive Site"
+    },
+    "pic": {
+      "easy": "Picture on the front",
+      "full": "Picture on the front"
+    },
+    "scene": {
+      "easy": "The postcard picture",
+      "full": "The postcard picture"
+    },
+    "photo": {
+      "easy": "One of my photos",
+      "full": "One of my photos"
+    },
+    "which": {
+      "easy": "Choose a photo",
+      "full": "Choose a photo"
+    },
+    "none": {
+      "easy": "You have no photos yet. The postcard picture works too.",
+      "full": "You have no photos yet. Take one on a Dive, or use the postcard picture."
+    },
+    "greet": {
+      "easy": "Greetings from",
+      "full": "Greetings from"
+    },
+    "front": {
+      "easy": "Postcard from {site}",
+      "full": "Postcard from {site}"
+    },
+    "how": {
+      "easy": "Cut round the outside. Fold along the dotted line. Glue the two halves together.",
+      "full": "Cut round the outside, fold along the dotted line so that the pictures face out, and glue the two halves together."
+    },
+    "stamp": {
+      "easy": "Stamp",
+      "full": "Stamp"
+    },
+    "dear": {
+      "easy": "Dear",
+      "full": "Dear"
+    },
+    "lines": {
+      "easy": "Write your message by hand. The game never asks for a name or an address, and keeps neither.",
+      "full": "Write your message by hand. The game never asks for a name or an address, and keeps neither."
+    },
+    "sheet": {
+      "easy": "Postcard from {site}",
+      "full": "Postcard from {site}"
+    },
+    "made": {
+      "easy": "deepwonder",
+      "full": "deepwonder"
+    }
+  },
+  "cards": {
+    "amazon": {
+      "decor": "roots",
+      "stars": ["amazon-river-dolphin", "silver-arowana", "red-bellied-piranha"]
+    },
+    "antarctic": {
+      "decor": "ice",
+      "stars": ["emperor-penguin", "orca", "leopard-seal"]
+    },
+    "arctic": {
+      "decor": "ice",
+      "stars": ["narwhal", "beluga", "walrus"]
+    },
+    "baikal": {
+      "decor": "ice",
+      "stars": ["baikal-seal", "omul", "baikal-sculpin"]
+    },
+    "bluewater": {
+      "decor": "open",
+      "stars": ["blue-whale", "ocean-sunfish", "yellowfin-tuna"]
+    },
+    "cenote": {
+      "decor": "cave",
+      "stars": ["mexican-tetra", "cave-shrimp", "remipede"]
+    },
+    "cretaceous": {
+      "decor": "rock",
+      "stars": ["elasmosaur", "ammonite", "archelon"]
+    },
+    "deep": {
+      "decor": "dark",
+      "stars": ["anglerfish", "dumbo-octopus", "vampire-squid"]
+    },
+    "galapagos": {
+      "decor": "rock",
+      "stars": ["marine-iguana", "galapagos-penguin", "king-angelfish"]
+    },
+    "kelp": {
+      "decor": "kelp",
+      "stars": ["sea-otter", "garibaldi", "leopard-shark"]
+    },
+    "mangrove": {
+      "decor": "roots",
+      "stars": ["west-indian-manatee", "lemon-shark", "grey-snapper"]
+    },
+    "mariana": {
+      "decor": "dark",
+      "stars": ["mariana-snailfish", "hadal-amphipod", "hadal-prawn"]
+    },
+    "reef": {
+      "decor": "coral",
+      "stars": ["green-turtle", "clownfish", "manta-ray"]
+    },
+    "rockpools": {
+      "decor": "rock",
+      "stars": ["shore-crab", "common-starfish", "beadlet-anemone"]
+    },
+    "sardinerun": {
+      "decor": "open",
+      "stars": ["common-dolphin", "cape-gannet", "african-penguin"]
+    },
+    "sargasso": {
+      "decor": "weed",
+      "stars": ["loggerhead-turtle", "mahi-mahi", "sargassum-fish"]
+    },
+    "scotland": {
+      "decor": "kelp",
+      "stars": ["grey-seal", "atlantic-puffin", "basking-shark"]
+    },
+    "seamount": {
+      "decor": "rock",
+      "stars": ["scalloped-hammerhead", "whale-shark", "bigeye-trevally"]
+    },
+    "vents": {
+      "decor": "vents",
+      "stars": ["vent-crab", "vent-shrimp", "vent-eelpout"]
+    }
+  }
+}

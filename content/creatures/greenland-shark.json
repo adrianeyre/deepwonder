@@ -1,0 +1,186 @@
+{
+  "id": "greenland-shark",
+  "name": "Greenland shark",
+  "species": "Somniosus microcephalus",
+  "site": "arctic",
+  "group": "shark or ray",
+  "size": {
+    "metres": 3.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is often about 3 metres long. A big one can be as long as a van.",
+      "full": "It averages between 2 and 4 metres long. The longest on record was 6.4 metres."
+    },
+    "source": "adw-somniosus-microcephalus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [180, 400],
+    "speed": 0.35,
+    "shy": 1,
+    "hugsBottom": true
+  },
+  "look": {
+    "easy": "It is a big grey-brown shark with a round nose and small fins.",
+    "full": "A heavy, grey-brown shark with a short, rounded snout, small eyes and small fins."
+  },
+  "hint": {
+    "easy": "Go deep, where it is dark and cold. Look for something big and very slow.",
+    "full": "Look deep down near the seabed for a large, dark shape that moves very slowly."
+  },
+  "facts": [
+    {
+      "id": "old",
+      "text": {
+        "easy": "It lives longer than any other animal with a backbone. It can live for more than 270 years!",
+        "full": "It has the longest known life of any animal with a backbone. The oldest studied was at least 272 years old."
+      },
+      "source": "wikipedia-greenland-shark"
+    },
+    {
+      "id": "slow",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It swims slower than you walk.",
+        "full": "It is the slowest fish for its size. It swims about 34 centimetres in a second."
+      },
+      "source": "wikipedia-greenland-shark"
+    },
+    {
+      "id": "grown",
+      "text": {
+        "easy": "It is about 150 years old before it can have babies.",
+        "full": "It is ready to have young only at about 150 years of age."
+      },
+      "source": "wikipedia-greenland-shark"
+    },
+    {
+      "id": "eye",
+      "text": {
+        "easy": "A tiny animal often sticks to its eye. The shark may see very badly.",
+        "full": "A small crustacean often fixes itself to the shark’s eye, and can make it almost blind."
+      },
+      "source": "wikipedia-greenland-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and seals.",
+      "full": "It eats fish, seals and dead animals that it finds."
+    },
+    "source": "wikipedia-greenland-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold North Atlantic and the Arctic Ocean.",
+      "full": "It lives in the North Atlantic and Arctic oceans."
+    },
+    "source": "wikipedia-greenland-shark"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer than before, and they grow very slowly.",
+      "full": "Vulnerable. It grows so slowly that its numbers take very long to recover."
+    },
+    "source": "wikipedia-greenland-shark"
+  },
+  "quiz": [
+    {
+      "id": "old",
+      "ask": {
+        "easy": "How long can it live?",
+        "full": "How long can it live?"
+      },
+      "options": [
+        {
+          "easy": "More than 270 years",
+          "full": "More than 270 years"
+        },
+        {
+          "easy": "10 years",
+          "full": "10 years"
+        },
+        {
+          "easy": "One summer",
+          "full": "One summer"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Longer than any other fish.",
+        "full": "Longer than any other fish."
+      },
+      "why": {
+        "easy": "The oldest one studied was at least 272 years old.",
+        "full": "The oldest one studied was at least 272 years old."
+      },
+      "source": "wikipedia-greenland-shark"
+    },
+    {
+      "id": "slow",
+      "ask": {
+        "easy": "How does it swim?",
+        "full": "How does it swim?"
+      },
+      "options": [
+        {
+          "easy": "Very slowly",
+          "full": "Very slowly"
+        },
+        {
+          "easy": "As fast as a car",
+          "full": "As fast as a car"
+        },
+        {
+          "easy": "Backwards",
+          "full": "Backwards"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is in no hurry.",
+        "full": "It is in no hurry."
+      },
+      "why": {
+        "easy": "It swims slower than you walk.",
+        "full": "It swims slower than you walk."
+      },
+      "source": "wikipedia-greenland-shark"
+    },
+    {
+      "id": "babies",
+      "ask": {
+        "easy": "How old is it before it has babies?",
+        "full": "How old is it before it has babies?"
+      },
+      "options": [
+        {
+          "easy": "About 150",
+          "full": "About 150"
+        },
+        {
+          "easy": "2",
+          "full": "2"
+        },
+        {
+          "easy": "10",
+          "full": "10"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Older than any person.",
+        "full": "Older than any person."
+      },
+      "why": {
+        "easy": "It is about 150 years old.",
+        "full": "It is about 150 years old."
+      },
+      "source": "wikipedia-greenland-shark"
+    }
+  ],
+  "eats": ["fish", "seal"],
+  "traits": ["has fins", "has live young", "lives deep", "longer than a grown-up", "lives in cold water"]
+}

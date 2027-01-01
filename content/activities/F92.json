@@ -1,0 +1,426 @@
+{
+  "choose": {
+    "easy": "What have we found?",
+    "full": "What have we found?"
+  },
+  "before": {
+    "easy": "Where was it before that?",
+    "full": "Where was it before that?"
+  },
+  "try": {
+    "easy": "Not this time. Think about what comes just before.",
+    "full": "Not quite. Think about the step just before this one."
+  },
+  "stop": {
+    "easy": "You found the start! Where could it have been stopped?",
+    "full": "You have reached the source. Where could this journey have been stopped?"
+  },
+  "any": {
+    "easy": "Pick any step. Each one can help.",
+    "full": "Choose any step on the journey. More than one is right."
+  },
+  "act": {
+    "easy": "What you can do",
+    "full": "What you can do"
+  },
+  "other": {
+    "easy": "Trace something else",
+    "full": "Trace something else"
+  },
+  "map": {
+    "easy": "A drawing of the journey from a home, through pipes and a river, to the sea",
+    "full": "A drawing of the journey from a home, through pipes and a river, to the sea"
+  },
+  "places": {
+    "sea": {
+      "easy": "The sea",
+      "full": "The sea"
+    },
+    "beach": {
+      "easy": "The beach",
+      "full": "The beach"
+    },
+    "river": {
+      "easy": "A river",
+      "full": "A river"
+    },
+    "pipe": {
+      "easy": "The sewers",
+      "full": "The sewers and the treatment works"
+    },
+    "drain": {
+      "easy": "A street drain",
+      "full": "A street, and its drain"
+    },
+    "toilet": {
+      "easy": "The toilet",
+      "full": "The toilet"
+    },
+    "washer": {
+      "easy": "The washing machine",
+      "full": "The washing machine"
+    },
+    "home": {
+      "easy": "A home",
+      "full": "A home"
+    },
+    "shop": {
+      "easy": "A shop",
+      "full": "A shop"
+    },
+    "park": {
+      "easy": "A picnic in the park",
+      "full": "A picnic in the park"
+    }
+  },
+  "items": [
+    {
+      "id": "wipe",
+      "name": {
+        "easy": "A wet wipe",
+        "full": "A wet wipe"
+      },
+      "steps": [
+        {
+          "id": "w4",
+          "place": "beach",
+          "text": {
+            "easy": "We found it on a beach. There are lots like it.",
+            "full": "We found it on the beach. A survey found an average of 20 wet wipes on every 100 metres of UK beach."
+          },
+          "fact": true,
+          "source": "c-wipes"
+        },
+        {
+          "id": "w3",
+          "place": "river",
+          "text": {
+            "easy": "After heavy rain, some pipes spill over into rivers and the sea.",
+            "full": "Many wipes reach the coast through sewage pipes that overflow."
+          },
+          "fact": true,
+          "source": "c-wipes-scotland"
+        },
+        {
+          "id": "w2",
+          "place": "pipe",
+          "text": {
+            "easy": "It got stuck in the pipes. Wipes do not melt like toilet paper.",
+            "full": "In the sewers, wipes cause blockages, because they do not fall apart like toilet paper."
+          },
+          "fact": true,
+          "source": "c-wipes"
+        },
+        {
+          "id": "w1",
+          "place": "toilet",
+          "text": {
+            "easy": "It began in a bathroom. Somebody put it in the toilet.",
+            "full": "It began in a bathroom, where it was flushed away."
+          },
+          "fact": true,
+          "source": "c-wipes"
+        }
+      ],
+      "stops": [
+        {
+          "id": "w1",
+          "reply": {
+            "easy": "Yes! A bin by the toilet would stop it.",
+            "full": "Yes. A small bin beside the toilet would have ended this journey at the start."
+          }
+        },
+        {
+          "id": "w2",
+          "reply": {
+            "easy": "Yes. Clever filters can catch some.",
+            "full": "Yes. Treatment works can screen out solid things, when the pipes are not too full."
+          }
+        },
+        {
+          "id": "w3",
+          "reply": {
+            "easy": "Yes. Pipes that never spill would help.",
+            "full": "Yes. Larger tanks and better pipes would spill less often."
+          }
+        },
+        {
+          "id": "w4",
+          "reply": {
+            "easy": "Yes. A beach clean picks it up.",
+            "full": "Yes. A beach clean stops it from going any further."
+          }
+        }
+      ],
+      "act": {
+        "text": {
+          "easy": "Put wipes in the bin, never in the toilet.",
+          "full": "Put every wipe in the bin, even one that says it can be flushed. All wipes help to block pipes."
+        },
+        "fact": true,
+        "source": "c-wipes"
+      }
+    },
+    {
+      "id": "bud",
+      "name": {
+        "easy": "A plastic cotton bud",
+        "full": "A plastic cotton bud"
+      },
+      "steps": [
+        {
+          "id": "b4",
+          "place": "sea",
+          "text": {
+            "easy": "It was floating in the sea.",
+            "full": "It was floating in the sea. Many plastic cotton buds have found their way there."
+          },
+          "fact": true,
+          "source": "c-buds"
+        },
+        {
+          "id": "b3",
+          "place": "pipe",
+          "text": {
+            "easy": "It slipped through the pipes when they were full.",
+            "full": "It came through the sewage pipes. When they overflow, small things go straight out."
+          },
+          "fact": true,
+          "source": "c-wipes-scotland"
+        },
+        {
+          "id": "b2",
+          "place": "toilet",
+          "text": {
+            "easy": "Somebody dropped it in the toilet.",
+            "full": "Before that it was flushed. England used to use 1.8 billion plastic cotton buds a year, and many ended up in the ocean."
+          },
+          "fact": true,
+          "source": "c-buds"
+        },
+        {
+          "id": "b1",
+          "place": "shop",
+          "text": {
+            "easy": "It began in a shop. These are not sold in England now.",
+            "full": "It began in a shop. England stopped the sale of plastic cotton buds in October 2020."
+          },
+          "fact": true,
+          "source": "c-buds"
+        }
+      ],
+      "stops": [
+        {
+          "id": "b1",
+          "reply": {
+            "easy": "Yes! And it worked. Shops now sell paper ones.",
+            "full": "Yes, and this really happened. Buds with paper stems took their place."
+          }
+        },
+        {
+          "id": "b2",
+          "reply": {
+            "easy": "Yes. It belongs in the bin.",
+            "full": "Yes. The bathroom bin is the right place."
+          }
+        },
+        {
+          "id": "b3",
+          "reply": {
+            "easy": "Yes. Better pipes would help.",
+            "full": "Yes. Fewer overflows would mean less litter."
+          }
+        },
+        {
+          "id": "b4",
+          "reply": {
+            "easy": "Yes. Volunteers pick up lots of them.",
+            "full": "Yes. Volunteers find them and count them, and that helped to change the law."
+          }
+        }
+      ],
+      "act": {
+        "text": {
+          "easy": "Only put pee, poo and paper in the toilet.",
+          "full": "Flush only pee, poo and toilet paper. Everything else goes in the bin."
+        },
+        "fact": true,
+        "source": "c-buds"
+      }
+    },
+    {
+      "id": "bag",
+      "name": {
+        "easy": "A carrier bag",
+        "full": "A carrier bag"
+      },
+      "steps": [
+        {
+          "id": "c4",
+          "place": "sea",
+          "text": {
+            "easy": "It was drifting under the water.",
+            "full": "It was drifting below the surface. Plastic does not rot away, it only breaks into smaller pieces."
+          },
+          "fact": true,
+          "source": "noaa-plastic"
+        },
+        {
+          "id": "c3",
+          "place": "river",
+          "text": {
+            "easy": "A river carried it to the sea.",
+            "full": "Rivers carry litter from towns down to the sea."
+          },
+          "fact": true,
+          "source": "noaa-plastic"
+        },
+        {
+          "id": "c2",
+          "place": "drain",
+          "text": {
+            "easy": "Rain washed it down a street drain.",
+            "full": "Rain washed it off the street and into a drain. Stormwater is one of the main ways that plastic reaches the sea."
+          },
+          "fact": true,
+          "source": "noaa-plastic"
+        },
+        {
+          "id": "c1",
+          "place": "park",
+          "text": {
+            "easy": "The wind blew it away from a full bin.",
+            "full": "It began at a picnic, where it blew out of a bin that was too full."
+          },
+          "fact": true,
+          "source": "noaa-plastic"
+        }
+      ],
+      "stops": [
+        {
+          "id": "c1",
+          "reply": {
+            "easy": "Yes! Take a bag that you can use again.",
+            "full": "Yes. A bag that is used again never gets here."
+          }
+        },
+        {
+          "id": "c2",
+          "reply": {
+            "easy": "Yes. Picking up litter in the street helps the sea.",
+            "full": "Yes. Clearing litter from streets protects the sea too."
+          }
+        },
+        {
+          "id": "c3",
+          "reply": {
+            "easy": "Yes. Some rivers have nets that catch litter.",
+            "full": "Yes. Some places catch litter with barriers in rivers."
+          }
+        },
+        {
+          "id": "c4",
+          "reply": {
+            "easy": "Yes, but it is hard to find out here.",
+            "full": "Yes, although it is much harder to collect out here."
+          }
+        }
+      ],
+      "act": {
+        "text": {
+          "easy": "Use your own bag. In England, shops now give out far fewer.",
+          "full": "Take a bag that you can use again. In England, people now get 98 per cent fewer single-use bags from the main shops than in 2014."
+        },
+        "fact": true,
+        "source": "c-bags"
+      }
+    },
+    {
+      "id": "fibre",
+      "name": {
+        "easy": "A tiny thread",
+        "full": "A tiny plastic fibre"
+      },
+      "steps": [
+        {
+          "id": "f4",
+          "place": "sea",
+          "text": {
+            "easy": "It was in a drop of sea water. It is smaller than a hair.",
+            "full": "It was in a drop of sea water, far too small to pick up. Fibres like this are common on shores."
+          },
+          "fact": true,
+          "source": "c-noaa-micro"
+        },
+        {
+          "id": "f3",
+          "place": "pipe",
+          "text": {
+            "easy": "It was so small that it slipped through the filters.",
+            "full": "It passed through the sewage works. Many fibres are too small to be caught."
+          },
+          "fact": true,
+          "source": "c-fibres"
+        },
+        {
+          "id": "f2",
+          "place": "washer",
+          "text": {
+            "easy": "It came off in the washing machine.",
+            "full": "It came off in the wash. One wash can release more than 700,000 fibres."
+          },
+          "fact": true,
+          "source": "c-fibres"
+        },
+        {
+          "id": "f1",
+          "place": "home",
+          "text": {
+            "easy": "It began as part of a warm jumper.",
+            "full": "It began as part of a polyester top. Polyester and nylon are kinds of plastic."
+          },
+          "fact": true,
+          "source": "c-noaa-micro"
+        }
+      ],
+      "stops": [
+        {
+          "id": "f1",
+          "reply": {
+            "easy": "Yes! Wear clothes for longer.",
+            "full": "Yes. Wearing clothes for longer means that fewer new ones are made."
+          }
+        },
+        {
+          "id": "f2",
+          "reply": {
+            "easy": "Yes. Wash full loads, and only when you need to.",
+            "full": "Yes. Full loads release fewer fibres from each piece of clothing."
+          }
+        },
+        {
+          "id": "f3",
+          "reply": {
+            "easy": "Yes. Better filters would catch more.",
+            "full": "Yes. Finer filters would catch more, at home or at the works."
+          }
+        },
+        {
+          "id": "f4",
+          "reply": {
+            "easy": "This is the hardest place. It is too small to catch.",
+            "full": "This is the hardest place of all, because the fibres are too small to collect."
+          }
+        }
+      ],
+      "act": {
+        "text": {
+          "easy": "Wear a jumper again before you wash it.",
+          "full": "Wear clothes more than once when they are still clean, and help to fill the machine. Full loads shed fewer fibres."
+        },
+        "fact": true,
+        "source": "c-fibres-load"
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "spotted-sea-hare",
+  "name": "Spotted sea hare",
+  "species": "Aplysia punctata",
+  "site": "rockpools",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.12,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 20 cm long. That is about as long as your hand and wrist.",
+      "full": "It can reach 20 centimetres long."
+    },
+    "source": "wikipedia-aplysia-punctata"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [0.5, 5],
+    "speed": 0.03,
+    "shy": 0.4,
+    "special": ["feed", "camouflage"],
+    "seasons": ["spring", "summer"]
+  },
+  "look": {
+    "easy": "It is a soft, spotty slug. Two feelers stick up like the ears of a hare.",
+    "full": "A soft, brown, green or red sea slug with spots, and two tall feelers like the ears of a hare."
+  },
+  "hint": {
+    "easy": "Look in the seaweed for something soft with two long ears.",
+    "full": "Look among seaweed for a soft, spotted slug with two tall feelers."
+  },
+  "facts": [
+    {
+      "id": "shell",
+      "text": {
+        "easy": "It is a kind of snail, but you cannot see its shell. It is thin and hidden inside.",
+        "full": "It is a mollusc, and its thin shell is mostly hidden inside its body."
+      },
+      "source": "wikipedia-aplysia-punctata"
+    },
+    {
+      "id": "colour",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "It turns the colour of the seaweed that it eats.",
+        "full": "Its colour comes from the seaweed that it eats, which helps it to hide there."
+      },
+      "source": "wikipedia-aplysia-punctata"
+    },
+    {
+      "id": "both",
+      "text": {
+        "easy": "Every sea hare is both a male and a female.",
+        "full": "Each one is male and female at the same time."
+      },
+      "source": "wikipedia-aplysia-punctata"
+    },
+    {
+      "id": "short",
+      "text": {
+        "easy": "It lives for only about one year.",
+        "full": "It lives for only about one year."
+      },
+      "source": "sealifebase-aplysia-punctata"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats seaweed.",
+      "full": "It grazes on many kinds of seaweed."
+    },
+    "source": "sealifebase-aplysia-punctata"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast, from Norway to the Mediterranean Sea.",
+      "full": "It lives in the north-east Atlantic, from Greenland and Norway to the Mediterranean Sea."
+    },
+    "source": "wikipedia-aplysia-punctata"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-aplysia-punctata"
+  },
+  "quiz": [
+    {
+      "id": "ears",
+      "ask": {
+        "easy": "What are its “ears” really?",
+        "full": "What are the two tall things on its head?"
+      },
+      "options": [
+        {
+          "easy": "Feelers",
+          "full": "Feelers"
+        },
+        {
+          "easy": "Ears",
+          "full": "Ears"
+        },
+        {
+          "easy": "Horns",
+          "full": "Horns"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It uses them to smell.",
+        "full": "It uses them to smell."
+      },
+      "why": {
+        "easy": "They are feelers that smell the water.",
+        "full": "They are feelers that smell the water."
+      },
+      "source": "wikipedia-aplysia-punctata"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What gives it its colour?",
+        "full": "What gives it its colour?"
+      },
+      "options": [
+        {
+          "easy": "The seaweed that it eats",
+          "full": "The seaweed that it eats"
+        },
+        {
+          "easy": "Paint",
+          "full": "Paint"
+        },
+        {
+          "easy": "The moon",
+          "full": "The moon"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You are what you eat!",
+        "full": "You are what you eat!"
+      },
+      "why": {
+        "easy": "It takes its colour from its food.",
+        "full": "It takes its colour from its food."
+      },
+      "source": "wikipedia-aplysia-punctata"
+    },
+    {
+      "id": "age",
+      "ask": {
+        "easy": "How long does it live?",
+        "full": "How long does it live?"
+      },
+      "options": [
+        {
+          "easy": "About one year",
+          "full": "About one year"
+        },
+        {
+          "easy": "About 100 years",
+          "full": "About 100 years"
+        },
+        {
+          "easy": "One day",
+          "full": "One day"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a short life.",
+        "full": "It is a short life."
+      },
+      "why": {
+        "easy": "It lives for only about a year.",
+        "full": "It lives for only about a year."
+      },
+      "source": "sealifebase-aplysia-punctata"
+    }
+  ],
+  "eats": ["seaweed"],
+  "traits": ["has a soft body", "has no bones", "eats plants", "lives on the shore"],
+  "season": {
+    "text": {
+      "easy": "It comes near the shore in spring and summer, to lay its eggs.",
+      "full": "It lays its eggs from about May to October, and lives for only about one year."
+    },
+    "source": "wikipedia-aplysia-punctata"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "swordfish",
+  "name": "Swordfish",
+  "species": "Xiphias gladius",
+  "site": "bluewater",
+  "group": "bony fish",
+  "size": {
+    "metres": 3.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is often 3 metres long.",
+      "full": "It commonly reaches 3 metres long. The longest on record was 4.55 metres."
+    },
+    "source": "l-wikipedia-swordfish"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [15, 350],
+    "speed": 2.6,
+    "shy": 4,
+    "rare": true
+  },
+  "look": {
+    "easy": "It is long and silver, with a flat nose like a sword.",
+    "full": "A large, round-bodied fish with a long, flat bill like a sword, big eyes and a tall, stiff back fin."
+  },
+  "hint": {
+    "easy": "Look out into the deep blue for a long sword.",
+    "full": "Look into deep, open water for a large fish with a long, flat bill."
+  },
+  "facts": [
+    {
+      "id": "slash",
+      "text": {
+        "easy": "It hits fish with its sword from side to side.",
+        "full": "It slashes large prey with its sword, and swallows small prey whole."
+      },
+      "source": "l-wikipedia-swordfish"
+    },
+    {
+      "id": "warm",
+      "text": {
+        "easy": "It can warm up its eyes. Then it sees better in the cold deep sea.",
+        "full": "A special organ warms its eyes and brain, which helps it to see and hunt in cold water."
+      },
+      "source": "l-wikipedia-swordfish",
+      "behaviour": "patrol"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "A grown-up swordfish has no teeth and no scales.",
+        "full": "It loses all its teeth and scales as it grows up."
+      },
+      "source": "l-wikipedia-swordfish"
+    },
+    {
+      "id": "jump",
+      "text": {
+        "easy": "It can jump high out of the water.",
+        "full": "It is known for its powerful jumps out of the water."
+      },
+      "source": "l-wikipedia-swordfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats squid, fish and crustaceans."
+    },
+    "source": "l-wikipedia-swordfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm and cool oceans all round the world.",
+      "full": "It lives in tropical and mild parts of the Atlantic, Pacific and Indian oceans."
+    },
+    "source": "l-wikipedia-swordfish"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are fewer than before.",
+      "full": "Near Threatened."
+    },
+    "source": "l-wikipedia-swordfish"
+  },
+  "quiz": [
+    {
+      "id": "sword",
+      "ask": {
+        "easy": "What does it do with its sword?",
+        "full": "What does it do with its sword?"
+      },
+      "options": [
+        {
+          "easy": "It hits fish",
+          "full": "It hits fish"
+        },
+        {
+          "easy": "It cuts bread",
+          "full": "It cuts bread"
+        },
+        {
+          "easy": "It digs",
+          "full": "It digs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Slash!",
+        "full": "Slash!"
+      },
+      "why": {
+        "easy": "It slashes at fish with it.",
+        "full": "It slashes at fish with it."
+      },
+      "source": "l-wikipedia-swordfish"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "What can it do with its eyes?",
+        "full": "What can it do with its eyes?"
+      },
+      "options": [
+        {
+          "easy": "Warm them",
+          "full": "Warm them"
+        },
+        {
+          "easy": "Take them out",
+          "full": "Take them out"
+        },
+        {
+          "easy": "Make them glow",
+          "full": "Make them glow"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The deep sea is cold.",
+        "full": "The deep sea is cold."
+      },
+      "why": {
+        "easy": "It can warm its eyes, so that it sees better.",
+        "full": "It can warm its eyes, so that it sees better."
+      },
+      "source": "l-wikipedia-swordfish"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What does a grown-up swordfish not have?",
+        "full": "What does a grown-up swordfish not have?"
+      },
+      "options": [
+        {
+          "easy": "Teeth",
+          "full": "Teeth"
+        },
+        {
+          "easy": "A tail",
+          "full": "A tail"
+        },
+        {
+          "easy": "Eyes",
+          "full": "Eyes"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It had them when it was little.",
+        "full": "It had them when it was little."
+      },
+      "why": {
+        "easy": "It loses its teeth as it grows.",
+        "full": "It loses its teeth as it grows."
+      },
+      "source": "l-wikipedia-swordfish"
+    }
+  ],
+  "eats": ["squid", "fish"],
+  "traits": ["has fins", "has no scales", "is silver", "longer than a grown-up"]
+}

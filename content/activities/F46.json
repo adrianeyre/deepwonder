@@ -1,0 +1,182 @@
+{
+  "ui": {
+    "what": {
+      "easy": "What would you like to print?",
+      "full": "What would you like to print?"
+    },
+    "cert": {
+      "easy": "Certificate",
+      "full": "Certificate"
+    },
+    "colour": {
+      "easy": "Colouring sheet",
+      "full": "Colouring sheet"
+    },
+    "why": {
+      "easy": "What is it for?",
+      "full": "What is it for?"
+    },
+    "name": {
+      "easy": "Print my nickname",
+      "full": "Print my nickname"
+    },
+    "nameNote": {
+      "easy": "Your nickname stays on this device. You can leave it off and write a name by hand.",
+      "full": "Your nickname stays on this device. You can leave it off and write a name by hand."
+    },
+    "heading": {
+      "easy": "Certificate",
+      "full": "Certificate"
+    },
+    "to": {
+      "easy": "This is to certify that",
+      "full": "This is to certify that"
+    },
+    "blank": {
+      "easy": "the explorer named here",
+      "full": "the explorer named here"
+    },
+    "date": {
+      "easy": "Date",
+      "full": "Date"
+    },
+    "signed": {
+      "easy": "Signed by a Grown-up",
+      "full": "Signed by a Grown-up"
+    },
+    "captain": {
+      "easy": "The Captain of the Boat",
+      "full": "The Captain of the Boat"
+    },
+    "creature": {
+      "easy": "Which Creature?",
+      "full": "Which Creature?"
+    },
+    "drawing": {
+      "easy": "Drawing the lines…",
+      "full": "Drawing the lines…"
+    },
+    "alt": {
+      "easy": "Line drawing of: {name}",
+      "full": "Line drawing of: {name}"
+    },
+    "look": {
+      "easy": "How it looks",
+      "full": "Colours in real life"
+    },
+    "facts": {
+      "easy": "Did you know?",
+      "full": "Did you know?"
+    },
+    "background": {
+      "easy": "Draw the place where it lives around it.",
+      "full": "Draw the place where it lives around it."
+    },
+    "locked": {
+      "easy": "Finish this one first: {what}",
+      "full": "Finish this one first: {what}"
+    },
+    "nameLine": {
+      "easy": "Coloured by",
+      "full": "Coloured by"
+    }
+  },
+  "awards": [
+    {
+      "id": "explorer",
+      "title": {
+        "easy": "Ocean explorer",
+        "full": "Ocean explorer"
+      },
+      "text": {
+        "easy": "has explored under the sea with care and curiosity.",
+        "full": "has explored under the sea with care and curiosity."
+      },
+      "needs": "dive",
+      "how": {
+        "easy": "Go on a Dive.",
+        "full": "Go on a Dive."
+      }
+    },
+    {
+      "id": "scanner",
+      "title": {
+        "easy": "Creature finder",
+        "full": "Creature finder"
+      },
+      "text": {
+        "easy": "has Scanned ten different Creatures without disturbing any of them.",
+        "full": "has Scanned ten different Creatures without disturbing any of them."
+      },
+      "needs": "scan10",
+      "how": {
+        "easy": "Scan 10 Creatures.",
+        "full": "Scan 10 Creatures."
+      }
+    },
+    {
+      "id": "watcher",
+      "title": {
+        "easy": "Patient watcher",
+        "full": "Patient watcher"
+      },
+      "text": {
+        "easy": "has watched quietly, and seen what animals do when they feel safe.",
+        "full": "has watched quietly, and seen what animals do when they feel safe."
+      },
+      "needs": "seen3",
+      "how": {
+        "easy": "Watch 3 Behaviours.",
+        "full": "Watch 3 Behaviours."
+      }
+    },
+    {
+      "id": "mission",
+      "title": {
+        "easy": "Mission specialist",
+        "full": "Mission specialist"
+      },
+      "text": {
+        "easy": "has finished a Mission and helped ocean science.",
+        "full": "has finished a Mission and helped ocean science."
+      },
+      "needs": "mission",
+      "how": {
+        "easy": "Finish a Mission.",
+        "full": "Finish a Mission."
+      }
+    },
+    {
+      "id": "cleaner",
+      "title": {
+        "easy": "Friend of the sea",
+        "full": "Friend of the sea"
+      },
+      "text": {
+        "easy": "has collected litter and left the sea cleaner than before.",
+        "full": "has collected litter and left the sea cleaner than before."
+      },
+      "needs": "litter",
+      "how": {
+        "easy": "Collect a piece of litter.",
+        "full": "Collect a piece of litter."
+      }
+    },
+    {
+      "id": "curious",
+      "title": {
+        "easy": "Curious mind",
+        "full": "Curious mind"
+      },
+      "text": {
+        "easy": "asks good questions about the ocean.",
+        "full": "asks good questions about the ocean."
+      },
+      "needs": "none",
+      "how": {
+        "easy": "Ask a question.",
+        "full": "Ask a question."
+      }
+    }
+  ]
+}

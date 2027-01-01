@@ -1,0 +1,519 @@
+[
+  {
+    "kind": "animal",
+    "id": "silvertip-shark",
+    "name": "Silvertip shark",
+    "species": "Carcharhinus albimarginatus",
+    "site": "seamount",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF has 13 records round Cocos Island, and FishBase gives depths from the surface to 800 metres, usually below 20.",
+      "source": "l-gbif-cocos-silvertip-shark"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "long",
+      "source": "l-fishbase-carcharhinus-albimarginatus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/320389303",
+        "checked": "White tips and back edges of the fins, and the long front fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/92240142",
+        "checked": "Outline and colours in shallow water"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/43845518",
+        "checked": "Head, gill slits and tall first fin"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [26, 150],
+      "speed": 1.6,
+      "shy": 3.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blacktip-shark",
+    "name": "Blacktip shark",
+    "species": "Carcharhinus limbatus",
+    "site": "seamount",
+    "group": "shark or ray",
+    "lives": {
+      "note": "A list of the sharks of Cocos Island says that blacktip sharks use its cleaning stations and that their young have been filmed there. GBIF has 2 records there.",
+      "source": "isra-cocos-seamounts"
+    },
+    "size": {
+      "metres": 1.6,
+      "measure": "long",
+      "source": "l-fishbase-carcharhinus-limbatus"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Carcharhinus_limbatus_-_Caraibische_zwartpunthaai.jpg",
+        "checked": "Outline from the side, tall first fin and pointed snout"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/172741849",
+        "checked": "Black tips of the fins above and below, and proportions"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/35505375",
+        "checked": "Pale stripe along the side"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [24, 60],
+      "speed": 1.7,
+      "shy": 3.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-oceanic-manta",
+    "name": "Giant oceanic manta ray",
+    "species": "Mobula birostris",
+    "site": "seamount",
+    "group": "shark or ray",
+    "lives": {
+      "note": "Seen from submersibles at Cocos Island. Giant mantas and Chilean devil rays together were met on more than half of the dives of ten years.",
+      "source": "cocos-submersible-decade"
+    },
+    "size": {
+      "metres": 4.5,
+      "measure": "wide",
+      "source": "l-fishbase-mobula-birostris"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/33852153",
+        "checked": "White shoulder patches with a straight front edge, black back and unrolled head fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/12272695",
+        "checked": "White belly with a black mouth, dark spots and grey back edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/105461853",
+        "checked": "Whole outline from below: wings, head fins and thin tail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [24, 90],
+      "speed": 1.5,
+      "shy": 3.5,
+      "special": ["feed", "clean"]
+    },
+    "look": {
+      "motion": "wings",
+      "beat": 0.25
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "chilean-devil-ray",
+    "name": "Chilean devil ray",
+    "species": "Mobula tarapacana",
+    "site": "seamount",
+    "group": "shark or ray",
+    "lives": {
+      "note": "Seen from submersibles at Cocos Island. Giant mantas and Chilean devil rays together were met on more than half of the dives of ten years.",
+      "source": "cocos-submersible-decade"
+    },
+    "size": {
+      "metres": 2.5,
+      "measure": "wide",
+      "source": "l-fishbase-mobula-tarapacana"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/13814714",
+        "checked": "Outline from above, long head and olive brown colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/55991432",
+        "checked": "White belly that turns grey towards the back edge, and swept wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/2824384",
+        "checked": "Rolled head fins, and wings from the front"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [24, 110],
+      "speed": 1.9,
+      "shy": 3.5,
+      "group": true
+    },
+    "look": {
+      "motion": "wings",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "rainbow-runner",
+    "name": "Rainbow runner",
+    "species": "Elagatis bipinnulata",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 334 records round Cocos Island. FishBase gives depths from the surface to 150 metres.",
+      "source": "l-gbif-cocos-rainbow-runner"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "long",
+      "source": "l-fishbase-elagatis-bipinnulata"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Com%C3%A8te_saumon_(Elagatis_bipinnulata)_(Ifremer_00756-86769).jpg",
+        "checked": "Whole outline, fins and small finlets, and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/226375296",
+        "checked": "Two blue stripes with yellow between them, and the pointed head"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/15550708",
+        "checked": "Head, mouth, eye and scales"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 16,
+      "depth": [24, 70],
+      "speed": 2.4,
+      "shy": 2.5,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.9
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "almaco-jack",
+    "name": "Almaco jack",
+    "species": "Seriola rivoliana",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 18 records round Cocos Island. FishBase gives 5 to 245 metres, usually 30 to 35.",
+      "source": "l-gbif-cocos-almaco-jack"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "long",
+      "source": "l-fishbase-seriola-rivoliana"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Almaco_jack.PNG",
+        "checked": "Drawing: outline, long front lobe of the second fin, and dark band over the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/130330796",
+        "checked": "Dark band from the eye to the nape, and colours"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/69413",
+        "checked": "Deep body and tail from the side"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 5,
+      "depth": [24, 120],
+      "speed": 2,
+      "shy": 2.5,
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "pacific-creolefish",
+    "name": "Pacific creolefish",
+    "species": "Paranthias colonus",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 812 records round Cocos Island. FishBase names Cocos Island and gives 10 to 70 metres.",
+      "source": "l-gbif-cocos-pacific-creolefish"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "long",
+      "source": "l-fishbase-paranthias-colonus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/203933060",
+        "checked": "Outline, long back fin and deeply forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/174039626",
+        "checked": "Row of white spots along the back, and red fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/111326429",
+        "checked": "Red and brown colours, and the short head"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 26,
+      "depth": [24, 65],
+      "speed": 1.1,
+      "shy": 1.8,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "rosy-lipped-batfish",
+    "name": "Rosy-lipped batfish",
+    "species": "Ogcocephalus porrectus",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 14 records round Cocos Island. Two were taken at about 121 metres, and one was seen at 14. FishBase gives 88 to 146 metres.",
+      "source": "l-gbif-cocos-rosy-lipped-batfish"
+    },
+    "size": {
+      "metres": 0.15,
+      "measure": "long",
+      "source": "l-fishbase-ogcocephalus-porrectus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/179271615",
+        "checked": "Shape from above, brown marks, red lips and fringe"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/179271024",
+        "checked": "Horn on the snout, eye, arm-like fins and thick tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/435476082",
+        "checked": "Face from the front: red lips and red skin above them, and how the fins stand"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [60, 146],
+      "speed": 0.2,
+      "shy": 0.8,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.8
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "leather-bass",
+    "name": "Leather bass",
+    "species": "Dermatolepis dermatolepis",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 87 records round Cocos Island. They were met at 3 to 20 metres. FishBase names Cocos Island and gives 21 to 40 metres.",
+      "source": "l-gbif-cocos-leather-bass"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "l-fishbase-dermatolepis-dermatolepis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/80500",
+        "checked": "Head and back from the front, pale spots, and yellow edges of the fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/111659084",
+        "checked": "Whole outline from the side, dark bars, small pale spots and yellow-green edges of the fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/49840026",
+        "checked": "Clusters of pale spots, and the shape of the head and tail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [24, 45],
+      "speed": 0.8,
+      "shy": 2,
+      "hugsBottom": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-and-gold-snapper",
+    "name": "Blue-and-gold snapper",
+    "species": "Lutjanus viridis",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 97 records round Cocos Island. Some were met at 7 to 20 metres. FishBase gives depths to 60 metres.",
+      "source": "l-gbif-cocos-blue-and-gold-snapper"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "long",
+      "source": "l-fishbase-lutjanus-viridis"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/59016097",
+        "checked": "Outline, and the five pale blue stripes with black edges"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/108109428",
+        "checked": "Yellow fins and pale belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/3111367",
+        "checked": "How the stripes begin at the head, and the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 28,
+      "depth": [24, 45],
+      "speed": 0.9,
+      "shy": 1.6
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "barberfish",
+    "name": "Barberfish",
+    "species": "Johnrandallia nigrirostris",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 66 records round Cocos Island. FishBase names Cocos Island and gives 6 to 40 metres. Fish and sharks come to them there to be cleaned.",
+      "source": "l-gbif-cocos-barberfish"
+    },
+    "size": {
+      "metres": 0.14,
+      "measure": "long",
+      "source": "l-fishbase-johnrandallia-nigrirostris"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/47659",
+        "checked": "Head: black snout tip, eye patch and forehead, and the bar behind the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/46029274",
+        "checked": "Outline, black band along the back, and yellow fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/47476865",
+        "checked": "Shape of the back and of the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 14,
+      "depth": [24, 40],
+      "speed": 0.6,
+      "shy": 1.4,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "giant-hawkfish",
+    "name": "Giant hawkfish",
+    "species": "Cirrhitus rivulatus",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 141 records round Cocos Island. Two were met at 10 and 20 metres. FishBase gives 5 to 23 metres, and the top of this mountain is at 24, so it stays near the top.",
+      "source": "l-gbif-cocos-giant-hawkfish"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "l-fishbase-cirrhitus-rivulatus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/4098005",
+        "checked": "Outline, thick front fins, and olive marks edged in black and blue"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/114793676",
+        "checked": "Lines that run back from the eye on the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/67435004",
+        "checked": "Bars across the body, and net-like marks on the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 2,
+      "depth": [24, 32],
+      "speed": 0.5,
+      "shy": 1.2,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1
+    }
+  }
+]

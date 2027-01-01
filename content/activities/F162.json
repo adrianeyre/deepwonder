@@ -1,0 +1,177 @@
+{
+  "label": {
+    "easy": "Nora Finch is made up. The Facts are real.",
+    "full": "Nora Finch is a fictional explorer, invented for this game. The Facts beside her notes are real."
+  },
+  "fiction": {
+    "easy": "From the diary (a story)",
+    "full": "From the diary (fiction)"
+  },
+  "fact": {
+    "easy": "A real Fact",
+    "full": "A real Fact"
+  },
+  "where": {
+    "easy": "Where did she go next?",
+    "full": "Where did she go next?"
+  },
+  "no": {
+    "easy": "Read the clue again. What does it tell you?",
+    "full": "Not this one. Read the clue once more."
+  },
+  "saved": {
+    "easy": "Your place is saved.",
+    "full": "Your place is saved after every page, so you can stop and come back."
+  },
+  "map": {
+    "easy": "A map of Nora’s journey",
+    "full": "A map of Nora’s journey"
+  },
+  "page": {
+    "easy": "Page",
+    "full": "Page"
+  },
+  "go": {
+    "easy": "Turn the page",
+    "full": "Turn the page"
+  },
+  "end": {
+    "easy": "The last page",
+    "full": "The last page"
+  },
+  "again": {
+    "easy": "Read it again",
+    "full": "Read the diary again"
+  },
+  "quote": {
+    "easy": "Nora writes",
+    "full": "Nora writes"
+  },
+  "last": {
+    "easy": "I wanted to find treasure. I found a hermit crab, a weed forest, a sneezing lizard, a singing seal and a turtle going home. That is better.",
+    "full": "I set out to find treasure. What I found was a crab in a borrowed shell, a forest with no floor, a lizard that sneezes salt, a seal under the ice and a turtle on her way home. I would not swap them. Whoever finds this diary: go and look for yourself."
+  },
+  "pages": [
+    {
+      "site": "rockpools",
+      "day": {
+        "easy": "Day 1",
+        "full": "Day 1"
+      },
+      "note": {
+        "easy": "I am only at the beach, but I have met a crab in a borrowed shell.",
+        "full": "My great journey begins in a puddle. A crab in a borrowed shell walked over my boot, and did not apologise."
+      },
+      "fact": {
+        "text": {
+          "easy": "A hermit crab lives in an empty snail shell.",
+          "full": "A hermit crab lives in the empty shell of a sea snail, because the back part of its body is soft."
+        },
+        "fact": true,
+        "source": "adw-pagurus-bernhardus"
+      },
+      "clue": {
+        "easy": "Next I will sail to a forest that floats. It has no ground and no shore.",
+        "full": "Next I sail for a sea with no shore, where a forest floats upon the waves."
+      },
+      "options": ["sargasso", "mangrove", "kelp"],
+      "creature": "hermit-crab"
+    },
+    {
+      "site": "sargasso",
+      "day": {
+        "easy": "Day 24",
+        "full": "Day 24"
+      },
+      "note": {
+        "easy": "Golden weed everywhere! A bit of it looked at me. It was a fish.",
+        "full": "Golden weed as far as I can see. I picked up a piece to draw, and it blinked. I have apologised to the fish."
+      },
+      "fact": {
+        "text": {
+          "easy": "The sargassum fish looks just like the weed that it lives in.",
+          "full": "Blotchy colours and flaps of skin make the sargassum fish very hard to see among the weed."
+        },
+        "fact": true,
+        "source": "fishbase-histrio-histrio"
+      },
+      "clue": {
+        "easy": "Now I am going to warm black rocks, where lizards swim in the sea.",
+        "full": "Westward now, to islands of black rock where the lizards have learned to swim."
+      },
+      "options": ["arctic", "galapagos", "scotland"],
+      "creature": "sargassum-fish"
+    },
+    {
+      "site": "galapagos",
+      "day": {
+        "easy": "Day 61",
+        "full": "Day 61"
+      },
+      "note": {
+        "easy": "A lizard sneezed on my hat. It was salty.",
+        "full": "I sat down to rest beside forty lizards. One of them sneezed on my hat. The hat is now white with salt."
+      },
+      "fact": {
+        "text": {
+          "easy": "Marine iguanas feed in the sea. They blow the extra salt out of their noses.",
+          "full": "Marine iguanas feed in the sea. Special glands take the extra salt from their blood, and they blow it out through their nostrils."
+        },
+        "fact": true,
+        "source": "wikipedia-marine-iguana"
+      },
+      "clue": {
+        "easy": "I am packing all my jumpers. I am off to the ice at the bottom of the world.",
+        "full": "I have packed four jumpers. The ship turns south, and keeps on going south, until there is no more south to go."
+      },
+      "options": ["antarctic", "baikal", "reef"],
+      "creature": "marine-iguana"
+    },
+    {
+      "site": "antarctic",
+      "day": {
+        "easy": "Day 112",
+        "full": "Day 112"
+      },
+      "note": {
+        "easy": "There was a hole in the ice. A nose came up, and breathed.",
+        "full": "I sat by a hole in the ice all morning. At noon a nose came up, breathed out, looked at my sandwiches and went away."
+      },
+      "fact": {
+        "text": {
+          "easy": "Weddell seals keep holes open in the ice, so that they can breathe.",
+          "full": "Weddell seals live beneath the ice and keep breathing holes open in it."
+        },
+        "fact": true,
+        "source": "w-weddell-seal"
+      },
+      "clue": {
+        "easy": "My toes are cold. I want warm water, bright coral, and a turtle.",
+        "full": "I dream of warm water now, and of a coral wall so long that ships need days to pass it."
+      },
+      "options": ["deep", "vents", "reef"],
+      "creature": "weddell-seal"
+    },
+    {
+      "site": "reef",
+      "day": {
+        "easy": "Day 170",
+        "full": "Day 170"
+      },
+      "note": {
+        "easy": "A turtle swam by. She was going home to lay her eggs.",
+        "full": "An old turtle passed me without a glance. She knew exactly where she was going. I decided to do the same, and go home."
+      },
+      "fact": {
+        "text": {
+          "easy": "A mother turtle goes back to the beach where she hatched.",
+          "full": "Female green turtles return to the beach where they hatched to lay their own eggs."
+        },
+        "fact": true,
+        "source": "w-green-turtle"
+      },
+      "options": [],
+      "creature": "green-turtle"
+    }
+  ]
+}

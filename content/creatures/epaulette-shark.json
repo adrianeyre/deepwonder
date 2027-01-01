@@ -1,0 +1,199 @@
+{
+  "id": "epaulette-shark",
+  "name": "Epaulette shark",
+  "species": "Hemiscyllium ocellatum",
+  "site": "reef",
+  "group": "shark or ray",
+  "size": {
+    "metres": 0.8,
+    "measure": "long",
+    "text": {
+      "easy": "It is 70 to 90 cm long. That is as long as a cricket bat.",
+      "full": "It is usually 70 to 90 centimetres long."
+    },
+    "source": "wikipedia-epaulette-shark"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [0.5, 12],
+    "speed": 0.25,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["rest", "hide", "crawl"],
+    "night": {
+      "special": ["feed"]
+    }
+  },
+  "look": {
+    "easy": "It is thin and sandy brown, with one big black spot behind its head on each side.",
+    "full": "A slender, pale brown shark with small dark spots, and one large black spot with a white edge behind each front fin."
+  },
+  "hint": {
+    "easy": "Look in very shallow water for a shark that walks.",
+    "full": "Look among the coral in shallow water for a slim shark that walks on its fins."
+  },
+  "facts": [
+    {
+      "id": "walk",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It walks on its fins! It wriggles from side to side and pushes off the bottom.",
+        "full": "It seems to walk. It bends its body from side to side and pushes off the seabed with its paddle-shaped fins."
+      },
+      "source": "wikipedia-epaulette-shark"
+    },
+    {
+      "id": "air",
+      "text": {
+        "easy": "When the tide goes out, little oxygen is left in the pools. This shark can manage with very little.",
+        "full": "It can survive with very little oxygen, by switching off parts of its brain that it does not need for a while. This lets it hunt in rock pools at low tide."
+      },
+      "source": "fishbase-hemiscyllium-ocellatum"
+    },
+    {
+      "id": "eye",
+      "text": {
+        "easy": "The big spots look like eyes. They may scare other animals away.",
+        "full": "Its two large spots may look like the eyes of a bigger animal, and put off attackers."
+      },
+      "source": "wikipedia-epaulette-shark"
+    },
+    {
+      "id": "chew",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It chews its food, which most sharks do not do.",
+        "full": "Unlike most sharks, it may chew its food for 5 to 10 minutes."
+      },
+      "source": "wikipedia-epaulette-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats worms, crabs and small fish.",
+      "full": "It feeds on small animals of the seabed and on small fish."
+    },
+    "source": "wikipedia-epaulette-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in shallow sea by Australia and New Guinea.",
+      "full": "It lives in shallow, tropical water off northern Australia and New Guinea."
+    },
+    "source": "wikipedia-epaulette-shark"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-epaulette-shark"
+  },
+  "quiz": [
+    {
+      "id": "walk",
+      "ask": {
+        "easy": "What can this shark do?",
+        "full": "How does it move over the reef?"
+      },
+      "options": [
+        {
+          "easy": "Walk on its fins",
+          "full": "Walk on its fins"
+        },
+        {
+          "easy": "Fly",
+          "full": "Fly"
+        },
+        {
+          "easy": "Roll like a ball",
+          "full": "Roll like a ball"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It uses its fins like feet.",
+        "full": "It uses its fins like feet."
+      },
+      "why": {
+        "easy": "It pushes itself along with its fins.",
+        "full": "It pushes off the seabed with its paired fins, as if walking."
+      },
+      "source": "wikipedia-epaulette-shark"
+    },
+    {
+      "id": "pool",
+      "ask": {
+        "easy": "Where can it hunt when the tide is out?",
+        "full": "Where can it hunt when the tide is out?"
+      },
+      "options": [
+        {
+          "easy": "In small pools",
+          "full": "In small pools"
+        },
+        {
+          "easy": "On the moon",
+          "full": "On the moon"
+        },
+        {
+          "easy": "In the deep sea",
+          "full": "In the deep sea"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Little oxygen is left there.",
+        "full": "Little oxygen is left there."
+      },
+      "why": {
+        "easy": "It can live in pools with very little oxygen.",
+        "full": "It can live in pools with very little oxygen."
+      },
+      "source": "fishbase-hemiscyllium-ocellatum"
+    },
+    {
+      "id": "spots",
+      "ask": {
+        "easy": "What might its two big spots look like?",
+        "full": "What might its two big spots look like?"
+      },
+      "options": [
+        {
+          "easy": "Eyes",
+          "full": "Eyes"
+        },
+        {
+          "easy": "Ears",
+          "full": "Ears"
+        },
+        {
+          "easy": "Buttons",
+          "full": "Buttons"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They may fool a hungry fish.",
+        "full": "They may fool a hungry fish."
+      },
+      "why": {
+        "easy": "They may look like the eyes of a big animal.",
+        "full": "They may look like the eyes of a big animal."
+      },
+      "source": "wikipedia-epaulette-shark"
+    }
+  ],
+  "eats": ["worm", "crab", "small fish"],
+  "traits": ["has fins", "has spots", "lays eggs", "lives on the bottom", "lives in warm water"],
+  "say": "EP-uh-let",
+  "night": {
+    "text": {
+      "easy": "It hides by day. At night it looks for food on the reef flat.",
+      "full": "It hides by day, and looks for food on the reef flat at night."
+    },
+    "source": "wikipedia-epaulette-shark"
+  }
+}

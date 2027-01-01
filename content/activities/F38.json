@@ -1,0 +1,186 @@
+{
+  "ui": {
+    "who": {
+      "easy": "Which Player would you like to read about?",
+      "full": "Which Player would you like to read about?"
+    },
+    "intro": {
+      "easy": "This page shows topics, not scores. It is made on this device and is not sent anywhere.",
+      "full": "This page shows topics, not scores. It is made on this device and is not sent anywhere."
+    },
+    "explored": {
+      "easy": "Topics explored",
+      "full": "Topics explored"
+    },
+    "places": {
+      "easy": "Places visited",
+      "full": "Places visited"
+    },
+    "met": {
+      "easy": "Creatures met",
+      "full": "Creatures met"
+    },
+    "made": {
+      "easy": "Things tried",
+      "full": "Things tried"
+    },
+    "nothing": {
+      "easy": "Nothing yet. A first Dive is a good place to begin.",
+      "full": "Nothing yet. A first Dive is a good place to begin."
+    },
+    "talk": {
+      "easy": "Ideas for conversation",
+      "full": "Ideas for conversation"
+    },
+    "tips": {
+      "easy": "Good ways to talk about it",
+      "full": "Good ways to talk about it"
+    },
+    "sheet": {
+      "easy": "deepwonder: things to talk about",
+      "full": "deepwonder: things to talk about"
+    },
+    "printNote": {
+      "easy": "No name is printed.",
+      "full": "No name is printed."
+    },
+    "change": {
+      "easy": "Choose another Player",
+      "full": "Choose another Player"
+    }
+  },
+  "tips": [
+    {
+      "easy": "Ask “What did you notice?” before “What did you learn?”",
+      "full": "Ask “What did you notice?” before “What did you learn?”"
+    },
+    {
+      "easy": "Let the child be the expert. It is fine not to know, and to look it up together.",
+      "full": "Let the child be the expert. It is fine not to know, and to look it up together."
+    },
+    {
+      "easy": "A question with no right answer keeps a conversation going for longer.",
+      "full": "A question with no right answer keeps a conversation going for longer."
+    }
+  ],
+  "topics": {
+    "ocean": {
+      "easy": "How the sea works",
+      "full": "How the sea works"
+    },
+    "body": {
+      "easy": "How animals work",
+      "full": "How animals work"
+    },
+    "games": {
+      "easy": "Puzzles about sea life",
+      "full": "Puzzles about sea life"
+    },
+    "dives": {
+      "easy": "Diving and exploring",
+      "full": "Diving and exploring"
+    },
+    "stories": {
+      "easy": "Stories and people of the sea",
+      "full": "Stories and people of the sea"
+    },
+    "care": {
+      "easy": "Looking after the sea",
+      "full": "Looking after the sea"
+    },
+    "make": {
+      "easy": "Making and designing",
+      "full": "Making and designing"
+    },
+    "boat": {
+      "easy": "Life aboard a research boat",
+      "full": "Life aboard a research boat"
+    },
+    "print": {
+      "easy": "Things to print and do",
+      "full": "Things to print and do"
+    },
+    "grownups": {
+      "easy": "",
+      "full": ""
+    }
+  },
+  "ask": {
+    "site": [
+      {
+        "easy": "{site}: if we could visit this place together, what would you show me first?",
+        "full": "{site}: if we could visit this place together, what would you show me first?"
+      },
+      {
+        "easy": "{site}: what is different about living there and living where we live?",
+        "full": "{site}: what is different about living there and living where we live?"
+      }
+    ],
+    "creature": [
+      {
+        "easy": "What is clever about the way that the {creature} lives?",
+        "full": "What is clever about the way that the {creature} lives?"
+      },
+      {
+        "easy": "If the {creature} could talk, what would it complain about?",
+        "full": "If the {creature} could talk, what would it complain about?"
+      },
+      {
+        "easy": "How do you think the {creature} finds its food?",
+        "full": "How do you think the {creature} finds its food?"
+      }
+    ],
+    "topic": {
+      "ocean": {
+        "easy": "What makes the sea move? Can we find some of the same things in the bath?",
+        "full": "What makes the sea move? Can we find some of the same things in the bath?"
+      },
+      "body": {
+        "easy": "Which animal’s body would you borrow for a day, and why?",
+        "full": "Which animal’s body would you borrow for a day, and why?"
+      },
+      "games": {
+        "easy": "Can you teach me one of the puzzles?",
+        "full": "Can you teach me one of the puzzles?"
+      },
+      "dives": {
+        "easy": "What does a diver check before going under the water?",
+        "full": "What does a diver check before going under the water?"
+      },
+      "stories": {
+        "easy": "Which person or story from the sea do you remember best?",
+        "full": "Which person or story from the sea do you remember best?"
+      },
+      "care": {
+        "easy": "What is one thing that our family could do for the sea?",
+        "full": "What is one thing that our family could do for the sea?"
+      },
+      "make": {
+        "easy": "Will you show me something that you made, and tell me how?",
+        "full": "Will you show me something that you made, and tell me how?"
+      },
+      "boat": {
+        "easy": "Would you like to live on a research boat? What would you miss?",
+        "full": "Would you like to live on a research boat? What would you miss?"
+      },
+      "print": {
+        "easy": "Which sheet shall we do together this weekend?",
+        "full": "Which sheet shall we do together this weekend?"
+      }
+    },
+    "any": [
+      {
+        "easy": "What surprised you most?",
+        "full": "What surprised you most?"
+      },
+      {
+        "easy": "What would you like to find out next?",
+        "full": "What would you like to find out next?"
+      },
+      {
+        "easy": "What do you think lives in the deepest part of the sea?",
+        "full": "What do you think lives in the deepest part of the sea?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "arctic-white-and-tusked",
+    "site": "arctic",
+    "title": {
+      "easy": "Whales of the ice",
+      "full": "Whales of the ice"
+    },
+    "brief": {
+      "easy": "Two special whales live here. One is white. One has a tusk.",
+      "full": "Two whales live close to the Arctic ice. One is pure white, and the other often has a long tusk."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "beluga",
+        "text": {
+          "easy": "Scan a white whale.",
+          "full": "Scan a beluga. You may hear it first."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "narwhal",
+        "text": {
+          "easy": "Scan a whale with a tusk.",
+          "full": "Scan a narwhal near the ice."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Lovely! You met two whales of the north.",
+      "full": "Well done. Neither whale has a back fin, which helps them to swim under ice."
+    },
+    "reward": 1,
+    "after": []
+  },
+  {
+    "id": "arctic-living-with-ice",
+    "site": "arctic",
+    "title": {
+      "easy": "Living with ice",
+      "full": "Living with ice"
+    },
+    "brief": {
+      "easy": "Seals and walruses need the ice. Let us see how they use it.",
+      "full": "Sea ice is a place to rest and to raise young. Watch how two animals use it."
+    },
+    "goals": [
+      {
+        "kind": "behaviour",
+        "creature": "ringed-seal",
+        "behaviour": "surface",
+        "text": {
+          "easy": "See a seal come up to breathe.",
+          "full": "Watch a ringed seal rise to breathe."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "walrus",
+        "behaviour": "haulout",
+        "text": {
+          "easy": "See a walrus climb out of the water.",
+          "full": "Watch a walrus haul itself out of the water."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Now you know why the ice matters.",
+      "full": "Good observing. These animals depend on the sea ice."
+    },
+    "reward": 2,
+    "after": ["arctic-white-and-tusked"]
+  },
+  {
+    "id": "arctic-small-and-giant",
+    "site": "arctic",
+    "title": {
+      "easy": "Small and giant",
+      "full": "Small and giant"
+    },
+    "brief": {
+      "easy": "Find a small fish. Then find a giant whale.",
+      "full": "A small fish feeds much of the Arctic, and a giant whale eats animals smaller still. Find them both."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "polar-cod",
+        "text": {
+          "easy": "Scan a small, silvery fish.",
+          "full": "Scan a polar cod under the ice."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "bowhead-whale",
+        "text": {
+          "easy": "Scan a huge, dark whale.",
+          "full": "Scan a bowhead whale. Look for its white chin."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Super! One is tiny and one is huge.",
+      "full": "Excellent. The Arctic needs its small animals as well as its giants."
+    },
+    "reward": 1,
+    "after": []
+  }
+]

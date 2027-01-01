@@ -1,0 +1,114 @@
+[
+  {
+    "id": "seamount-silver-cloud",
+    "site": "seamount",
+    "title": {
+      "easy": "The silver cloud",
+      "full": "The silver cloud"
+    },
+    "brief": {
+      "easy": "Lots of silver fish swim here. Look at their big eyes!",
+      "full": "A great silver school circles the summit. Watch how it moves."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "bigeye-trevally",
+        "count": 1,
+        "text": {
+          "easy": "Scan a bigeye trevally.",
+          "full": "Scan a bigeye trevally."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "bigeye-trevally",
+        "count": 1,
+        "text": {
+          "easy": "See them swim together.",
+          "full": "See them schooling."
+        },
+        "behaviour": "school"
+      }
+    ],
+    "done": {
+      "easy": "They looked like one big cloud!",
+      "full": "So many fish, moving like one."
+    },
+    "reward": 1
+  },
+  {
+    "id": "seamount-spotted-giant",
+    "site": "seamount",
+    "title": {
+      "easy": "The spotted giant",
+      "full": "The spotted giant"
+    },
+    "brief": {
+      "easy": "The biggest fish in the world stops here. Look for its spots.",
+      "full": "The largest fish in the world stops here on its travels. Photograph its spots, because no two are the same."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "whale-shark",
+        "count": 1,
+        "text": {
+          "easy": "Scan a whale shark.",
+          "full": "Scan a whale shark."
+        }
+      },
+      {
+        "kind": "photo",
+        "creature": "whale-shark",
+        "count": 1,
+        "text": {
+          "easy": "Take a photo of its spots.",
+          "full": "Take a photo of its spots."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What a photo! No other shark has the same spots.",
+      "full": "A fine photo. Scientists use patterns like this to tell sharks apart."
+    },
+    "reward": 1
+  },
+  {
+    "id": "seamount-cool-and-dark",
+    "site": "seamount",
+    "title": {
+      "easy": "Down where it is cool",
+      "full": "Down where it is cool"
+    },
+    "brief": {
+      "easy": "Go down the side of the mountain. A prickly shark lives there.",
+      "full": "Follow the slope into cooler, darker water and look for a shark covered in tiny thorns."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "marbled-ray",
+        "count": 1,
+        "text": {
+          "easy": "Scan a marbled ray.",
+          "full": "Scan a marbled ray."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "prickly-shark",
+        "count": 1,
+        "text": {
+          "easy": "Scan a prickly shark.",
+          "full": "Scan a prickly shark."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You found the prickly shark!",
+      "full": "Very few people have seen that shark. Well done."
+    },
+    "reward": 2
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "id": "ivory-gull",
+  "name": "Ivory gull",
+  "species": "Pagophila eburnea",
+  "site": "arctic",
+  "group": "bird",
+  "size": {
+    "metres": 0.42,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 42 cm long. That is as big as a large pigeon with a long tail.",
+      "full": "It is 40 to 43 centimetres long, and its wings stretch to more than a metre."
+    },
+    "source": "m-wikipedia-ivory-gull"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 4,
+    "depth": [0, 1],
+    "air": [3, 7],
+    "speed": 5,
+    "shy": 2,
+    "special": ["feed"],
+    "seasons": ["spring", "summer", "autumn"]
+  },
+  "season": {
+    "text": {
+      "easy": "In winter it goes to the edge of the ice, further south.",
+      "full": "In autumn it leaves through Lancaster Sound, and spends the winter along the edge of the ice between Canada and Greenland."
+    },
+    "source": "m-ivory-gull-tracking"
+  },
+  "look": {
+    "easy": "It is white all over, with black legs, dark eyes and a yellow tip on its beak.",
+    "full": "An all-white gull with short black legs, dark eyes and a blue-grey bill with a yellow or orange tip."
+  },
+  "hint": {
+    "easy": "It is as white as the ice. Look for its dark eyes and black legs.",
+    "full": "Look above the edge of the ice for a bird that is as white as snow."
+  },
+  "facts": [
+    {
+      "id": "dip",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It flies low and picks food from the top of the water.",
+        "full": "It looks for food as it flies, and dips down to take it from the surface of the sea."
+      },
+      "source": "m-audubon-ivory-gull"
+    },
+    {
+      "id": "ice",
+      "text": {
+        "easy": "It loves the ice. Its name means that too.",
+        "full": "It spends most of its life along the edges of sea ice. The first part of its scientific name means “ice-loving”."
+      },
+      "source": "m-wikipedia-ivory-gull"
+    },
+    {
+      "id": "bear",
+      "text": {
+        "easy": "It follows polar bears and eats what they leave.",
+        "full": "It often follows polar bears, and feeds on what is left of their meals."
+      },
+      "source": "m-wikipedia-ivory-gull"
+    },
+    {
+      "id": "young",
+      "text": {
+        "easy": "Young ones have black spots.",
+        "full": "Young birds have dark faces and black spots. It takes two years before they are all white."
+      },
+      "source": "m-wikipedia-ivory-gull"
+    },
+    {
+      "id": "tracked",
+      "text": {
+        "easy": "People put tiny trackers on some gulls to see where they go.",
+        "full": "Scientists fitted trackers to 12 of these gulls in Canada. They flew to their nests through Lancaster Sound."
+      },
+      "source": "m-ivory-gull-tracking"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, and food that other animals leave.",
+      "full": "It eats small fish, crustaceans and insects, and the remains of dead animals."
+    },
+    "source": "m-audubon-ivory-gull"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the far north, where there is ice.",
+      "full": "It lives right round the high Arctic, and nests in Canada, Greenland, Svalbard and northern Russia."
+    },
+    "source": "m-wikipedia-ivory-gull"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are fewer than before. They need sea ice.",
+      "full": "Near Threatened. In Canada there were about 80 per cent fewer in the early 2000s than in the 1980s."
+    },
+    "source": "m-wikipedia-ivory-gull"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What does it love?",
+        "full": "What does the first part of its scientific name mean?"
+      },
+      "options": [
+        {
+          "easy": "Trees",
+          "full": "Tree-climbing"
+        },
+        {
+          "easy": "Ice",
+          "full": "Ice-loving"
+        },
+        {
+          "easy": "Hot sand",
+          "full": "Sun-seeking"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is cold.",
+        "full": "Look at where you found it."
+      },
+      "why": {
+        "easy": "It loves the ice, and its name says so.",
+        "full": "It means “ice-loving”, and it lives along the edge of the ice."
+      },
+      "source": "m-wikipedia-ivory-gull"
+    },
+    {
+      "id": "bear",
+      "ask": {
+        "easy": "Which animal does it follow?",
+        "full": "Which animal does it often follow to find food?"
+      },
+      "options": [
+        {
+          "easy": "The polar bear",
+          "full": "The polar bear"
+        },
+        {
+          "easy": "The walrus",
+          "full": "The walrus"
+        },
+        {
+          "easy": "The camel",
+          "full": "The arctic hare"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is big and white too.",
+        "full": "It hunts seals on the sea ice."
+      },
+      "why": {
+        "easy": "It eats what polar bears leave.",
+        "full": "It feeds on what is left of a polar bear's meal."
+      },
+      "source": "m-wikipedia-ivory-gull"
+    },
+    {
+      "id": "young",
+      "ask": {
+        "easy": "What do young ones look like?",
+        "full": "How can you tell a young ivory gull?"
+      },
+      "options": [
+        {
+          "easy": "They are all blue",
+          "full": "It has a blue back"
+        },
+        {
+          "easy": "They have no tail",
+          "full": "It has no tail feathers"
+        },
+        {
+          "easy": "They have black spots",
+          "full": "It has black spots and a dark face"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are not all white yet.",
+        "full": "It is not pure white yet."
+      },
+      "why": {
+        "easy": "They have black spots at first.",
+        "full": "It has dark spots, and needs two years to turn all white."
+      },
+      "source": "m-wikipedia-ivory-gull"
+    }
+  ],
+  "eats": ["small fish", "crustaceans", "dead animals"],
+  "traits": ["has feathers", "has wings", "is white", "breathes air", "lays eggs"]
+}

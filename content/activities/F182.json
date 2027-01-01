@@ -1,0 +1,578 @@
+{
+  "ui": {
+    "pick": {
+      "easy": "Choose an experiment",
+      "full": "Choose an experiment"
+    },
+    "need": {
+      "easy": "You need",
+      "full": "You need"
+    },
+    "steps": {
+      "easy": "What to do",
+      "full": "What to do"
+    },
+    "see": {
+      "easy": "What to look for",
+      "full": "What to look for"
+    },
+    "why": {
+      "easy": "Why it happens",
+      "full": "Why it happens"
+    },
+    "sea": {
+      "easy": "In the sea",
+      "full": "In the sea"
+    },
+    "alone": {
+      "easy": "You can do this one. Tell a Grown-up first.",
+      "full": "You can do this one yourself. Tell a Grown-up before you begin."
+    },
+    "help": {
+      "easy": "A Grown-up is needed",
+      "full": "A Grown-up is needed"
+    },
+    "time": {
+      "easy": "Time",
+      "full": "Time"
+    },
+    "sheet": {
+      "easy": "Kitchen science: {name}",
+      "full": "Kitchen science: {name}"
+    },
+    "guess": {
+      "easy": "What do you think will happen? Say it or draw it first.",
+      "full": "What do you think will happen? Say it or draw it first."
+    },
+    "safe": {
+      "easy": "Do not eat or drink the experiments. Wash your hands and wipe up spills afterwards.",
+      "full": "Do not eat or drink the experiments. Wash your hands and wipe up spills afterwards."
+    },
+    "draw": {
+      "easy": "Draw what you saw",
+      "full": "Draw what you saw"
+    }
+  },
+  "labs": [
+    {
+      "id": "diver",
+      "name": {
+        "easy": "Sauce packet diver",
+        "full": "Sauce packet diver"
+      },
+      "time": {
+        "easy": "15 minutes",
+        "full": "15 minutes"
+      },
+      "help": {
+        "easy": "A Grown-up can help to choose the packet and close the bottle.",
+        "full": "A Grown-up can help to choose the packet and close the bottle."
+      },
+      "needs": [
+        {
+          "easy": "A clear plastic bottle with a screw cap",
+          "full": "A clear plastic bottle with a screw cap"
+        },
+        {
+          "easy": "A few small sauce packets",
+          "full": "A few small sauce packets"
+        },
+        {
+          "easy": "A cup of water",
+          "full": "A cup of water"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Drop the packets into a cup of water. Choose one that only just floats.",
+          "full": "Drop the packets into a cup of water. Choose one that only just floats."
+        },
+        {
+          "easy": "Fill the bottle to the very top with water.",
+          "full": "Fill the bottle to the very top with water."
+        },
+        {
+          "easy": "Push the packet in, unopened, and screw the cap on tightly.",
+          "full": "Push the packet in, unopened, and screw the cap on tightly."
+        },
+        {
+          "easy": "Squeeze the bottle hard. Then let go.",
+          "full": "Squeeze the bottle hard. Then let go."
+        }
+      ],
+      "see": {
+        "easy": "Watch the packet when you squeeze, and when you let go.",
+        "full": "Watch the packet when you squeeze, and when you let go."
+      },
+      "why": {
+        "text": {
+          "easy": "Squeezing makes the air bubble in the packet smaller. Then it pushes less water aside, so it sinks.",
+          "full": "Squeezing raises the pressure and shrinks the air bubble in the packet. The packet then pushes less water aside, so it sinks. When you let go, the bubble grows and the packet rises."
+        },
+        "fact": true,
+        "source": "d-ex-diver"
+      },
+      "sea": {
+        "text": {
+          "easy": "Many fish have a bag of gas inside that helps them to float.",
+          "full": "Many bony fish have a gas-filled swim bladder that helps them to stay at one depth."
+        },
+        "fact": true,
+        "source": "d-w-bladder"
+      }
+    },
+    {
+      "id": "salt",
+      "name": {
+        "easy": "Floating higher in salt water",
+        "full": "Floating higher in salt water"
+      },
+      "time": {
+        "easy": "20 minutes",
+        "full": "20 minutes"
+      },
+      "help": {
+        "easy": "A Grown-up should cut the straw.",
+        "full": "A Grown-up should cut the straw."
+      },
+      "needs": [
+        {
+          "easy": "Two tall glasses of water",
+          "full": "Two tall glasses of water"
+        },
+        {
+          "easy": "Six teaspoons of salt",
+          "full": "Six teaspoons of salt"
+        },
+        {
+          "easy": "A drinking straw, cut to half its length",
+          "full": "A drinking straw, cut to half its length"
+        },
+        {
+          "easy": "A small ball of modelling clay",
+          "full": "A small ball of modelling clay"
+        },
+        {
+          "easy": "A pen",
+          "full": "A pen"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Plug one end of the straw with clay.",
+          "full": "Plug one end of the straw with clay."
+        },
+        {
+          "easy": "Float it upright in plain water. Add or take away clay until about half of it is under water.",
+          "full": "Float it upright in plain water. Add or take away clay until about half of it is under water."
+        },
+        {
+          "easy": "Mark the water line on the straw.",
+          "full": "Mark the water line on the straw."
+        },
+        {
+          "easy": "Stir the salt into the other glass until it disappears.",
+          "full": "Stir the salt into the other glass until it disappears."
+        },
+        {
+          "easy": "Float the same straw in the salty water.",
+          "full": "Float the same straw in the salty water."
+        }
+      ],
+      "see": {
+        "easy": "Is the mark above the water or below it now?",
+        "full": "Is the mark above the water or below it now?"
+      },
+      "why": {
+        "text": {
+          "easy": "Salty water is heavier than plain water. It holds the straw up higher.",
+          "full": "Salt makes water denser. The straw does not have to sink as far to push aside its own weight of water, so it floats higher."
+        },
+        "fact": true,
+        "source": "d-ex-hydro"
+      },
+      "sea": {
+        "text": {
+          "easy": "Where would you float higher: in the sea, or in a swimming pool? Use what you saw.",
+          "full": "Where would you float higher: in the salty sea or in a swimming pool? Use what you saw to decide."
+        }
+      }
+    },
+    {
+      "id": "shell",
+      "name": {
+        "easy": "A shell in vinegar",
+        "full": "A shell in vinegar"
+      },
+      "time": {
+        "easy": "10 minutes, then look again the next day",
+        "full": "10 minutes, then look again the next day"
+      },
+      "help": {
+        "easy": "A Grown-up should pour the vinegar and keep it away from eyes. Everyone wears goggles.",
+        "full": "A Grown-up should pour the vinegar and keep it away from eyes. Everyone wears goggles."
+      },
+      "needs": [
+        {
+          "easy": "Safety goggles for everyone",
+          "full": "Safety goggles for everyone"
+        },
+        {
+          "easy": "An empty sea shell, or a piece of clean egg shell",
+          "full": "An empty sea shell, or a piece of clean egg shell"
+        },
+        {
+          "easy": "A small glass",
+          "full": "A small glass"
+        },
+        {
+          "easy": "White vinegar",
+          "full": "White vinegar"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Feel the shell. Is it smooth and hard?",
+          "full": "Feel the shell. Is it smooth and hard?"
+        },
+        {
+          "easy": "Put it into the glass and cover it with vinegar.",
+          "full": "Put it into the glass and cover it with vinegar."
+        },
+        {
+          "easy": "Look closely for a few minutes.",
+          "full": "Look closely for a few minutes."
+        },
+        {
+          "easy": "Leave it overnight, then look at it and feel it again.",
+          "full": "Leave it overnight, then look at it and feel it again."
+        }
+      ],
+      "see": {
+        "easy": "Look for tiny bubbles on the shell.",
+        "full": "Look for tiny bubbles on the shell."
+      },
+      "why": {
+        "text": {
+          "easy": "Vinegar is an acid. It breaks down the shell and makes bubbles of gas.",
+          "full": "Vinegar is an acid. It reacts with the calcium carbonate in the shell and gives off bubbles of carbon dioxide."
+        },
+        "fact": true,
+        "source": "d-ex-shell"
+      },
+      "sea": {
+        "text": {
+          "easy": "The sea is much weaker than vinegar. But small changes make it harder for some animals to build shells.",
+          "full": "Sea water is nothing like as strong as vinegar, but as it takes in more carbon dioxide, some animals find it harder to build shells."
+        },
+        "fact": true,
+        "source": "d-ex-shell"
+      }
+    },
+    {
+      "id": "cabbage",
+      "name": {
+        "easy": "Colour-changing cabbage water",
+        "full": "Colour-changing cabbage water"
+      },
+      "time": {
+        "easy": "40 minutes",
+        "full": "40 minutes"
+      },
+      "help": {
+        "easy": "A Grown-up must cut the cabbage and use the hot water. Everyone wears goggles.",
+        "full": "A Grown-up must cut the cabbage and use the hot water. Everyone wears goggles."
+      },
+      "needs": [
+        {
+          "easy": "Safety goggles for everyone",
+          "full": "Safety goggles for everyone"
+        },
+        {
+          "easy": "A few leaves of red cabbage",
+          "full": "A few leaves of red cabbage"
+        },
+        {
+          "easy": "Hot water, a bowl and a sieve",
+          "full": "Hot water, a bowl and a sieve"
+        },
+        {
+          "easy": "Two clear glasses, and a saucer or lid for each",
+          "full": "Two clear glasses, and a saucer or lid for each"
+        },
+        {
+          "easy": "A tiny cup, such as an egg cup",
+          "full": "A tiny cup, such as an egg cup"
+        },
+        {
+          "easy": "Half a teaspoon of bicarbonate of soda",
+          "full": "Half a teaspoon of bicarbonate of soda"
+        },
+        {
+          "easy": "Vinegar",
+          "full": "Vinegar"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "The Grown-up soaks the chopped cabbage in hot water until the water is purple, then lets it cool and sieves it.",
+          "full": "The Grown-up soaks the chopped cabbage in hot water until the water is purple, then lets it cool and sieves it."
+        },
+        {
+          "easy": "Pour a little purple water into both glasses.",
+          "full": "Pour a little purple water into both glasses."
+        },
+        {
+          "easy": "Put the bicarbonate of soda in the tiny cup, and stand the cup inside one glass. Keep it dry on the outside.",
+          "full": "Put the bicarbonate of soda in the tiny cup, and stand the cup inside one glass. Keep it dry on the outside."
+        },
+        {
+          "easy": "Drip a teaspoon of vinegar into the tiny cup. Cover both glasses at once.",
+          "full": "Drip a teaspoon of vinegar into the tiny cup. Cover both glasses at once."
+        },
+        {
+          "easy": "Wait a few minutes. Then swirl the glass gently without spilling the cup.",
+          "full": "Wait a few minutes. Then swirl the glass gently without spilling the cup."
+        }
+      ],
+      "see": {
+        "easy": "Compare the colours of the two glasses.",
+        "full": "Compare the colours of the two glasses."
+      },
+      "why": {
+        "text": {
+          "easy": "The fizz makes a gas called carbon dioxide. It mixes with the purple water and makes it more acid, so the colour changes.",
+          "full": "Bicarbonate of soda and vinegar make carbon dioxide. The gas dissolves in the purple water and makes it slightly more acidic, so its colour moves towards pink."
+        },
+        "fact": true,
+        "source": "d-ex-acid"
+      },
+      "sea": {
+        "text": {
+          "easy": "The sea takes in this gas from the air too.",
+          "full": "The sea takes in carbon dioxide from the air in the same way, and slowly becomes a little more acidic."
+        },
+        "fact": true,
+        "source": "d-ex-acid"
+      }
+    },
+    {
+      "id": "cold",
+      "name": {
+        "easy": "Cold water dives",
+        "full": "Cold water dives"
+      },
+      "time": {
+        "easy": "10 minutes, after freezing overnight",
+        "full": "10 minutes, after freezing overnight"
+      },
+      "help": null,
+      "needs": [
+        {
+          "easy": "An ice cube tray",
+          "full": "An ice cube tray"
+        },
+        {
+          "easy": "Food colouring",
+          "full": "Food colouring"
+        },
+        {
+          "easy": "A clear glass or jar of lukewarm water",
+          "full": "A clear glass or jar of lukewarm water"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "The day before, stir food colouring into some water. Freeze it as ice cubes.",
+          "full": "The day before, stir food colouring into some water. Freeze it as ice cubes."
+        },
+        {
+          "easy": "Fill the glass with lukewarm water. Let it go still.",
+          "full": "Fill the glass with lukewarm water. Let it go still."
+        },
+        {
+          "easy": "Lower one coloured ice cube in gently.",
+          "full": "Lower one coloured ice cube in gently."
+        },
+        {
+          "easy": "Watch from the side. Do not stir.",
+          "full": "Watch from the side. Do not stir."
+        }
+      ],
+      "see": {
+        "easy": "Which way does the coloured water go?",
+        "full": "Which way does the coloured water go?"
+      },
+      "why": {
+        "text": {
+          "easy": "Cold water is heavier than warm water, so it sinks.",
+          "full": "Cold water is denser than warm water, so the melted colour streams down to the bottom."
+        },
+        "fact": true,
+        "source": "d-noaa-cold"
+      },
+      "sea": {
+        "text": {
+          "easy": "Cold, salty water sinks near the poles. It spreads along the bottom of the sea.",
+          "full": "Near the poles, cold and salty water sinks and spreads out along the floor of the ocean."
+        },
+        "fact": true,
+        "source": "d-noaa-cold"
+      }
+    },
+    {
+      "id": "still",
+      "name": {
+        "easy": "Fresh water from salt water",
+        "full": "Fresh water from salt water"
+      },
+      "time": {
+        "easy": "A sunny day",
+        "full": "A sunny day"
+      },
+      "help": {
+        "easy": "A Grown-up can help to stretch the cling film. Do not drink the water.",
+        "full": "A Grown-up can help to stretch the cling film tightly. Do not drink the water, even though the salt has gone."
+      },
+      "needs": [
+        {
+          "easy": "A large bowl",
+          "full": "A large bowl"
+        },
+        {
+          "easy": "A short, heavy cup",
+          "full": "A short, heavy cup"
+        },
+        {
+          "easy": "Water, with two spoonfuls of salt stirred in",
+          "full": "Water, with two spoonfuls of salt stirred in"
+        },
+        {
+          "easy": "Cling film",
+          "full": "Cling film"
+        },
+        {
+          "easy": "A clean pebble",
+          "full": "A clean pebble"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Pour the salty water into the bowl, about two centimetres deep.",
+          "full": "Pour the salty water into the bowl, about two centimetres deep."
+        },
+        {
+          "easy": "Stand the empty cup in the middle. Its top must be above the water.",
+          "full": "Stand the empty cup in the middle. Its top must be above the water."
+        },
+        {
+          "easy": "Cover the bowl tightly with cling film.",
+          "full": "Cover the bowl tightly with cling film."
+        },
+        {
+          "easy": "Put the pebble on the film, above the cup, so that the film dips.",
+          "full": "Put the pebble on the film, above the cup, so that the film dips."
+        },
+        {
+          "easy": "Leave it in the sun for a few hours.",
+          "full": "Leave it in the sun for a few hours."
+        }
+      ],
+      "see": {
+        "easy": "Look for drops under the film, and for water in the cup.",
+        "full": "Look for drops under the film, and for water in the cup."
+      },
+      "why": {
+        "text": {
+          "easy": "The Sun turns water into a gas. It turns back to drops on the cool film. The salt stays behind.",
+          "full": "Sunlight makes the water evaporate and leave the salt behind. The vapour condenses on the cooler film and drips into the cup."
+        },
+        "fact": true,
+        "source": "d-w-still"
+      },
+      "sea": {
+        "text": {
+          "easy": "Rain is made in the same way.",
+          "full": "Rain forms in the same way, which is why rain that comes from the salty sea is fresh."
+        },
+        "fact": true,
+        "source": "d-w-still"
+      }
+    },
+    {
+      "id": "blubber",
+      "name": {
+        "easy": "A glove of blubber",
+        "full": "A glove of blubber"
+      },
+      "time": {
+        "easy": "15 minutes",
+        "full": "15 minutes"
+      },
+      "help": {
+        "easy": "A Grown-up can help to seal the bags. Take your hand out as soon as it feels too cold.",
+        "full": "A Grown-up can help to seal the bags. Take your hand out as soon as it feels too cold."
+      },
+      "needs": [
+        {
+          "easy": "A bowl of cold water with ice",
+          "full": "A bowl of cold water with ice"
+        },
+        {
+          "easy": "Two strong plastic food bags",
+          "full": "Two strong plastic food bags"
+        },
+        {
+          "easy": "Margarine or vegetable fat",
+          "full": "Margarine or vegetable fat"
+        },
+        {
+          "easy": "Sticky tape",
+          "full": "Sticky tape"
+        }
+      ],
+      "steps": [
+        {
+          "easy": "Put a thick layer of fat inside one bag.",
+          "full": "Put a thick layer of fat inside one bag."
+        },
+        {
+          "easy": "Put your hand in the other bag. Push it into the bag of fat, so that the fat is all round your hand.",
+          "full": "Put your hand in the other bag. Push it into the bag of fat, so that the fat is all round your hand."
+        },
+        {
+          "easy": "Tape the tops of the bags together.",
+          "full": "Tape the tops of the bags together."
+        },
+        {
+          "easy": "Put both hands in the cold water, with the bag on one of them.",
+          "full": "Put both hands in the cold water, with the bag on one of them."
+        },
+        {
+          "easy": "Take them out before they hurt.",
+          "full": "Take them out before they hurt."
+        }
+      ],
+      "see": {
+        "easy": "Which hand gets cold first?",
+        "full": "Which hand gets cold first?"
+      },
+      "why": {
+        "text": {
+          "easy": "Fat lets heat through slowly. It keeps your hand warm.",
+          "full": "Fat is a good insulator, so heat leaves your hand slowly. Blubber does the same job for whales and seals."
+        },
+        "fact": true,
+        "source": "d-w-blubber"
+      },
+      "sea": {
+        "text": {
+          "easy": "Whales and seals wear a thick layer of fat under the skin.",
+          "full": "Whales, seals and walruses carry a thick layer of blubber under the skin, which helps to keep them warm."
+        },
+        "fact": true,
+        "source": "d-w-blubber"
+      }
+    }
+  ]
+}

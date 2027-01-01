@@ -1,0 +1,196 @@
+{
+  "courses": [
+    {
+      "id": "learn",
+      "name": {
+        "easy": "Learn the compass",
+        "full": "Learn the compass"
+      },
+      "about": {
+        "easy": "Find out how a compass works.",
+        "full": "Swim a square, and learn how a compass works on the way."
+      },
+      "site": "kelp",
+      "way": "scuba",
+      "start": [0, 1.7, 50],
+      "face": 0,
+      "steps": [
+        {
+          "kind": "go",
+          "at": [0, 1.8, 38],
+          "text": {
+            "easy": "Look at the strip at the top. N means north. Swim towards N.",
+            "full": "The strip at the top is your compass. N is north. Turn until N is in the middle, and swim to the orange buoy."
+          },
+          "bearing": 0,
+          "mark": "buoy",
+          "radius": 3.4,
+          "done": {
+            "text": {
+              "easy": "A compass needle turns to point north.",
+              "full": "A compass has a magnetised needle that turns until it lines up with magnetic north."
+            },
+            "source": "d-compass",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [14, 1.8, 38],
+          "text": {
+            "easy": "Now turn right until you see E. E means east.",
+            "full": "Turn right until E is in the middle. East is 90 degrees round from north."
+          },
+          "bearing": 90,
+          "mark": "buoy",
+          "radius": 3.4,
+          "done": {
+            "text": {
+              "easy": "The numbers go round like a clock. East is 90.",
+              "full": "Bearings go round clockwise in degrees: north is 0, east is 90, south is 180 and west is 270."
+            },
+            "source": "d-compass",
+            "fact": true
+          }
+        },
+        {
+          "kind": "go",
+          "at": [14, 1.8, 50],
+          "text": {
+            "easy": "Turn right again. S means south.",
+            "full": "Turn right again to S. South is 180 degrees, exactly opposite north."
+          },
+          "bearing": 180,
+          "mark": "buoy",
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [0, 1.8, 50],
+          "text": {
+            "easy": "One more turn. W means west.",
+            "full": "One more right turn, to W. West is 270 degrees, and it takes you back to the start."
+          },
+          "bearing": 270,
+          "mark": "buoy",
+          "radius": 3.4
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "You swam a square and came back to the start!",
+          "full": "Four turns of 90 degrees bring you back to where you began."
+        }
+      }
+    },
+    {
+      "id": "course",
+      "name": {
+        "easy": "The long course",
+        "full": "The long course"
+      },
+      "about": {
+        "easy": "Follow six bearings between the buoys.",
+        "full": "Follow six bearings between buoys, including the points in between."
+      },
+      "site": "scotland",
+      "way": "scuba",
+      "start": [-30, 1.7, 60],
+      "face": 45,
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-16, 1.8, 46],
+          "text": {
+            "easy": "Swim north-east. That is between N and E.",
+            "full": "Swim north-east, halfway between N and E."
+          },
+          "bearing": 45,
+          "mark": "buoy",
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [4, 1.8, 46],
+          "text": {
+            "easy": "Swim east.",
+            "full": "Swim due east."
+          },
+          "bearing": 90,
+          "mark": "buoy",
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [18, 1.8, 60],
+          "text": {
+            "easy": "Swim south-east. That is between S and E.",
+            "full": "Swim south-east, halfway between E and S."
+          },
+          "bearing": 135,
+          "mark": "buoy",
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [18, 1.8, 76],
+          "text": {
+            "easy": "Swim south.",
+            "full": "Swim due south."
+          },
+          "bearing": 180,
+          "mark": "buoy",
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [-6, 1.8, 76],
+          "text": {
+            "easy": "Swim west.",
+            "full": "Swim due west."
+          },
+          "bearing": 270,
+          "mark": "buoy",
+          "radius": 3.4
+        },
+        {
+          "kind": "go",
+          "at": [-22, 1.8, 60],
+          "text": {
+            "easy": "Swim north-west. That is between N and W.",
+            "full": "Swim north-west, halfway between W and N."
+          },
+          "bearing": 315,
+          "mark": "buoy",
+          "radius": 3.4
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Divers use a compass and landmarks together.",
+          "full": "Skilled divers use a compass between landmarks, and use the shape of the seabed to check that they are still on course."
+        },
+        "source": "d-nav",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "North is 0. East is 90. South is 180. West is 270.",
+        "full": "A bearing is a direction in degrees, counted clockwise from north."
+      },
+      "source": "d-compass",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "In cloudy water, a compass shows you the way.",
+        "full": "A compass is most useful over long distances and where the water is too cloudy to see landmarks."
+      },
+      "source": "d-nav",
+      "fact": true
+    }
+  ]
+}

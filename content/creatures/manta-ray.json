@@ -1,0 +1,193 @@
+{
+  "id": "manta-ray",
+  "name": "Reef manta ray",
+  "species": "Mobula alfredi",
+  "site": "reef",
+  "group": "shark or ray",
+  "size": {
+    "metres": 3.3,
+    "measure": "wide",
+    "text": {
+      "easy": "A reef manta is about 3 metres wide. That is wider than your bed is long.",
+      "full": "Reef mantas are typically 3 to 3.5 metres across, from one fin tip to the other. The largest reach about 5.5 metres."
+    },
+    "source": "w-manta"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [3, 30],
+    "speed": 1.4,
+    "shy": 3,
+    "special": ["feed", "clean"]
+  },
+  "look": {
+    "easy": "It is wide and flat, with fins like wings. Its tummy is white with dark spots.",
+    "full": "Broad, wing-like fins, a dark back, a white underside that often has dark spots, and a long, thin tail."
+  },
+  "hint": {
+    "easy": "Look up into the blue. Something flat and wide may glide by.",
+    "full": "Watch open water beside the reef for a wide shape that seems to fly."
+  },
+  "facts": [
+    {
+      "id": "filter",
+      "behaviour": "feed",
+      "text": {
+        "easy": "A manta swims with its mouth open. It strains tiny animals out of the water.",
+        "full": "A manta feeds by swimming with its mouth open and sieving tiny animals, called zooplankton, out of the water."
+      },
+      "source": "plos-jaine-2012"
+    },
+    {
+      "id": "clean",
+      "behaviour": "clean",
+      "text": {
+        "easy": "A manta stays still over the coral. Little fish come and clean it.",
+        "full": "Mantas visit cleaning stations on the reef. They stay almost still for several minutes while small cleaner fish pick them clean."
+      },
+      "source": "plos-jaine-2012"
+    },
+    {
+      "id": "pup",
+      "text": {
+        "easy": "A baby manta is called a pup. Usually only one is born at a time.",
+        "full": "A mother usually has just one pup at a time. It can be 1.4 metres wide when it is born and already looks like an adult."
+      },
+      "source": "w-manta"
+    },
+    {
+      "id": "brain",
+      "text": {
+        "easy": "A manta has a very big brain for a fish.",
+        "full": "Together with the oceanic manta, it has the largest brain of any cold-blooded fish, even allowing for its body size."
+      },
+      "source": "w-manta"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals that drift in the water.",
+      "full": "Zooplankton, which are tiny animals that drift in the sea."
+    },
+    "source": "adw-manta-alfredi"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives near warm coasts, reefs and islands.",
+      "full": "Warm coasts, reefs and islands across the Indian and Pacific Oceans."
+    },
+    "source": "fishbase-mobula-alfredi"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are fewer mantas now, because too many were fished.",
+      "full": "Vulnerable. Numbers have fallen because of fishing, and mantas have so few pups that they recover slowly."
+    },
+    "source": "cms-manta-alfredi"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does a manta get its food?",
+        "full": "How does a reef manta feed?"
+      },
+      "options": [
+        {
+          "easy": "It digs in the sand",
+          "full": "It digs in the sand"
+        },
+        {
+          "easy": "It strains tiny animals from the water",
+          "full": "It sieves tiny animals from the water"
+        },
+        {
+          "easy": "It chases big fish",
+          "full": "It chases large fish"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Its mouth is wide open as it swims.",
+        "full": "Think of a sieve."
+      },
+      "why": {
+        "easy": "Tiny animals are caught as the water goes through.",
+        "full": "It is a filter feeder, so water flows through and the food stays behind."
+      },
+      "source": "plos-jaine-2012"
+    },
+    {
+      "id": "clean",
+      "ask": {
+        "easy": "Who cleans a manta?",
+        "full": "What happens at a cleaning station?"
+      },
+      "options": [
+        {
+          "easy": "Little fish",
+          "full": "Small fish clean the manta"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs scrub the manta"
+        },
+        {
+          "easy": "Sea turtles",
+          "full": "Turtles rub against the manta"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are small and they swim.",
+        "full": "The cleaners are small swimmers."
+      },
+      "why": {
+        "easy": "Cleaner fish pick the manta clean.",
+        "full": "The manta stays nearly still while cleaner fish do their work."
+      },
+      "source": "plos-jaine-2012"
+    },
+    {
+      "id": "pup",
+      "ask": {
+        "easy": "How many babies does a manta usually have at a time?",
+        "full": "How many pups does a manta usually have at once?"
+      },
+      "options": [
+        {
+          "easy": "Hundreds",
+          "full": "Hundreds"
+        },
+        {
+          "easy": "Ten",
+          "full": "About ten"
+        },
+        {
+          "easy": "One",
+          "full": "One"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a very small number.",
+        "full": "It is why mantas recover slowly from fishing."
+      },
+      "why": {
+        "easy": "Just one pup is born, and it is already big.",
+        "full": "There is usually a single, large pup."
+      },
+      "source": "fishes-of-australia-mobula-alfredi"
+    }
+  ],
+  "eats": ["plankton"],
+  "traits": [
+    "has fins",
+    "is wide and flat",
+    "lives in warm water",
+    "filters its food",
+    "has a white underside"
+  ]
+}

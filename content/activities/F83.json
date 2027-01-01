@@ -1,0 +1,300 @@
+{
+  "how": {
+    "easy": "I am thinking of an animal you have Scanned. Ask questions. Then press the one you think it is.",
+    "full": "I am thinking of a Creature that you have Scanned. Ask about its features. Animals that do not fit are taken away. Guess whenever you like."
+  },
+  "need": {
+    "easy": "Scan four animals first. Then come back.",
+    "full": "Scan at least four Creatures first, and then come back to this."
+  },
+  "questions": {
+    "easy": "Ask a question",
+    "full": "Questions to ask"
+  },
+  "left": {
+    "easy": "Still possible",
+    "full": "Still possible"
+  },
+  "guess": {
+    "easy": "Is it this one?",
+    "full": "Is it…"
+  },
+  "yes": {
+    "easy": "Yes.",
+    "full": "Yes."
+  },
+  "no": {
+    "easy": "No.",
+    "full": "No."
+  },
+  "wrong": {
+    "easy": "Not that one. Ask another question.",
+    "full": "It is not that one. Another question may help."
+  },
+  "found": {
+    "easy": "You found it!",
+    "full": "You found it!"
+  },
+  "mattered": {
+    "easy": "The clues that helped",
+    "full": "The features that mattered"
+  },
+  "ruled": {
+    "easy": "animals taken away",
+    "full": "ruled out"
+  },
+  "none": {
+    "easy": "This one did not help this time.",
+    "full": "This question did not narrow it down."
+  },
+  "again": {
+    "easy": "New mystery animal",
+    "full": "New mystery Creature"
+  },
+  "first": {
+    "easy": "You guessed with no questions at all. Lucky, or clever?",
+    "full": "You guessed without asking anything."
+  },
+  "props": [
+    {
+      "id": "backbone",
+      "ask": {
+        "easy": "Does it have a backbone?",
+        "full": "Does it have a backbone?"
+      },
+      "yes": {
+        "easy": "It has a backbone.",
+        "full": "It has a backbone."
+      },
+      "no": {
+        "easy": "It has no backbone.",
+        "full": "It has no backbone."
+      }
+    },
+    {
+      "id": "lungs",
+      "ask": {
+        "easy": "Does it breathe air like we do?",
+        "full": "Is it a mammal, bird or reptile, which must breathe air with lungs?"
+      },
+      "yes": {
+        "easy": "It breathes air with lungs, and comes up for each breath.",
+        "full": "It breathes air with lungs, and comes up for each breath."
+      },
+      "no": {
+        "easy": "It is not one of the animals that comes up to breathe with lungs.",
+        "full": "It is not a mammal, a bird or a reptile."
+      }
+    },
+    {
+      "id": "mammal",
+      "ask": {
+        "easy": "Is it a mammal?",
+        "full": "Is it a mammal?"
+      },
+      "yes": {
+        "easy": "It is a mammal, so mothers feed their young with milk.",
+        "full": "It is a mammal, so mothers feed their young with milk."
+      },
+      "no": {
+        "easy": "It is not a mammal.",
+        "full": "It is not a mammal."
+      }
+    },
+    {
+      "id": "bird",
+      "ask": {
+        "easy": "Does it have feathers?",
+        "full": "Does it have feathers?"
+      },
+      "yes": {
+        "easy": "It has feathers, so it is a bird.",
+        "full": "It has feathers, so it is a bird."
+      },
+      "no": {
+        "easy": "It has no feathers, so it is not a bird.",
+        "full": "It has no feathers, so it is not a bird."
+      }
+    },
+    {
+      "id": "reptile",
+      "ask": {
+        "easy": "Is it a reptile?",
+        "full": "Is it a reptile?"
+      },
+      "yes": {
+        "easy": "It is a reptile.",
+        "full": "It is a reptile."
+      },
+      "no": {
+        "easy": "It is not a reptile.",
+        "full": "It is not a reptile."
+      }
+    },
+    {
+      "id": "fish",
+      "ask": {
+        "easy": "Is it a fish? Sharks and rays count.",
+        "full": "Is it a fish, counting sharks and rays?"
+      },
+      "yes": {
+        "easy": "It is a fish.",
+        "full": "It is a fish."
+      },
+      "no": {
+        "easy": "It is not a fish.",
+        "full": "It is not a fish."
+      }
+    },
+    {
+      "id": "shark",
+      "ask": {
+        "easy": "Is it a shark or a ray?",
+        "full": "Is it a shark or a ray?"
+      },
+      "yes": {
+        "easy": "It is a shark or a ray, with a skeleton of cartilage instead of bone.",
+        "full": "It is a shark or a ray, with a skeleton of cartilage instead of bone."
+      },
+      "no": {
+        "easy": "It is not a shark or a ray.",
+        "full": "It is not a shark or a ray."
+      }
+    },
+    {
+      "id": "crustacean",
+      "ask": {
+        "easy": "Is it a crustacean, like a crab or a shrimp?",
+        "full": "Is it a crustacean, like a crab or a shrimp?"
+      },
+      "yes": {
+        "easy": "It is a crustacean, with a hard case and jointed legs.",
+        "full": "It is a crustacean, with a hard case and jointed legs."
+      },
+      "no": {
+        "easy": "It is not a crustacean.",
+        "full": "It is not a crustacean."
+      }
+    },
+    {
+      "id": "mollusc",
+      "ask": {
+        "easy": "Is it a mollusc, like a snail, a clam or an octopus?",
+        "full": "Is it a mollusc, like a snail, a clam or an octopus?"
+      },
+      "yes": {
+        "easy": "It is a mollusc, a relative of snails.",
+        "full": "It is a mollusc, a relative of snails."
+      },
+      "no": {
+        "easy": "It is not a mollusc.",
+        "full": "It is not a mollusc."
+      }
+    },
+    {
+      "id": "sting",
+      "ask": {
+        "easy": "Is it a jellyfish or an anemone, or their close cousin?",
+        "full": "Does it belong to the stinging group, with jellyfish and anemones?"
+      },
+      "yes": {
+        "easy": "It belongs to the stinging group, with jellyfish and anemones.",
+        "full": "It belongs to the stinging group, with jellyfish and anemones."
+      },
+      "no": {
+        "easy": "It does not belong to the group of jellyfish and anemones.",
+        "full": "It does not belong to the group of jellyfish and anemones."
+      }
+    },
+    {
+      "id": "big",
+      "ask": {
+        "easy": "Is it usually longer than a tall grown-up?",
+        "full": "Is it usually more than 1.8 metres in size?"
+      },
+      "yes": {
+        "easy": "It is bigger than a tall person.",
+        "full": "It is bigger than a tall person."
+      },
+      "no": {
+        "easy": "It is no bigger than a tall person.",
+        "full": "It is no bigger than a tall person."
+      }
+    },
+    {
+      "id": "small",
+      "ask": {
+        "easy": "Could it fit in a grown-up’s hand?",
+        "full": "Is it usually less than 18 centimetres in size?"
+      },
+      "yes": {
+        "easy": "It is small: less than 18 centimetres.",
+        "full": "It is small: less than 18 centimetres."
+      },
+      "no": {
+        "easy": "It is 18 centimetres or more.",
+        "full": "It is 18 centimetres or more."
+      }
+    },
+    {
+      "id": "icy",
+      "ask": {
+        "easy": "Did you meet it in icy water?",
+        "full": "Do you meet it at the Arctic, Antarctic or Lake Baikal Dive Site?"
+      },
+      "yes": {
+        "easy": "Its Dive Site is icy cold.",
+        "full": "Its Dive Site is icy cold."
+      },
+      "no": {
+        "easy": "Its Dive Site is not one of the icy ones.",
+        "full": "Its Dive Site is not one of the icy ones."
+      }
+    },
+    {
+      "id": "fresh",
+      "ask": {
+        "easy": "Did you meet it in the Amazon or Lake Baikal?",
+        "full": "Do you meet it in a river or a lake?"
+      },
+      "yes": {
+        "easy": "You meet it in fresh water, in a river or a lake.",
+        "full": "You meet it in fresh water, in a river or a lake."
+      },
+      "no": {
+        "easy": "You do not meet it at the river or lake Dive Sites.",
+        "full": "You do not meet it at the river or lake Dive Sites."
+      }
+    },
+    {
+      "id": "deep",
+      "ask": {
+        "easy": "Did you meet it in the deep, dark sea?",
+        "full": "Do you meet it at a deep-sea Dive Site?"
+      },
+      "yes": {
+        "easy": "You meet it in the deep, dark sea.",
+        "full": "You meet it in the deep, dark sea."
+      },
+      "no": {
+        "easy": "You do not meet it at the deep-sea Dive Sites.",
+        "full": "You do not meet it at the deep-sea Dive Sites."
+      }
+    },
+    {
+      "id": "extinct",
+      "ask": {
+        "easy": "Did it live long ago, and not today?",
+        "full": "Is it extinct?"
+      },
+      "yes": {
+        "easy": "It is extinct. It lived in the time of the dinosaurs.",
+        "full": "It is extinct. It lived in the time of the dinosaurs."
+      },
+      "no": {
+        "easy": "It is still alive today.",
+        "full": "It is still alive today."
+      }
+    }
+  ]
+}

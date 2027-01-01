@@ -1,0 +1,178 @@
+{
+  "id": "silky-shark",
+  "name": "Silky shark",
+  "species": "Carcharhinus falciformis",
+  "site": "seamount",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2.5 m long. That is longer than a bed.",
+      "full": "It typically grows to 2.5 metres long. The longest on record was 3.5 metres."
+    },
+    "source": "wikipedia-silky-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 6,
+    "depth": [24, 150],
+    "speed": 1.6,
+    "shy": 4,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is slim and grey-brown, with smooth skin.",
+    "full": "A slender, streamlined shark with a rounded snout and smooth-looking skin."
+  },
+  "hint": {
+    "easy": "Look for slim, smooth sharks in the open water.",
+    "full": "Watch the open water above the summit for slim, smooth, curious sharks."
+  },
+  "facts": [
+    {
+      "id": "skin",
+      "text": {
+        "easy": "Its skin is so smooth that it is named after silk.",
+        "full": "It is named after the smooth texture of its skin."
+      },
+      "source": "wikipedia-silky-shark"
+    },
+    {
+      "id": "tuna",
+      "behaviour": "patrol",
+      "text": {
+        "easy": "It often follows groups of tuna.",
+        "full": "It often follows schools of tuna, which are a favourite food."
+      },
+      "source": "wikipedia-silky-shark"
+    },
+    {
+      "id": "far",
+      "text": {
+        "easy": "It can swim a long way in one day.",
+        "full": "Tagged silky sharks have travelled up to 60 kilometres in a day."
+      },
+      "source": "wikipedia-silky-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It mainly eats bony fish, squid and octopus."
+    },
+    "source": "wikipedia-silky-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in warm oceans around the world."
+    },
+    "source": "wikipedia-silky-shark"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "Too many are caught by people. It needs our care.",
+      "full": "Vulnerable. Fishing is the main threat. Submarine crews at Cocos Island saw it less often between 2010 and 2019."
+    },
+    "source": "cocos-submersible-decade"
+  },
+  "quiz": [
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Why is it called silky?",
+        "full": "How did the silky shark get its name?"
+      },
+      "options": [
+        {
+          "easy": "Its skin is smooth",
+          "full": "From its smooth skin"
+        },
+        {
+          "easy": "It wears a scarf",
+          "full": "From its silver eyes"
+        },
+        {
+          "easy": "It makes silk",
+          "full": "From the threads it spins"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think how silk feels.",
+        "full": "Think how silk feels."
+      },
+      "why": {
+        "easy": "Its skin is smooth for a shark.",
+        "full": "It is named after the smooth texture of its skin."
+      },
+      "source": "wikipedia-silky-shark"
+    },
+    {
+      "id": "tuna",
+      "ask": {
+        "easy": "Which fish does it often follow?",
+        "full": "Which fish does it often follow?"
+      },
+      "options": [
+        {
+          "easy": "Seahorses",
+          "full": "Seahorses"
+        },
+        {
+          "easy": "Tuna",
+          "full": "Tuna"
+        },
+        {
+          "easy": "Eels",
+          "full": "Eels"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They swim fast in the open sea.",
+        "full": "They swim fast in the open sea."
+      },
+      "why": {
+        "easy": "It likes to eat tuna.",
+        "full": "Tuna are a favourite food."
+      },
+      "source": "wikipedia-silky-shark"
+    },
+    {
+      "id": "far",
+      "ask": {
+        "easy": "How far can it swim in a day?",
+        "full": "How far have tagged silky sharks travelled in one day?"
+      },
+      "options": [
+        {
+          "easy": "Not far at all",
+          "full": "About 60 metres"
+        },
+        {
+          "easy": "Round the whole world",
+          "full": "About 6,000 kilometres"
+        },
+        {
+          "easy": "A long way",
+          "full": "Up to 60 kilometres"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It never stays still for long.",
+        "full": "It is about as far as a one-hour car trip."
+      },
+      "why": {
+        "easy": "It is a strong swimmer.",
+        "full": "They can cover up to 60 kilometres."
+      },
+      "source": "wikipedia-silky-shark"
+    }
+  ],
+  "eats": ["fish", "squid", "tuna"],
+  "traits": ["has fins", "has smooth skin", "lives in warm water", "longer than a grown-up"]
+}

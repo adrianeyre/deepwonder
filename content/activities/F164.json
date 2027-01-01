@@ -1,0 +1,149 @@
+{
+  "intro": {
+    "easy": "It is a foggy night. The boats are waiting safely. Shine the light on one, and it will follow the light home.",
+    "full": "It is a foggy night, and three boats have dropped anchor to wait. Keep the beam on a boat, and its crew can see the way in. Nobody is in a hurry."
+  },
+  "turn": {
+    "easy": "Turn the light",
+    "full": "Turn the light"
+  },
+  "left": {
+    "easy": "Turn left",
+    "full": "Turn left"
+  },
+  "right": {
+    "easy": "Turn right",
+    "full": "Turn right"
+  },
+  "scene": {
+    "easy": "A lighthouse beam over a foggy sea at night, with three boats waiting",
+    "full": "A lighthouse beam over a foggy sea at night, with three boats waiting"
+  },
+  "home": {
+    "easy": "Boats home",
+    "full": "Boats in harbour"
+  },
+  "follow": {
+    "easy": "Help me to follow",
+    "full": "Keep the light on this boat for me"
+  },
+  "followNote": {
+    "easy": "The light turns by itself to the boat that you choose.",
+    "full": "The beam follows the boat that you choose."
+  },
+  "pick": {
+    "easy": "Which boat?",
+    "full": "Choose a boat"
+  },
+  "boats": [
+    {
+      "easy": "Fishing boat",
+      "full": "Fishing boat"
+    },
+    {
+      "easy": "Sailing boat",
+      "full": "Sailing boat"
+    },
+    {
+      "easy": "Ferry",
+      "full": "Ferry"
+    }
+  ],
+  "waits": {
+    "easy": "Waiting safely",
+    "full": "Waiting safely"
+  },
+  "sails": {
+    "easy": "Following your light",
+    "full": "Following your light"
+  },
+  "safe": {
+    "easy": "Home",
+    "full": "Safe in harbour"
+  },
+  "end": {
+    "easy": "All home! The crews wave to you.",
+    "full": "Every boat is home. The crews wave from the quay."
+  },
+  "again": {
+    "easy": "Another night",
+    "full": "Another night"
+  },
+  "how": {
+    "easy": "How a lighthouse works",
+    "full": "How lighthouses work"
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Long ago, people lit fires on hills to guide ships.",
+        "full": "Before there were harbours with lights, sailors were guided by fires built on hilltops."
+      },
+      "fact": true,
+      "source": "c-lighthouse"
+    },
+    {
+      "text": {
+        "easy": "A special lens turns a small light into a strong beam.",
+        "full": "A Fresnel lens gathers light with rings of glass prisms. The first one, in 1823 at Cordouan in France, could be seen more than 32 kilometres away."
+      },
+      "fact": true,
+      "source": "c-fresnel"
+    },
+    {
+      "text": {
+        "easy": "Every lighthouse has its own pattern of light, so sailors know which one it is.",
+        "full": "Each lighthouse has its own pattern of light, called its characteristic. Sailors use it to tell where they are."
+      },
+      "fact": true,
+      "source": "c-lighthouse"
+    },
+    {
+      "text": {
+        "easy": "Keepers lived in lighthouses. Now the lights work by themselves.",
+        "full": "Keepers once lived inside. The Eddystone Lighthouse, off Plymouth, became automatic in 1982."
+      },
+      "fact": true,
+      "source": "c-eddystone"
+    },
+    {
+      "text": {
+        "easy": "Trinity House looks after more than 60 lighthouses.",
+        "full": "Trinity House looks after more than 60 lighthouses around England, Wales, the Channel Islands and Gibraltar."
+      },
+      "fact": true,
+      "source": "c-trinity"
+    }
+  ],
+  "play": {
+    "ask": {
+      "easy": "How does a sailor know which lighthouse it is?",
+      "full": "It is dark. How can a sailor tell which lighthouse this is?"
+    },
+    "options": [
+      {
+        "easy": "By the pattern of its light",
+        "full": "By the pattern of its light"
+      },
+      {
+        "easy": "By the colour of its door",
+        "full": "By the colour of its door"
+      },
+      {
+        "easy": "By its sound of singing",
+        "full": "By the singing of its keeper"
+      }
+    ],
+    "answer": 0,
+    "hint": {
+      "easy": "What can you see from far away at night?",
+      "full": "What can you see from far away at night?"
+    },
+    "why": {
+      "easy": "Yes. Every light has its own pattern.",
+      "full": "Yes. Each lighthouse has its own characteristic pattern."
+    },
+    "source": "c-lighthouse",
+    "fact": true
+  }
+}

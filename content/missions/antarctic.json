@@ -1,0 +1,221 @@
+[
+  {
+    "id": "antarctic-penguins",
+    "site": "antarctic",
+    "title": {
+      "easy": "Penguin watch",
+      "full": "Penguin watch"
+    },
+    "brief": {
+      "easy": "Two kinds of penguin swim here. Can you find both?",
+      "full": "Two kinds of penguin share this icy water. Look for a white ring round the eye, and for yellow patches by the ears."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "adelie-penguin",
+        "text": {
+          "easy": "Scan an Adélie penguin.",
+          "full": "Scan an Adélie penguin."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "adelie-penguin",
+        "behaviour": "toboggan",
+        "text": {
+          "easy": "Watch a penguin slide on its tummy.",
+          "full": "Watch an Adélie penguin toboggan over the ice."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "emperor-penguin",
+        "text": {
+          "easy": "Scan an emperor penguin.",
+          "full": "Scan an emperor penguin."
+        }
+      }
+    ],
+    "done": {
+      "easy": "Two kinds of penguin! You did so well in the cold.",
+      "full": "Both species found. You handled the cold like an expert."
+    },
+    "reward": 2,
+    "after": []
+  },
+  {
+    "id": "antarctic-seals",
+    "site": "antarctic",
+    "title": {
+      "easy": "Seals and ice",
+      "full": "Seals of the ice"
+    },
+    "brief": {
+      "easy": "Seals need air, just like us. Watch where they come up.",
+      "full": "Seals hunt beneath the ice, but they must come up to breathe. Watch from a distance and give them plenty of room."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "weddell-seal",
+        "text": {
+          "easy": "Scan a Weddell seal.",
+          "full": "Scan a Weddell seal."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "weddell-seal",
+        "behaviour": "surface",
+        "text": {
+          "easy": "Watch the seal come up to breathe.",
+          "full": "Watch a Weddell seal come up for air."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "leopard-seal",
+        "text": {
+          "easy": "Scan a leopard seal.",
+          "full": "Scan a leopard seal from a respectful distance."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You gave the seals lots of room. That was kind.",
+      "full": "Well done. You gave the seals the space that they need."
+    },
+    "reward": 2,
+    "after": ["antarctic-penguins"]
+  },
+  {
+    "id": "antarctic-tiny-and-giant",
+    "site": "antarctic",
+    "title": {
+      "easy": "Tiny and giant",
+      "full": "The tiny and the giant"
+    },
+    "brief": {
+      "easy": "Find a tiny animal. Then find the giant that eats it.",
+      "full": "One of the largest animals here lives on one of the smallest. Find them both."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "krill",
+        "text": {
+          "easy": "Scan the krill.",
+          "full": "Scan a swarm of krill."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "humpback-whale",
+        "text": {
+          "easy": "Scan a humpback whale.",
+          "full": "Scan a humpback whale."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "humpback-whale",
+        "behaviour": "lunge",
+        "text": {
+          "easy": "Watch the whale gulp its food.",
+          "full": "Watch the humpback feed with its mouth wide open."
+        }
+      }
+    ],
+    "done": {
+      "easy": "A giant that eats tiny food! Now you have seen it.",
+      "full": "You have seen one of the great links in the Antarctic food web."
+    },
+    "reward": 2,
+    "after": []
+  },
+  {
+    "id": "antarctic-two-ways",
+    "site": "antarctic",
+    "title": {
+      "easy": "Above and below",
+      "full": "Two ways to explore"
+    },
+    "brief": {
+      "easy": "Look near the ice by Scuba. Then go down in the Submarine.",
+      "full": "Collect some litter by Scuba, then take the Submarine down to find a fish with see-through blood."
+    },
+    "goals": [
+      {
+        "kind": "litter",
+        "count": 3,
+        "way": "scuba",
+        "text": {
+          "easy": "Pick up 3 bits of litter.",
+          "full": "Collect 3 pieces of litter by Scuba."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "icefish",
+        "way": "submarine",
+        "text": {
+          "easy": "Scan an icefish from the Submarine.",
+          "full": "Scan an icefish on the seabed from the Submarine."
+        }
+      }
+    ],
+    "done": {
+      "easy": "A fish with clear blood! Isn't the sea amazing?",
+      "full": "A tidier sea, and a fish with see-through blood. What a day."
+    },
+    "reward": 3,
+    "after": ["antarctic-penguins"]
+  },
+  {
+    "id": "antarctic-orca-family",
+    "site": "antarctic",
+    "title": {
+      "easy": "The orca family",
+      "full": "The orca family"
+    },
+    "brief": {
+      "easy": "Use sonar to listen. A family is swimming here.",
+      "full": "A family of orcas has been seen nearby. Use the Submarine's sonar, then wait quietly for them to pass."
+    },
+    "goals": [
+      {
+        "kind": "sonar",
+        "count": 1,
+        "way": "submarine",
+        "text": {
+          "easy": "Use the sonar.",
+          "full": "Send out a sonar ping from the Submarine."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "orca",
+        "text": {
+          "easy": "Scan an orca.",
+          "full": "Scan an orca."
+        }
+      },
+      {
+        "kind": "behaviour",
+        "creature": "orca",
+        "behaviour": "surface",
+        "text": {
+          "easy": "Watch an orca come up to breathe.",
+          "full": "Watch an orca come up for air."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You saw a whole family together.",
+      "full": "What a sight. You watched them as they should be watched, calmly and from a distance."
+    },
+    "reward": 2,
+    "after": ["antarctic-seals"]
+  }
+]

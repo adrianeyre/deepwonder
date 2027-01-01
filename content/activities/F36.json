@@ -1,0 +1,539 @@
+{
+  "choose": {
+    "easy": "Choose an explorer",
+    "full": "Choose an explorer"
+  },
+  "order": {
+    "easy": "From earliest to latest",
+    "full": "From earliest to latest"
+  },
+  "match": {
+    "easy": "Who did it?",
+    "full": "Whose work is this?"
+  },
+  "open": {
+    "easy": "Play: who did it?",
+    "full": "Play: who did it?"
+  },
+  "back": {
+    "easy": "Back to the explorers",
+    "full": "Back to the explorers"
+  },
+  "note": {
+    "easy": "These are true stories. We have no recordings of what these people said here, so nobody speaks for them.",
+    "full": "These are true accounts. Every statement has a source, and we do not put words into anyone’s mouth."
+  },
+  "people": [
+    {
+      "id": "tupaia",
+      "name": {
+        "easy": "Tupaia",
+        "full": "Tupaia"
+      },
+      "years": {
+        "easy": "About 1725 to 1770",
+        "full": "About 1725 to 1770"
+      },
+      "from": {
+        "easy": "Ra‘iātea, in the Pacific Islands",
+        "full": "Ra‘iātea, in the Pacific Islands"
+      },
+      "symbol": "star",
+      "colour": "#8a4b1e",
+      "facts": [
+        {
+          "text": {
+            "easy": "He learned to find his way at sea by the stars.",
+            "full": "Tupaia trained as a star navigator, and learned long lists of islands and their harbours by heart."
+          },
+          "fact": true,
+          "source": "c-tupaia"
+        },
+        {
+          "text": {
+            "easy": "In 1769 he joined the ship of James Cook as a guide.",
+            "full": "He joined Captain Cook’s ship Endeavour in July 1769, and worked as navigator and interpreter."
+          },
+          "fact": true,
+          "source": "c-tupaia"
+        },
+        {
+          "text": {
+            "easy": "He drew a map of 130 islands. He could name 74 of them.",
+            "full": "He drew a chart of 130 islands within about 3,200 kilometres, and could name 74 of them."
+          },
+          "fact": true,
+          "source": "c-tupaia"
+        }
+      ]
+    },
+    {
+      "id": "tharp",
+      "name": {
+        "easy": "Marie Tharp",
+        "full": "Marie Tharp"
+      },
+      "years": {
+        "easy": "1920 to 2006",
+        "full": "1920 to 2006"
+      },
+      "from": {
+        "easy": "Michigan, USA",
+        "full": "Michigan, USA"
+      },
+      "symbol": "map",
+      "colour": "#0a4d61",
+      "facts": [
+        {
+          "text": {
+            "easy": "She drew maps of the bottom of the sea.",
+            "full": "Marie Tharp was a geologist and map maker. With Bruce Heezen she made the first scientific map of the Atlantic Ocean floor."
+          },
+          "fact": true,
+          "source": "c-tharp"
+        },
+        {
+          "text": {
+            "easy": "Women were not allowed to work on the ships then. So she drew the maps on land.",
+            "full": "Women were barred from working on the research ships, so for years she drew the maps on land from measurements that others sent."
+          },
+          "fact": true,
+          "source": "c-tharp"
+        },
+        {
+          "text": {
+            "easy": "She found a long valley in the middle of the sea. It took her a year to persuade her partner.",
+            "full": "She found a rift valley along the Mid-Atlantic Ridge. It took her a year to convince Heezen. Her discovery helped scientists to accept that continents move."
+          },
+          "fact": true,
+          "source": "c-tharp"
+        }
+      ]
+    },
+    {
+      "id": "saruhashi",
+      "name": {
+        "easy": "Katsuko Saruhashi",
+        "full": "Katsuko Saruhashi"
+      },
+      "years": {
+        "easy": "1920 to 2007",
+        "full": "1920 to 2007"
+      },
+      "from": {
+        "easy": "Tokyo, Japan",
+        "full": "Tokyo, Japan"
+      },
+      "symbol": "flask",
+      "colour": "#7a2f52",
+      "facts": [
+        {
+          "text": {
+            "easy": "As a child, she watched raindrops and wondered what made rain.",
+            "full": "At primary school she watched raindrops slide down a window, and wanted to know what made it rain."
+          },
+          "fact": true,
+          "source": "c-saruhashi"
+        },
+        {
+          "text": {
+            "easy": "She worked out how to measure a gas in sea water.",
+            "full": "She made some of the first measurements of carbon dioxide in sea water. Her table of 1955 helped oceanographers to work it out."
+          },
+          "fact": true,
+          "source": "c-saruhashi"
+        },
+        {
+          "text": {
+            "easy": "She started a prize for women in science.",
+            "full": "She was the first woman to earn a doctorate in chemistry at the University of Tokyo, and set up a yearly prize for women scientists."
+          },
+          "fact": true,
+          "source": "c-saruhashi"
+        }
+      ]
+    },
+    {
+      "id": "piccard",
+      "name": {
+        "easy": "Jacques Piccard",
+        "full": "Jacques Piccard"
+      },
+      "years": {
+        "easy": "1922 to 2008",
+        "full": "1922 to 2008"
+      },
+      "from": {
+        "easy": "Brussels, Belgium. A Swiss engineer",
+        "full": "Brussels, Belgium. A Swiss engineer"
+      },
+      "symbol": "down",
+      "colour": "#6b4a00",
+      "facts": [
+        {
+          "text": {
+            "easy": "His father built machines that went very high and very deep. Jacques helped to build them.",
+            "full": "He was a Swiss engineer who developed underwater vessels, like his father Auguste, who also set records in balloons."
+          },
+          "fact": true,
+          "source": "c-piccard"
+        },
+        {
+          "text": {
+            "easy": "In 1960 he and Don Walsh went to the deepest place in the sea.",
+            "full": "On 23 January 1960 he and Don Walsh were the first people to reach the bottom of the Challenger Deep, in the vessel Trieste."
+          },
+          "fact": true,
+          "source": "c-piccard"
+        },
+        {
+          "text": {
+            "easy": "Later he drifted under the sea for more than four weeks.",
+            "full": "In 1969 he and five others drifted in the Gulf Stream for more than four weeks, in a vessel called Ben Franklin."
+          },
+          "fact": true,
+          "source": "c-piccard"
+        }
+      ]
+    },
+    {
+      "id": "clark",
+      "name": {
+        "easy": "Eugenie Clark",
+        "full": "Eugenie Clark"
+      },
+      "years": {
+        "easy": "1922 to 2015",
+        "full": "1922 to 2015"
+      },
+      "from": {
+        "easy": "New York, USA. Her mother was Japanese",
+        "full": "New York, USA, in a Japanese-American family"
+      },
+      "symbol": "person",
+      "colour": "#244f2f",
+      "facts": [
+        {
+          "text": {
+            "easy": "People called her the Shark Lady.",
+            "full": "Eugenie Clark studied sharks and other fish, and was popularly known as the Shark Lady."
+          },
+          "fact": true,
+          "source": "c-clark"
+        },
+        {
+          "text": {
+            "easy": "She was one of the first scientists to use Scuba for her work.",
+            "full": "She was a pioneer of using Scuba for scientific research."
+          },
+          "fact": true,
+          "source": "c-clark"
+        },
+        {
+          "text": {
+            "easy": "She saw sharks resting on the bottom. They do not have to swim all the time.",
+            "full": "She saw many resting sharks on her dives, which helped to show that some sharks do not have to keep moving to breathe."
+          },
+          "fact": true,
+          "source": "c-clark"
+        }
+      ]
+    },
+    {
+      "id": "walsh",
+      "name": {
+        "easy": "Don Walsh",
+        "full": "Don Walsh"
+      },
+      "years": {
+        "easy": "1931 to 2023",
+        "full": "1931 to 2023"
+      },
+      "from": {
+        "easy": "California, USA",
+        "full": "California, USA"
+      },
+      "symbol": "compass",
+      "colour": "#1d3f73",
+      "facts": [
+        {
+          "text": {
+            "easy": "He was a sailor and a scientist.",
+            "full": "Don Walsh was a US Navy officer who later earned a doctorate in oceanography."
+          },
+          "fact": true,
+          "source": "c-walsh"
+        },
+        {
+          "text": {
+            "easy": "In 1960 he went to the deepest place in the sea with Jacques Piccard.",
+            "full": "With Jacques Piccard he went down almost 11 kilometres in the Trieste on 23 January 1960."
+          },
+          "fact": true,
+          "source": "c-walsh"
+        },
+        {
+          "text": {
+            "easy": "Sixty years later his son Kelly went there too.",
+            "full": "He helped later explorers to make the same trip. In 2020 his son Kelly reached the Challenger Deep as well."
+          },
+          "fact": true,
+          "source": "c-walsh"
+        }
+      ]
+    },
+    {
+      "id": "earle",
+      "name": {
+        "easy": "Sylvia Earle",
+        "full": "Sylvia Earle"
+      },
+      "years": {
+        "easy": "Born in 1935",
+        "full": "Born in 1935"
+      },
+      "from": {
+        "easy": "New Jersey, USA",
+        "full": "New Jersey, USA"
+      },
+      "symbol": "light",
+      "colour": "#0b6078",
+      "facts": [
+        {
+          "text": {
+            "easy": "In 1970 she led a team of women who lived under the sea.",
+            "full": "In 1970 she led the first all-female team of aquanauts, who lived and worked in an underwater laboratory called Tektite."
+          },
+          "fact": true,
+          "source": "c-earle"
+        },
+        {
+          "text": {
+            "easy": "She walked on the sea floor 381 metres down, in a special suit.",
+            "full": "In 1979 she walked on the sea floor near Hawaii at 381 metres, in a pressure-proof suit called JIM."
+          },
+          "fact": true,
+          "source": "c-earle"
+        },
+        {
+          "text": {
+            "easy": "She works to keep special places in the sea safe.",
+            "full": "She was the first woman to be chief scientist of NOAA, and in 2009 she started Mission Blue, which works for protected areas in the sea."
+          },
+          "fact": true,
+          "source": "c-earle"
+        }
+      ]
+    },
+    {
+      "id": "forde",
+      "name": {
+        "easy": "Evan Forde",
+        "full": "Evan Forde"
+      },
+      "years": {
+        "easy": "Finished his first degree in 1974",
+        "full": "Finished his first degree in 1974"
+      },
+      "from": {
+        "easy": "Miami, USA",
+        "full": "Miami, USA"
+      },
+      "symbol": "sonar",
+      "colour": "#4a2a6b",
+      "facts": [
+        {
+          "text": {
+            "easy": "He explored deep valleys under the sea.",
+            "full": "Evan Forde is a NOAA oceanographer who studied canyons under the sea."
+          },
+          "fact": true,
+          "source": "c-forde"
+        },
+        {
+          "text": {
+            "easy": "In 1979 he became the first African-American scientist to do research in a submersible.",
+            "full": "In 1979 he became the first African-American oceanographer to do research in a submersible."
+          },
+          "fact": true,
+          "source": "c-forde"
+        },
+        {
+          "text": {
+            "easy": "He has talked to more than 40,000 children about the sea.",
+            "full": "He has written experiments for children’s magazines, and spoken to more than 40,000 schoolchildren about his work."
+          },
+          "fact": true,
+          "source": "c-forde"
+        }
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "id": "map",
+      "ask": {
+        "easy": "Who drew the floor of the Atlantic Ocean?",
+        "full": "Who found a rift valley while drawing the floor of the Atlantic?"
+      },
+      "options": [
+        {
+          "easy": "Eugenie Clark",
+          "full": "Eugenie Clark"
+        },
+        {
+          "easy": "Marie Tharp",
+          "full": "Marie Tharp"
+        },
+        {
+          "easy": "Don Walsh",
+          "full": "Don Walsh"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "She was a map maker.",
+          "full": "She was a map maker."
+        }
+      ],
+      "why": {
+        "easy": "Marie Tharp drew it from measurements.",
+        "full": "Marie Tharp found it in measurements made by echo sounder."
+      },
+      "source": "c-tharp"
+    },
+    {
+      "id": "deep",
+      "ask": {
+        "easy": "Which two people went to the deepest place in 1960?",
+        "full": "Which pair first reached the Challenger Deep, in 1960?"
+      },
+      "options": [
+        {
+          "easy": "Jacques Piccard and Don Walsh",
+          "full": "Jacques Piccard and Don Walsh"
+        },
+        {
+          "easy": "Sylvia Earle and Evan Forde",
+          "full": "Sylvia Earle and Evan Forde"
+        },
+        {
+          "easy": "Tupaia and James Cook",
+          "full": "Tupaia and James Cook"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "Their vessel was called Trieste.",
+          "full": "Their vessel was called Trieste."
+        }
+      ],
+      "why": {
+        "easy": "They sat side by side in the Trieste.",
+        "full": "They went down in the Trieste, nearly 11 kilometres."
+      },
+      "source": "c-walsh"
+    },
+    {
+      "id": "stars",
+      "ask": {
+        "easy": "Who found the way by the stars?",
+        "full": "Who navigated by the stars, and drew a chart of 130 islands?"
+      },
+      "options": [
+        {
+          "easy": "Katsuko Saruhashi",
+          "full": "Katsuko Saruhashi"
+        },
+        {
+          "easy": "Tupaia",
+          "full": "Tupaia"
+        },
+        {
+          "easy": "Jacques Piccard",
+          "full": "Jacques Piccard"
+        }
+      ],
+      "answer": 1,
+      "hints": [
+        {
+          "easy": "This person lived the longest ago.",
+          "full": "This person lived the longest ago."
+        }
+      ],
+      "why": {
+        "easy": "Tupaia had learned the stars and islands by heart.",
+        "full": "Tupaia had learned the stars and islands by heart."
+      },
+      "source": "c-tupaia"
+    },
+    {
+      "id": "sharks",
+      "ask": {
+        "easy": "Who found out that some sharks rest?",
+        "full": "Whose dives helped to show that some sharks can rest without swimming?"
+      },
+      "options": [
+        {
+          "easy": "Eugenie Clark",
+          "full": "Eugenie Clark"
+        },
+        {
+          "easy": "Marie Tharp",
+          "full": "Marie Tharp"
+        },
+        {
+          "easy": "Evan Forde",
+          "full": "Evan Forde"
+        }
+      ],
+      "answer": 0,
+      "hints": [
+        {
+          "easy": "She had a nickname about sharks.",
+          "full": "She had a nickname about sharks."
+        }
+      ],
+      "why": {
+        "easy": "Eugenie Clark saw them on her dives.",
+        "full": "Eugenie Clark saw them on her dives."
+      },
+      "source": "c-clark"
+    },
+    {
+      "id": "gas",
+      "ask": {
+        "easy": "Who measured a gas in sea water?",
+        "full": "Who made some of the first measurements of carbon dioxide in sea water?"
+      },
+      "options": [
+        {
+          "easy": "Sylvia Earle",
+          "full": "Sylvia Earle"
+        },
+        {
+          "easy": "Don Walsh",
+          "full": "Don Walsh"
+        },
+        {
+          "easy": "Katsuko Saruhashi",
+          "full": "Katsuko Saruhashi"
+        }
+      ],
+      "answer": 2,
+      "hints": [
+        {
+          "easy": "It started with raindrops on a window.",
+          "full": "It started with raindrops on a window."
+        }
+      ],
+      "why": {
+        "easy": "Katsuko Saruhashi made a table that others could use.",
+        "full": "Katsuko Saruhashi’s table of 1955 gave others a way to work it out."
+      },
+      "source": "c-saruhashi"
+    }
+  ]
+}

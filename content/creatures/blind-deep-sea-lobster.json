@@ -1,0 +1,196 @@
+{
+  "id": "blind-deep-sea-lobster",
+  "name": "Blind deep-sea lobster",
+  "species": "Willemoesia leptodactyla",
+  "site": "vents",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.13,
+    "measure": "long",
+    "text": {
+      "easy": "It is small. Its body is about as long as your hand.",
+      "full": "The ones found first were 75 to 110 millimetres long, without their long front legs."
+    },
+    "source": "m-challenger-lobster"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 5,
+    "depth": [3500, 3700],
+    "vent": [5, 18],
+    "speed": 0.12,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It is pale and orange. Its two front legs are very long and thin, with claws at the ends.",
+    "full": "A flat, pale shell with a rosy patch, an orange tail with hooks along it, and two very long, thin front legs with slim claws."
+  },
+  "hint": {
+    "easy": "Look on the seabed, away from the chimneys. Find long, thin claws.",
+    "full": "Search the seabed a little way from the chimneys. Look for a small, pale animal with very long front legs."
+  },
+  "facts": [
+    {
+      "id": "blind",
+      "text": {
+        "easy": "It cannot see. It is so dark down there that eyes are no use.",
+        "full": "It has tiny stalks where eyes should be, but no eyes. Almost no sunlight reaches the deep sea, so it does not need them."
+      },
+      "source": "m-w-polychelidae"
+    },
+    {
+      "id": "claws",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "It walks on the seabed. All its walking legs have little claws!",
+        "full": "It walks on the seabed. Behind its long front legs are more pairs of short ones, and every one of them ends in a claw."
+      },
+      "source": "m-challenger-lobster"
+    },
+    {
+      "id": "arms",
+      "text": {
+        "easy": "Its front legs are longer than its whole body!",
+        "full": "Its two front legs are about one and a half times as long as its body. They are very thin."
+      },
+      "source": "m-challenger-lobster-arms"
+    },
+    {
+      "id": "ship",
+      "text": {
+        "easy": "A ship called Challenger found it long ago, in 1873.",
+        "full": "The ship HMS Challenger brought up the first one in March 1873, from about 3,500 metres down in the middle of the Atlantic Ocean."
+      },
+      "source": "m-challenger-lobster"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "People first knew its family from fossils. They lived at the time of the dinosaurs.",
+        "full": "Scientists knew animals like these only as fossils from the Jurassic, the time of the dinosaurs. Then living ones were found in the deep sea."
+      },
+      "source": "m-w-polychelidae"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "We are not sure what it eats. A close cousin eats fish and shrimps.",
+      "full": "Nobody has found out for certain. A close relative in the same family eats fish, shrimps and smaller crustaceans."
+    },
+    "source": "m-w-polycheles"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives deep in the Atlantic and Pacific Oceans.",
+      "full": "HMS Challenger found it deep in the Atlantic, both north and south, and in the Pacific."
+    },
+    "source": "m-challenger-lobster"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger.",
+      "full": "Least Concern. It lives so deep that people hardly ever meet it."
+    },
+    "source": "m-gbif-lobster-status"
+  },
+  "quiz": [
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "Why does it not need eyes?",
+        "full": "Why can this lobster live without eyes?"
+      },
+      "options": [
+        {
+          "easy": "It sleeps all day",
+          "full": "It only comes out on sunny days"
+        },
+        {
+          "easy": "It is dark in the deep sea",
+          "full": "Almost no sunlight reaches the deep sea"
+        },
+        {
+          "easy": "It has a torch",
+          "full": "A friend shows it the way"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think of a room with no light.",
+        "full": "Think of how deep it lives."
+      },
+      "why": {
+        "easy": "It is so dark that eyes are no use.",
+        "full": "Almost no sunlight reaches the deep sea, so it does not need to see."
+      },
+      "source": "m-w-polychelidae"
+    },
+    {
+      "id": "arms",
+      "ask": {
+        "easy": "How long are its front legs?",
+        "full": "How long are its front legs, compared with its body?"
+      },
+      "options": [
+        {
+          "easy": "As short as a pea",
+          "full": "About half as long"
+        },
+        {
+          "easy": "The same as its feelers",
+          "full": "Exactly the same length"
+        },
+        {
+          "easy": "Longer than its body",
+          "full": "About one and a half times as long"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are very, very long.",
+        "full": "They are the longest part of it."
+      },
+      "why": {
+        "easy": "Its front legs are longer than its body.",
+        "full": "They are about one and a half times as long as its body."
+      },
+      "source": "m-challenger-lobster-arms"
+    },
+    {
+      "id": "ship",
+      "ask": {
+        "easy": "What was the name of the ship that found it?",
+        "full": "Which ship brought up the first one, in 1873?"
+      },
+      "options": [
+        {
+          "easy": "Challenger",
+          "full": "HMS Challenger"
+        },
+        {
+          "easy": "Titanic",
+          "full": "RMS Titanic"
+        },
+        {
+          "easy": "Black Pearl",
+          "full": "HMS Victory"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name begins with C.",
+        "full": "It was the ship of a great science expedition."
+      },
+      "why": {
+        "easy": "A ship called Challenger found it.",
+        "full": "HMS Challenger found it in the middle of the Atlantic in March 1873."
+      },
+      "source": "m-challenger-lobster"
+    }
+  ],
+  "eats": ["fish", "shrimps", "small crustaceans"],
+  "traits": ["has claws", "has no eyes", "has a hard shell", "has long feelers", "lives in the deep sea"]
+}

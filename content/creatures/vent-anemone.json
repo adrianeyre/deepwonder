@@ -1,0 +1,186 @@
+{
+  "id": "vent-anemone",
+  "name": "Vent anemone",
+  "species": "Maractis rimicarivora",
+  "site": "vents",
+  "group": "cnidarian",
+  "size": {
+    "metres": 0.055,
+    "measure": "wide",
+    "text": {
+      "easy": "Its base is up to 5 or 6 cm wide.",
+      "full": "The base of the ones that scientists measured was 25 to 55 millimetres across."
+    },
+    "source": "fautin-barber-maractis-rimicarivora"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 90,
+    "depth": [3500, 3700],
+    "vent": [15, 40],
+    "speed": 0,
+    "shy": 0.5
+  },
+  "look": {
+    "easy": "It is a pale animal with long, thin tentacles.",
+    "full": "A pale anemone with long, grooved tentacles."
+  },
+  "hint": {
+    "easy": "Look for rings of pale flowers around the chimneys. They are not really flowers.",
+    "full": "Look at the seabed a little way from the chimneys, where something like pale flowers forms a ring."
+  },
+  "facts": [
+    {
+      "id": "ring",
+      "behaviour": "hold",
+      "text": {
+        "easy": "Lots of them live in a ring around a hot chimney.",
+        "full": "At TAG, these anemones form a wide ring around a black smoker, about 15 to 60 metres from it."
+      },
+      "source": "fautin-barber-maractis-rimicarivora"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Part of its name means \"to eat\". It eats shrimps.",
+        "full": "Scientists filmed one catching a shrimp. Its scientific name refers to it eating the vent shrimp Rimicaris."
+      },
+      "source": "fautin-barber-maractis-rimicarivora"
+    },
+    {
+      "id": "cool",
+      "text": {
+        "easy": "It stays away from the hottest water.",
+        "full": "It lives far enough from the chimney that the water around it is probably not warm."
+      },
+      "source": "fautin-barber-maractis-rimicarivora"
+    },
+    {
+      "id": "self",
+      "text": {
+        "easy": "It has to catch its food. No helpful bacteria feed it.",
+        "full": "Scientists have found no helpful bacteria inside it, so it depends on catching prey."
+      },
+      "source": "ifremer-ashadze-vent-community"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It catches shrimps.",
+      "full": "It catches prey, including vent shrimps."
+    },
+    "source": "fautin-barber-maractis-rimicarivora"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by vents in the middle of the Atlantic.",
+      "full": "It lives on the Mid-Atlantic Ridge, and was first described from the TAG vents at 3,650 metres."
+    },
+    "source": "fautin-barber-maractis-rimicarivora"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-maractis-rimicarivora"
+  },
+  "quiz": [
+    {
+      "id": "shape",
+      "ask": {
+        "easy": "What shape do the anemones make?",
+        "full": "What pattern do these anemones form around a chimney?"
+      },
+      "options": [
+        {
+          "easy": "A square",
+          "full": "A square"
+        },
+        {
+          "easy": "A ring",
+          "full": "A wide ring"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It goes round and round.",
+        "full": "Think of a circle."
+      },
+      "why": {
+        "easy": "They live in a ring.",
+        "full": "They form a wide ring around a black smoker."
+      },
+      "source": "fautin-barber-maractis-rimicarivora"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What was this anemone filmed catching?"
+      },
+      "options": [
+        {
+          "easy": "A leaf",
+          "full": "A leaf"
+        },
+        {
+          "easy": "A bird",
+          "full": "A bird"
+        },
+        {
+          "easy": "A shrimp",
+          "full": "A vent shrimp"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It lives in a crowd by the vent.",
+        "full": "Crowds of them live on the chimneys."
+      },
+      "why": {
+        "easy": "It catches shrimps.",
+        "full": "It was filmed catching a shrimp."
+      },
+      "source": "fautin-barber-maractis-rimicarivora"
+    },
+    {
+      "id": "water",
+      "ask": {
+        "easy": "What water does it live in?",
+        "full": "What is the water around it probably like?"
+      },
+      "options": [
+        {
+          "easy": "Not hot",
+          "full": "Not warm"
+        },
+        {
+          "easy": "Boiling",
+          "full": "Boiling hot"
+        },
+        {
+          "easy": "Full of ice",
+          "full": "Frozen"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It keeps away from the chimney.",
+        "full": "It lives some distance from the chimney."
+      },
+      "why": {
+        "easy": "It stays back from the hot water.",
+        "full": "It probably lives too far from the chimney to feel the heat."
+      },
+      "source": "fautin-barber-maractis-rimicarivora"
+    }
+  ],
+  "eats": ["vent-shrimp"],
+  "traits": ["has tentacles", "can sting", "stays in one place", "lives in deep water", "has no bones"]
+}

@@ -1,0 +1,187 @@
+{
+  "id": "tripodfish",
+  "name": "Tripodfish",
+  "species": "Bathypterois grallator",
+  "site": "deep",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.43,
+    "measure": "long",
+    "text": {
+      "easy": "Its body is more than 30 cm long. Its stilts can be even longer.",
+      "full": "It commonly grows to more than 30 centimetres, and can reach 43 centimetres."
+    },
+    "source": "wikipedia-bathypterois-grallator"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [1100, 3600],
+    "speed": 0.1,
+    "shy": 1.2,
+    "special": ["rest", "feed"]
+  },
+  "look": {
+    "easy": "It is a pale fish that stands on three long stilts.",
+    "full": "A pale, slim fish that stands on three very long, thin fin rays, with feathery front fins."
+  },
+  "hint": {
+    "easy": "Look on the flat mud for a fish on stilts.",
+    "full": "Look over flat mud in the deep for a fish that stands still, high on three stilts."
+  },
+  "facts": [
+    {
+      "id": "stand",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It stands on the mud on three long fins, like a stool.",
+        "full": "It rests on the seabed on very long rays from two belly fins and its tail."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    },
+    {
+      "id": "wait",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It does not chase its food. It waits for food to drift by.",
+        "full": "It waits, facing the current, for prey to drift past."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    },
+    {
+      "id": "feel",
+      "text": {
+        "easy": "Its eyes are tiny. It uses its front fins to feel for food.",
+        "full": "Its eyes are small. Its front fins are very sensitive, and it feels for prey with them."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    },
+    {
+      "id": "both",
+      "text": {
+        "easy": "Each one is both a male and a female. That helps, because they seldom meet.",
+        "full": "Each fish is male and female at once. This helps in the deep, where it may seldom meet another."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny shrimps and small fish.",
+      "full": "Young ones eat tiny crustaceans. Large ones eat mostly fish and shrimps."
+    },
+    "source": "wikipedia-bathypterois-grallator"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in warm parts of the Atlantic, Indian and Pacific oceans.",
+      "full": "It lives on the deep seabed of the tropical and warm Atlantic, Indian and western Pacific oceans."
+    },
+    "source": "life-fb-bathypterois-grallator"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-bathypterois-grallator"
+  },
+  "quiz": [
+    {
+      "id": "legs",
+      "ask": {
+        "easy": "How many stilts does it stand on?",
+        "full": "How many stilts does it stand on?"
+      },
+      "options": [
+        {
+          "easy": "Three",
+          "full": "Three"
+        },
+        {
+          "easy": "Two",
+          "full": "Two"
+        },
+        {
+          "easy": "Ten",
+          "full": "Ten"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a stool.",
+        "full": "Think of a stool."
+      },
+      "why": {
+        "easy": "It stands on two belly fins and its tail.",
+        "full": "It stands on two belly fins and its tail."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it get its food?",
+        "full": "How does it get its food?"
+      },
+      "options": [
+        {
+          "easy": "It waits for it",
+          "full": "It waits for it"
+        },
+        {
+          "easy": "It digs for it",
+          "full": "It digs for it"
+        },
+        {
+          "easy": "It chases it",
+          "full": "It chases it"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very patient.",
+        "full": "It is very patient."
+      },
+      "why": {
+        "easy": "Food drifts past on the current, and it catches it.",
+        "full": "Food drifts past on the current, and it catches it."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    },
+    {
+      "id": "feel",
+      "ask": {
+        "easy": "What does it use to feel for food?",
+        "full": "What does it use to feel for food?"
+      },
+      "options": [
+        {
+          "easy": "Its front fins",
+          "full": "Its front fins"
+        },
+        {
+          "easy": "Its tongue",
+          "full": "Its tongue"
+        },
+        {
+          "easy": "Its tail",
+          "full": "Its tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are at its sides.",
+        "full": "They are at its sides."
+      },
+      "why": {
+        "easy": "It feels the water with its front fins.",
+        "full": "It feels the water with its front fins."
+      },
+      "source": "wikipedia-bathypterois-grallator"
+    }
+  ],
+  "eats": ["tiny crustaceans", "shrimp", "small fish"],
+  "traits": ["has fins", "is pale", "lives on the bottom", "lives in the deep"]
+}

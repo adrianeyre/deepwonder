@@ -1,0 +1,168 @@
+{
+  "ui": {
+    "wind": {
+      "easy": "Wind",
+      "full": "Wind"
+    },
+    "windV": {
+      "easy": "{n} m/s",
+      "full": "{n} m/s"
+    },
+    "depth": {
+      "easy": "How deep is the sea?",
+      "full": "Depth away from the shore"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "water": {
+      "easy": "Show how the water moves",
+      "full": "Show how the water moves"
+    },
+    "waterNote": {
+      "easy": "Each dot goes round, and comes back.",
+      "full": "Each dot follows a bit of water. It goes round, and comes back almost to where it started."
+    },
+    "stop": {
+      "easy": "Stop the waves",
+      "full": "Stop the waves"
+    },
+    "pic": {
+      "easy": "Waves come in from the left and break near a beach. The waves are {h} metres high.",
+      "full": "A wave tank from the side, 500 metres long. Waves {h} metres high travel from deep water at the left to a beach at the right. They break where the water is {b} metres deep."
+    },
+    "high": {
+      "easy": "How high?",
+      "full": "Height in the open sea"
+    },
+    "long": {
+      "easy": "From one wave to the next",
+      "full": "Wavelength"
+    },
+    "breaks": {
+      "easy": "They break where the water is",
+      "full": "Depth where they break"
+    },
+    "feel": {
+      "easy": "They feel the bottom at",
+      "full": "Depth where they touch bottom"
+    },
+    "here": {
+      "easy": "Waves break here",
+      "full": "Waves break here"
+    },
+    "touch": {
+      "easy": "Waves touch bottom from here",
+      "full": "Waves touch bottom from here"
+    },
+    "beach": {
+      "easy": "Beach",
+      "full": "Beach"
+    },
+    "s": {
+      "easy": "{n} s",
+      "full": "{n} s"
+    },
+    "time": {
+      "easy": "Time between waves",
+      "full": "Time between waves"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "A strong wind makes big waves. Where will they break?",
+      "full": "A stronger wind makes bigger waves. Where will they break?"
+    },
+    "options": [
+      {
+        "easy": "Nearer the beach",
+        "full": "Closer to the beach, in shallower water"
+      },
+      {
+        "easy": "Farther out",
+        "full": "Farther out, in deeper water"
+      },
+      {
+        "easy": "In the same place",
+        "full": "In the same place"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said nearer. Change the wind and look for the white water.",
+        "full": "You predicted closer in. Change the wind, and see where the white water starts."
+      },
+      {
+        "easy": "You said farther out. Change the wind and look for the white water.",
+        "full": "You predicted farther out. Change the wind, and see where the white water starts."
+      },
+      {
+        "easy": "You said the same place. Change the wind and look for the white water.",
+        "full": "You predicted no change. Change the wind, and see where the white water starts."
+      }
+    ]
+  },
+  "goals": [
+    {
+      "id": "calm",
+      "text": {
+        "easy": "Make small waves with a light wind",
+        "full": "Make small waves, with a wind of 5 m/s or less"
+      }
+    },
+    {
+      "id": "storm",
+      "text": {
+        "easy": "Make big waves with a strong wind",
+        "full": "Make big waves, with a wind of 13 m/s or more"
+      }
+    },
+    {
+      "id": "orbit",
+      "text": {
+        "easy": "Watch how the water moves",
+        "full": "Watch how the water moves"
+      }
+    },
+    {
+      "id": "shallow",
+      "text": {
+        "easy": "Make the whole sea shallow",
+        "full": "Make a shallow sea, where waves touch bottom all the way"
+      }
+    }
+  ],
+  "done": {
+    "easy": "Done",
+    "full": "Done"
+  },
+  "win": {
+    "easy": "Near the beach, the bottom slows the wave down. It gets taller, tips over and breaks. Big waves break farther out.",
+    "full": "Near the shore, the seabed slows the wave. The waves bunch up and grow taller, until they are too steep and tip over. Bigger waves reach that point in deeper water, so they break farther out."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "A wave feels the bottom when the water is half as deep as the wave is long.",
+        "full": "A wave starts to touch bottom where the depth is half of its wavelength. Then it slows down, and grows taller."
+      },
+      "source": "a-webb-waves",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Big waves need a strong wind that blows for a long time over a lot of sea.",
+        "full": "The size of a wave depends on how fast the wind is, how long it blows, and how much open sea it crosses."
+      },
+      "source": "a-noaa-waves",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "Real seas have waves of many sizes. Here they are all the same.",
+      "full": "This tank uses the standard equations for waves over a sloping seabed. All the waves are the same size, the wind has blown for a long time, and heights are drawn 4 times larger than lengths. Real seas are more mixed."
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "amazon",
+  "name": "Flooded Amazon forest",
+  "place": "Mamirauá, Brazil",
+  "release": "1.0",
+  "position": [-65.0, -2.9],
+  "ways": ["snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "lagoon",
+    "seed": 131,
+    "half": 70,
+    "shallow": 2,
+    "deep": 9
+  },
+  "depthScale": [[10, 10]],
+  "water": {
+    "colour": "#5a4a22",
+    "visibility": 10,
+    "sky": "forest"
+  },
+  "flora": [
+    {
+      "kind": "flooded",
+      "count": 120,
+      "depth": [0, 9]
+    },
+    {
+      "kind": "leaflitter",
+      "count": 300,
+      "depth": [2, 9]
+    },
+    {
+      "kind": "seagrass",
+      "count": 200,
+      "depth": [1, 5]
+    }
+  ],
+  "props": [],
+  "sound": "forest",
+  "about": {
+    "easy": "Each year the river floods the forest. Fish swim between the trees.",
+    "full": "For months each year the Amazon rises by 10 metres or more, and river animals swim among the trees."
+  },
+  "source": "wikipedia-varzea-forest"
+}

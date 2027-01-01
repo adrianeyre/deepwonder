@@ -1,0 +1,116 @@
+{
+  "scene": {
+    "easy": "An emperor penguin colony on the ice",
+    "full": "An emperor penguin colony on the ice"
+  },
+  "left": {
+    "easy": "Walk left",
+    "full": "Walk left"
+  },
+  "right": {
+    "easy": "Walk right",
+    "full": "Walk right"
+  },
+  "listen": {
+    "easy": "Listen",
+    "full": "Listen"
+  },
+  "ask": {
+    "easy": "This parent is looking for its chick. Which chick has the same call?",
+    "full": "This parent has come back from the sea. Walk along the line, listen, and find the chick whose call matches."
+  },
+  "parent": {
+    "easy": "The parent hears this call",
+    "full": "The parent hears this call"
+  },
+  "this": {
+    "easy": "This is the one",
+    "full": "This is the one"
+  },
+  "chick": {
+    "easy": "Chick {n}",
+    "full": "Chick {n}"
+  },
+  "no": {
+    "easy": "Nearly! Look at the long and short parts of the call.",
+    "full": "That call is different. Compare the long and short parts."
+  },
+  "yes": {
+    "easy": "Yes! The two calls match. The family is together again.",
+    "full": "Yes, the calls match. Parent and chick have found each other."
+  },
+  "away": {
+    "easy": "You are {n} metres away.",
+    "full": "You are about {n} metres from the nearest chick."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Emperor penguins know their family by its voice.",
+        "full": "Emperor penguins do not have nests to meet at. Mates, parents and chicks recognise each other by their calls."
+      },
+      "source": "d-emperor",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "People must stay at least 5 metres from every penguin. If a penguin wants to pass, it goes first.",
+        "full": "Visitors never go closer than 5 metres to an emperor penguin, and move back at any sign of worry. Penguins always have the right of way."
+      },
+      "source": "gg-emperor",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Penguins walk along the same paths to the sea. People stay 15 metres away from those.",
+        "full": "Penguins walk to and from the sea along paths called penguin highways. Visitors keep 15 metres away from those."
+      },
+      "source": "gg-emperor",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The orange flags show people where to walk.",
+        "full": "Guides mark the way with flags. Here the orange flags stand 5 metres from the chicks, and nobody passes them."
+      },
+      "source": "gg-emperor",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "These calls are notes that we made up, not real recordings.",
+        "full": "The calls in this puzzle are simple notes that we made, not real penguin recordings."
+      }
+    }
+  ],
+  "walk": {
+    "stops": [
+      {
+        "metres": 28,
+        "text": {
+          "easy": "Stop here first. Wait, and watch the penguins. Are they calm?",
+          "full": "Visitors stop 25 to 30 metres from a colony with chicks. They wait for at least five minutes, and watch how the penguins behave."
+        },
+        "source": "gg-emperor",
+        "fact": true
+      },
+      {
+        "metres": 15,
+        "text": {
+          "easy": "They are calm. We can walk a little closer, then stop and look again.",
+          "full": "The chicks are calm: nobody is flapping. The group moves slowly closer, then stops and looks again."
+        },
+        "source": "gg-emperor",
+        "fact": true
+      }
+    ],
+    "closer": {
+      "easy": "Walk closer",
+      "full": "Walk slowly closer"
+    },
+    "back": {
+      "easy": "Walk back",
+      "full": "Walk back"
+    }
+  }
+}

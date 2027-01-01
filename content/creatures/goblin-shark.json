@@ -1,0 +1,187 @@
+{
+  "id": "goblin-shark",
+  "name": "Goblin shark",
+  "species": "Mitsukurina owstoni",
+  "site": "deep",
+  "group": "shark or ray",
+  "size": {
+    "metres": 2.9,
+    "measure": "long",
+    "text": {
+      "easy": "It is 3 to 4 metres long. That is as long as a small car.",
+      "full": "Adults usually measure 3 to 4 metres."
+    },
+    "source": "wikipedia-goblin-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [400, 960],
+    "speed": 0.6,
+    "shy": 3,
+    "special": ["lunge"],
+    "rare": true
+  },
+  "look": {
+    "easy": "It is pink, with a long flat nose like a paddle.",
+    "full": "A soft, pink-grey shark with a long, flat snout like a blade and thin teeth like nails."
+  },
+  "hint": {
+    "easy": "Look in the deep dark for a pink shark with a very long nose.",
+    "full": "In the deep dark, look for a slow, pink shark with a snout like a paddle."
+  },
+  "facts": [
+    {
+      "id": "jaws",
+      "behaviour": "lunge",
+      "text": {
+        "easy": "Its jaws shoot out of its face to grab a fish!",
+        "full": "Its jaws can shoot far forwards to snatch prey."
+      },
+      "source": "wikipedia-goblin-shark"
+    },
+    {
+      "id": "nose",
+      "text": {
+        "easy": "Its nose can feel the tiny bits of electricity that animals make.",
+        "full": "Its snout is covered with sense organs that detect the weak electric fields made by other animals."
+      },
+      "source": "wikipedia-goblin-shark"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "Its family is about 125 million years old. Its cousins lived with the dinosaurs.",
+        "full": "It is the last living member of a family that goes back about 125 million years."
+      },
+      "source": "wikipedia-goblin-shark"
+    },
+    {
+      "id": "slow",
+      "text": {
+        "easy": "It is a slow swimmer.",
+        "full": "Its soft body and small fins suggest that it is slow and does not move much."
+      },
+      "source": "wikipedia-goblin-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and crabs.",
+      "full": "It eats fish, cephalopods such as squid, and crustaceans."
+    },
+    "source": "wikipedia-goblin-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep in many parts of the world, but people hardly ever see it.",
+      "full": "It has been caught in the Atlantic, Indian and Pacific oceans. There are only a few records from the western Atlantic."
+    },
+    "source": "wikipedia-goblin-shark"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that it is safe, because it lives so deep.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-goblin-shark"
+  },
+  "quiz": [
+    {
+      "id": "jaws",
+      "ask": {
+        "easy": "What is special about its jaws?",
+        "full": "What is special about its jaws?"
+      },
+      "options": [
+        {
+          "easy": "They shoot forwards",
+          "full": "They shoot forwards"
+        },
+        {
+          "easy": "They are made of wood",
+          "full": "They are made of wood"
+        },
+        {
+          "easy": "They have no teeth",
+          "full": "They have no teeth"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Snap!",
+        "full": "Snap!"
+      },
+      "why": {
+        "easy": "Its jaws jump out to catch a fish.",
+        "full": "Its jaws can extend far forwards to catch prey."
+      },
+      "source": "wikipedia-goblin-shark"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is it?",
+        "full": "What colour is it?"
+      },
+      "options": [
+        {
+          "easy": "Pink",
+          "full": "Pink"
+        },
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Like bubble gum.",
+        "full": "Like bubble gum."
+      },
+      "why": {
+        "easy": "It is pink.",
+        "full": "It is pink."
+      },
+      "source": "wikipedia-goblin-shark"
+    },
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "What can its long nose feel?",
+        "full": "What can its long nose feel?"
+      },
+      "options": [
+        {
+          "easy": "Electricity",
+          "full": "Electricity"
+        },
+        {
+          "easy": "Music",
+          "full": "Music"
+        },
+        {
+          "easy": "The colour red",
+          "full": "The colour red"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "All animals make a tiny bit of it.",
+        "full": "All animals make a tiny bit of it."
+      },
+      "why": {
+        "easy": "Its nose feels the tiny bits of electricity that other animals make.",
+        "full": "Its nose feels the tiny bits of electricity that other animals make."
+      },
+      "source": "wikipedia-goblin-shark"
+    }
+  ],
+  "eats": ["fish", "squid", "crustaceans"],
+  "traits": ["has fins", "is pink", "longer than a grown-up", "lives in the deep"]
+}

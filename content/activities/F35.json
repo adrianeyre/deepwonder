@@ -1,0 +1,171 @@
+{
+  "how": {
+    "easy": "Play the sound. Look at its shape. Then press the animal that made it.",
+    "full": "Play the recording as often as you like, and look at its pattern. Which Creature made it?"
+  },
+  "play": {
+    "easy": "Play the sound",
+    "full": "Play the recording"
+  },
+  "again": {
+    "easy": "You can play it again and again.",
+    "full": "There is no limit on listening."
+  },
+  "key": {
+    "easy": "Low sounds are at the bottom of the picture. High sounds are at the top.",
+    "full": "In the pattern, time runs from left to right. Low sounds are at the bottom, high ones are at the top, and brighter means louder."
+  },
+  "note": {
+    "easy": "These are real animals. If we have no real sound for an animal, we leave it out.",
+    "full": "Every sound is a real recording that its owner has shared. Creatures with no recording that we may use are left out."
+  },
+  "fresh": {
+    "easy": "More sounds",
+    "full": "More sounds"
+  },
+  "calls": {
+    "humpback-whale": {
+      "hint": {
+        "easy": "It sings a long, slow song.",
+        "full": "It is slow and low, and slides like a trombone. Think of a famous singer."
+      },
+      "why": {
+        "easy": "A humpback whale! Males sing long songs.",
+        "full": "A humpback whale. Males sing long songs, and the slow slides show up as curved bands."
+      },
+      "source": "w-humpback"
+    },
+    "sperm-whale": {
+      "hint": {
+        "easy": "It clicks to find food in the dark.",
+        "full": "These clicks help it to hunt in water with no light at all."
+      },
+      "why": {
+        "easy": "A sperm whale! It clicks and listens for echoes.",
+        "full": "A sperm whale. It listens for the echoes of its clicks to find squid in the dark. Each click is a thin upright line."
+      },
+      "source": "w-sperm-whale"
+    },
+    "orca": {
+      "hint": {
+        "easy": "It is black and white and lives in a family.",
+        "full": "Its family group has its own set of calls."
+      },
+      "why": {
+        "easy": "An orca! Each family has its own calls.",
+        "full": "An orca. Groups have their own sets of calls, a little like accents."
+      },
+      "source": "w-orca"
+    },
+    "bottlenose-dolphin": {
+      "hint": {
+        "easy": "It whistles, and it loves to leap.",
+        "full": "A playful, toothy animal that whistles to its friends."
+      },
+      "why": {
+        "easy": "A bottlenose dolphin! Its whistle is a bit like a name.",
+        "full": "A bottlenose dolphin. Each one has its own signature whistle, which works rather like a name."
+      },
+      "source": "w-bottlenose"
+    },
+    "common-dolphin": {
+      "hint": {
+        "easy": "Look at the loops near the top. They are very high.",
+        "full": "The swooping lines near the top are whistles. It lives in huge, fast groups."
+      },
+      "why": {
+        "easy": "A common dolphin! It whistles very high.",
+        "full": "A common dolphin. The loops in the pattern are high whistles that swoop down and up."
+      },
+      "source": "wikipedia-common-dolphin"
+    },
+    "beluga": {
+      "hint": {
+        "easy": "It is white, and people call it the sea canary.",
+        "full": "Sailors called this white whale the canary of the sea."
+      },
+      "why": {
+        "easy": "A beluga! It chirps like a bird.",
+        "full": "A beluga. Its chirps and whistles earned it the name “sea canary”."
+      },
+      "source": "wikipedia-beluga-whale"
+    },
+    "adelie-penguin": {
+      "hint": {
+        "easy": "A crowd is chattering on the ice.",
+        "full": "A noisy crowd, all talking at once on a cold, rocky shore."
+      },
+      "why": {
+        "easy": "Adélie penguins! Their homes are noisy.",
+        "full": "Adélie penguins. Thousands may nest side by side, so it is never quiet."
+      },
+      "source": "aad-adelie-penguin"
+    },
+    "emperor-penguin": {
+      "hint": {
+        "easy": "It is the biggest of its kind.",
+        "full": "The tallest of all its kind, calling on the sea ice."
+      },
+      "why": {
+        "easy": "An emperor penguin! It finds its family by its call.",
+        "full": "An emperor penguin. Without a nest to go to, parents and chicks find each other by voice."
+      },
+      "source": "w-emperor-penguin"
+    },
+    "african-penguin": {
+      "hint": {
+        "easy": "It sounds like a donkey!",
+        "full": "People nicknamed it after a donkey."
+      },
+      "why": {
+        "easy": "An African penguin! Some people call it the jackass penguin, because it brays.",
+        "full": "An African penguin. It is also called the jackass penguin, because it brays like a donkey."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    "atlantic-puffin": {
+      "hint": {
+        "easy": "It has a bright beak and lives in a burrow.",
+        "full": "It growls from inside a burrow on a cliff top, and has a colourful bill."
+      },
+      "why": {
+        "easy": "A puffin! It makes a low growl in its burrow.",
+        "full": "An Atlantic puffin. It is quiet at sea, but growls and moans around its burrow."
+      },
+      "source": "wikipedia-atlantic-puffin"
+    },
+    "grey-seal": {
+      "hint": {
+        "easy": "It has fur, and it lies on Scottish beaches.",
+        "full": "It has fur and a long nose, and rests on rocky Scottish shores."
+      },
+      "why": {
+        "easy": "A grey seal! It howls and moans on the beach.",
+        "full": "A grey seal. Groups resting ashore moan and howl to one another."
+      },
+      "source": "b-inat-grey-seal"
+    },
+    "california-sea-lion": {
+      "hint": {
+        "easy": "It barks, but it is not a dog.",
+        "full": "It has small ear flaps, and barks from harbour walls."
+      },
+      "why": {
+        "easy": "A sea lion! It barks like a dog.",
+        "full": "A California sea lion. Males bark again and again, and each bark is one bright patch in the pattern."
+      },
+      "source": "wikipedia-california-sea-lion"
+    },
+    "giant-otter": {
+      "hint": {
+        "easy": "It lives in a river with its family.",
+        "full": "A river animal, and the noisiest of its kind."
+      },
+      "why": {
+        "easy": "A giant otter! Families call to each other.",
+        "full": "A giant otter. Families keep in touch with many different calls."
+      },
+      "source": "wikipedia-giant-otter"
+    }
+  }
+}

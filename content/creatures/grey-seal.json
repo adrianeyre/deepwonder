@@ -1,0 +1,190 @@
+{
+  "id": "grey-seal",
+  "name": "Grey seal",
+  "species": "Halichoerus grypus",
+  "site": "scotland",
+  "group": "mammal",
+  "size": {
+    "metres": 2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 m long. That is as long as a bed.",
+      "full": "On this side of the Atlantic, males are about 1.95 to 2.3 metres long and females 1.6 to 1.95 metres."
+    },
+    "source": "wikipedia-grey-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [1, 40],
+    "speed": 1.8,
+    "shy": 2.5,
+    "breath": 100,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed", "rest"]
+  },
+  "look": {
+    "easy": "It is grey with spots. It has a long nose and whiskers.",
+    "full": "A large, grey, blotchy seal with a long, straight snout and whiskers."
+  },
+  "hint": {
+    "easy": "Look for whiskers and a long nose among the seaweed.",
+    "full": "Look among the kelp and near the rocks for a large, whiskered swimmer."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its science name means hook-nosed sea pig!",
+        "full": "Its scientific name means hook-nosed pig of the sea."
+      },
+      "source": "noaa-grey-seal"
+    },
+    {
+      "id": "rest",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "It climbs on to rocks to rest.",
+        "full": "Grey seals climb out to rest on rocks, islands and sandbanks. Always watch them from a distance."
+      },
+      "source": "wikipedia-grey-seal"
+    },
+    {
+      "id": "pup",
+      "text": {
+        "easy": "A baby seal has white fur. It keeps the baby warm.",
+        "full": "Pups are born with white fur, which traps heat and helps to keep them warm."
+      },
+      "source": "noaa-grey-seal"
+    },
+    {
+      "id": "dive",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can hold its breath for up to an hour.",
+        "full": "A grey seal can stay under water for as long as an hour."
+      },
+      "source": "noaa-grey-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, such as sand eels.",
+      "full": "It eats fish such as sand eels and cod, and also squid and octopus."
+    },
+    "source": "noaa-grey-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on both sides of the North Atlantic.",
+      "full": "It lives on both sides of the North Atlantic. Many are born in the Hebrides."
+    },
+    "source": "wikipedia-grey-seal"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them. In Scotland, the law protects them.",
+      "full": "Least Concern. In Scotland the law protects seals at many of the places where they rest."
+    },
+    "source": "wikipedia-grey-seal"
+  },
+  "quiz": [
+    {
+      "id": "pup",
+      "ask": {
+        "easy": "What colour is a baby grey seal?",
+        "full": "What colour fur does a newborn pup have?"
+      },
+      "options": [
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        },
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of snow.",
+        "full": "Think of snow."
+      },
+      "why": {
+        "easy": "Its white fur keeps it warm.",
+        "full": "White fur traps heat."
+      },
+      "source": "noaa-grey-seal"
+    },
+    {
+      "id": "rest",
+      "ask": {
+        "easy": "Where does it rest?",
+        "full": "Where do grey seals climb out to rest?"
+      },
+      "options": [
+        {
+          "easy": "In a nest up a tree",
+          "full": "In a nest up a tree"
+        },
+        {
+          "easy": "On rocks and islands",
+          "full": "On rocks and islands"
+        },
+        {
+          "easy": "In a cave of ice",
+          "full": "In a cave of ice"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It comes out of the water.",
+        "full": "It comes out of the water."
+      },
+      "why": {
+        "easy": "It rests on rocks.",
+        "full": "They rest on rocks, islands and sandbanks."
+      },
+      "source": "wikipedia-grey-seal"
+    },
+    {
+      "id": "breath",
+      "ask": {
+        "easy": "How long can it stay under water?",
+        "full": "What is the longest that it can stay under water?"
+      },
+      "options": [
+        {
+          "easy": "Ten seconds",
+          "full": "Ten seconds"
+        },
+        {
+          "easy": "A whole week",
+          "full": "A whole week"
+        },
+        {
+          "easy": "Up to an hour",
+          "full": "About an hour"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is a long time, but it still needs air.",
+        "full": "It is a long time, but it still needs air."
+      },
+      "why": {
+        "easy": "Then it must come up to breathe.",
+        "full": "It can stay down for as long as an hour."
+      },
+      "source": "noaa-grey-seal"
+    }
+  ],
+  "eats": ["fish", "squid", "octopus"],
+  "traits": ["has fur", "has whiskers", "breathes air", "has flippers", "lives in cool water"]
+}

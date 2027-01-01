@@ -1,0 +1,187 @@
+{
+  "id": "baikal-sculpin",
+  "name": "Baikal yellowfin sculpin",
+  "species": "Cottocomephorus grewingkii",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.15,
+    "measure": "long",
+    "text": {
+      "easy": "It is as long as a pencil, or a bit shorter.",
+      "full": "It can reach 19 centimetres long."
+    },
+    "source": "fishbase-cottocomephorus-grewingkii"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 10,
+    "depth": [20, 300],
+    "speed": 0.5,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a small, slim fish. It has very big side fins.",
+    "full": "A small, slender fish with a broad head and large side fins."
+  },
+  "hint": {
+    "easy": "Look for a small fish with big side fins, like wings.",
+    "full": "Look a little way above the lake bed for a small fish with wing-like fins."
+  },
+  "facts": [
+    {
+      "id": "home",
+      "text": {
+        "easy": "Its closest cousins live only in and around this lake.",
+        "full": "Its whole group of sculpins is found only in Lake Baikal and the rivers around it."
+      },
+      "source": "wikipedia-cottocomephorus"
+    },
+    {
+      "id": "fins",
+      "text": {
+        "easy": "It has big side fins.",
+        "full": "It has large side fins for its size."
+      },
+      "source": "wikipedia-cottocomephorus"
+    },
+    {
+      "id": "seal",
+      "text": {
+        "easy": "Baikal seals eat lots of these fish in winter.",
+        "full": "In winter it is the second most important food for the Baikal seal, after the golomyanka."
+      },
+      "source": "wikipedia-cottocomephorus"
+    },
+    {
+      "id": "plankton",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats tiny animals that drift in the water.",
+        "full": "It feeds mainly on plankton, including tiny crustaceans."
+      },
+      "source": "fishbase-cottocomephorus-grewingkii"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny drifting animals.",
+      "full": "It eats mainly plankton, including tiny crustaceans and young sculpins."
+    },
+    "source": "fishbase-cottocomephorus-grewingkii"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Lake Baikal.",
+      "full": "It lives only in Lake Baikal and nearby rivers."
+    },
+    "source": "wikipedia-cottocomephorus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-cottocomephorus-grewingkii"
+  },
+  "quiz": [
+    {
+      "id": "eater",
+      "ask": {
+        "easy": "Who eats this fish in winter?",
+        "full": "Which animal eats many of these fish in winter?"
+      },
+      "options": [
+        {
+          "easy": "The Baikal seal",
+          "full": "The Baikal seal"
+        },
+        {
+          "easy": "The giant otter",
+          "full": "The giant otter"
+        },
+        {
+          "easy": "The penguin",
+          "full": "The penguin"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It lives in this lake.",
+        "full": "It breathes through holes in the ice."
+      },
+      "why": {
+        "easy": "They are good food for the seal.",
+        "full": "They are its second most important food in winter."
+      },
+      "source": "wikipedia-cottocomephorus"
+    },
+    {
+      "id": "fins",
+      "ask": {
+        "easy": "Which fins are very big?",
+        "full": "Which of its fins are large?"
+      },
+      "options": [
+        {
+          "easy": "The tail fin",
+          "full": "The tail fin"
+        },
+        {
+          "easy": "The side fins",
+          "full": "The side fins"
+        },
+        {
+          "easy": "It has no fins",
+          "full": "It has no fins"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They look a bit like wings.",
+        "full": "They look a bit like wings."
+      },
+      "why": {
+        "easy": "Its side fins are big.",
+        "full": "Its pectoral fins, on its sides, are large."
+      },
+      "source": "wikipedia-cottocomephorus"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it mainly feed on?"
+      },
+      "options": [
+        {
+          "easy": "Leaves",
+          "full": "Leaves"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        },
+        {
+          "easy": "Tiny drifting animals",
+          "full": "Plankton"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are very small.",
+        "full": "They are very small."
+      },
+      "why": {
+        "easy": "They drift in the water.",
+        "full": "It eats plankton, including tiny crustaceans."
+      },
+      "source": "fishbase-cottocomephorus-grewingkii"
+    }
+  ],
+  "eats": ["plankton"],
+  "traits": ["has fins", "has big side fins", "lives in fresh water", "lives in cold water"]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "cuckoo-wrasse",
+  "name": "Cuckoo wrasse",
+  "species": "Labrus mixtus",
+  "site": "scotland",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.27,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a ruler.",
+      "full": "Males commonly grow to 30 centimetres, and the largest reach 40 centimetres."
+    },
+    "source": "wikipedia-cuckoo-wrasse"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 8,
+    "depth": [10, 40],
+    "speed": 0.7,
+    "shy": 1,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "Males are blue and orange. Females are pinky orange with black spots.",
+    "full": "Males have blue heads and stripes on an orange body. Females are pinkish orange, with three black spots near the tail."
+  },
+  "hint": {
+    "easy": "Look near the deeper rocks for a very bright fish.",
+    "full": "Search the deeper rocks for one of the most colourful fish around Scotland."
+  },
+  "facts": [
+    {
+      "id": "change",
+      "text": {
+        "easy": "A female can turn into a male.",
+        "full": "A female can change into a male. The change takes about seven months."
+      },
+      "source": "wikipedia-cuckoo-wrasse"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "The dad makes a nest from seaweed. He guards the eggs.",
+        "full": "The male builds a dish-shaped nest from algae, then guards the eggs laid in it."
+      },
+      "source": "wikipedia-cuckoo-wrasse"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name comes from a blue flower.",
+        "full": "Cornish fishermen thought that its blue marks looked like bluebells. In Cornish, a bluebell is called the cuckoo flower."
+      },
+      "source": "wikipedia-cuckoo-wrasse"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small crabs and shrimps.",
+      "full": "It eats mainly crustaceans, and also small fish, molluscs and worms."
+    },
+    "source": "wikipedia-cuckoo-wrasse"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the sea from Norway to Africa.",
+      "full": "It lives in the eastern Atlantic from Norway to Senegal, and in the Mediterranean."
+    },
+    "source": "wikipedia-cuckoo-wrasse"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-labrus-mixtus"
+  },
+  "quiz": [
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What does the dad build?",
+        "full": "What does the male build from algae?"
+      },
+      "options": [
+        {
+          "easy": "A nest",
+          "full": "A nest"
+        },
+        {
+          "easy": "A boat",
+          "full": "A boat"
+        },
+        {
+          "easy": "A tower",
+          "full": "A tower"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Birds build them too.",
+        "full": "Birds build them too."
+      },
+      "why": {
+        "easy": "He guards the eggs inside.",
+        "full": "He guards the eggs in his nest."
+      },
+      "source": "wikipedia-cuckoo-wrasse"
+    },
+    {
+      "id": "change",
+      "ask": {
+        "easy": "What can a female turn into?",
+        "full": "What change can a female make?"
+      },
+      "options": [
+        {
+          "easy": "A crab",
+          "full": "She can grow legs"
+        },
+        {
+          "easy": "A male",
+          "full": "She can become a male"
+        },
+        {
+          "easy": "A bird",
+          "full": "She can grow wings"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It takes seven months.",
+        "full": "A clownfish can change too, but the other way round."
+      },
+      "why": {
+        "easy": "It takes about seven months.",
+        "full": "Females can change into males."
+      },
+      "source": "wikipedia-cuckoo-wrasse"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour is a male's head?",
+        "full": "What colour is the head of a male?"
+      },
+      "options": [
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        },
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of a bluebell.",
+        "full": "Think of a bluebell."
+      },
+      "why": {
+        "easy": "It has blue marks like a bluebell.",
+        "full": "Males have blue heads and orange bodies."
+      },
+      "source": "wikipedia-cuckoo-wrasse"
+    }
+  ],
+  "eats": ["crustaceans", "small fish", "molluscs"],
+  "traits": ["has fins", "has scales", "is orange", "has stripes", "lives in cool water"]
+}

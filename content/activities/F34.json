@@ -1,0 +1,225 @@
+{
+  "ui": {
+    "which": {
+      "easy": "Which test?",
+      "full": "Which experiment?"
+    },
+    "pressure": {
+      "easy": "Balloon and cup",
+      "full": "Balloon and cup"
+    },
+    "light": {
+      "easy": "Red and other colours",
+      "full": "Red and other colours"
+    },
+    "depth": {
+      "easy": "How deep?",
+      "full": "Depth"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "surface": {
+      "easy": "At the top",
+      "full": "At the surface"
+    },
+    "here": {
+      "easy": "At {n} m",
+      "full": "At {n} m"
+    },
+    "pic": {
+      "easy": "A red balloon and a foam cup. One pair is at the top. The other pair is {n} metres down.",
+      "full": "A red balloon and a foam cup at the surface, beside the same balloon and cup {n} metres down. Balloon: {b} per cent of its first volume. Cup: {c} per cent of its first height."
+    },
+    "press": {
+      "easy": "Push of the water",
+      "full": "Pressure"
+    },
+    "pressV": {
+      "easy": "{n} times the air at the top",
+      "full": "{n} times the surface pressure"
+    },
+    "balloon": {
+      "easy": "Air space in the balloon",
+      "full": "Volume of the balloon"
+    },
+    "cup": {
+      "easy": "Height of the cup",
+      "full": "Height of the cup"
+    },
+    "pc": {
+      "easy": "{n}%",
+      "full": "{n}%"
+    },
+    "table": {
+      "easy": "What you have found",
+      "full": "Your results so far"
+    },
+    "colDepth": {
+      "easy": "Depth",
+      "full": "Depth"
+    },
+    "up": {
+      "easy": "Bring them back up",
+      "full": "Bring them back up"
+    },
+    "upNote": {
+      "easy": "Back at the top, the balloon is big again. The cup stays small, because its foam was squashed.",
+      "full": "Back at the surface, the balloon returns to its first size. The cup stays small, because its foam was crushed."
+    },
+    "colours": {
+      "easy": "Colours that are left",
+      "full": "How much of each colour of light is left"
+    },
+    "red": {
+      "easy": "Red",
+      "full": "Red"
+    },
+    "orange": {
+      "easy": "Orange",
+      "full": "Orange"
+    },
+    "yellow": {
+      "easy": "Yellow",
+      "full": "Yellow"
+    },
+    "green": {
+      "easy": "Green",
+      "full": "Green"
+    },
+    "blue": {
+      "easy": "Blue",
+      "full": "Blue"
+    },
+    "torch": {
+      "easy": "Torch",
+      "full": "Torch"
+    },
+    "torchNote": {
+      "easy": "A white light, held close.",
+      "full": "A white light, held close to the card."
+    },
+    "pic2": {
+      "easy": "A diver holds a card with five colours, {n} metres down.",
+      "full": "A diver holds a card with five coloured stripes, {n} metres down. Red light left: {r} per cent."
+    },
+    "guess2": {
+      "easy": "Now try some depths.",
+      "full": "Now change the depth, and compare."
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "A balloon goes 10 metres down. What will happen?",
+      "full": "A balloon full of air goes down 10 metres. What will happen to it?"
+    },
+    "options": [
+      {
+        "easy": "It stays the same",
+        "full": "It stays the same"
+      },
+      {
+        "easy": "It shrinks to half",
+        "full": "It shrinks to half its volume"
+      },
+      {
+        "easy": "It gets bigger",
+        "full": "It gets bigger"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said the same. Look at 10 metres and see.",
+        "full": "You predicted no change. Compare the surface with 10 metres."
+      },
+      {
+        "easy": "You said half. Look at 10 metres and see.",
+        "full": "You predicted half. Compare the surface with 10 metres."
+      },
+      {
+        "easy": "You said bigger. Look at 10 metres and see.",
+        "full": "You predicted bigger. Compare the surface with 10 metres."
+      }
+    ]
+  },
+  "predict2": {
+    "ask": {
+      "easy": "A red fish swims 30 metres down. What colour will it look?",
+      "full": "A diver takes a bright red card down to 30 metres. How will it look?"
+    },
+    "options": [
+      {
+        "easy": "Bright red",
+        "full": "Bright red"
+      },
+      {
+        "easy": "Nearly black",
+        "full": "Dark, almost black"
+      },
+      {
+        "easy": "Blue",
+        "full": "Bright blue"
+      }
+    ]
+  },
+  "depths": [0, 10, 30, 100, 500, 1200],
+  "facts": [
+    {
+      "text": {
+        "easy": "Water pushes on the balloon. Push twice as hard, and the air takes up half the space.",
+        "full": "Twice the pressure squeezes a gas into half the volume. This is called Boyle’s law. Every 10 metres of water adds about as much pressure as all the air above us."
+      },
+      "source": "a-w-boyle",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Scientists really do send foam cups down. At 1,200 metres, a cup is about half its size.",
+        "full": "Scientists really do send foam cups into the deep. At 1,200 metres, a cup has shrunk to about half of its original size."
+      },
+      "source": "a-nautilus-cups",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Foam is full of air. The deep sea squeezes the air out.",
+        "full": "Foam cups contain a lot of air. The deep sea crushes much of it out, evenly from all sides, so the cup keeps its shape."
+      },
+      "source": "a-moffitt",
+      "fact": true
+    }
+  ],
+  "facts2": [
+    {
+      "text": {
+        "easy": "Red light goes first. Most of it is gone by 10 metres.",
+        "full": "Water soaks up red light first, in the top 10 metres. Orange is gone by about 40 metres, and yellow before 100 metres."
+      },
+      "source": "a-webb-light",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Many deep-sea animals are red. Down there, red looks black, so they are hard to see.",
+        "full": "Many deep-sea animals are red. No red light reaches them, so they look black, and they are hard to see."
+      },
+      "source": "a-noaa-red",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The numbers come from careful tests of very clean water.",
+        "full": "The amounts shown here use laboratory measurements of very pure water. Real sea water, with living things in it, is darker."
+      },
+      "source": "a-pope",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "The cup sizes between the top and 1,200 metres are our best guess.",
+      "full": "Only the size at 1,200 metres was measured. The cup sizes in between are an estimate."
+    }
+  }
+}

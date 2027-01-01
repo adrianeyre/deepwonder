@@ -1,0 +1,200 @@
+{
+  "id": "parrotfish",
+  "name": "Steephead parrotfish",
+  "species": "Chlorurus microrhinos",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.49,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 50 cm long. That is nearly as long as your arm.",
+      "full": "Adults are commonly about 49 centimetres long, and the largest reach 70 centimetres."
+    },
+    "source": "fishbase-steephead"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 8,
+    "depth": [1, 15],
+    "speed": 0.9,
+    "shy": 1.8,
+    "special": ["feed", "sand"],
+    "night": {
+      "asleep": "rest",
+      "hugsBottom": true
+    },
+    "grazes": true,
+    "eats": "coral"
+  },
+  "night": {
+    "text": {
+      "easy": "It rests at night. Some kinds sleep in a bubble of slime.",
+      "full": "It rests at night. Some kinds of parrotfish wrap themselves in a cocoon of mucus first."
+    },
+    "source": "adw-scaridae"
+  },
+  "look": {
+    "easy": "It is blue-green, and its mouth looks like a parrot's beak.",
+    "full": "A sturdy fish that slowly turns blue as it grows, with teeth joined into a beak."
+  },
+  "hint": {
+    "easy": "Listen for crunching. Look for a fish with a beak.",
+    "full": "Look for fresh scrape marks on the reef, and for the blue fish that makes them."
+  },
+  "facts": [
+    {
+      "id": "scrape",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It scrapes algae off the reef with its hard beak.",
+        "full": "It scrapes algae from the reef with a beak made of many tightly packed teeth. This helps to stop algae from growing over the coral."
+      },
+      "source": "nhm-parrotfish-sand"
+    },
+    {
+      "id": "sand",
+      "behaviour": "sand",
+      "text": {
+        "easy": "It crunches up bits of rock. They come out as sand in its poo!",
+        "full": "Parrotfish grind up the coral rock that they swallow and pass it out as sand. That sand helps to build beaches and small islands."
+      },
+      "source": "exeter-parrotfish-islands"
+    },
+    {
+      "id": "teeth",
+      "text": {
+        "easy": "Its teeth never stop growing.",
+        "full": "Its teeth grow all the time, replacing what is worn away by scraping."
+      },
+      "source": "nhm-parrotfish-sand"
+    },
+    {
+      "id": "sleep",
+      "text": {
+        "easy": "Some parrotfish sleep in a bubble of slime.",
+        "full": "At night, some kinds of parrotfish wrap themselves in a cocoon of mucus. It may hide their smell from predators."
+      },
+      "source": "adw-scaridae"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats algae that grows on the reef.",
+      "full": "Algae that grows on the seabed and on dead coral."
+    },
+    "source": "fishbase-steephead"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on reefs in the Pacific Ocean.",
+      "full": "Reefs in the Pacific Ocean, from Bali and the Philippines to the Pitcairn Islands and south to Lord Howe Island."
+    },
+    "source": "fishbase-steephead"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them, and the reef needs them.",
+      "full": "Least Concern. By eating algae, it does an important job for the reef."
+    },
+    "source": "fishbase-steephead"
+  },
+  "quiz": [
+    {
+      "id": "beak",
+      "ask": {
+        "easy": "What does a parrotfish do with its beak?",
+        "full": "What does a parrotfish use its beak for?"
+      },
+      "options": [
+        {
+          "easy": "It scrapes algae",
+          "full": "Scraping algae off the reef"
+        },
+        {
+          "easy": "It cracks nuts",
+          "full": "Cracking open nuts"
+        },
+        {
+          "easy": "It sings",
+          "full": "Making songs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is having its dinner.",
+        "full": "It is how the fish feeds."
+      },
+      "why": {
+        "easy": "The beak scrapes food from the reef.",
+        "full": "The beak is made of teeth, and is perfect for scraping."
+      },
+      "source": "nhm-parrotfish-sand"
+    },
+    {
+      "id": "sand",
+      "ask": {
+        "easy": "What do parrotfish help to make?",
+        "full": "What do parrotfish add to the reef?"
+      },
+      "options": [
+        {
+          "easy": "Ice",
+          "full": "Ice"
+        },
+        {
+          "easy": "Sand",
+          "full": "Sand"
+        },
+        {
+          "easy": "Bubbles",
+          "full": "Bubbles"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You can build castles with it.",
+        "full": "You find it on beaches."
+      },
+      "why": {
+        "easy": "They crunch rock, and it comes out as sand.",
+        "full": "Rock is ground up inside the fish and comes out as sand."
+      },
+      "source": "nhm-parrotfish-sand"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What happens to its teeth?",
+        "full": "How does a parrotfish cope with worn teeth?"
+      },
+      "options": [
+        {
+          "easy": "They fall out for good",
+          "full": "It stops eating"
+        },
+        {
+          "easy": "They turn to gold",
+          "full": "It borrows a shell"
+        },
+        {
+          "easy": "They keep growing",
+          "full": "Its teeth keep growing"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They get longer and longer.",
+        "full": "The worn part is always being replaced."
+      },
+      "why": {
+        "easy": "New tooth grows as the old bit wears away.",
+        "full": "They grow continuously to make up for the wear."
+      },
+      "source": "nhm-parrotfish-sand"
+    }
+  ],
+  "eats": ["algae"],
+  "traits": ["has fins", "has scales", "has a beak", "is blue", "lives in warm water"]
+}

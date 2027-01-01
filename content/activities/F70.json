@@ -1,0 +1,207 @@
+{
+  "label": {
+    "easy": "Made-up whales, drawn for this game",
+    "full": "These whales are invented. They were drawn for this game."
+  },
+  "how": {
+    "easy": "Look at the tail in the photo. Then find the same tail in the book.",
+    "full": "You have just photographed a tail. Find the same whale in the catalogue. The light and the angle may be different."
+  },
+  "photo": {
+    "easy": "Your photo",
+    "full": "Your photograph"
+  },
+  "book": {
+    "easy": "The whale book",
+    "full": "The whale catalogue"
+  },
+  "check": {
+    "easy": "Look for",
+    "full": "Compare these"
+  },
+  "features": [
+    {
+      "easy": "How much white is there?",
+      "full": "How much is white, and where?"
+    },
+    {
+      "easy": "What shape is the middle notch?",
+      "full": "Is the middle notch deep or shallow?"
+    },
+    {
+      "easy": "Is the back edge smooth or jagged?",
+      "full": "Is the back edge smooth, or does it have nicks?"
+    },
+    {
+      "easy": "Are there spots or scratches?",
+      "full": "Are there spots, rings or scratches?"
+    }
+  ],
+  "no": {
+    "easy": "Not that one. Look at",
+    "full": "That is a different whale. Compare"
+  },
+  "tail": {
+    "easy": "A whale’s tail",
+    "full": "Tail"
+  },
+  "whales": [
+    {
+      "id": "w1",
+      "name": {
+        "easy": "Pebble",
+        "full": "Pebble"
+      },
+      "white": 0.75,
+      "notch": 0.5,
+      "nicks": [],
+      "spots": [
+        [0.24, 0.5],
+        [0.31, 0.42],
+        [0.7, 0.46]
+      ],
+      "rake": [],
+      "edge": 0.1,
+      "clue": {
+        "easy": "Mostly white, with three dark spots and a smooth edge.",
+        "full": "Mostly white underneath, with three dark spots and a smooth back edge."
+      }
+    },
+    {
+      "id": "w2",
+      "name": {
+        "easy": "Midnight",
+        "full": "Midnight"
+      },
+      "white": 0,
+      "notch": 0.4,
+      "nicks": [
+        [0.18, 0.6],
+        [0.8, 0.4]
+      ],
+      "spots": [],
+      "rake": [],
+      "edge": 0.5,
+      "clue": {
+        "easy": "All black, with a nick on each side.",
+        "full": "Completely black, with one nick in each side of the back edge."
+      }
+    },
+    {
+      "id": "w3",
+      "name": {
+        "easy": "Comet",
+        "full": "Comet"
+      },
+      "white": 0.3,
+      "notch": 0.85,
+      "nicks": [],
+      "spots": [],
+      "rake": [
+        [0.66, 0.4],
+        [0.7, 0.43],
+        [0.74, 0.46]
+      ],
+      "edge": 0.3,
+      "clue": {
+        "easy": "White tips, a deep notch and three scratches.",
+        "full": "White only at the tips, with a very deep notch and three long scratches on the right."
+      }
+    },
+    {
+      "id": "w4",
+      "name": {
+        "easy": "Saltie",
+        "full": "Saltie"
+      },
+      "white": 0.75,
+      "notch": 0.3,
+      "nicks": [[0.3, 0.8]],
+      "spots": [],
+      "rake": [],
+      "edge": 0.8,
+      "clue": {
+        "easy": "Mostly white, with a big nick on the left.",
+        "full": "Mostly white, with one large nick on the left and a jagged edge."
+      }
+    },
+    {
+      "id": "w5",
+      "name": {
+        "easy": "Lantern",
+        "full": "Lantern"
+      },
+      "white": 0.3,
+      "notch": 0.4,
+      "nicks": [],
+      "spots": [
+        [0.38, 0.36],
+        [0.62, 0.36]
+      ],
+      "rake": [],
+      "edge": 0.6,
+      "clue": {
+        "easy": "White tips, and two pale rings near the middle.",
+        "full": "White tips, and a pale ring on each side of the middle."
+      }
+    },
+    {
+      "id": "w6",
+      "name": {
+        "easy": "Inky",
+        "full": "Inky"
+      },
+      "white": 0,
+      "notch": 0.9,
+      "nicks": [],
+      "spots": [],
+      "rake": [
+        [0.22, 0.42],
+        [0.27, 0.4]
+      ],
+      "edge": 0.15,
+      "clue": {
+        "easy": "All black, with a deep notch and two scratches.",
+        "full": "Completely black, with a very deep notch and two scratches on the left."
+      }
+    }
+  ],
+  "yes": {
+    "easy": "Yes! It is the same whale. Welcome back!",
+    "full": "A match. That whale has been seen again."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Humpbacks lift their tails when they dive. That is the time to take a photo.",
+        "full": "A humpback usually lifts its tail as it starts a deep dive, showing the underside. That is the moment to take a photograph."
+      },
+      "source": "b-juneau-flukes",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "No two tails are the same. The marks and scars show who it is.",
+        "full": "The colour patterns and scars on the tail are different for every whale, so they work like a fingerprint."
+      },
+      "source": "w-humpback",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The bumps along the back edge stay nearly the same all its life.",
+        "full": "The peaks and dips along the back edge tend to last all through a whale’s life, so scientists check those when a photo is dark."
+      },
+      "source": "b-juneau-flukes",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "People share photos with scientists. A computer helps to find the match.",
+        "full": "Anyone can send a tail photo to the Happywhale project, where a computer program compares it with those already known. That shows where each whale has travelled."
+      },
+      "source": "b-juneau-flukes",
+      "fact": true
+    }
+  ]
+}

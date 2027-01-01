@@ -1,0 +1,199 @@
+{
+  "id": "horn-shark",
+  "name": "Horn shark",
+  "species": "Heterodontus francisci",
+  "site": "kelp",
+  "group": "shark or ray",
+  "size": {
+    "metres": 0.95,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 1 metre long. That is as long as a guitar.",
+      "full": "It typically measures about 1 metre long."
+    },
+    "source": "wikipedia-horn-shark"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [4, 20],
+    "speed": 0.5,
+    "shy": 1.5,
+    "hugsBottom": true,
+    "special": ["hide", "rest"],
+    "night": {
+      "style": "patrol",
+      "special": ["feed"]
+    }
+  },
+  "look": {
+    "easy": "It is brown with dark spots. It has a bump over each eye and a spine in each back fin.",
+    "full": "A brown, spotted shark with a blunt head, a ridge over each eye and a strong spine in front of each back fin."
+  },
+  "hint": {
+    "easy": "Look in dark holes for a spotty shark with bumps over its eyes.",
+    "full": "Look under ledges and in caves for a spotted shark with ridges over its eyes."
+  },
+  "facts": [
+    {
+      "id": "egg",
+      "text": {
+        "easy": "The mother lays an egg shaped like a screw. She pushes it into a crack.",
+        "full": "Females lay eggs in cases shaped like a screw, and wedge them into cracks."
+      },
+      "source": "wikipedia-horn-shark"
+    },
+    {
+      "id": "home",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It goes back to the same place to rest each day.",
+        "full": "It has a small home area, and often returns to the same shelter."
+      },
+      "source": "wikipedia-horn-shark"
+    },
+    {
+      "id": "crunch",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It crunches hard shells with strong teeth at the back of its mouth.",
+        "full": "It crushes sea urchins, crabs and snails with its strong jaws."
+      },
+      "source": "wikipedia-horn-shark"
+    },
+    {
+      "id": "spine",
+      "text": {
+        "easy": "The spines on its back make it hard to swallow.",
+        "full": "Its tough skin and spines protect it. An angel shark was filmed as it spat out a young horn shark."
+      },
+      "source": "wikipedia-horn-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats sea urchins, crabs and snails.",
+      "full": "It eats molluscs, sea urchins, crustaceans and small fish."
+    },
+    "source": "wikipedia-horn-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast of California and Mexico.",
+      "full": "It lives only off the west coast of North America, from California to the Gulf of California."
+    },
+    "source": "wikipedia-horn-shark"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-horn-shark"
+  },
+  "quiz": [
+    {
+      "id": "egg",
+      "ask": {
+        "easy": "What shape is its egg?",
+        "full": "What shape is its egg?"
+      },
+      "options": [
+        {
+          "easy": "A screw",
+          "full": "A screw"
+        },
+        {
+          "easy": "A ball",
+          "full": "A ball"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It can be stuck into a crack.",
+        "full": "It can be stuck into a crack."
+      },
+      "why": {
+        "easy": "The egg looks like a screw.",
+        "full": "The egg looks like a screw."
+      },
+      "source": "wikipedia-horn-shark"
+    },
+    {
+      "id": "night",
+      "ask": {
+        "easy": "When does it eat?",
+        "full": "When does it eat?"
+      },
+      "options": [
+        {
+          "easy": "At night",
+          "full": "At night"
+        },
+        {
+          "easy": "At breakfast time",
+          "full": "At breakfast time"
+        },
+        {
+          "easy": "At noon",
+          "full": "At noon"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It sleeps by day.",
+        "full": "It sleeps by day."
+      },
+      "why": {
+        "easy": "It comes out at night.",
+        "full": "It comes out at night."
+      },
+      "source": "adw-heterodontus-francisci"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "Where are its “horns”?",
+        "full": "Where are its “horns”?"
+      },
+      "options": [
+        {
+          "easy": "Over its eyes",
+          "full": "Over its eyes"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        },
+        {
+          "easy": "On its belly",
+          "full": "On its belly"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its face.",
+        "full": "Look at its face."
+      },
+      "why": {
+        "easy": "It has a bump over each eye.",
+        "full": "It has a bump over each eye."
+      },
+      "source": "wikipedia-horn-shark"
+    }
+  ],
+  "eats": ["purple-sea-urchin", "crab", "snail", "small fish"],
+  "traits": ["has fins", "has spots", "lays eggs", "lives on the bottom", "lives in cool water"],
+  "night": {
+    "text": {
+      "easy": "It sleeps in a hole by day, and comes out at night to eat.",
+      "full": "It hides in caves and crevices by day, and comes out at night to feed."
+    },
+    "source": "adw-heterodontus-francisci"
+  }
+}

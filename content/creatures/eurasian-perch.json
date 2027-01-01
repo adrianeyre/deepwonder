@@ -1,0 +1,194 @@
+{
+  "id": "eurasian-perch",
+  "name": "Eurasian perch",
+  "species": "Perca fluviatilis",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.25,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 25 cm long. Very old ones can be twice as long.",
+      "full": "It is usually about 25 centimetres long. The longest grow to 60 centimetres."
+    },
+    "source": "m-fishbase-perch"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 9,
+    "depth": [4, 12],
+    "speed": 0.7,
+    "shy": 1.8,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a green fish with dark stripes and orange fins. The fin on its back has spikes.",
+    "full": "A greenish fish with dark bars down its sides, orange-red lower fins and a tall, spiny fin on its back."
+  },
+  "hint": {
+    "easy": "Look in the shallow water for dark stripes and orange fins.",
+    "full": "Look in the shallows for a small group of striped fish with bright orange fins."
+  },
+  "facts": [
+    {
+      "id": "bays",
+      "text": {
+        "easy": "In this lake it lives in the shallow bays.",
+        "full": "In Lake Baikal it lives in the bays and shallow water near the shore, and not in the deep, open lake."
+      },
+      "source": "m-baikal-atlas-fish"
+    },
+    {
+      "id": "hunt",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It looks for food most of all when the sun comes up and goes down.",
+        "full": "It feeds by day, and most of all around sunrise and sunset."
+      },
+      "source": "m-fishbase-perch"
+    },
+    {
+      "id": "ribbon",
+      "text": {
+        "easy": "It lays its eggs in a long white ribbon.",
+        "full": "The female lays her eggs in a white ribbon up to one metre long, over water plants or sunken branches."
+      },
+      "source": "m-wikipedia-european-perch"
+    },
+    {
+      "id": "bars",
+      "text": {
+        "easy": "It has dark stripes down its sides.",
+        "full": "It has five to eight dark bars on each side, and a black spot at the back of its first fin."
+      },
+      "source": "m-fishbase-perch"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "It can live for more than 20 years.",
+        "full": "A perch can live for up to 22 years."
+      },
+      "source": "m-fishbase-perch"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Small ones eat tiny animals. Bigger ones eat fish too.",
+      "full": "Young perch eat plankton and small animals of the lake bed. Once they are about 12 centimetres long, they often eat fish."
+    },
+    "source": "m-fishbase-perch"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in lakes and rivers in Europe and the north of Asia.",
+      "full": "It lives in fresh water across Europe and northern Asia, as far as the Kolyma River in Siberia."
+    },
+    "source": "m-wikipedia-european-perch"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots of them.",
+      "full": "Least Concern. It is common, and people have also taken it to other countries, where it can harm local fish."
+    },
+    "source": "m-fishbase-perch"
+  },
+  "quiz": [
+    {
+      "id": "where",
+      "ask": {
+        "easy": "Where in the lake does it live?",
+        "full": "Where in Lake Baikal do perch live?"
+      },
+      "options": [
+        {
+          "easy": "At the deepest bottom",
+          "full": "In the deepest part"
+        },
+        {
+          "easy": "In shallow bays",
+          "full": "In bays and near the shore"
+        },
+        {
+          "easy": "On top of the ice",
+          "full": "In the middle of the open lake"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is near the edge of the lake.",
+        "full": "You do not need to dive deep."
+      },
+      "why": {
+        "easy": "It lives in the shallow bays.",
+        "full": "It lives in bays and shallow water near the shore."
+      },
+      "source": "m-baikal-atlas-fish"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "What do its eggs look like?",
+        "full": "How does a perch lay its eggs?"
+      },
+      "options": [
+        {
+          "easy": "A long white ribbon",
+          "full": "In a long white ribbon"
+        },
+        {
+          "easy": "A red ball",
+          "full": "One at a time, in a ball of mud"
+        },
+        {
+          "easy": "A green box",
+          "full": "In a hard green case"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You could tie a bow with one.",
+        "full": "Think of something used to wrap a present."
+      },
+      "why": {
+        "easy": "They come in a long white ribbon.",
+        "full": "They are joined in a ribbon that can be a metre long."
+      },
+      "source": "m-wikipedia-european-perch"
+    },
+    {
+      "id": "time",
+      "ask": {
+        "easy": "When does it eat the most?",
+        "full": "When does a perch feed the most?"
+      },
+      "options": [
+        {
+          "easy": "At midnight",
+          "full": "In the middle of the night"
+        },
+        {
+          "easy": "When it rains",
+          "full": "Whenever it rains"
+        },
+        {
+          "easy": "When the sun rises and sets",
+          "full": "Around sunrise and sunset"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The sky can be pink then.",
+        "full": "Look at the sky: it may be red or pink."
+      },
+      "why": {
+        "easy": "It eats most when the sun comes up and goes down.",
+        "full": "It feeds most around sunrise and sunset."
+      },
+      "source": "m-fishbase-perch"
+    }
+  ],
+  "eats": ["small fish", "zooplankton", "insects"],
+  "traits": ["has fins", "has scales", "has stripes", "lives in fresh water"]
+}

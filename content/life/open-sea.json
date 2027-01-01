@@ -1,0 +1,782 @@
+[
+  {
+    "kind": "animal",
+    "id": "shortfin-mako",
+    "name": "Shortfin mako",
+    "species": "Isurus oxyrinchus",
+    "site": "bluewater",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF had 21 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: it swims from the surface to 150 m, normally far from land.",
+      "source": "l-gbif-shortfin-mako"
+    },
+    "size": {
+      "metres": 2.8,
+      "measure": "long",
+      "source": "b-mako"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/74638241",
+        "checked": "Whole outline from the side: pointed snout, upright first fin, tiny second fins, crescent tail and the sharp line between blue and white"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/70551905",
+        "checked": "Head: large black eye, long gill slits and narrow teeth that show"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/6387367",
+        "checked": "Slender body and the keel in front of the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [2, 140],
+      "speed": 2.6,
+      "shy": 3
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.95
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "oceanic-whitetip-shark",
+    "name": "Oceanic whitetip shark",
+    "species": "Carcharhinus longimanus",
+    "site": "bluewater",
+    "group": "shark or ray",
+    "lives": {
+      "note": "GBIF had 27 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: it stays mostly in the top 150 m of deep, open sea. It is rare today, so it is not there on every Dive.",
+      "source": "l-gbif-oceanic-whitetip-shark"
+    },
+    "size": {
+      "metres": 2.5,
+      "measure": "long",
+      "source": "l-wikipedia-oceanic-whitetip-shark"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/21906877",
+        "checked": "Long front fins, large rounded first fin and mottled white tips"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/247871325",
+        "checked": "Outline from the side and the place of every fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/93749300",
+        "checked": "Shape and white tip of the first fin and of the front fins"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [2, 140],
+      "speed": 1.4,
+      "shy": 1,
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.65
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "porbeagle",
+    "name": "Porbeagle",
+    "species": "Lamna nasus",
+    "site": "bluewater",
+    "group": "shark or ray",
+    "lives": {
+      "note": "Wikipedia: the southern edge of its range in the North Atlantic runs through the Azores and Madeira, and it can be anywhere from the surface to 1,360 m. GBIF has a single record in a box round the Azores, so it is rare here and keeps to cooler, deeper water.",
+      "source": "l-wikipedia-porbeagle"
+    },
+    "size": {
+      "metres": 2.5,
+      "measure": "long",
+      "source": "l-wikipedia-porbeagle"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/24800542",
+        "checked": "Stout body, first fin over the front fins, and the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/152685937",
+        "checked": "Outline from the side, dark eye and white belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/196758043",
+        "checked": "Pointed snout, gill slits and the height of the first fin"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [40, 300],
+      "speed": 1.8,
+      "shy": 3,
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.85
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "leatherback-turtle",
+    "name": "Leatherback turtle",
+    "species": "Dermochelys coriacea",
+    "site": "bluewater",
+    "group": "reptile",
+    "lives": {
+      "note": "GBIF had 359 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. It feeds in the open sea and dives deep, and comes up to breathe.",
+      "source": "l-gbif-leatherback-turtle"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "long",
+      "source": "c-leatherback"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/247854737",
+        "checked": "Whole body from the side: ridges, head, long front flippers and pale spots"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/337795652",
+        "checked": "Back seen from above: ridges, small irregular pale spots and the shape of the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/244918310",
+        "checked": "Head and flippers from the front"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [1, 120],
+      "speed": 0.9,
+      "shy": 2,
+      "breath": 75
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.28
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "atlantic-bluefin-tuna",
+    "name": "Atlantic bluefin tuna",
+    "species": "Thunnus thynnus",
+    "site": "bluewater",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF had 70 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. FishBase: usually between the surface and 100 m, in schools in the open sea.",
+      "source": "l-gbif-atlantic-bluefin-tuna"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "long",
+      "source": "l-fishbase-thunnus-thynnus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/161933338",
+        "checked": "Outline from the side, sickle-shaped fins and finlets"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/102691134",
+        "checked": "Deep body, short front fin, dark keel and silver side"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/88446846",
+        "checked": "Fish in a school: yellow finlets and the shape of the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 10,
+      "depth": [3, 100],
+      "speed": 2.9,
+      "shy": 4
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "swordfish",
+    "name": "Swordfish",
+    "species": "Xiphias gladius",
+    "site": "bluewater",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF had 46 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: from near the surface to 550 m. By day it is mostly deep, so its band starts lower down.",
+      "source": "l-gbif-swordfish"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "long",
+      "source": "l-wikipedia-swordfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/198457210",
+        "checked": "Whole outline: bill, eye, tall first fin, anal fin and wide tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/441927444",
+        "checked": "Living fish from the side: colours, low front fins and the curve of the tail"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [15, 350],
+      "speed": 2.6,
+      "shy": 4,
+      "rare": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.95
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sei-whale",
+    "name": "Sei whale",
+    "species": "Balaenoptera borealis",
+    "site": "bluewater",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF had 3,179 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: whales tagged off Faial in the Azores went on to the Labrador Sea. It makes fairly shallow dives.",
+      "source": "l-gbif-sei-whale"
+    },
+    "size": {
+      "metres": 14.5,
+      "measure": "long",
+      "source": "l-wikipedia-sei-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/17988257",
+        "checked": "Head at the surface: single ridge, line of the mouth and grooves"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/51082524",
+        "checked": "Whole body from above: slim outline, place of the back fin and tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/17988240",
+        "checked": "Tall, hooked back fin"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 1,
+      "depth": [2, 120],
+      "speed": 2.4,
+      "shy": 6,
+      "breath": 90,
+      "seasons": ["spring", "summer"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.2
+    },
+    "when": {
+      "note": "About 9 in 10 of the dated GBIF records round the Azores are from April to September, while the whales are on their way north. The game shows it in spring and summer.",
+      "source": "l-gbif-sei-whale"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "short-finned-pilot-whale",
+    "name": "Short-finned pilot whale",
+    "species": "Globicephala macrorhynchus",
+    "site": "bluewater",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF had 3,754 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: average dives go to about 700 m, and it rests at the surface between them.",
+      "source": "l-gbif-short-finned-pilot-whale"
+    },
+    "size": {
+      "metres": 4.8,
+      "measure": "long",
+      "source": "l-wikipedia-short-finned-pilot-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/172077737",
+        "checked": "Whole body from the side: round head, wide back fin far forward and flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/573223",
+        "checked": "Shape of the back fin and of the head"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/3152173",
+        "checked": "Bulging head and the short line of the mouth"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [1, 200],
+      "speed": 1.6,
+      "shy": 3,
+      "breath": 70,
+      "group": true
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.38
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "striped-dolphin",
+    "name": "Striped dolphin",
+    "species": "Stenella coeruleoalba",
+    "site": "bluewater",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF had 4,137 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: it feeds anywhere in the water where there is prey, and can dive to 700 m.",
+      "source": "l-gbif-striped-dolphin"
+    },
+    "size": {
+      "metres": 2.3,
+      "measure": "long",
+      "source": "l-wikipedia-striped-dolphin"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/202798040",
+        "checked": "Dark stripe from the eye to the tail, stripe to the flipper, and white belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/202018023",
+        "checked": "Pale stroke towards the back fin, and the dark back"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/9394147",
+        "checked": "Outline under water: beak, back fin and flippers"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 8,
+      "depth": [1, 60],
+      "speed": 2.8,
+      "shy": 2,
+      "breath": 50,
+      "group": true,
+      "special": ["leap"]
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.95
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "false-killer-whale",
+    "name": "False killer whale",
+    "species": "Pseudorca crassidens",
+    "site": "bluewater",
+    "group": "mammal",
+    "lives": {
+      "note": "GBIF had 1,541 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: a deep diver of the open sea that lives in close groups.",
+      "source": "l-gbif-false-killer-whale"
+    },
+    "size": {
+      "metres": 4.8,
+      "measure": "long",
+      "source": "l-wikipedia-false-killer-whale"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/14003994",
+        "checked": "Head: long line of the mouth and place of the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/148239231",
+        "checked": "Whole bodies from the side: slender outline, back fin and depth of the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/229082685",
+        "checked": "Flipper with its elbow"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [1, 150],
+      "speed": 2.2,
+      "shy": 3,
+      "breath": 60,
+      "group": true,
+      "rare": true
+    },
+    "look": {
+      "motion": "heave",
+      "beat": 0.42
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "by-the-wind-sailor",
+    "name": "By-the-wind sailor",
+    "species": "Velella velella",
+    "site": "bluewater",
+    "group": "cnidarian",
+    "lives": {
+      "note": "GBIF had 19 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: it lives right at the surface, where wind on its sail moves it. It drifts in crowds.",
+      "source": "l-gbif-by-the-wind-sailor"
+    },
+    "size": {
+      "metres": 0.06,
+      "measure": "long",
+      "source": "l-wikipedia-velella"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/1739470",
+        "checked": "Deep blue skirt, rings in the float, and the clear sail set slantwise"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/300432105",
+        "checked": "How it floats: a flat disc on the water with the sail standing up"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s12526-021-01233-5",
+        "checked": "Figures 1b and 2a: oval disc, colours, and the sail seen from above and from the side"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 40,
+      "depth": [0, 1],
+      "speed": 0.15,
+      "shy": 0.2,
+      "floats": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "corys-shearwater",
+    "name": "Cory's shearwater",
+    "species": "Calonectris borealis",
+    "site": "bluewater",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF had 68,157 records in a box round the Azores (25 to 34 degrees west, 34 to 41 north) when this was checked. Wikipedia: it breeds in the Azores. It glides low over the open sea.",
+      "source": "l-gbif-corys-shearwater"
+    },
+    "size": {
+      "metres": 1.19,
+      "measure": "wide",
+      "source": "l-wikipedia-corys-shearwater"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/312408035",
+        "checked": "White belly and underwing with a dark edge and dark tip, and the yellow bill"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/92953741",
+        "checked": "Back and upper wing: grey-brown with darker outer feathers"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/207016730",
+        "checked": "Outline in flight: long, narrow, bent wings and a short tail"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 5,
+      "depth": [0, 1],
+      "speed": 8,
+      "shy": 3,
+      "air": [1.5, 9],
+      "seasons": ["spring", "summer", "autumn"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 1.1
+    },
+    "when": {
+      "note": "Nearly all of the dated GBIF records round the Azores are from March to October, and hardly any are from December and January. It leaves for the winter.",
+      "source": "l-gbif-corys-shearwater"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "planehead-filefish",
+    "name": "Planehead filefish",
+    "species": "Stephanolepis hispidus",
+    "site": "sargasso",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF had 15 records in the western Sargasso Sea and round Bermuda (50 to 74 degrees west, 20 to 34 north) when this was checked. One GBIF record tells of about 50 of them in floating Sargassum over deep water. Wikipedia: often among Sargassum, usually about 17 cm long. Those in the weed are young, so the game shows a smaller one.",
+      "source": "l-gbif-planehead-filefish"
+    },
+    "size": {
+      "metres": 0.09,
+      "measure": "long",
+      "source": "l-wikipedia-planehead-filefish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/134554880",
+        "checked": "Pale fish with dark blotches in seaweed: outline and pattern"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/195416",
+        "checked": "Outline, spine over the eye, fins and fan tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/365304158",
+        "checked": "Shape of the snout, belly flap and eye"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 7,
+      "depth": [0.3, 3],
+      "speed": 0.25,
+      "shy": 0.7
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "grey-triggerfish",
+    "name": "Grey triggerfish",
+    "species": "Balistes capriscus",
+    "site": "sargasso",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF had 32 records in the western Sargasso Sea and round Bermuda (50 to 74 degrees west, 20 to 34 north) when this was checked. Wikipedia: the young live among floating Sargassum and leave it for the seabed in the autumn, at about 15 cm. The game shows a young one in the weed.",
+      "source": "l-gbif-grey-triggerfish"
+    },
+    "size": {
+      "metres": 0.13,
+      "measure": "long",
+      "source": "l-wikipedia-grey-triggerfish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/280000513",
+        "checked": "Outline from the side, first spine, blue edges of the fins and plate-like scales"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/54970656",
+        "checked": "Tail with long tips, tall soft fins and grey colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/176938427",
+        "checked": "Blue marks on the fins and the shape of the head"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [0.4, 4],
+      "speed": 0.35,
+      "shy": 0.9
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sargassum-nudibranch",
+    "name": "Sargassum nudibranch",
+    "species": "Scyllaea pelagica",
+    "site": "sargasso",
+    "group": "mollusc",
+    "lives": {
+      "note": "GBIF had 35 records in the western Sargasso Sea and round Bermuda (50 to 74 degrees west, 20 to 34 north) when this was checked. Wikipedia: it spends its life among floating Sargassum. It grows to about 10 cm, and the game shows one of half that size.",
+      "source": "l-gbif-sargassum-nudibranch"
+    },
+    "size": {
+      "metres": 0.05,
+      "measure": "long",
+      "source": "l-wikipedia-scyllaea-pelagica"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/1094599",
+        "checked": "Outline from the side: flaps on the back and at the head, with ragged edges"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/1094602",
+        "checked": "How it lies in the weed, white flecks and blue dots"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/869961",
+        "checked": "Yellow-brown colours and flaps from above"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 6,
+      "depth": [0.1, 1.2],
+      "speed": 0.04,
+      "shy": 0.2,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.25
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sargassum-shrimp",
+    "name": "Sargassum shrimp",
+    "species": "Latreutes fucorum",
+    "site": "sargasso",
+    "group": "crustacean",
+    "lives": {
+      "note": "GBIF had 51 records in the western Sargasso Sea and round Bermuda (50 to 74 degrees west, 20 to 34 north) when this was checked. SeaLifeBase gives a depth of 0 to 2 m, and Wikipedia says that it lives with the floating kinds of Sargassum.",
+      "source": "l-gbif-sargassum-shrimp"
+    },
+    "size": {
+      "metres": 0.019,
+      "measure": "long",
+      "source": "l-wikipedia-latreutes-fucorum"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/120452009",
+        "checked": "Slender outline from above, long blade in front of the eyes, blue dots and tail fan"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/37752211",
+        "checked": "White patches, blue dots and orange-brown colour from the side"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/311748931",
+        "checked": "Shape and pattern on the weed"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 14,
+      "depth": [0.1, 1.2],
+      "speed": 0.06,
+      "shy": 0.3,
+      "special": ["hide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.7
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "blue-dragon",
+    "name": "Blue dragon",
+    "species": "Glaucus atlanticus",
+    "site": "sargasso",
+    "group": "mollusc",
+    "lives": {
+      "note": "Helm (2021) collected it at the surface of the Sargasso Sea off Bermuda in March 2020. It floats upside down, with its foot at the top.",
+      "source": "l-helm-2021-neuston"
+    },
+    "size": {
+      "metres": 0.03,
+      "measure": "long",
+      "source": "l-wikipedia-glaucus-atlanticus"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/350614593",
+        "checked": "Whole animal from above: number, place and shape of the fans, and the dark bands"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/12393388",
+        "checked": "Colours of the fingers, from silver to dark blue"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s12526-021-01233-5",
+        "checked": "Figures 1c and 2a to 2c: silver underside, dark stripes and how it hangs at the surface"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 5,
+      "depth": [0, 1],
+      "speed": 0.05,
+      "shy": 0.2,
+      "floats": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.25
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "violet-sea-snail",
+    "name": "Violet sea snail",
+    "species": "Janthina janthina",
+    "site": "sargasso",
+    "group": "mollusc",
+    "lives": {
+      "note": "Helm (2021) collected it at the surface of the Sargasso Sea off Bermuda in March 2020. Wikipedia: its shell is up to 4 cm wide, and it hangs upside down from bubbles. The size here is the length of the raft, with a shell of about 3.5 cm.",
+      "source": "l-helm-2021-neuston"
+    },
+    "size": {
+      "metres": 0.06,
+      "measure": "long",
+      "source": "l-wikipedia-janthina-janthina"
+    },
+    "references": [
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Janthina_janthina.jpg",
+        "checked": "Drawing of the living animal: raft of bubbles, head, and how the shell hangs below it"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Janthina.jpg",
+        "checked": "Clear bubbles beside a violet shell with a paler middle"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s12526-021-01233-5",
+        "checked": "Figures 1e and 2d: a living one hanging from its raft with the pale side down"
+      }
+    ],
+    "behaviour": {
+      "style": "drift",
+      "count": 7,
+      "depth": [0.02, 0.08],
+      "speed": 0.05,
+      "shy": 0.2
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.25
+    }
+  }
+]

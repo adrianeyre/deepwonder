@@ -1,0 +1,185 @@
+{
+  "id": "omul",
+  "name": "Omul",
+  "species": "Coregonus migratorius",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.37,
+    "measure": "long",
+    "text": {
+      "easy": "It is a bit longer than a ruler.",
+      "full": "Adults average 36 to 38 centimetres long."
+    },
+    "source": "wikipedia-omul"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 36,
+    "depth": [30, 300],
+    "speed": 1,
+    "shy": 2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is slim and silver. Its back is darker.",
+    "full": "A slender fish with light silver sides and a darker back."
+  },
+  "hint": {
+    "easy": "Look for lots of slim, silver fish swimming together.",
+    "full": "Look for a shoal of slim, silver fish away from the lake bed."
+  },
+  "facts": [
+    {
+      "id": "family",
+      "text": {
+        "easy": "It is a cousin of the salmon.",
+        "full": "It is a whitefish, which belongs to the salmon family."
+      },
+      "source": "wikipedia-omul"
+    },
+    {
+      "id": "river",
+      "text": {
+        "easy": "In autumn it swims up rivers to lay its eggs.",
+        "full": "In autumn it leaves the lake and swims up rivers to lay its eggs. Some travel up to 580 kilometres."
+      },
+      "source": "wikipedia-omul"
+    },
+    {
+      "id": "shoal",
+      "behaviour": "school",
+      "text": {
+        "easy": "Omul swim together to look for food.",
+        "full": "Omul gather in shoals, and move up and down in the water to find food."
+      },
+      "source": "wikipedia-omul"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals and small fish.",
+      "full": "It eats mainly zooplankton and smaller fish."
+    },
+    "source": "wikipedia-omul"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Lake Baikal.",
+      "full": "It lives only in Lake Baikal, and enters nearby rivers to lay its eggs."
+    },
+    "source": "wikipedia-omul"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "People caught too many, so fishing had to stop for a while. That is helping.",
+      "full": "Listed as Least Concern, but overfishing caused a sharp fall. A ban on commercial fishing in the lake seems to have steadied the numbers."
+    },
+    "source": "wikipedia-omul"
+  },
+  "quiz": [
+    {
+      "id": "trip",
+      "ask": {
+        "easy": "Where does it go to lay its eggs?",
+        "full": "Where do omul travel in autumn?"
+      },
+      "options": [
+        {
+          "easy": "Up a river",
+          "full": "Up rivers to lay eggs"
+        },
+        {
+          "easy": "To the sea",
+          "full": "To the sea to feed"
+        },
+        {
+          "easy": "Under a tree",
+          "full": "To the deepest part to sleep"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The water there flows.",
+        "full": "Think of salmon."
+      },
+      "why": {
+        "easy": "It swims up rivers.",
+        "full": "It swims up rivers to lay its eggs."
+      },
+      "source": "wikipedia-omul"
+    },
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Which fish is its cousin?",
+        "full": "To which fish family does it belong?"
+      },
+      "options": [
+        {
+          "easy": "The seahorse",
+          "full": "The seahorse family"
+        },
+        {
+          "easy": "The salmon",
+          "full": "The salmon family"
+        },
+        {
+          "easy": "The shark",
+          "full": "The shark family"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "This cousin swims up rivers too.",
+        "full": "This cousin swims up rivers too."
+      },
+      "why": {
+        "easy": "They belong to one family.",
+        "full": "It is a whitefish in the salmon family."
+      },
+      "source": "wikipedia-omul"
+    },
+    {
+      "id": "look",
+      "ask": {
+        "easy": "What does it look like?",
+        "full": "What does it look like?"
+      },
+      "options": [
+        {
+          "easy": "Round and red",
+          "full": "Round and red"
+        },
+        {
+          "easy": "Flat and blue",
+          "full": "Flat and blue"
+        },
+        {
+          "easy": "Slim and silver",
+          "full": "Slim and silver"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is shiny.",
+        "full": "It is shiny."
+      },
+      "why": {
+        "easy": "Its sides are silver.",
+        "full": "It has silver sides and a darker back."
+      },
+      "source": "wikipedia-omul"
+    }
+  ],
+  "eats": ["zooplankton", "small fish"],
+  "traits": [
+    "has fins",
+    "has scales",
+    "is silver",
+    "lives in fresh water",
+    "lives in cold water",
+    "lives in groups"
+  ]
+}

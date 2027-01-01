@@ -1,0 +1,132 @@
+{
+  "deep-2-obis-histioteuthis-reversa": {
+    "title": "Histioteuthis reversa: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Histioteuthis+reversa&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-slb-histioteuthis": {
+    "title": "Histioteuthis reversa",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Histioteuthis-reversa.html"
+  },
+  "deep-2-obis-teuthowenia-megalops": {
+    "title": "Teuthowenia megalops: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Teuthowenia+megalops&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-w-teuthowenia-megalops": {
+    "title": "Teuthowenia megalops",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Teuthowenia_megalops"
+  },
+  "deep-2-w-bigfin": {
+    "title": "Bigfin squid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bigfin_squid"
+  },
+  "deep-2-obis-vitreledonella": {
+    "title": "Vitreledonella richardi: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Vitreledonella+richardi&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-springer-vitreledonella": {
+    "title": "First record of the glass octopus Vitreledonella richardi from the Arabian Sea",
+    "publisher": "Marine Biodiversity Records (Springer)",
+    "url": "https://link.springer.com/article/10.1186/s41200-016-0041-6"
+  },
+  "deep-2-obis-periphylla": {
+    "title": "Periphylla periphylla: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Periphylla+periphylla&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-slb-periphylla": {
+    "title": "Periphylla periphylla, helmet jelly",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Periphylla-periphylla.html"
+  },
+  "deep-2-obis-atolla": {
+    "title": "Atolla wyvillei: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Atolla+wyvillei&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-w-atolla": {
+    "title": "Atolla wyvillei",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Atolla_wyvillei"
+  },
+  "deep-2-obis-kolga": {
+    "title": "Kolga hyalina: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Kolga+hyalina&geometry=POLYGON%28%28-85+10%2C-20+10%2C-20+80%2C-85+80%2C-85+10%29%29&size=400"
+  },
+  "deep-2-plos-kolga": {
+    "title": "Deep-sea megabenthos communities of the Eurasian Central Arctic are influenced by ice-cover and sea-ice algal falls",
+    "publisher": "PLOS ONE",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0211009"
+  },
+  "deep-2-obis-enypniastes": {
+    "title": "Enypniastes eximia: records in the Gulf of Mexico and the western Caribbean, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Enypniastes+eximia&geometry=POLYGON%28%28-98+5%2C-75+5%2C-75+30%2C-98+30%2C-98+5%29%29&size=400"
+  },
+  "deep-2-w-enypniastes": {
+    "title": "Enypniastes",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Enypniastes"
+  },
+  "deep-2-obis-aristaeopsis": {
+    "title": "Aristaeopsis edwardsiana: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Aristaeopsis+edwardsiana&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-slb-aristaeopsis": {
+    "title": "Aristaeopsis edwardsiana, scarlet shrimp",
+    "publisher": "SeaLifeBase",
+    "url": "https://www.sealifebase.se/summary/Aristaeopsis-edwardsiana.html"
+  },
+  "deep-2-obis-keratoisis": {
+    "title": "Keratoisis: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Keratoisis&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-mbari-bamboo": {
+    "title": "Bamboo coral",
+    "publisher": "Monterey Bay Aquarium Research Institute",
+    "url": "https://www.mbari.org/animal/bamboo-coral/"
+  },
+  "deep-2-obis-paragorgia": {
+    "title": "Paragorgia arborea: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Paragorgia+arborea&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-w-paragorgia": {
+    "title": "Paragorgia arborea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Paragorgia_arborea"
+  },
+  "deep-2-obis-pennatula": {
+    "title": "Pennatula aculeata: records in the western North Atlantic, with depths",
+    "publisher": "Ocean Biodiversity Information System (OBIS)",
+    "url": "https://api.obis.org/v3/occurrence?scientificname=Pennatula+aculeata&geometry=POLYGON%28%28-81+18%2C-50+18%2C-50+45%2C-81+45%2C-81+18%29%29&size=400"
+  },
+  "deep-2-mun-sea-pens": {
+    "title": "Skeletal growth ring microanalysis and growth rates in sea pens from the Laurentian Channel MPA, Newfoundland",
+    "publisher": "Memorial University of Newfoundland (thesis)",
+    "url": "https://memorial.scholaris.ca/server/api/core/bitstreams/609bbbc0-2102-4e6e-a2d1-9a68735586ce/content"
+  },
+  "deep-2-griffith-seeps": {
+    "title": "Shell Carbon Isotope Indicators of Metabolic Activity in the Deep-Sea Mussel Bathymodiolus childressi",
+    "publisher": "Griffith University research repository (Riekenberg and others)",
+    "url": "https://research-repository.griffith.edu.au/server/api/core/bitstreams/332239fb-e909-4ac9-9ff6-7a5b97c54f1b/content"
+  },
+  "deep-2-w-brine": {
+    "title": "Brine pool",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brine_pool"
+  },
+  "deep-2-blake-ridge": {
+    "title": "Surficial hydrocarbon seep infauna from the Blake Ridge (Atlantic Ocean, 2150 m) and the Gulf of Mexico (690-2240 m)",
+    "publisher": "Marine Ecology Progress Series (Robinson and others, 2004)",
+    "url": "https://levin.ucsd.edu/publications/RobinsonEtAl2004b.pdf"
+  }
+}

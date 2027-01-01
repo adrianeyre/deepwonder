@@ -1,0 +1,39 @@
+{
+  "id": "sargasso",
+  "name": "Sargasso Sea",
+  "place": "North Atlantic Ocean",
+  "release": "1.0",
+  "position": [-60, 28],
+  "ways": ["scuba", "snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "abyss",
+    "seed": 157,
+    "half": 90,
+    "shallow": 200,
+    "deep": 240
+  },
+  "depthScale": [
+    [30, 30],
+    [240, 5000]
+  ],
+  "water": {
+    "colour": "#0a4f86",
+    "visibility": 50,
+    "sky": "sun"
+  },
+  "flora": [
+    {
+      "kind": "sargassum",
+      "count": 260,
+      "depth": [0, 1]
+    }
+  ],
+  "props": ["reference"],
+  "sound": "open",
+  "about": {
+    "easy": "This sea has no beach. Golden seaweed floats on top and hides tiny animals.",
+    "full": "The only sea with no shore. Mats of floating golden seaweed shelter animals that are specially suited to living in it."
+  },
+  "source": "wikipedia-sargasso-sea"
+}

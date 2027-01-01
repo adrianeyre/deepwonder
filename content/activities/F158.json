@@ -1,0 +1,386 @@
+{
+  "how": {
+    "easy": "Put blocks in a list. Then press Run.",
+    "full": "Build a plan from blocks, and then run it. If the robot goes wrong, find the block to change."
+  },
+  "level": {
+    "easy": "Choose a task",
+    "full": "Choose a task"
+  },
+  "blocks": {
+    "f": {
+      "easy": "Forward",
+      "full": "Forward 1"
+    },
+    "l": {
+      "easy": "Turn left",
+      "full": "Turn left"
+    },
+    "r": {
+      "easy": "Turn right",
+      "full": "Turn right"
+    },
+    "p": {
+      "easy": "Take a sample",
+      "full": "Collect the sample"
+    },
+    "rep": {
+      "easy": "Repeat",
+      "full": "Repeat"
+    },
+    "end": {
+      "easy": "End of repeat",
+      "full": "End of repeat"
+    }
+  },
+  "times": {
+    "easy": "times",
+    "full": "times"
+  },
+  "plan": {
+    "easy": "Your plan",
+    "full": "Your plan"
+  },
+  "empty": {
+    "easy": "The plan is empty. Press a block to add it.",
+    "full": "The plan is empty. Choose a block to add it."
+  },
+  "add": {
+    "easy": "Add a block",
+    "full": "Add a block"
+  },
+  "here": {
+    "easy": "New blocks go here",
+    "full": "New blocks go here"
+  },
+  "put": {
+    "easy": "Add after this",
+    "full": "Add after this block"
+  },
+  "up": {
+    "easy": "Move up",
+    "full": "Move up"
+  },
+  "down": {
+    "easy": "Move down",
+    "full": "Move down"
+  },
+  "del": {
+    "easy": "Take out",
+    "full": "Remove"
+  },
+  "more": {
+    "easy": "One more time",
+    "full": "One more time"
+  },
+  "fewer": {
+    "easy": "One less time",
+    "full": "One time fewer"
+  },
+  "run": {
+    "easy": "Run",
+    "full": "Run"
+  },
+  "step": {
+    "easy": "One step",
+    "full": "One step"
+  },
+  "reset": {
+    "easy": "Back to the start",
+    "full": "Back to the start"
+  },
+  "clear": {
+    "easy": "Clear the plan",
+    "full": "Clear the plan"
+  },
+  "hint": {
+    "easy": "Hint",
+    "full": "Hint"
+  },
+  "next": {
+    "easy": "Next task",
+    "full": "Next task"
+  },
+  "used": {
+    "easy": "Blocks used",
+    "full": "Blocks used"
+  },
+  "fit": {
+    "easy": "Try to use no more than",
+    "full": "See if you can use no more than"
+  },
+  "bump": {
+    "easy": "Bump! There is a rock. Which block sent it there?",
+    "full": "The robot stopped safely at a rock. Look at the marked block: what should change?"
+  },
+  "edge": {
+    "easy": "The robot must stay in the light. Look at the marked block.",
+    "full": "That would leave the lit area, so the robot stopped. Look at the marked block."
+  },
+  "nothing": {
+    "easy": "There is no sample here. Look at the marked block.",
+    "full": "There is nothing to collect here. Look at the marked block."
+  },
+  "missed": {
+    "easy": "The robot stopped, but it is not on the flag yet.",
+    "full": "The plan ended before the robot reached the flag. What is missing?"
+  },
+  "samples": {
+    "easy": "It got to the flag! But a sample is still out there.",
+    "full": "It reached the flag, but there is still a sample to collect."
+  },
+  "good": {
+    "easy": "It worked!",
+    "full": "The plan works."
+  },
+  "long": {
+    "easy": "That plan is very long. Try fewer repeats.",
+    "full": "That plan never seems to end. Try fewer repeats."
+  },
+  "map": {
+    "easy": "The seabed seen from above. The robot, the rocks, the samples and the flag are on squares.",
+    "full": "A map of the seabed from above, in squares."
+  },
+  "at": {
+    "easy": "The robot is at",
+    "full": "Robot at"
+  },
+  "facing": {
+    "easy": "facing",
+    "full": "facing"
+  },
+  "dirs": [
+    {
+      "easy": "up",
+      "full": "up"
+    },
+    {
+      "easy": "right",
+      "full": "right"
+    },
+    {
+      "easy": "down",
+      "full": "down"
+    },
+    {
+      "easy": "left",
+      "full": "left"
+    }
+  ],
+  "flagAt": {
+    "easy": "Flag at",
+    "full": "Flag at"
+  },
+  "rocksAt": {
+    "easy": "Rocks at",
+    "full": "Rocks at"
+  },
+  "sampAt": {
+    "easy": "Samples at",
+    "full": "Samples at"
+  },
+  "colrow": {
+    "easy": "across and down",
+    "full": "given as squares across, then squares down"
+  },
+  "idea": {
+    "easy": "The idea",
+    "full": "The idea"
+  },
+  "levels": [
+    {
+      "name": {
+        "easy": "1. Straight on",
+        "full": "1. Straight on"
+      },
+      "intro": {
+        "easy": "A plan is a list. The robot does each thing in order.",
+        "full": "A program is a list of instructions. The robot follows them in order. This is called a sequence."
+      },
+      "hint": {
+        "easy": "Count the squares to the flag.",
+        "full": "Count the squares from the robot to the flag."
+      },
+      "w": 5,
+      "h": 3,
+      "start": [0, 1, 1],
+      "flag": [3, 1],
+      "rocks": [
+        [2, 0],
+        [3, 2]
+      ],
+      "samples": [],
+      "kit": ["f"],
+      "best": 3
+    },
+    {
+      "name": {
+        "easy": "2. Round the corner",
+        "full": "2. Round the corner"
+      },
+      "intro": {
+        "easy": "Turning does not move the robot. It only faces a new way.",
+        "full": "A turn changes which way the robot faces, but not where it is."
+      },
+      "hint": {
+        "easy": "Go along, turn, and then go again.",
+        "full": "Drive to the corner, turn right, and drive on."
+      },
+      "w": 5,
+      "h": 4,
+      "start": [0, 0, 1],
+      "flag": [3, 2],
+      "rocks": [
+        [1, 1],
+        [2, 2],
+        [4, 0]
+      ],
+      "samples": [],
+      "kit": ["f", "l", "r"],
+      "best": 6
+    },
+    {
+      "name": {
+        "easy": "3. Pick it up",
+        "full": "3. Pick it up"
+      },
+      "intro": {
+        "easy": "The robot only does what you say. Tell it when to pick something up.",
+        "full": "The robot does exactly what it is told. It drives over a sample unless you tell it to collect it."
+      },
+      "hint": {
+        "easy": "Stop on the sample. Take it. Then go on.",
+        "full": "Collect the sample while the robot is on its square, and then carry on."
+      },
+      "w": 5,
+      "h": 4,
+      "start": [0, 3, 0],
+      "flag": [4, 1],
+      "rocks": [
+        [1, 2],
+        [3, 2]
+      ],
+      "samples": [[2, 1]],
+      "kit": ["f", "l", "r", "p"],
+      "best": 8
+    },
+    {
+      "name": {
+        "easy": "4. A long way",
+        "full": "4. A long way"
+      },
+      "intro": {
+        "easy": "Do you do the same thing again and again? Use Repeat.",
+        "full": "Repeating one block many times is slow to write. A repeat, or loop, does it for you."
+      },
+      "hint": {
+        "easy": "Put one Forward inside a Repeat. Make it 6 times.",
+        "full": "Add Repeat, put one Forward inside it, and set it to 6."
+      },
+      "w": 8,
+      "h": 3,
+      "start": [0, 1, 1],
+      "flag": [6, 1],
+      "rocks": [
+        [2, 0],
+        [4, 2],
+        [7, 1]
+      ],
+      "samples": [],
+      "kit": ["f", "l", "r", "p", "rep"],
+      "best": 3
+    },
+    {
+      "name": {
+        "easy": "5. Down the steps",
+        "full": "5. Down the steps"
+      },
+      "intro": {
+        "easy": "A repeat can hold more than one block. Look for a pattern.",
+        "full": "A loop can hold several blocks. Find the part of the route that happens again and again."
+      },
+      "hint": {
+        "easy": "Forward, turn right, forward, turn left. How many times?",
+        "full": "One step is: forward, right, forward, left. Count the steps."
+      },
+      "w": 5,
+      "h": 5,
+      "start": [0, 0, 1],
+      "flag": [4, 4],
+      "rocks": [
+        [0, 1],
+        [1, 2],
+        [2, 3],
+        [2, 0],
+        [3, 1],
+        [4, 2]
+      ],
+      "samples": [],
+      "kit": ["f", "l", "r", "p", "rep"],
+      "best": 6
+    },
+    {
+      "name": {
+        "easy": "6. Mend the plan",
+        "full": "6. Mend the plan"
+      },
+      "intro": {
+        "easy": "This plan has a mistake. Run it, watch, and mend it. That is called debugging.",
+        "full": "This plan has a mistake, or bug. Run it one step at a time, find where it goes wrong, and correct it. That is debugging."
+      },
+      "hint": {
+        "easy": "Watch the turn. Is it the right way?",
+        "full": "Watch what happens at the corner. Which way should it turn?"
+      },
+      "w": 6,
+      "h": 4,
+      "start": [0, 3, 1],
+      "flag": [4, 0],
+      "rocks": [
+        [2, 1],
+        [5, 2]
+      ],
+      "samples": [],
+      "kit": ["f", "l", "r", "p", "rep"],
+      "best": 7,
+      "given": ["rep4", "f", "end", "r", "rep3", "f", "end"]
+    },
+    {
+      "name": {
+        "easy": "7. All the samples",
+        "full": "7. All the samples"
+      },
+      "intro": {
+        "easy": "Now use everything you know.",
+        "full": "Put it all together: a sequence, turns and a loop."
+      },
+      "hint": {
+        "easy": "Each sample is two squares after the last one.",
+        "full": "Every sample is two squares from the last. Put two moves and one collection inside a loop."
+      },
+      "w": 8,
+      "h": 4,
+      "start": [0, 2, 1],
+      "flag": [6, 0],
+      "rocks": [
+        [1, 1],
+        [3, 3],
+        [4, 1]
+      ],
+      "samples": [
+        [2, 2],
+        [4, 2],
+        [6, 2]
+      ],
+      "kit": ["f", "l", "r", "p", "rep"],
+      "best": 9
+    }
+  ],
+  "school": {
+    "text": {
+      "easy": "This is what programmers do. You learn it at school too.",
+      "full": "Sequences, repetition and debugging are all part of the Key Stage 2 computing curriculum for England."
+    },
+    "source": "b-ks2-computing"
+  }
+}

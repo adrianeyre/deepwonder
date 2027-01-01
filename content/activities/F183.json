@@ -1,0 +1,204 @@
+{
+  "ui": {
+    "choose": {
+      "easy": "Choose your sheets",
+      "full": "Choose your sheets"
+    },
+    "watch": {
+      "easy": "Watch one animal",
+      "full": "Watch one animal"
+    },
+    "watchN": {
+      "easy": "Watch one animal for two minutes.",
+      "full": "Choose one animal and watch it quietly for two minutes. Put a mark each time you see something."
+    },
+    "hunt": {
+      "easy": "Can you find…?",
+      "full": "Can you find…?"
+    },
+    "huntN": {
+      "easy": "Tick what you find. You do not need to find them all.",
+      "full": "Tick what you find, and write or draw what it was. Different aquariums have different animals."
+    },
+    "shape": {
+      "easy": "Shapes that help",
+      "full": "Shapes that help"
+    },
+    "shapeN": {
+      "easy": "Draw the shape of a fast animal and a slow one.",
+      "full": "Draw the outline of an animal that swims fast, one that hides, and one that lives on the bottom."
+    },
+    "ask": {
+      "easy": "Ask and wonder",
+      "full": "Ask and wonder"
+    },
+    "askN": {
+      "easy": "Ask somebody who works there. Write what they say.",
+      "full": "Ask somebody who works there, or read the signs. Write or draw the answers."
+    },
+    "none": {
+      "easy": "Choose at least one sheet.",
+      "full": "Choose at least one sheet."
+    },
+    "quiet": {
+      "easy": "How to be a good visitor",
+      "full": "How to be a good visitor"
+    },
+    "animal": {
+      "easy": "The animal I chose",
+      "full": "The animal I chose"
+    },
+    "count": {
+      "easy": "How many times",
+      "full": "How many times"
+    },
+    "draw": {
+      "easy": "Draw it here",
+      "full": "Draw it here"
+    },
+    "fast": {
+      "easy": "It swims fast",
+      "full": "It swims fast"
+    },
+    "hides": {
+      "easy": "It hides",
+      "full": "It hides"
+    },
+    "bottom": {
+      "easy": "It lives on the bottom",
+      "full": "It lives on the bottom"
+    },
+    "why": {
+      "easy": "What helps it?",
+      "full": "What helps it?"
+    },
+    "any": {
+      "easy": "These sheets work at any aquarium. No aquarium has paid for them or is named on them.",
+      "full": "These sheets work at any aquarium. No aquarium has paid for them or is named on them."
+    },
+    "sheet": {
+      "easy": "Aquarium trip sheets",
+      "full": "Aquarium trip sheets"
+    }
+  },
+  "quiet": [
+    {
+      "easy": "Do not tap the glass. Animals can feel it.",
+      "full": "Please do not tap on the glass or press toys against it."
+    },
+    {
+      "easy": "Use a soft voice.",
+      "full": "Speak softly, and move slowly near the tanks."
+    },
+    {
+      "easy": "No camera flash.",
+      "full": "Turn off the flash before you take a picture."
+    },
+    {
+      "easy": "Wait. Animals come out when it is calm.",
+      "full": "Stand still and wait. Shy animals often come out when it is calm."
+    },
+    {
+      "easy": "Let other people see too.",
+      "full": "Take turns, so that everybody can see."
+    }
+  ],
+  "acts": [
+    {
+      "easy": "It swims",
+      "full": "It swims"
+    },
+    {
+      "easy": "It rests",
+      "full": "It rests"
+    },
+    {
+      "easy": "It hides",
+      "full": "It hides"
+    },
+    {
+      "easy": "It eats or looks for food",
+      "full": "It eats or looks for food"
+    },
+    {
+      "easy": "It comes close to another animal",
+      "full": "It comes close to another animal"
+    },
+    {
+      "easy": "It changes colour or shape",
+      "full": "It changes colour or shape"
+    }
+  ],
+  "hunt": [
+    {
+      "easy": "An animal with no bones",
+      "full": "An animal with no bones"
+    },
+    {
+      "easy": "An animal that looks like a plant or a rock",
+      "full": "An animal that looks like a plant or a rock"
+    },
+    {
+      "easy": "A fish with stripes",
+      "full": "A fish with stripes"
+    },
+    {
+      "easy": "A fish with spots",
+      "full": "A fish with spots"
+    },
+    {
+      "easy": "Two animals of the same kind that swim together",
+      "full": "Two animals of the same kind that swim together"
+    },
+    {
+      "easy": "An animal with more than four legs or arms",
+      "full": "An animal with more than four legs or arms"
+    },
+    {
+      "easy": "An animal that hardly moves",
+      "full": "An animal that hardly moves"
+    },
+    {
+      "easy": "An animal with eyes on top",
+      "full": "An animal with eyes on top"
+    },
+    {
+      "easy": "Somebody cleaning, feeding or checking a tank",
+      "full": "Somebody cleaning, feeding or checking a tank"
+    },
+    {
+      "easy": "An animal that comes from cold water",
+      "full": "An animal that comes from cold water"
+    },
+    {
+      "easy": "An animal that comes from a river",
+      "full": "An animal that comes from a river"
+    },
+    {
+      "easy": "Something that you had never seen before",
+      "full": "Something that you had never seen before"
+    }
+  ],
+  "ask": [
+    {
+      "easy": "What does this animal eat, and how often?",
+      "full": "What does this animal eat, and how often?"
+    },
+    {
+      "easy": "Where would it live in the wild?",
+      "full": "Where would it live in the wild?"
+    },
+    {
+      "easy": "How do you keep the water clean?",
+      "full": "How do you keep the water clean?"
+    },
+    {
+      "easy": "Which animal here is the oldest?",
+      "full": "Which animal here is the oldest?"
+    },
+    {
+      "easy": "What can people do to help this animal in the wild?",
+      "full": "What can people do to help this animal in the wild?"
+    }
+  ]
+}

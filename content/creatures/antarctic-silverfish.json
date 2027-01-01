@@ -1,0 +1,194 @@
+{
+  "id": "antarctic-silverfish",
+  "name": "Antarctic silverfish",
+  "species": "Pleuragramma antarctica",
+  "site": "antarctic",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.15,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 15 cm long. That is as long as a pencil.",
+      "full": "It is usually about 15 centimetres long. The longest grow to about 27 centimetres."
+    },
+    "source": "m-fishbase-silverfish"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 24,
+    "depth": [14, 160],
+    "speed": 0.8,
+    "shy": 2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is a thin pink and silver fish with big eyes.",
+    "full": "A slim, pink fish with a silver shine, large eyes and clear, pale fins."
+  },
+  "hint": {
+    "easy": "Look for lots of little silver fish in the open water.",
+    "full": "Look in open water, away from the seabed, for a shoal that shines pink and silver."
+  },
+  "facts": [
+    {
+      "id": "school",
+      "behaviour": "school",
+      "text": {
+        "easy": "It swims with lots of others.",
+        "full": "It travels in shoals, to places with plenty of sea ice, where it lays its eggs."
+      },
+      "source": "m-wikipedia-antarctic-silverfish"
+    },
+    {
+      "id": "open",
+      "text": {
+        "easy": "Most fish here live near the seabed. This one swims in open water.",
+        "full": "It is thought to be the only fish near Antarctica that spends its whole life in open water."
+      },
+      "source": "m-fishbase-silverfish"
+    },
+    {
+      "id": "freeze",
+      "text": {
+        "easy": "Something in its blood stops it from freezing.",
+        "full": "Its blood has natural antifreeze, so that it does not freeze in water below zero."
+      },
+      "source": "m-wikipedia-antarctic-silverfish"
+    },
+    {
+      "id": "float",
+      "text": {
+        "easy": "It keeps drops of fat in its body. They help it to float.",
+        "full": "It has no swim bladder. Small sacs of fat in its body keep it from sinking."
+      },
+      "source": "m-wikipedia-antarctic-silverfish"
+    },
+    {
+      "id": "ice",
+      "text": {
+        "easy": "It needs sea ice for its eggs.",
+        "full": "It lays its eggs among sea ice. Scientists find fewer of its young in years with warm water and little ice."
+      },
+      "source": "m-silverfish-climate"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals that drift in the sea.",
+      "full": "It eats mainly copepods, and also the eggs and young of krill."
+    },
+    "source": "m-fishbase-silverfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives all round Antarctica.",
+      "full": "It lives in the Southern Ocean, all round Antarctica."
+    },
+    "source": "m-fishbase-silverfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still many, but fewer live here now. They need sea ice.",
+      "full": "Least Concern. Even so, it has become rare along part of the Antarctic Peninsula, where the sea is getting warmer."
+    },
+    "source": "m-wikipedia-antarctic-silverfish"
+  },
+  "quiz": [
+    {
+      "id": "blood",
+      "ask": {
+        "easy": "Why does it not freeze?",
+        "full": "Why does it not freeze in such cold water?"
+      },
+      "options": [
+        {
+          "easy": "It has a fur coat",
+          "full": "It has thick fur"
+        },
+        {
+          "easy": "It sits by a fire",
+          "full": "It stays beside warm springs"
+        },
+        {
+          "easy": "Its blood is special",
+          "full": "Its blood has natural antifreeze"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of what is inside it.",
+        "full": "The answer flows round its body."
+      },
+      "why": {
+        "easy": "Something in its blood stops ice.",
+        "full": "Its blood has natural antifreeze."
+      },
+      "source": "m-wikipedia-antarctic-silverfish"
+    },
+    {
+      "id": "eggs",
+      "ask": {
+        "easy": "Where does it lay its eggs?",
+        "full": "Where does it lay its eggs?"
+      },
+      "options": [
+        {
+          "easy": "By the sea ice",
+          "full": "Among sea ice"
+        },
+        {
+          "easy": "On a beach",
+          "full": "In a hole on a beach"
+        },
+        {
+          "easy": "In a nest of sticks",
+          "full": "In a nest of seaweed"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is cold and white.",
+        "full": "It floats on the sea and melts in summer."
+      },
+      "why": {
+        "easy": "It needs sea ice for its eggs.",
+        "full": "It uses sea ice as the place for its eggs."
+      },
+      "source": "m-silverfish-climate"
+    },
+    {
+      "id": "float",
+      "ask": {
+        "easy": "What helps it to float?",
+        "full": "What keeps it from sinking?"
+      },
+      "options": [
+        {
+          "easy": "A bag of sand",
+          "full": "Small stones in its stomach"
+        },
+        {
+          "easy": "Drops of fat",
+          "full": "Small sacs of fat"
+        },
+        {
+          "easy": "A big bubble",
+          "full": "A large bag of air"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Oil floats on water too.",
+        "full": "Oil floats on top of water, and this is nearly the same."
+      },
+      "why": {
+        "easy": "Drops of fat in its body help it to float.",
+        "full": "Sacs of fat hold it up, because it has no swim bladder."
+      },
+      "source": "m-wikipedia-antarctic-silverfish"
+    }
+  ],
+  "eats": ["zooplankton", "krill"],
+  "traits": ["has fins", "has scales", "is silver", "lives in cold water", "lives in groups"]
+}

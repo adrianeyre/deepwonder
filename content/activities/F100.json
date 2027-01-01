@@ -1,0 +1,412 @@
+{
+  "choose": {
+    "easy": "Which event?",
+    "full": "Choose an event"
+  },
+  "when": {
+    "easy": "When it happens",
+    "full": "When it happens"
+  },
+  "now": {
+    "easy": "Happening around now",
+    "full": "It usually happens around now"
+  },
+  "any": {
+    "easy": "You can visit any event, on any day. You cannot miss one.",
+    "full": "Every event is open every day, and its badge is always waiting. You cannot miss anything."
+  },
+  "join": {
+    "easy": "Join in",
+    "full": "Join in"
+  },
+  "watch": {
+    "easy": "Watch",
+    "full": "Watch"
+  },
+  "stamp": {
+    "easy": "Visited",
+    "full": "Your stamp"
+  },
+  "again": {
+    "easy": "See it again",
+    "full": "See it again"
+  },
+  "scene": {
+    "easy": "A drawing of the event",
+    "full": "A drawing of the event"
+  },
+  "months": [
+    {
+      "easy": "Jan",
+      "full": "Jan"
+    },
+    {
+      "easy": "Feb",
+      "full": "Feb"
+    },
+    {
+      "easy": "Mar",
+      "full": "Mar"
+    },
+    {
+      "easy": "Apr",
+      "full": "Apr"
+    },
+    {
+      "easy": "May",
+      "full": "May"
+    },
+    {
+      "easy": "Jun",
+      "full": "Jun"
+    },
+    {
+      "easy": "Jul",
+      "full": "Jul"
+    },
+    {
+      "easy": "Aug",
+      "full": "Aug"
+    },
+    {
+      "easy": "Sep",
+      "full": "Sep"
+    },
+    {
+      "easy": "Oct",
+      "full": "Oct"
+    },
+    {
+      "easy": "Nov",
+      "full": "Nov"
+    },
+    {
+      "easy": "Dec",
+      "full": "Dec"
+    }
+  ],
+  "events": [
+    {
+      "id": "crabs",
+      "months": [10, 11, 12],
+      "name": {
+        "easy": "The red crab march",
+        "full": "The march of the red crabs"
+      },
+      "place": {
+        "easy": "Christmas Island",
+        "full": "Christmas Island"
+      },
+      "ask": {
+        "ask": {
+          "easy": "The crabs must cross a road. How can people help?",
+          "full": "The crabs must cross a road. How can people help?"
+        },
+        "options": [
+          {
+            "easy": "Build a bridge for crabs",
+            "full": "Build a bridge for crabs"
+          },
+          {
+            "easy": "Ask the crabs to hurry",
+            "full": "Ask the crabs to hurry"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "Crabs are good at climbing.",
+          "full": "Crabs are good at climbing."
+        },
+        "why": {
+          "easy": "Yes! There really is a crab bridge.",
+          "full": "Yes. There really is a bridge for crabs, five metres high, and the crabs use it."
+        },
+        "source": "c-red-crab",
+        "fact": true
+      },
+      "facts": [
+        {
+          "text": {
+            "easy": "Millions of crabs walk from the forest to the sea to lay their eggs.",
+            "full": "When the rains begin, millions of crabs leave the forest and walk to the sea to breed. The timing follows the moon."
+          },
+          "fact": true,
+          "source": "c-red-crab"
+        }
+      ],
+      "seen": {
+        "easy": "You helped the crabs across.",
+        "full": "You helped the crabs across."
+      }
+    },
+    {
+      "id": "coral",
+      "months": [10, 11, 12],
+      "name": {
+        "easy": "The night of the corals",
+        "full": "Coral spawning"
+      },
+      "place": {
+        "easy": "Great Barrier Reef, Australia",
+        "full": "Great Barrier Reef, Australia"
+      },
+      "ask": {
+        "ask": {
+          "easy": "Corals wait for a sign in the sky. What is it?",
+          "full": "Which sign in the sky do the corals follow?"
+        },
+        "options": [
+          {
+            "easy": "A rainbow",
+            "full": "A rainbow"
+          },
+          {
+            "easy": "A full moon",
+            "full": "A full moon"
+          },
+          {
+            "easy": "A shooting star",
+            "full": "A shooting star"
+          }
+        ],
+        "answer": 1,
+        "hint": {
+          "easy": "It is big, round and bright.",
+          "full": "It comes back about once a month."
+        },
+        "why": {
+          "easy": "Yes. A few nights after the full moon, it begins.",
+          "full": "Yes. It happens at night, in the days after a full moon, when the water is warm enough."
+        },
+        "source": "c-gbr-spawn",
+        "fact": true
+      },
+      "facts": [
+        {
+          "text": {
+            "easy": "Tiny pink balls float up, like snow going the wrong way.",
+            "full": "Corals release tiny bundles of eggs and sperm, all at about the same time. They float up like a snowstorm in reverse."
+          },
+          "fact": true,
+          "source": "c-spawning"
+        }
+      ],
+      "seen": {
+        "easy": "You saw the upside-down snow.",
+        "full": "You saw the upside-down snow."
+      }
+    },
+    {
+      "id": "sardines",
+      "months": [5, 6, 7],
+      "name": {
+        "easy": "The sardine run",
+        "full": "The great sardine run"
+      },
+      "place": {
+        "easy": "South Africa",
+        "full": "South Africa"
+      },
+      "ask": {
+        "ask": {
+          "easy": "How do you find the sardines?",
+          "full": "You are in the boat. How will you find the shoal?"
+        },
+        "options": [
+          {
+            "easy": "Look for diving birds",
+            "full": "Watch for gannets diving"
+          },
+          {
+            "easy": "Call their names",
+            "full": "Call their names"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "Who else is hungry?",
+          "full": "Look up, not down."
+        },
+        "why": {
+          "easy": "Yes. The gannets show the way.",
+          "full": "Yes. The Cape gannet is the most useful sign that the run is happening."
+        },
+        "source": "wikipedia-sardine-run",
+        "fact": true
+      },
+      "facts": [
+        {
+          "text": {
+            "easy": "Billions of fish swim along the coast together.",
+            "full": "Billions of sardines move along the coast. A shoal can be more than 7 kilometres long."
+          },
+          "fact": true,
+          "source": "wikipedia-sardine-run"
+        }
+      ],
+      "seen": {
+        "easy": "You found the shoal.",
+        "full": "You found the shoal."
+      }
+    },
+    {
+      "id": "emperors",
+      "months": [5, 6, 7, 8],
+      "name": {
+        "easy": "The long wait",
+        "full": "The emperors’ winter"
+      },
+      "place": {
+        "easy": "Antarctica",
+        "full": "Antarctica"
+      },
+      "ask": {
+        "ask": {
+          "easy": "It is very cold. What do the fathers do?",
+          "full": "The wind is bitter. What do the fathers do?"
+        },
+        "options": [
+          {
+            "easy": "Stand close together",
+            "full": "Stand close together"
+          },
+          {
+            "easy": "Go for a swim",
+            "full": "Go for a swim"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "How do you keep warm with a friend?",
+          "full": "They must keep the eggs on their feet."
+        },
+        "why": {
+          "easy": "Yes. They take care of the egg, and of each other.",
+          "full": "Yes. They huddle in groups of ten to several hundred, each leaning on a neighbour."
+        },
+        "source": "w-emperor-penguin",
+        "fact": true
+      },
+      "facts": [
+        {
+          "text": {
+            "easy": "Then the eggs hatch, and the mothers come back.",
+            "full": "The fathers keep the eggs warm for just over two months. The chicks hatch in the middle of winter."
+          },
+          "fact": true,
+          "source": "w-emperor-penguin"
+        }
+      ],
+      "seen": {
+        "easy": "You waited with the penguins.",
+        "full": "You waited with the penguins."
+      }
+    },
+    {
+      "id": "puffins",
+      "months": [3, 4, 5],
+      "name": {
+        "easy": "The puffins come home",
+        "full": "The return of the puffins"
+      },
+      "place": {
+        "easy": "Western Scotland",
+        "full": "Western Scotland"
+      },
+      "ask": {
+        "ask": {
+          "easy": "What will the puffins look for first?",
+          "full": "The puffins have spent all winter at sea. What do they look for on land?"
+        },
+        "options": [
+          {
+            "easy": "Their burrows",
+            "full": "A burrow on the clifftop"
+          },
+          {
+            "easy": "A tall tree",
+            "full": "A tall tree"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "They nest under the ground.",
+          "full": "They nest under the ground."
+        },
+        "why": {
+          "easy": "Yes. It is time to tidy the nest.",
+          "full": "Yes. Each pair nests in a burrow, and lays a single white egg."
+        },
+        "source": "wikipedia-atlantic-puffin",
+        "fact": true
+      },
+      "facts": [
+        {
+          "text": {
+            "easy": "In winter their beaks are dull. In spring they turn bright orange.",
+            "full": "Their bright beaks grow in time for spring. People seldom see their plainer winter faces, far out at sea."
+          },
+          "fact": true,
+          "source": "wikipedia-atlantic-puffin"
+        }
+      ],
+      "seen": {
+        "easy": "You welcomed the puffins.",
+        "full": "You welcomed the puffins."
+      }
+    },
+    {
+      "id": "cuttlefish",
+      "months": [5, 6, 7, 8],
+      "name": {
+        "easy": "The dance of colours",
+        "full": "The giant cuttlefish gathering"
+      },
+      "place": {
+        "easy": "South Australia",
+        "full": "South Australia"
+      },
+      "ask": {
+        "ask": {
+          "easy": "How do cuttlefish talk to each other?",
+          "full": "How do the cuttlefish show off to each other?"
+        },
+        "options": [
+          {
+            "easy": "With colours and stripes",
+            "full": "With moving colours and patterns"
+          },
+          {
+            "easy": "With loud songs",
+            "full": "With loud songs"
+          }
+        ],
+        "answer": 0,
+        "hint": {
+          "easy": "Look at their skin.",
+          "full": "Look at their skin."
+        },
+        "why": {
+          "easy": "Yes. Their skin is like a screen.",
+          "full": "Yes. Their skin can change colour in an instant, in moving bands and patterns."
+        },
+        "source": "c-cuttlefish",
+        "fact": true
+      },
+      "facts": [
+        {
+          "text": {
+            "easy": "They are the biggest cuttlefish in the world.",
+            "full": "This is the world’s largest cuttlefish. Each winter they travel from far away to meet in one stretch of shallow water."
+          },
+          "fact": true,
+          "source": "c-cuttlefish"
+        }
+      ],
+      "seen": {
+        "easy": "You watched the dance.",
+        "full": "You watched the dance."
+      }
+    }
+  ]
+}

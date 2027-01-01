@@ -1,0 +1,194 @@
+{
+  "id": "seahorse",
+  "name": "Yellow seahorse",
+  "species": "Hippocampus kuda",
+  "site": "reef",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.2,
+    "measure": "tall",
+    "text": {
+      "easy": "It can be about as tall as a pencil.",
+      "full": "A small fish that can reach a length of 17 to 30 centimetres."
+    },
+    "source": "w-hippocampus-kuda"
+  },
+  "behaviour": {
+    "style": "fixed",
+    "count": 5,
+    "depth": [1, 8],
+    "speed": 0.1,
+    "shy": 1,
+    "side": 0.6,
+    "holds": "seagrass"
+  },
+  "look": {
+    "easy": "Its head looks like a horse's head. It has a curly tail.",
+    "full": "A horse-like head with a long snout, an upright body ringed with bony plates, and a curled tail."
+  },
+  "hint": {
+    "easy": "Look at the seagrass very slowly. Someone is holding on tight.",
+    "full": "Search the seagrass stems in the shallows. One of them may have a curly tail around it."
+  },
+  "facts": [
+    {
+      "id": "hold",
+      "behaviour": "hold",
+      "text": {
+        "easy": "It curls its tail around seagrass and holds on.",
+        "full": "Seahorses are poor swimmers, so they are often found resting with the tail wound around something that does not move."
+      },
+      "source": "nhm-seahorses"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "Dad carries the eggs in a pouch until the babies come out.",
+        "full": "The female puts her eggs into a pouch on the male. He carries them for 9 to 45 days, until tiny, fully formed seahorses swim out."
+      },
+      "source": "nhm-seahorses"
+    },
+    {
+      "id": "plates",
+      "text": {
+        "easy": "A seahorse is a fish, but it has no scales. It has bony plates under its skin.",
+        "full": "Seahorses are bony fish, but they have no scales. Thin skin is stretched over rings of bony plates."
+      },
+      "source": "adw-hippocampus-kuda"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Each eye can look a different way.",
+        "full": "Its eyes can move separately, so it can look in two directions, like a chameleon."
+      },
+      "source": "seahorse-husbandry-manual"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It sucks up tiny animals through its snout.",
+      "full": "Zooplankton and very small animals, which it sucks up through its snout."
+    },
+    "source": "adw-hippocampus-kuda"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm, shallow water in the Indian and Pacific Oceans.",
+      "full": "Shallow coasts, estuaries and seagrass beds, from East Africa to Australia, Japan and Hawaii."
+    },
+    "source": "fishbase-hippocampus-kuda"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "It needs our help. People catch too many, and its home can be damaged.",
+      "full": "Vulnerable. It is caught in shrimp nets and taken for aquariums and traditional medicine, and its habitat is being damaged."
+    },
+    "source": "w-hippocampus-kuda"
+  },
+  "quiz": [
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who carries the eggs?",
+        "full": "Which parent carries the young before they are born?"
+      },
+      "options": [
+        {
+          "easy": "Dad",
+          "full": "The male"
+        },
+        {
+          "easy": "Mum",
+          "full": "The female"
+        },
+        {
+          "easy": "A crab",
+          "full": "Neither of them"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a surprise! It is not mum.",
+        "full": "In most animals it is the other parent."
+      },
+      "why": {
+        "easy": "Dad has a pouch for the eggs.",
+        "full": "The male has a pouch for the eggs."
+      },
+      "source": "nhm-seahorses"
+    },
+    {
+      "id": "tail",
+      "ask": {
+        "easy": "What does a seahorse do with its tail?",
+        "full": "Why does a seahorse curl its tail around a plant?"
+      },
+      "options": [
+        {
+          "easy": "It digs with it",
+          "full": "To dig for food"
+        },
+        {
+          "easy": "It stings with it",
+          "full": "To sting"
+        },
+        {
+          "easy": "It holds on",
+          "full": "To hold on"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Without it, the water would push it away.",
+        "full": "It is not a strong swimmer."
+      },
+      "why": {
+        "easy": "It holds on so that it does not drift off.",
+        "full": "It is a poor swimmer, so it anchors itself with its tail."
+      },
+      "source": "nhm-seahorses"
+    },
+    {
+      "id": "fish",
+      "ask": {
+        "easy": "What kind of animal is a seahorse?",
+        "full": "Which group does a seahorse belong to?"
+      },
+      "options": [
+        {
+          "easy": "A horse",
+          "full": "Mammals"
+        },
+        {
+          "easy": "A fish",
+          "full": "Bony fish"
+        },
+        {
+          "easy": "A snail",
+          "full": "Molluscs"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It has fins.",
+        "full": "It has fins and a skeleton of bone."
+      },
+      "why": {
+        "easy": "It looks like a horse, but it is a fish.",
+        "full": "It is a bony fish, although it has no scales."
+      },
+      "source": "adw-hippocampus-kuda"
+    }
+  ],
+  "eats": ["plankton", "shrimp"],
+  "traits": [
+    "has fins",
+    "has no scales",
+    "has a curly tail",
+    "dad carries the babies",
+    "lives in warm water"
+  ],
+  "hides": true
+}

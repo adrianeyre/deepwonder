@@ -1,0 +1,191 @@
+{
+  "id": "cretoxyrhina",
+  "name": "Ginsu shark",
+  "species": "Cretoxyrhina mantelli",
+  "site": "cretaceous",
+  "group": "shark or ray",
+  "size": {
+    "metres": 5.5,
+    "measure": "long",
+    "text": {
+      "easy": "It could be as long as a van, or even longer. The biggest was 8 metres.",
+      "full": "It could reach 8 metres long, and was one of the largest sharks of its time."
+    },
+    "source": "l-wikipedia-cretoxyrhina"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [8, 150],
+    "speed": 2.2,
+    "shy": 2,
+    "rare": true
+  },
+  "look": {
+    "easy": "It was a big strong shark, like a great white shark.",
+    "full": "A large, powerful shark that looked much like today’s great white shark."
+  },
+  "hint": {
+    "easy": "Look for a big shark shaped like a great white. Stay close to your group!",
+    "full": "Look far out in the blue for a large, heavy shark with a pointed snout."
+  },
+  "facts": [
+    {
+      "id": "knife",
+      "text": {
+        "easy": "Its teeth were as long as your finger and as sharp as knives.",
+        "full": "Its teeth were up to 8 centimetres long and razor-like, for stabbing and slicing."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    {
+      "id": "fast",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It may have swum as fast as a car.",
+        "full": "It was among the fastest sharks. It may have reached 70 kilometres an hour in a burst."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    {
+      "id": "eat",
+      "text": {
+        "easy": "It even ate giant sea reptiles.",
+        "full": "It fed on other sharks, large fish and sea reptiles such as mosasaurs and plesiosaurs."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    {
+      "id": "bites",
+      "text": {
+        "easy": "We know what it ate from bite marks on old bones.",
+        "full": "Bite marks on fossil bones, sometimes with a tooth still in them, show what it fed on."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It ate big fish, sharks and sea reptiles.",
+      "full": "It ate large fish, sharks, mosasaurs, plesiosaurs and pterosaurs."
+    },
+    "source": "l-wikipedia-cretoxyrhina"
+  },
+  "range": {
+    "text": {
+      "easy": "It lived in seas all round the world.",
+      "full": "Its fossils are found worldwide, most often where the sea once covered part of North America."
+    },
+    "source": "l-wikipedia-cretoxyrhina"
+  },
+  "status": {
+    "code": "EX",
+    "text": {
+      "easy": "It died out long ago.",
+      "full": "Extinct. It is known only from fossils."
+    },
+    "source": "l-wikipedia-cretoxyrhina"
+  },
+  "quiz": [
+    {
+      "id": "tooth",
+      "ask": {
+        "easy": "How long were its teeth?",
+        "full": "How long were its teeth?"
+      },
+      "options": [
+        {
+          "easy": "As long as your finger",
+          "full": "As long as your finger"
+        },
+        {
+          "easy": "As long as your arm",
+          "full": "As long as your arm"
+        },
+        {
+          "easy": "As small as rice",
+          "full": "As small as rice"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "8 centimetres.",
+        "full": "8 centimetres."
+      },
+      "why": {
+        "easy": "They were up to 8 centimetres long.",
+        "full": "They were up to 8 centimetres long."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    {
+      "id": "know",
+      "ask": {
+        "easy": "How do we know what it ate?",
+        "full": "How do we know what it ate?"
+      },
+      "options": [
+        {
+          "easy": "From bite marks on bones",
+          "full": "From bite marks on bones"
+        },
+        {
+          "easy": "From a film",
+          "full": "From a film"
+        },
+        {
+          "easy": "It wrote a list",
+          "full": "It wrote a list"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Old bones tell a story.",
+        "full": "Old bones tell a story."
+      },
+      "why": {
+        "easy": "It left bite marks on the bones of other animals.",
+        "full": "It left bite marks on the bones of other animals."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    },
+    {
+      "id": "today",
+      "ask": {
+        "easy": "Which shark today looks like it?",
+        "full": "Which shark today looks like it?"
+      },
+      "options": [
+        {
+          "easy": "The great white shark",
+          "full": "The great white shark"
+        },
+        {
+          "easy": "The whale shark",
+          "full": "The whale shark"
+        },
+        {
+          "easy": "The carpet shark",
+          "full": "The carpet shark"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is big and strong.",
+        "full": "It is big and strong."
+      },
+      "why": {
+        "easy": "It had a similar shape to the great white shark.",
+        "full": "It had a similar shape to the great white shark."
+      },
+      "source": "l-wikipedia-cretoxyrhina"
+    }
+  ],
+  "eats": ["large fish", "mosasaur", "shark"],
+  "traits": ["lived long ago", "has fins", "is very big", "longer than a grown-up"],
+  "say": "kreh-TOX-ee-RYE-na",
+  "lived": {
+    "ago": [107.6, 73.2],
+    "source": "l-wikipedia-cretoxyrhina"
+  }
+}

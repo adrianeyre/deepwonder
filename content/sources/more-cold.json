@@ -1,0 +1,122 @@
+{
+  "m-aad-wilsons-storm-petrel": {
+    "title": "Wilson's storm petrel",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/wilsons-storm-petrel/"
+  },
+  "m-aad-southern-giant-petrel": {
+    "title": "Southern giant petrel",
+    "publisher": "Australian Antarctic Program",
+    "url": "https://www.antarctica.gov.au/about-antarctica/animals/flying-birds/petrels-and-shearwaters/southern-giant-petrel/"
+  },
+  "m-audubon-wilsons-storm-petrel": {
+    "title": "Wilson's Storm-Petrel",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/wilsons-storm-petrel"
+  },
+  "m-audubon-ivory-gull": {
+    "title": "Ivory Gull",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/ivory-gull"
+  },
+  "m-audubon-long-tailed-duck": {
+    "title": "Long-tailed Duck",
+    "publisher": "National Audubon Society",
+    "url": "https://www.audubon.org/field-guide/bird/long-tailed-duck"
+  },
+  "m-wikipedia-wilsons-storm-petrel": {
+    "title": "Wilson's storm petrel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Wilson%27s_storm_petrel"
+  },
+  "m-wikipedia-southern-giant-petrel": {
+    "title": "Southern giant petrel",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Southern_giant_petrel"
+  },
+  "m-wikipedia-antarctic-silverfish": {
+    "title": "Antarctic silverfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Antarctic_silverfish"
+  },
+  "m-wikipedia-ivory-gull": {
+    "title": "Ivory gull",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ivory_gull"
+  },
+  "m-wikipedia-long-tailed-duck": {
+    "title": "Long-tailed duck",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Long-tailed_duck"
+  },
+  "m-wikipedia-burbot": {
+    "title": "Burbot",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Burbot"
+  },
+  "m-wikipedia-european-perch": {
+    "title": "European perch",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/European_perch"
+  },
+  "m-acap-southern-giant-petrel": {
+    "title": "ACAP Species Assessment: Southern Giant Petrel",
+    "publisher": "Agreement on the Conservation of Albatrosses and Petrels",
+    "url": "https://www.acap.aq/resources/acap-species/288-southern-giant-petrel/file"
+  },
+  "m-fishbase-silverfish": {
+    "title": "Pleuragramma antarcticum, Antarctic silverfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pleuragramma-antarctica.html"
+  },
+  "m-fishbase-burbot": {
+    "title": "Lota lota, Burbot",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lota-lota.html"
+  },
+  "m-fishbase-perch": {
+    "title": "Perca fluviatilis, European perch",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Perca-fluviatilis.html"
+  },
+  "m-silverfish-climate": {
+    "title": "Climate drives long-term change in Antarctic Silverfish along the western Antarctic Peninsula",
+    "publisher": "Communications Biology",
+    "url": "https://www.nature.com/articles/s42003-022-03042-3"
+  },
+  "m-ivory-gull-tracking": {
+    "title": "Annual Movement Patterns of Endangered Ivory Gulls: The Importance of Sea Ice",
+    "publisher": "PLOS ONE",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4281149/"
+  },
+  "m-adw-long-tailed-duck": {
+    "title": "Clangula hyemalis, long-tailed duck",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Clangula_hyemalis/"
+  },
+  "m-adw-burbot": {
+    "title": "Lota lota, burbot",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Lota_lota/"
+  },
+  "m-usap-giant-petrels": {
+    "title": "Foraging Ecology and Physiology of Giant Petrels",
+    "publisher": "United States Antarctic Program Data Center",
+    "url": "https://www.usap-dc.org/view/project/p0010507"
+  },
+  "m-gbif-long-tailed-duck": {
+    "title": "Long-tailed duck records from Lancaster Sound",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Clangula%20hyemalis&decimalLatitude=73.3,75.2&decimalLongitude=-95,-78"
+  },
+  "m-gbif-wilsons-storm-petrel": {
+    "title": "Wilson's storm petrel records from the Antarctic Peninsula",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/occurrence/search?scientificName=Oceanites%20oceanicus&decimalLatitude=-66,-62&decimalLongitude=-66,-58"
+  },
+  "m-baikal-atlas-fish": {
+    "title": "Ichthyogeographical complexes map, Ecological atlas of the Lake Baikal basin",
+    "publisher": "Baikal Information Center, GEF Lake Baikal Basin project",
+    "url": "http://web.archive.org/web/20260618045218/http://bic.iwlearn.org/en/atlas/atlas/39-ichthyogeographical-complexes-map/copy_of_39-ichthyogeographical-complexes-map"
+  }
+}

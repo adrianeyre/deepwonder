@@ -1,0 +1,7 @@
+{
+  "about": "Models that are still to come in version 1.0. A model counts as made once it is in content/assets.json. 'each' is the budget for one model with all its versions, in MB, until the trial of #333 sets another. 'voices' is what the narration of the new Creatures of #339 may add, in MB.",
+  "planned": 500,
+  "before": 237,
+  "each": 0.93,
+  "voices": 79
+}

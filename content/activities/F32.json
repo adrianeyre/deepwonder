@@ -1,0 +1,488 @@
+{
+  "how": {
+    "easy": "Press an animal. Then press something that it eats.",
+    "full": "Choose an animal, then choose something that it eats. Find every link."
+  },
+  "choose": {
+    "easy": "Choose a Dive Site",
+    "full": "Choose a Dive Site"
+  },
+  "now": {
+    "easy": "What does this one eat?",
+    "full": "Now choose something that this one eats."
+  },
+  "left": {
+    "easy": "Links left to find",
+    "full": "Links left to find"
+  },
+  "same": {
+    "easy": "That is the same one. Pick what it eats.",
+    "full": "That is the same one. Choose something that it eats."
+  },
+  "plant": {
+    "easy": "This one makes its food from sunlight, or eats scraps. Start with an animal.",
+    "full": "Nothing in this puzzle feeds this one. Start with an animal that is looking for a meal."
+  },
+  "back": {
+    "easy": "It is the other way round. This one is the food!",
+    "full": "Nearly. That link goes the other way round: the first one is food for the second."
+  },
+  "wrong": {
+    "easy": "We do not have that link. Think about how big it is and where it feeds.",
+    "full": "No source we checked shows that link here. Think about its size, its mouth and where it feeds."
+  },
+  "show": {
+    "easy": "Show me one link",
+    "full": "Show me one link"
+  },
+  "done": {
+    "easy": "The web is ready. Now take one away. What will change?",
+    "full": "The food web is complete. Now remove one, and see what might change."
+  },
+  "remove": {
+    "easy": "Take away",
+    "full": "Remove"
+  },
+  "putBack": {
+    "easy": "Put it back",
+    "full": "Put it back"
+  },
+  "more": {
+    "easy": "may be more",
+    "full": "may increase"
+  },
+  "less": {
+    "easy": "may be fewer",
+    "full": "may decrease"
+  },
+  "gone": {
+    "easy": "gone",
+    "full": "removed"
+  },
+  "real": {
+    "easy": "Real seas are more tangled than this. Animals often eat other things too.",
+    "full": "A real food web has many more links, so real changes are harder to predict than this."
+  },
+  "picture": {
+    "easy": "A food web. Arrows point from the food to the eater.",
+    "full": "A food web. Each arrow points from the food to the animal that eats it."
+  },
+  "eats": {
+    "easy": "eats",
+    "full": "eats"
+  },
+  "names": {
+    "kelp": {
+      "easy": "Kelp",
+      "full": "Kelp"
+    },
+    "crabs": {
+      "easy": "Crabs",
+      "full": "Crabs"
+    },
+    "phyto": {
+      "easy": "Tiny algae",
+      "full": "Tiny algae"
+    },
+    "plankton": {
+      "easy": "Plankton",
+      "full": "Plankton"
+    },
+    "clams": {
+      "easy": "Clams",
+      "full": "Clams"
+    }
+  },
+  "webs": [
+    {
+      "site": "kelp",
+      "at": {
+        "sea-otter": [20, 14],
+        "california-sheephead": [52, 14],
+        "leopard-shark": [82, 20],
+        "purple-sea-urchin": [34, 54],
+        "crabs": [72, 58],
+        "kelp": [30, 88]
+      },
+      "links": [
+        {
+          "eater": "sea-otter",
+          "food": "purple-sea-urchin",
+          "why": {
+            "easy": "Sea otters eat sea urchins.",
+            "full": "Urchins are one of the sea otter’s foods."
+          },
+          "source": "mba-sea-otter"
+        },
+        {
+          "eater": "sea-otter",
+          "food": "crabs",
+          "why": {
+            "easy": "Sea otters eat crabs.",
+            "full": "Sea otters eat crabs, and may crack them open with a rock."
+          },
+          "source": "mba-sea-otter"
+        },
+        {
+          "eater": "california-sheephead",
+          "food": "purple-sea-urchin",
+          "why": {
+            "easy": "Sheephead crunch up sea urchins.",
+            "full": "A sheephead has strong teeth for crushing sea urchins."
+          },
+          "source": "wikipedia-california-sheephead"
+        },
+        {
+          "eater": "california-sheephead",
+          "food": "crabs",
+          "why": {
+            "easy": "Sheephead eat crabs.",
+            "full": "Crabs are on the sheephead’s menu too."
+          },
+          "source": "wikipedia-california-sheephead"
+        },
+        {
+          "eater": "leopard-shark",
+          "food": "crabs",
+          "why": {
+            "easy": "Leopard sharks eat crabs from the sea floor.",
+            "full": "Leopard sharks search the seabed for crabs."
+          },
+          "source": "wikipedia-leopard-shark"
+        },
+        {
+          "eater": "purple-sea-urchin",
+          "food": "kelp",
+          "why": {
+            "easy": "Urchins munch kelp.",
+            "full": "Purple sea urchins graze on kelp."
+          },
+          "source": "mba-purple-sea-urchin"
+        }
+      ],
+      "gone": {
+        "sea-otter": {
+          "more": ["purple-sea-urchin", "crabs"],
+          "less": ["kelp"],
+          "why": {
+            "easy": "No otters means more urchins. Lots of urchins can eat up all the kelp.",
+            "full": "With fewer hunters, there are more urchins. When there are too many, they can clear the kelp and leave a bare urchin barren."
+          },
+          "source": "mba-purple-sea-urchin",
+          "fact": true
+        },
+        "california-sheephead": {
+          "more": ["purple-sea-urchin", "crabs"],
+          "less": ["kelp"],
+          "why": {
+            "easy": "Fewer animals eat the urchins. More urchins eat more kelp.",
+            "full": "One of the urchin’s hunters is missing, so more urchins may survive to graze on the kelp. Otters still eat some."
+          },
+          "source": "wikipedia-california-sheephead"
+        },
+        "leopard-shark": {
+          "more": ["crabs"],
+          "less": [],
+          "why": {
+            "easy": "Fewer animals eat the crabs. So there may be more crabs.",
+            "full": "One of the crab’s hunters is missing. Otters and sheephead still eat crabs, so the change may be small."
+          },
+          "source": "wikipedia-leopard-shark"
+        },
+        "purple-sea-urchin": {
+          "more": ["kelp"],
+          "less": ["sea-otter", "california-sheephead"],
+          "why": {
+            "easy": "No urchins means more kelp. But otters and sheephead lose a meal.",
+            "full": "Kelp grows more freely without its grazer, but two hunters lose one of their foods."
+          },
+          "source": "mba-purple-sea-urchin"
+        },
+        "crabs": {
+          "more": [],
+          "less": ["sea-otter", "california-sheephead", "leopard-shark"],
+          "why": {
+            "easy": "Three animals lose a food. They must look for something else.",
+            "full": "Three hunters lose one of their foods. All of them can eat other things, so they may switch."
+          },
+          "source": "mba-sea-otter"
+        },
+        "kelp": {
+          "more": [],
+          "less": ["purple-sea-urchin", "sea-otter", "california-sheephead"],
+          "why": {
+            "easy": "No kelp means no food for urchins. Then there are fewer urchins to eat.",
+            "full": "The urchins lose their food, and then the animals that eat urchins have less too. Everything here depends on the kelp."
+          },
+          "source": "wikipedia-kelp-forest"
+        }
+      }
+    },
+    {
+      "site": "antarctic",
+      "at": {
+        "leopard-seal": [50, 12],
+        "adelie-penguin": [18, 40],
+        "humpback-whale": [50, 42],
+        "icefish": [82, 40],
+        "krill": [50, 66],
+        "phyto": [50, 90]
+      },
+      "links": [
+        {
+          "eater": "krill",
+          "food": "phyto",
+          "why": {
+            "easy": "Krill eat tiny algae.",
+            "full": "Krill graze on tiny drifting algae, and on algae under the ice."
+          },
+          "source": "w-krill"
+        },
+        {
+          "eater": "adelie-penguin",
+          "food": "krill",
+          "why": {
+            "easy": "Adélie penguins eat lots of krill.",
+            "full": "Krill is the main food of Adélie penguins."
+          },
+          "source": "aad-adelie-penguin"
+        },
+        {
+          "eater": "humpback-whale",
+          "food": "krill",
+          "why": {
+            "easy": "A giant whale eats tiny krill.",
+            "full": "A humpback strains huge mouthfuls of krill from the water."
+          },
+          "source": "w-humpback"
+        },
+        {
+          "eater": "icefish",
+          "food": "krill",
+          "why": {
+            "easy": "Icefish eat krill and fish.",
+            "full": "Adult blackfin icefish eat fish and krill."
+          },
+          "source": "fishbase-blackfin-icefish"
+        },
+        {
+          "eater": "leopard-seal",
+          "food": "krill",
+          "why": {
+            "easy": "Leopard seals eat krill too!",
+            "full": "Even this big hunter eats krill, which it sieves through its back teeth."
+          },
+          "source": "w-leopard-seal"
+        },
+        {
+          "eater": "leopard-seal",
+          "food": "adelie-penguin",
+          "why": {
+            "easy": "Leopard seals hunt penguins.",
+            "full": "Leopard seals hunt penguins near the edge of the ice."
+          },
+          "source": "w-leopard-seal"
+        }
+      ],
+      "gone": {
+        "krill": {
+          "more": ["phyto"],
+          "less": ["adelie-penguin", "humpback-whale", "icefish", "leopard-seal"],
+          "why": {
+            "easy": "Nearly everyone here eats krill. Without it, they would all be hungry.",
+            "full": "Four of these animals eat krill, so losing it would touch almost the whole web. The tiny algae would have fewer grazers."
+          },
+          "source": "w-krill"
+        },
+        "phyto": {
+          "more": [],
+          "less": ["krill", "adelie-penguin", "humpback-whale", "icefish", "leopard-seal"],
+          "why": {
+            "easy": "No algae means no krill. Then there is less food for everyone.",
+            "full": "The algae catch the sunlight that feeds the krill, and the krill feed the others. Without algae, the whole web shrinks."
+          },
+          "source": "w-krill"
+        },
+        "leopard-seal": {
+          "more": ["adelie-penguin"],
+          "less": [],
+          "why": {
+            "easy": "Fewer penguins get caught. There may be more of them.",
+            "full": "With no leopard seals hunting them, more penguins may survive. More penguins would then need more krill."
+          },
+          "source": "w-leopard-seal"
+        },
+        "adelie-penguin": {
+          "more": ["krill"],
+          "less": ["leopard-seal"],
+          "why": {
+            "easy": "The seal loses a meal. A little more krill is left.",
+            "full": "The leopard seal loses one of its foods. It eats krill, fish and squid too, so it may switch."
+          },
+          "source": "w-leopard-seal"
+        },
+        "humpback-whale": {
+          "more": ["krill"],
+          "less": [],
+          "why": {
+            "easy": "A whale eats a lot. More krill may be left for others.",
+            "full": "A humpback eats a great deal of krill, so there may be more for the penguins, fish and seals."
+          },
+          "source": "w-humpback"
+        },
+        "icefish": {
+          "more": ["krill"],
+          "less": [],
+          "why": {
+            "easy": "A little more krill is left for the others.",
+            "full": "A few more krill may be left. The other animals in this web do not depend on icefish."
+          },
+          "source": "fishbase-blackfin-icefish"
+        }
+      }
+    },
+    {
+      "site": "arctic",
+      "at": {
+        "ringed-seal": [14, 16],
+        "narwhal": [42, 12],
+        "beluga": [70, 16],
+        "polar-cod": [40, 50],
+        "bowhead-whale": [80, 52],
+        "plankton": [56, 86],
+        "walrus": [13, 56],
+        "clams": [13, 88]
+      },
+      "links": [
+        {
+          "eater": "polar-cod",
+          "food": "plankton",
+          "why": {
+            "easy": "Polar cod eat plankton.",
+            "full": "Polar cod eat plankton, including tiny crustaceans."
+          },
+          "source": "wikipedia-boreogadus-saida"
+        },
+        {
+          "eater": "ringed-seal",
+          "food": "polar-cod",
+          "why": {
+            "easy": "Ringed seals eat lots of polar cod.",
+            "full": "Polar cod is one of the ringed seal’s main foods."
+          },
+          "source": "wikipedia-ringed-seal"
+        },
+        {
+          "eater": "narwhal",
+          "food": "polar-cod",
+          "why": {
+            "easy": "Narwhals eat polar cod.",
+            "full": "Narwhals hunt polar cod, along with halibut, squid and shrimps."
+          },
+          "source": "wikipedia-narwhal"
+        },
+        {
+          "eater": "beluga",
+          "food": "polar-cod",
+          "why": {
+            "easy": "Belugas eat polar cod.",
+            "full": "Belugas eat many kinds of fish, and polar cod is one of them."
+          },
+          "source": "wikipedia-beluga-whale"
+        },
+        {
+          "eater": "bowhead-whale",
+          "food": "plankton",
+          "why": {
+            "easy": "The bowhead sieves tiny plankton from the water.",
+            "full": "A bowhead sieves tiny drifting animals from the water with its baleen."
+          },
+          "source": "wikipedia-bowhead-whale"
+        },
+        {
+          "eater": "walrus",
+          "food": "clams",
+          "why": {
+            "easy": "Walruses suck clams from the seabed.",
+            "full": "Walruses find clams on the seabed with their whiskers."
+          },
+          "source": "wikipedia-walrus"
+        }
+      ],
+      "gone": {
+        "polar-cod": {
+          "more": ["plankton"],
+          "less": ["ringed-seal", "narwhal", "beluga"],
+          "why": {
+            "easy": "One small fish feeds three big animals. They would all miss it.",
+            "full": "Three hunters share this one small fish. They would all have to look for something else."
+          },
+          "source": "wikipedia-boreogadus-saida"
+        },
+        "plankton": {
+          "more": [],
+          "less": ["polar-cod", "bowhead-whale", "ringed-seal", "narwhal", "beluga"],
+          "why": {
+            "easy": "The cod and the bowhead go hungry first. Then the seals and whales do.",
+            "full": "Polar cod and bowheads lose their food first. Then everything that eats cod has less as well. Only the walrus and its clams are on a separate chain here."
+          },
+          "source": "wikipedia-bowhead-whale"
+        },
+        "ringed-seal": {
+          "more": ["polar-cod"],
+          "less": [],
+          "why": {
+            "easy": "Fewer cod get eaten. That leaves more for the whales.",
+            "full": "More polar cod may survive, which leaves more for narwhals and belugas."
+          },
+          "source": "wikipedia-ringed-seal"
+        },
+        "narwhal": {
+          "more": ["polar-cod"],
+          "less": [],
+          "why": {
+            "easy": "Fewer cod get eaten. That leaves more for others.",
+            "full": "A few more polar cod may survive for the seals and belugas."
+          },
+          "source": "wikipedia-narwhal"
+        },
+        "beluga": {
+          "more": ["polar-cod"],
+          "less": [],
+          "why": {
+            "easy": "Fewer cod get eaten. That leaves more for others.",
+            "full": "A few more polar cod may survive for the seals and narwhals."
+          },
+          "source": "wikipedia-beluga-whale"
+        },
+        "bowhead-whale": {
+          "more": ["plankton"],
+          "less": [],
+          "why": {
+            "easy": "There may be more plankton for the cod.",
+            "full": "A bowhead eats a great deal of plankton, so there may be more for the polar cod."
+          },
+          "source": "wikipedia-bowhead-whale"
+        },
+        "walrus": {
+          "more": ["clams"],
+          "less": [],
+          "why": {
+            "easy": "Fewer clams get eaten. The others do not change.",
+            "full": "More clams may survive. Nothing else in this puzzle is linked to them."
+          },
+          "source": "wikipedia-walrus"
+        },
+        "clams": {
+          "more": [],
+          "less": ["walrus"],
+          "why": {
+            "easy": "The walrus loses its best food.",
+            "full": "The walrus loses its main food. It would have to hunt for other animals on the seabed."
+          },
+          "source": "wikipedia-walrus"
+        }
+      }
+    }
+  ]
+}

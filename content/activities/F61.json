@@ -1,0 +1,150 @@
+{
+  "ui": {
+    "weights": {
+      "easy": "Weights on board",
+      "full": "Weights on board"
+    },
+    "water": {
+      "easy": "Water in the tank",
+      "full": "Water in the tank"
+    },
+    "kg": {
+      "easy": "{n} kg",
+      "full": "{n} kg"
+    },
+    "down": {
+      "easy": "Weight, pulling down",
+      "full": "Weight of the Submarine, pulling down"
+    },
+    "upF": {
+      "easy": "Push of the water, up",
+      "full": "Upthrust: the weight of the water pushed aside"
+    },
+    "net": {
+      "easy": "What happens",
+      "full": "Result"
+    },
+    "sink": {
+      "easy": "It sinks",
+      "full": "It sinks"
+    },
+    "rise": {
+      "easy": "It rises",
+      "full": "It rises"
+    },
+    "hover": {
+      "easy": "It hovers",
+      "full": "It hovers"
+    },
+    "float": {
+      "easy": "It floats at the top",
+      "full": "It floats at the surface"
+    },
+    "floor": {
+      "easy": "It rests on the seabed",
+      "full": "It rests on the seabed"
+    },
+    "pic": {
+      "easy": "A small submarine in the sea. {state}. It is {n} metres down.",
+      "full": "A small submarine in 40 metres of water. {state}. Depth: {n} metres."
+    },
+    "depth": {
+      "easy": "Depth",
+      "full": "Depth"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "cargo": {
+      "easy": "Load a heavy box",
+      "full": "Load a heavy box (500 kg)"
+    },
+    "blow": {
+      "easy": "Fill the tank with air",
+      "full": "Blow all the water out with air"
+    },
+    "flood": {
+      "easy": "Fill the tank with water",
+      "full": "Fill the tank with water"
+    },
+    "one": {
+      "easy": "Weights: {n}",
+      "full": "Weights: {n}"
+    },
+    "lift": {
+      "easy": "Buoyancy",
+      "full": "Buoyancy"
+    },
+    "down2": {
+      "easy": "Weight",
+      "full": "Weight"
+    }
+  },
+  "lead": {
+    "easy": "Make the submarine float, sink and hover. Try as often as you like.",
+    "full": "A tank on board can hold sea water or air. Change the water and the weights to make the submarine float, sink and hover. Try as often as you like."
+  },
+  "goals": [
+    {
+      "id": "float",
+      "text": {
+        "easy": "Float at the top",
+        "full": "Float at the surface"
+      }
+    },
+    {
+      "id": "sink",
+      "text": {
+        "easy": "Sink to the seabed",
+        "full": "Sink to the seabed"
+      }
+    },
+    {
+      "id": "hover",
+      "text": {
+        "easy": "Hover in the middle for a while",
+        "full": "Hover in open water, going neither up nor down"
+      }
+    },
+    {
+      "id": "box",
+      "text": {
+        "easy": "Hover with the heavy box",
+        "full": "Hover again, with the heavy box on board"
+      }
+    }
+  ],
+  "done": {
+    "easy": "Done",
+    "full": "Done"
+  },
+  "hints": [
+    {
+      "easy": "Too heavy? Take out some water.",
+      "full": "If it sinks, it weighs more than the water it pushes aside. Let some water out of the tank."
+    },
+    {
+      "easy": "To hover, make the two arrows the same.",
+      "full": "To hover, the two arrows must be the same length. The water it pushes aside weighs 10,250 kg."
+    },
+    {
+      "easy": "Still at the top? Let it sink a little first. Then make the arrows the same.",
+      "full": "If it is still at the surface, let it sink a little way first. Then balance the arrows to stop it there."
+    }
+  ],
+  "win": {
+    "easy": "You did it. When the push up is as strong as the pull down, things hover.",
+    "full": "Well balanced. The water pushes up with a force equal to the weight of the water that is pushed aside. If the submarine weighs more, it sinks. If it weighs less, it rises. If they match, it hovers."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Long ago, Archimedes worked out this rule.",
+        "full": "This rule is known as Archimedes’ principle: the upward push on an object equals the weight of the fluid that it pushes aside."
+      },
+      "source": "a-w-buoyancy",
+      "fact": true
+    }
+  ]
+}

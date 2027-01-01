@@ -1,0 +1,130 @@
+{
+  "first": {
+    "easy": "This is our idea of how it might feel. Nobody can see what a dolphin hears.",
+    "full": "This view is an interpretation. Dolphins hear their echoes, and nobody knows what that is like for them."
+  },
+  "courses": [
+    {
+      "id": "clicks",
+      "name": {
+        "easy": "See with sound",
+        "full": "See with sound"
+      },
+      "about": {
+        "easy": "The water is cloudy. Click and listen for echoes.",
+        "full": "The water is too cloudy to see through. Send out clicks, and let the echoes show you the way."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [0, 2.5, 30],
+      "face": 0,
+      "sense": "echo",
+      "animal": "bottlenose-dolphin",
+      "water": {
+        "visibility": 7,
+        "colour": "#3d6a62"
+      },
+      "pads": [[0, 14, 26, -8]],
+      "props": [
+        {
+          "name": "anchor",
+          "at": [-14, 1.1, 18],
+          "scale": 2.6
+        },
+        {
+          "name": "amphora",
+          "at": [13, 0.7, 12],
+          "scale": 1.6
+        },
+        {
+          "name": "coral-brain",
+          "at": [-3, 1.2, 4],
+          "scale": 3
+        }
+      ],
+      "steps": [
+        {
+          "kind": "echo",
+          "at": [-14, 1.4, 18],
+          "radius": 4.2,
+          "text": {
+            "easy": "Use Sonar to click. Swim to the first shape.",
+            "full": "Use the Sonar button to click. A shape will appear for a moment. Swim to it."
+          },
+          "hint": {
+            "easy": "It is on your left.",
+            "full": "Look to the left, on the seabed."
+          },
+          "done": {
+            "text": {
+              "easy": "An anchor!",
+              "full": "That was an anchor. Metal gives a strong echo."
+            }
+          }
+        },
+        {
+          "kind": "echo",
+          "at": [13, 1.4, 12],
+          "radius": 4.2,
+          "text": {
+            "easy": "Click again. Find the next one.",
+            "full": "Click again, and find the next shape."
+          },
+          "hint": {
+            "easy": "It is over to the right.",
+            "full": "It is on the far side, to the right."
+          },
+          "done": {
+            "text": {
+              "easy": "An old jar!",
+              "full": "That was a clay jar. Smooth, curved things sound different from rough ones."
+            }
+          }
+        },
+        {
+          "kind": "echo",
+          "at": [-3, 2.6, 4],
+          "radius": 4.4,
+          "text": {
+            "easy": "One more. Click and look.",
+            "full": "There is one more. Click, look and listen."
+          },
+          "hint": {
+            "easy": "It is straight ahead, and round.",
+            "full": "It is a large, round shape further on."
+          },
+          "done": {
+            "text": {
+              "easy": "A brain coral!",
+              "full": "That was a brain coral. You found all three without seeing them first."
+            }
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "A dolphin clicks and listens. The echo tells it where a fish is.",
+          "full": "A dolphin’s clicks bounce off a fish or a rock and come back as echoes. They tell it the shape, size, speed, distance and position of the object."
+        },
+        "source": "w-bottlenose",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Dolphins send out clicks in front of them.",
+        "full": "A bottlenose dolphin sends its clicks out in a narrow beam in front of its head."
+      },
+      "source": "w-bottlenose",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Each echo is a sound, a ring of light and a place on the Sonar screen.",
+        "full": "Each echo is shown in three ways: a sound, a spreading ring and a mark on the Sonar screen. Nothing flashes."
+      }
+    }
+  ]
+}

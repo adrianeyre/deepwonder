@@ -1,0 +1,198 @@
+{
+  "id": "california-sea-lion",
+  "name": "California sea lion",
+  "species": "Zalophus californianus",
+  "site": "kelp",
+  "group": "mammal",
+  "size": {
+    "metres": 1.8,
+    "measure": "long",
+    "text": {
+      "easy": "A mum is nearly 2 m long. Dads are even bigger.",
+      "full": "Females are about 1.8 metres long, and males are about 2.3 metres."
+    },
+    "source": "noaa-california-sea-lion"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 40],
+    "speed": 2.2,
+    "shy": 1.5,
+    "breath": 70,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed", "leap"]
+  },
+  "look": {
+    "easy": "It has a sleek brown body, long flippers and tiny ears.",
+    "full": "A sleek brown body with long front flippers and small ears that you can see."
+  },
+  "hint": {
+    "easy": "Watch for a fast, twisting swimmer that goes up for air.",
+    "full": "Watch the open water for a quick, twisting swimmer that keeps going up to breathe."
+  },
+  "facts": [
+    {
+      "id": "ears",
+      "text": {
+        "easy": "You can see its little ears. True seals do not have ear flaps.",
+        "full": "Sea lions have small ear flaps on the outside. True seals do not."
+      },
+      "source": "wikipedia-california-sea-lion"
+    },
+    {
+      "id": "flippers",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It swims by pushing with its front flippers.",
+        "full": "A sea lion pushes itself along with its large front flippers, and glides between strokes."
+      },
+      "source": "wikipedia-california-sea-lion"
+    },
+    {
+      "id": "walk",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "On land it can walk on all four flippers.",
+        "full": "On land, a sea lion can turn its back flippers forwards and walk on all fours."
+      },
+      "source": "wikipedia-california-sea-lion"
+    },
+    {
+      "id": "noise",
+      "text": {
+        "easy": "Sea lions bark loudly to each other.",
+        "full": "Sea lions are noisy animals, and their barks can be heard from far away."
+      },
+      "source": "mba-california-sea-lion"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "Most of its dives last less than 3 minutes.",
+        "full": "Most dives last less than three minutes, although a sea lion can stay down for almost ten."
+      },
+      "source": "wikipedia-california-sea-lion"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "Sea lions eat many kinds of fish and squid, such as anchovies, sardines and rockfish."
+    },
+    "source": "noaa-california-sea-lion"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives along the west coast of North America.",
+      "full": "This sea lion lives along the west coast of North America."
+    },
+    "source": "wikipedia-california-sea-lion"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are lots of them. Lost fishing nets can still hurt them.",
+      "full": "Least Concern, although getting tangled in fishing gear is a danger."
+    },
+    "source": "noaa-california-sea-lion"
+  },
+  "quiz": [
+    {
+      "id": "push",
+      "ask": {
+        "easy": "What does it push with when it swims?",
+        "full": "Which part of its body drives a sea lion through the water?"
+      },
+      "options": [
+        {
+          "easy": "Its ears",
+          "full": "Its ears"
+        },
+        {
+          "easy": "Its whiskers",
+          "full": "Its whiskers"
+        },
+        {
+          "easy": "Its front flippers",
+          "full": "Its front flippers"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are like long, flat arms.",
+        "full": "They are long and flat, a bit like wings."
+      },
+      "why": {
+        "easy": "Its front flippers push it along.",
+        "full": "It pulls itself along with strokes of its front flippers."
+      },
+      "source": "wikipedia-california-sea-lion"
+    },
+    {
+      "id": "ears",
+      "ask": {
+        "easy": "What does a sea lion have that a true seal does not?",
+        "full": "What can you see on a sea lion but not on a true seal?"
+      },
+      "options": [
+        {
+          "easy": "Ear flaps",
+          "full": "Ear flaps"
+        },
+        {
+          "easy": "A tail fin",
+          "full": "A tail fin"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You use them to listen.",
+        "full": "They are on the sides of its head."
+      },
+      "why": {
+        "easy": "You can see its little ears.",
+        "full": "Sea lions have ear flaps on the outside, but true seals do not."
+      },
+      "source": "wikipedia-california-sea-lion"
+    },
+    {
+      "id": "sound",
+      "ask": {
+        "easy": "What noise does a sea lion make?",
+        "full": "Which sound is a sea lion known for?"
+      },
+      "options": [
+        {
+          "easy": "A tweet",
+          "full": "A tweet"
+        },
+        {
+          "easy": "A bark",
+          "full": "A loud bark"
+        },
+        {
+          "easy": "A buzz",
+          "full": "A buzz"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "A dog makes this noise too.",
+        "full": "A pet animal makes a similar sound."
+      },
+      "why": {
+        "easy": "Sea lions bark to each other.",
+        "full": "Barking is one of the ways that sea lions communicate."
+      },
+      "source": "mba-california-sea-lion"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["breathes air", "has flippers", "has ear flaps", "comes onto land", "is noisy"]
+}

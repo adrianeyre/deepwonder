@@ -1,0 +1,172 @@
+{
+  "m-mamiraua-fish": {
+    "title": "Fish species from the Mamirauá Reserve (checklist)",
+    "publisher": "Biota Neotropica",
+    "url": "https://www.scielo.br/j/bn/a/sfBqmZxvmts5YmHyzcn4yYv/?lang=en"
+  },
+  "m-wikipedia-knifefish": {
+    "title": "Black ghost knifefish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Black_ghost_knifefish"
+  },
+  "m-hkbm-knifefish": {
+    "title": "Specimen showcase: black ghost knifefish",
+    "publisher": "Hong Kong Biodiversity Museum",
+    "url": "https://www.hkbiodiversitymuseum.org/post/specimen-showcase-a-superhero-killer-of-the-darkness"
+  },
+  "m-fishbase-knifefish": {
+    "title": "Apteronotus albifrons",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Apteronotus-albifrons.html"
+  },
+  "m-fishbase-puffer": {
+    "title": "Colomesus asellus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Colomesus-asellus.html"
+  },
+  "m-fishbase-piraiba": {
+    "title": "Brachyplatystoma filamentosum",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Brachyplatystoma-filamentosum.html"
+  },
+  "m-wikipedia-puffer": {
+    "title": "Colomesus asellus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Colomesus_asellus"
+  },
+  "m-natgeo-puffer": {
+    "title": "Pufferfish",
+    "publisher": "National Geographic",
+    "url": "https://www.nationalgeographic.com/animals/fish/facts/pufferfish"
+  },
+  "m-wikipedia-piraiba": {
+    "title": "Brachyplatystoma filamentosum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brachyplatystoma_filamentosum"
+  },
+  "m-amazon-waters-piraiba": {
+    "title": "Piraíba catfish",
+    "publisher": "Amazon Waters",
+    "url": "https://en.aguasamazonicas.org/fish/piraiba-catfish"
+  },
+  "m-wikipedia-hoatzin": {
+    "title": "Hoatzin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hoatzin"
+  },
+  "m-uakari-hoatzin": {
+    "title": "Hoatzin, a prehistoric bird among us",
+    "publisher": "Uakari Lodge, Mamirauá Reserve",
+    "url": "https://www.uakarilodge.com.br/post/the-naturalist-guide-in-the-field-hoatzin-a-prehistoric-bird-among-us"
+  },
+  "m-adw-hoatzin": {
+    "title": "Opisthocomus hoazin",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Opisthocomus_hoazin/"
+  },
+  "m-earthsky-hoatzin": {
+    "title": "Hoatzins are odd birds",
+    "publisher": "EarthSky",
+    "url": "https://earthsky.org/earth/lifeform-of-the-week-hoatzins-are-odd-birds/"
+  },
+  "m-wlt-hoatzin": {
+    "title": "Hoatzin",
+    "publisher": "World Land Trust",
+    "url": "https://www.worldlandtrust.org/species/hoatzin/"
+  },
+  "m-pbdb-globidens": {
+    "title": "Globidens: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Globidens&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "m-pbdb-globidens-range": {
+    "title": "Globidens dakotensis: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Globidens%20dakotensis&show=app"
+  },
+  "m-wikipedia-globidens": {
+    "title": "Globidens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Globidens"
+  },
+  "m-pbdb-enchoteuthis": {
+    "title": "Enchoteuthis: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Enchoteuthis&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "m-pbdb-enchoteuthis-range": {
+    "title": "Enchoteuthis melanae: first and last appearance",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/taxa/single.json?name=Enchoteuthis%20melanae&show=app"
+  },
+  "m-wikipedia-enchoteuthis": {
+    "title": "Enchoteuthis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Enchoteuthis"
+  },
+  "m-pbdb-ischyrhiza": {
+    "title": "Ischyrhiza: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Ischyrhiza&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "m-wikipedia-ischyrhiza": {
+    "title": "Ischyrhiza",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ischyrhiza"
+  },
+  "m-pbdb-toxochelys": {
+    "title": "Toxochelys: fossils from the United States and Canada about 80 million years old",
+    "publisher": "Paleobiology Database",
+    "url": "https://paleobiodb.org/data1.2/occs/list.json?base_name=Toxochelys&min_ma=79&max_ma=81&cc=US,CA&timerule=overlap&show=loc,strat&limit=500"
+  },
+  "m-wikipedia-toxochelys": {
+    "title": "Toxochelys",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Toxochelys"
+  },
+  "m-oceansofkansas-globidens": {
+    "title": "Globidens",
+    "publisher": "Oceans of Kansas",
+    "url": "https://oceansofkansas.com/Globidens.html"
+  },
+  "m-oceansofkansas-turtles": {
+    "title": "Marine turtles",
+    "publisher": "Oceans of Kansas",
+    "url": "https://oceansofkansas.com/turtles.html"
+  },
+  "m-incertaesedis-enchoteuthis": {
+    "title": "Reconstructing fossil cephalopods: Enchoteuthis",
+    "publisher": "Incertae Sedis",
+    "url": "https://incertaesedisblog.wordpress.com/2020/07/03/reconstructing-fossil-cephalopods-enchoteuthis-tusoteuthis/"
+  },
+  "m-scinews-enchoteuthis": {
+    "title": "Bite marks on a fossil of Enchoteuthis",
+    "publisher": "Sci.News",
+    "url": "https://www.sci.news/paleontology/enchoteuthis-gladius-bite-marks-15034.html"
+  },
+  "m-sternes-ischyrhiza": {
+    "title": "Paleobiology of the Late Cretaceous sawfish Ischyrhiza mira",
+    "publisher": "Historical Biology",
+    "url": "https://doi.org/10.1080/08912963.2018.1452205"
+  },
+  "m-wikipedia-cephalopod": {
+    "title": "Cephalopod",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cephalopod"
+  },
+  "m-wikipedia-sawskate": {
+    "title": "Sclerorhynchoidei (sawskates)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sclerorhynchoidei"
+  },
+  "m-wikipedia-sawfish": {
+    "title": "Sawfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sawfish"
+  },
+  "m-wikipedia-sea-turtle": {
+    "title": "Sea turtle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_turtle"
+  }
+}

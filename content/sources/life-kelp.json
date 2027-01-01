@@ -1,0 +1,137 @@
+{
+  "kelp-fb-horn-shark": {
+    "title": "Heterodontus francisci",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Heterodontus-francisci.html"
+  },
+  "kelp-fb-swell-shark": {
+    "title": "Cephaloscyllium ventriosum",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Cephaloscyllium-ventriosum.html"
+  },
+  "kelp-fb-bat-ray": {
+    "title": "Myliobatis californica",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Myliobatis-californica.html"
+  },
+  "kelp-fb-pacific-angel-shark": {
+    "title": "Squatina californica",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Squatina-californica.html"
+  },
+  "kelp-fb-giant-sea-bass": {
+    "title": "Stereolepis gigas",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Stereolepis-gigas.html"
+  },
+  "kelp-fb-lingcod": {
+    "title": "Ophiodon elongatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Ophiodon-elongatus.html"
+  },
+  "kelp-fb-cabezon": {
+    "title": "Scorpaenichthys marmoratus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Scorpaenichthys-marmoratus.html"
+  },
+  "kelp-fb-kelp-bass": {
+    "title": "Paralabrax clathratus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Paralabrax-clathratus.html"
+  },
+  "kelp-fb-wolf-eel": {
+    "title": "Anarrhichthys ocellatus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Anarrhichthys-ocellatus.html"
+  },
+  "kelp-fb-blue-rockfish": {
+    "title": "Sebastes mystinus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sebastes-mystinus.html"
+  },
+  "kelp-fb-treefish": {
+    "title": "Sebastes serriceps",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sebastes-serriceps.html"
+  },
+  "kelp-fb-giant-kelpfish": {
+    "title": "Heterostichus rostratus",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Heterostichus-rostratus.html"
+  },
+  "kelp-sm-whale": {
+    "title": "Gray whale",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/399/Eschrichtius/robustus/gray-whale"
+  },
+  "kelp-sm-squid": {
+    "title": "Market squid",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/154/Doryteuthis/opalescens/market-squid"
+  },
+  "kelp-w-squid": {
+    "title": "Doryteuthis opalescens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Doryteuthis_opalescens"
+  },
+  "kelp-w-lobster": {
+    "title": "California spiny lobster",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/California_spiny_lobster"
+  },
+  "kelp-sm-abalone": {
+    "title": "Red abalone",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/120/Haliotis/rufescens/red-abalone"
+  },
+  "kelp-w-abalone": {
+    "title": "Haliotis rufescens",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Haliotis_rufescens"
+  },
+  "kelp-sm-sunflower": {
+    "title": "Sunflower star",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/36/Pycnopodia/helianthoides"
+  },
+  "kelp-sm-bat-star": {
+    "title": "Bat star",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/52/Patiria/miniata/bat-star"
+  },
+  "kelp-w-shawl": {
+    "title": "Flabellinopsis iodinea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flabellinopsis_iodinea"
+  },
+  "kelp-sm-anemone": {
+    "title": "Giant green anemone",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/64/Anthopleura/xanthogrammica/giant-green-anemone"
+  },
+  "kelp-sm-bull": {
+    "title": "Bull kelp",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/75/Nereocystis/luetkeana/bull-kelp"
+  },
+  "kelp-w-bull": {
+    "title": "Nereocystis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nereocystis"
+  },
+  "kelp-sm-boa": {
+    "title": "Feather boa kelp",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/73/Egregia/menziesii/feather-boa-kelp"
+  },
+  "kelp-sm-surfgrass": {
+    "title": "Surfgrass",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/563/Phyllospadix/torreyi"
+  },
+  "kelp-sm-sea-palm": {
+    "title": "Sea palm",
+    "publisher": "Monterey Bay National Marine Sanctuary (SIMoN)",
+    "url": "https://sanctuarysimon.org/dbtools/species-database/id/76/Postelsia/palmaeformis/sea-palm"
+  }
+}

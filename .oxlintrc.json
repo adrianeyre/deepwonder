@@ -1,0 +1,56 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "unicorn", "import", "jsx-a11y"],
+  "categories": {
+    "correctness": "error"
+  },
+  "rules": {
+    "react/rules-of-hooks": "error",
+    "react/exhaustive-deps": "error",
+    "typescript/no-explicit-any": "error",
+    "typescript/no-floating-promises": "error",
+    "jsx-a11y/prefer-tag-over-role": "off"
+  },
+  "overrides": [
+    {
+      "files": ["src/sim/**"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": ["react", "react-dom", "three", "@react-three/*", "../ui/*", "../world/*"]
+          }
+        ]
+      }
+    },
+    {
+      "files": ["src/world/**", "src/activities/**", "src/ui/QuestHud.tsx", "src/ui/Logbook.tsx"],
+      "rules": {
+        "react/immutability": "off"
+      }
+    },
+    {
+      "files": [
+        "src/world/Stage.tsx",
+        "src/activities/F66.tsx",
+        "src/world/CreatureView.tsx",
+        "src/world/AwardView.tsx",
+        "src/world/avatar/Preview.tsx"
+      ],
+      "rules": {
+        "jsx-a11y/no-noninteractive-element-interactions": "off",
+        "jsx-a11y/no-noninteractive-tabindex": "off"
+      }
+    }
+  ],
+  "ignorePatterns": [
+    "dist",
+    "dist-all",
+    "public",
+    "src/stageshow",
+    "bench-results",
+    "test-results",
+    "playwright-report",
+    "tools/narration/node_modules"
+  ]
+}

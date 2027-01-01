@@ -1,0 +1,114 @@
+{
+  "ui": {
+    "stay": {
+      "easy": "Your museum stays on this device.",
+      "full": "Your photos and words stay on this device, saved with your Profile."
+    },
+    "title": {
+      "easy": "Name of the exhibition",
+      "full": "Name of the exhibition"
+    },
+    "untitled": {
+      "easy": "My ocean exhibition",
+      "full": "My ocean exhibition"
+    },
+    "wall": {
+      "easy": "The exhibition {title}, with {n} pictures on the wall",
+      "full": "The exhibition {title}, with {n} pictures on the wall"
+    },
+    "empty": {
+      "easy": "The wall is empty. Choose a picture to hang.",
+      "full": "The wall is empty. Choose a photo or a picture below to hang the first one."
+    },
+    "pick": {
+      "easy": "Pictures to hang",
+      "full": "Pictures to hang"
+    },
+    "hang": {
+      "easy": "Hang this picture",
+      "full": "Hang this picture"
+    },
+    "full": {
+      "easy": "The wall is full. Take one down to hang another.",
+      "full": "The wall is full. Take one down to hang another."
+    },
+    "choose": {
+      "easy": "Tap a picture on the wall to change its label.",
+      "full": "Tap a picture on the wall to change its label."
+    },
+    "edit": {
+      "easy": "Change picture {n}: {name}",
+      "full": "Change picture {n}: {name}"
+    },
+    "name": {
+      "easy": "Name on the label",
+      "full": "Name on the label"
+    },
+    "text": {
+      "easy": "What the label says",
+      "full": "What the label says"
+    },
+    "phrases": {
+      "easy": "Or choose a sentence",
+      "full": "Or choose a sentence"
+    },
+    "earlier": {
+      "easy": "Move it left",
+      "full": "Move it left"
+    },
+    "later": {
+      "easy": "Move it right",
+      "full": "Move it right"
+    },
+    "off": {
+      "easy": "Take it down",
+      "full": "Take it down"
+    },
+    "by": {
+      "easy": "Exhibition curated by a deepwonder Player",
+      "full": "Exhibition curated by a deepwonder Player"
+    },
+    "num": {
+      "easy": "{n}. {name}",
+      "full": "{n}. {name}"
+    },
+    "tip": {
+      "easy": "A good label is short. Say what to look for.",
+      "full": "Good museum labels are short. They say what something is, and point out one thing to look for."
+    },
+    "gone": {
+      "easy": "This photo is no longer on the device.",
+      "full": "This photo is no longer on the device."
+    },
+    "fact": {
+      "easy": "About its size",
+      "full": "About its size"
+    }
+  },
+  "phrases": [
+    {
+      "easy": "Look closely at its eyes.",
+      "full": "Look closely at its eyes. What do you think it can see?"
+    },
+    {
+      "easy": "I like its colours.",
+      "full": "I chose this one for its colours."
+    },
+    {
+      "easy": "What is it doing?",
+      "full": "What do you think it was doing when this picture was taken?"
+    },
+    {
+      "easy": "It has a clever way to stay safe.",
+      "full": "Look for the way it keeps itself safe."
+    },
+    {
+      "easy": "I waited quietly to see it.",
+      "full": "I had to wait quietly and keep my distance to see this."
+    },
+    {
+      "easy": "Can you find it?",
+      "full": "At first it is hard to see. Can you find its outline?"
+    }
+  ]
+}

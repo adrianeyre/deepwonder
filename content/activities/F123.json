@@ -1,0 +1,174 @@
+{
+  "ui": {
+    "gas": {
+      "easy": "Gas in the swim bladder",
+      "full": "Gas in the swim bladder"
+    },
+    "gasV": {
+      "easy": "{n} ml",
+      "full": "{n} ml"
+    },
+    "gasNote": {
+      "easy": "Measured at the top of the sea.",
+      "full": "Measured as it would be at the surface."
+    },
+    "depth": {
+      "easy": "Depth",
+      "full": "Depth"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "size": {
+      "easy": "Space it takes up here",
+      "full": "Its volume at this depth"
+    },
+    "press": {
+      "easy": "Push of the water",
+      "full": "Pressure"
+    },
+    "pressV": {
+      "easy": "{n} times the surface",
+      "full": "{n} times the surface"
+    },
+    "state": {
+      "easy": "The fish",
+      "full": "The fish"
+    },
+    "rise": {
+      "easy": "rises",
+      "full": "rises"
+    },
+    "sink": {
+      "easy": "sinks",
+      "full": "sinks"
+    },
+    "hover": {
+      "easy": "hovers",
+      "full": "hovers"
+    },
+    "add": {
+      "easy": "Add gas",
+      "full": "Add gas"
+    },
+    "less": {
+      "easy": "Take gas away",
+      "full": "Take gas away"
+    },
+    "calm": {
+      "easy": "Hold still with the fins",
+      "full": "Steady it with the fins"
+    },
+    "pic": {
+      "easy": "A fish in the sea, with its swim bladder showing. It is {n} metres down and it {state}.",
+      "full": "A fish drawn so that its swim bladder shows. Depth: {n} metres. It {state}. The bladder holds {v} millilitres of gas here."
+    },
+    "mark": {
+      "easy": "Hover here",
+      "full": "Hover here"
+    },
+    "without": {
+      "easy": "Animals with no swim bladder",
+      "full": "Animals with no swim bladder"
+    }
+  },
+  "lead": {
+    "easy": "This fish has a bag of gas inside. Change the gas to hover at each mark.",
+    "full": "Many bony fish have a bag of gas inside, called a swim bladder. Change the gas to hover at each mark."
+  },
+  "goals": [
+    {
+      "id": "g10",
+      "text": {
+        "easy": "Hover at 10 metres",
+        "full": "Hover at 10 metres"
+      }
+    },
+    {
+      "id": "g30",
+      "text": {
+        "easy": "Hover at 30 metres",
+        "full": "Hover at 30 metres"
+      }
+    },
+    {
+      "id": "back",
+      "text": {
+        "easy": "Come back up and hover at 10 metres",
+        "full": "Come back up, and hover at 10 metres again"
+      }
+    }
+  ],
+  "done": {
+    "easy": "Done",
+    "full": "Done"
+  },
+  "hints": [
+    {
+      "easy": "Going down? The water squeezes the gas, so add more.",
+      "full": "Deeper water squeezes the gas smaller, so the fish needs more gas to hover there."
+    },
+    {
+      "easy": "Coming up too fast? The gas grows. Take some away.",
+      "full": "As the fish rises, the gas grows, and pushes it up even faster. Take some away in good time."
+    }
+  ],
+  "win": {
+    "easy": "You can hover like a fish. Deep down, it needs more gas.",
+    "full": "You can hover like a fish. At 30 metres the pressure is twice what it is at 10 metres, so the fish needs twice as much gas to fill the same space."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "A swim bladder lets a fish stay at one depth without swimming hard.",
+        "full": "A swim bladder lets a fish stay at one depth without having to keep swimming to hold itself up, which saves energy."
+      },
+      "source": "a-w-swim",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A fish moves gas from its blood into the bag.",
+        "full": "In many fish, a gas gland moves gas, usually oxygen, from the blood into the swim bladder."
+      },
+      "source": "a-w-swim",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "Our fish is a simple one. Its body pushes aside 1 litre of water.",
+      "full": "This is a model fish with a mass of about 1 kg. Small differences are held by its fins, as a real fish does."
+    }
+  },
+  "others": [
+    {
+      "creature": "blue-shark",
+      "text": {
+        "easy": "Sharks have no swim bladder. A big, oily liver helps, and so does swimming.",
+        "full": "Sharks have no swim bladder. A large liver, full of light oil, helps to hold them up, and swimming gives them lift."
+      },
+      "source": "a-w-shark",
+      "fact": true
+    },
+    {
+      "creature": "manta-ray",
+      "text": {
+        "easy": "Rays have no swim bladder. They glide up and down on their wide fins.",
+        "full": "Rays have no swim bladder either. Like sharks, most control their depth by swimming."
+      },
+      "source": "a-w-swim",
+      "fact": true
+    },
+    {
+      "creature": "lanternfish",
+      "text": {
+        "easy": "Some fish go up and down a long way each day. Some of them have wax or oil in the bag, not gas.",
+        "full": "Some fish travel between deep and shallow water. In some of these, the bag is filled with light, waxy oil in place of gas, because pressure hardly squeezes it."
+      },
+      "source": "a-w-swim",
+      "fact": true
+    }
+  ]
+}

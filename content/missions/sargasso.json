@@ -1,0 +1,112 @@
+[
+  {
+    "id": "sargasso-weed-or-fish",
+    "site": "sargasso",
+    "title": {
+      "easy": "Seaweed or fish?",
+      "full": "Seaweed or fish?"
+    },
+    "brief": {
+      "easy": "One bit of seaweed is really a fish. Can you find it?",
+      "full": "Part of this seaweed is watching you. Look very closely."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "sargassum-fish",
+        "count": 1,
+        "text": {
+          "easy": "Scan a sargassum fish.",
+          "full": "Scan a sargassum fish."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "sargassum-pipefish",
+        "count": 1,
+        "text": {
+          "easy": "Scan a sargassum pipefish.",
+          "full": "Scan a sargassum pipefish."
+        }
+      }
+    ],
+    "done": {
+      "easy": "You have very sharp eyes!",
+      "full": "Sharp eyes! Both are very hard to spot."
+    },
+    "reward": 1
+  },
+  {
+    "id": "sargasso-turtle-nursery",
+    "site": "sargasso",
+    "title": {
+      "easy": "The turtle nursery",
+      "full": "The turtle nursery"
+    },
+    "brief": {
+      "easy": "Young turtles live here. Plastic can hurt them. Can you help?",
+      "full": "Young turtles grow up in this weed, but plastic drifts here too. Help to clear it."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "loggerhead-turtle",
+        "count": 1,
+        "text": {
+          "easy": "Scan a loggerhead turtle.",
+          "full": "Scan a loggerhead turtle."
+        }
+      },
+      {
+        "kind": "litter",
+        "count": 5,
+        "text": {
+          "easy": "Pick up 5 pieces of litter.",
+          "full": "Pick up 5 pieces of litter."
+        }
+      }
+    ],
+    "done": {
+      "easy": "The turtles have a cleaner home. Thank you!",
+      "full": "Thank you. The young turtles have a cleaner nursery."
+    },
+    "reward": 1
+  },
+  {
+    "id": "sargasso-long-journey",
+    "site": "sargasso",
+    "title": {
+      "easy": "A very long trip",
+      "full": "The longest journey"
+    },
+    "brief": {
+      "easy": "A silver fish swam here from far away. Look below the seaweed.",
+      "full": "A silver traveller crosses the Atlantic to reach this sea. Look for it below the weed."
+    },
+    "goals": [
+      {
+        "kind": "scan",
+        "creature": "european-eel",
+        "count": 1,
+        "text": {
+          "easy": "Scan a European eel.",
+          "full": "Scan a European eel."
+        }
+      },
+      {
+        "kind": "scan",
+        "creature": "mahi-mahi",
+        "count": 1,
+        "text": {
+          "easy": "Scan a mahi-mahi.",
+          "full": "Scan a mahi-mahi."
+        }
+      }
+    ],
+    "done": {
+      "easy": "What a long way to swim!",
+      "full": "That eel swam thousands of kilometres to be here."
+    },
+    "reward": 2
+  }
+]

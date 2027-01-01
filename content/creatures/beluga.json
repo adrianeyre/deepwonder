@@ -1,0 +1,197 @@
+{
+  "id": "beluga",
+  "name": "Beluga",
+  "species": "Delphinapterus leucas",
+  "say": "buh-LOO-guh",
+  "site": "arctic",
+  "group": "mammal",
+  "size": {
+    "metres": 4,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 4 m long.",
+      "full": "Males are 3.5 to 5.5 metres long, and females are 3 to 4.1 metres."
+    },
+    "source": "wikipedia-beluga-whale"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 7,
+    "depth": [2, 150],
+    "speed": 1.5,
+    "shy": 1.5,
+    "breath": 90,
+    "special": ["hunt"],
+    "hunts": "polar-cod",
+    "group": true
+  },
+  "look": {
+    "easy": "It is white all over, with a round forehead.",
+    "full": "A white whale with a large, rounded forehead, a short beak and no back fin. Young ones are grey."
+  },
+  "hint": {
+    "easy": "Listen for chirps and look for something white.",
+    "full": "Listen for chirps and whistles, then look for white shapes near the ice."
+  },
+  "facts": [
+    {
+      "id": "white",
+      "text": {
+        "easy": "Babies are grey. They turn white as they grow up.",
+        "full": "Calves are grey. They slowly turn white, and are fully white at about seven to nine years old."
+      },
+      "source": "wikipedia-beluga-whale"
+    },
+    {
+      "id": "canary",
+      "text": {
+        "easy": "It makes lots of sounds. People call it the canary of the sea.",
+        "full": "It makes so many squeaks, clucks and whistles that it is called the canary of the sea."
+      },
+      "source": "wikipedia-beluga-whale"
+    },
+    {
+      "id": "melon",
+      "text": {
+        "easy": "Its forehead can change shape!",
+        "full": "The rounded part of its forehead is called the melon. It changes shape when the beluga makes sounds."
+      },
+      "source": "wikipedia-beluga-whale"
+    },
+    {
+      "id": "neck",
+      "text": {
+        "easy": "It can turn its head from side to side.",
+        "full": "Unlike most whales, a beluga has a flexible neck, so it can nod and turn its head."
+      },
+      "source": "noaa-beluga-whale"
+    },
+    {
+      "id": "ice",
+      "text": {
+        "easy": "It has no back fin, so it can swim under ice.",
+        "full": "It has a tough ridge instead of a back fin, which makes it easier to swim under ice."
+      },
+      "source": "noaa-beluga-whale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and shrimps.",
+      "full": "Belugas eat many kinds of fish, including polar cod, and also shrimps."
+    },
+    "source": "wikipedia-beluga-whale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in cold seas in the far north.",
+      "full": "It lives in Arctic and sub-Arctic seas."
+    },
+    "source": "wikipedia-beluga-whale"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are many of them, but a few groups are very small.",
+      "full": "Least Concern overall, although a few separate groups are in danger."
+    },
+    "source": "wikipedia-beluga-whale"
+  },
+  "quiz": [
+    {
+      "id": "baby",
+      "ask": {
+        "easy": "What colour is a baby beluga?",
+        "full": "What colour is a beluga calf?"
+      },
+      "options": [
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Green",
+          "full": "Green"
+        },
+        {
+          "easy": "Grey",
+          "full": "Grey"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is the colour of a rain cloud.",
+        "full": "It is darker than its parents."
+      },
+      "why": {
+        "easy": "Babies are grey and turn white later.",
+        "full": "Calves are grey, and turn white over several years."
+      },
+      "source": "wikipedia-beluga-whale"
+    },
+    {
+      "id": "head",
+      "ask": {
+        "easy": "What can its forehead do?",
+        "full": "What is special about a beluga's forehead?"
+      },
+      "options": [
+        {
+          "easy": "Change shape",
+          "full": "It can change shape"
+        },
+        {
+          "easy": "Light up",
+          "full": "It can light up"
+        },
+        {
+          "easy": "Come off",
+          "full": "It is covered in fur"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is soft and squashy.",
+        "full": "It is soft, and it moves."
+      },
+      "why": {
+        "easy": "It changes shape when it makes sounds.",
+        "full": "The melon changes shape as the beluga makes sounds."
+      },
+      "source": "wikipedia-beluga-whale"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What do people call it?",
+        "full": "What nickname has the beluga earned by being so noisy?"
+      },
+      "options": [
+        {
+          "easy": "Lion of the land",
+          "full": "The lion of the land"
+        },
+        {
+          "easy": "Canary of the sea",
+          "full": "The canary of the sea"
+        },
+        {
+          "easy": "Mouse of the moon",
+          "full": "The mouse of the ice"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is named after a singing bird.",
+        "full": "A canary is a bird that sings."
+      },
+      "why": {
+        "easy": "It chirps and whistles like a bird.",
+        "full": "It makes a great variety of sounds."
+      },
+      "source": "wikipedia-beluga-whale"
+    }
+  ],
+  "eats": ["polar-cod", "fish", "shrimp"],
+  "traits": ["breathes air", "lives in cold water", "has live young", "is white", "makes sounds"]
+}

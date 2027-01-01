@@ -1,0 +1,189 @@
+{
+  "id": "ringed-seal",
+  "name": "Ringed seal",
+  "species": "Pusa hispida",
+  "site": "arctic",
+  "group": "mammal",
+  "size": {
+    "metres": 1.3,
+    "measure": "long",
+    "text": {
+      "easy": "It is 1.2 to 1.4 m long, about as long as you are tall.",
+      "full": "It is usually about 1.2 to 1.4 metres long. It is the smallest seal in the Arctic."
+    },
+    "source": "noaa-ringed-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 45],
+    "speed": 1.6,
+    "shy": 3,
+    "breath": 90,
+    "haulsOut": true,
+    "special": ["hunt"],
+    "hunts": "polar-cod"
+  },
+  "look": {
+    "easy": "It is a small, round seal with pale rings on its dark coat.",
+    "full": "A small, plump seal with a short nose. Its dark coat is covered in pale rings."
+  },
+  "hint": {
+    "easy": "Look near a hole in the ice. Someone may pop up.",
+    "full": "Watch the breathing holes in the ice. Someone small and round may come up for air."
+  },
+  "facts": [
+    {
+      "id": "rings",
+      "text": {
+        "easy": "The rings on its fur give it its name.",
+        "full": "It is named after the light rings around the dark spots on its coat."
+      },
+      "source": "wikipedia-ringed-seal"
+    },
+    {
+      "id": "hole",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It keeps holes open in the ice so that it can breathe.",
+        "full": "It uses the strong claws on its front flippers to keep breathing holes open. The ice can be about 2 metres thick."
+      },
+      "source": "noaa-ringed-seal"
+    },
+    {
+      "id": "den",
+      "text": {
+        "easy": "Mums make a snow cave for the baby.",
+        "full": "The mother hollows out a den in the snow, above a breathing hole. Her pup is born there, out of sight."
+      },
+      "source": "noaa-ringed-seal"
+    },
+    {
+      "id": "small",
+      "text": {
+        "easy": "It is the smallest seal in the Arctic.",
+        "full": "It is the smallest and most common seal in the Arctic."
+      },
+      "source": "wikipedia-ringed-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and tiny animals like shrimps.",
+      "full": "It eats mostly polar cod and small crustaceans."
+    },
+    "source": "wikipedia-ringed-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives all around the Arctic.",
+      "full": "It lives throughout the Arctic Ocean, and in nearby seas such as the Bering Sea and the Baltic Sea."
+    },
+    "source": "wikipedia-ringed-seal"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "It needs snow and ice for its babies. Both are melting.",
+      "full": "Near Threatened. It depends on snow and sea ice, which are shrinking as the climate warms."
+    },
+    "source": "wikipedia-ringed-seal"
+  },
+  "quiz": [
+    {
+      "id": "hole",
+      "ask": {
+        "easy": "Why does it make holes in the ice?",
+        "full": "Why does a ringed seal keep holes open in the ice?"
+      },
+      "options": [
+        {
+          "easy": "To breathe",
+          "full": "So that it can breathe"
+        },
+        {
+          "easy": "To play golf",
+          "full": "So that it can fish from above"
+        },
+        {
+          "easy": "To let fish out",
+          "full": "To let light in"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It needs air, like you.",
+        "full": "Seals cannot breathe under water."
+      },
+      "why": {
+        "easy": "It comes up to breathe at the hole.",
+        "full": "It is a mammal, so it has to come up for air."
+      },
+      "source": "noaa-ringed-seal"
+    },
+    {
+      "id": "den",
+      "ask": {
+        "easy": "Where is the baby born?",
+        "full": "Where is a ringed seal pup born?"
+      },
+      "options": [
+        {
+          "easy": "In a tree",
+          "full": "On a sandy beach"
+        },
+        {
+          "easy": "In a snow cave",
+          "full": "In a den in the snow"
+        },
+        {
+          "easy": "In deep water",
+          "full": "On the seabed"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is cold and white outside.",
+        "full": "It is hidden under a drift."
+      },
+      "why": {
+        "easy": "The snow cave hides the baby.",
+        "full": "The snow den keeps the pup out of sight."
+      },
+      "source": "noaa-ringed-seal"
+    },
+    {
+      "id": "claws",
+      "ask": {
+        "easy": "What does it use to keep the hole open?",
+        "full": "What does a ringed seal use to keep its breathing hole open?"
+      },
+      "options": [
+        {
+          "easy": "Its tail",
+          "full": "Its tail"
+        },
+        {
+          "easy": "Its ears",
+          "full": "Its whiskers"
+        },
+        {
+          "easy": "Its claws",
+          "full": "Its strong claws"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They are on its flippers.",
+        "full": "They are on its front flippers."
+      },
+      "why": {
+        "easy": "Its strong claws scrape the ice.",
+        "full": "It scrapes the ice away with its strong claws."
+      },
+      "source": "noaa-ringed-seal"
+    }
+  ],
+  "eats": ["polar-cod", "crustacean"],
+  "traits": ["breathes air", "has flippers", "comes onto land", "lives in cold water", "has fur"]
+}

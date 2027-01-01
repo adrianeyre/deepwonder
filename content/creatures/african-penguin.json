@@ -1,0 +1,197 @@
+{
+  "id": "african-penguin",
+  "name": "African penguin",
+  "species": "Spheniscus demersus",
+  "site": "sardinerun",
+  "group": "bird",
+  "size": {
+    "metres": 0.65,
+    "measure": "tall",
+    "text": {
+      "easy": "It is 60 to 70 cm tall.",
+      "full": "It stands 60 to 70 centimetres tall."
+    },
+    "source": "wikipedia-african-penguin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 6,
+    "depth": [1, 40],
+    "speed": 1.8,
+    "shy": 1.5,
+    "breath": 60,
+    "haulsOut": true,
+    "special": ["hunt"],
+    "hunts": "sardine"
+  },
+  "look": {
+    "easy": "It is black and white with pink skin above its eyes.",
+    "full": "Black and white, with a black band and spots on its chest, and pink skin above its eyes."
+  },
+  "hint": {
+    "easy": "Look for a small black and white bird that flies under water.",
+    "full": "Look for a small, fast swimmer with stiff wings and a spotted chest."
+  },
+  "facts": [
+    {
+      "id": "spots",
+      "text": {
+        "easy": "Each penguin has its own pattern of spots.",
+        "full": "The black spots on its chest are different on every penguin, like human fingerprints."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "pink",
+      "text": {
+        "easy": "The pink skin above its eyes helps it to cool down.",
+        "full": "When it is hot, more blood flows to the pink skin above its eyes, which helps the penguin to cool down."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "dive",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It dives to catch fish.",
+        "full": "On a typical hunting trip its dives reach about 25 metres and last just over a minute."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "bray",
+      "text": {
+        "easy": "It sounds like a donkey!",
+        "full": "Its loud call sounds like a donkey braying."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "colours",
+      "text": {
+        "easy": "Its black back and white tummy make it hard to see in the water.",
+        "full": "From above, its black back blends in with the dark water. From below, its white front is hard to spot."
+      },
+      "source": "wikipedia-african-penguin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats fish such as sardines and anchovies, and also squid."
+    },
+    "source": "wikipedia-african-penguin"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the coast of South Africa and Namibia. Now and then, one swims further.",
+      "full": "It nests in Namibia and South Africa, as far east as Algoa Bay. Now and then, one is seen further away."
+    },
+    "source": "wikipedia-african-penguin"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "There are very few left. People are working to help them.",
+      "full": "Critically Endangered. Fewer than 10,000 pairs were left in 2023, partly because there are fewer fish for them."
+    },
+    "source": "wikipedia-african-penguin"
+  },
+  "quiz": [
+    {
+      "id": "spots",
+      "ask": {
+        "easy": "What is special about its spots?",
+        "full": "How are an African penguin's spots like your fingerprints?"
+      },
+      "options": [
+        {
+          "easy": "They glow",
+          "full": "They glow in the dark"
+        },
+        {
+          "easy": "They wash off",
+          "full": "They wash off in water"
+        },
+        {
+          "easy": "No two are the same",
+          "full": "Every penguin has a different pattern"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Your fingers have special patterns too.",
+        "full": "Nobody else has yours."
+      },
+      "why": {
+        "easy": "Every penguin has its own spots.",
+        "full": "The pattern is different on each penguin."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "sound",
+      "ask": {
+        "easy": "Which animal does it sound like?",
+        "full": "What does an African penguin's call sound like?"
+      },
+      "options": [
+        {
+          "easy": "A donkey",
+          "full": "A donkey"
+        },
+        {
+          "easy": "A mouse",
+          "full": "A mouse"
+        },
+        {
+          "easy": "A lion",
+          "full": "A lion"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It says \"hee-haw\".",
+        "full": "This farm animal has long ears."
+      },
+      "why": {
+        "easy": "It sounds like a donkey.",
+        "full": "Its loud call is like a donkey braying."
+      },
+      "source": "wikipedia-african-penguin"
+    },
+    {
+      "id": "cool",
+      "ask": {
+        "easy": "What helps it to cool down?",
+        "full": "Which part of an African penguin helps it to cool down?"
+      },
+      "options": [
+        {
+          "easy": "Its tail",
+          "full": "Its tail feathers"
+        },
+        {
+          "easy": "The pink skin above its eyes",
+          "full": "The pink skin above its eyes"
+        },
+        {
+          "easy": "Its feet",
+          "full": "Its beak"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a pretty colour.",
+        "full": "It gets pinker when the bird is hot."
+      },
+      "why": {
+        "easy": "Pink skin helps it to cool down.",
+        "full": "More blood flows there when the penguin is hot."
+      },
+      "source": "wikipedia-african-penguin"
+    }
+  ],
+  "eats": ["sardine", "fish", "squid"],
+  "traits": ["has feathers", "breathes air", "lays eggs", "comes onto land", "is black and white"]
+}

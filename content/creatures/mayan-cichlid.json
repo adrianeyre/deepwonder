@@ -1,0 +1,192 @@
+{
+  "id": "mayan-cichlid",
+  "name": "Mayan cichlid",
+  "species": "Mayaheros urophthalmus",
+  "site": "cenote",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.2,
+    "measure": "long",
+    "text": {
+      "easy": "The biggest are a bit longer than a ruler.",
+      "full": "The largest are about 39 centimetres long. They can breed once they are about 13 centimetres."
+    },
+    "source": "fishbase-mayaheros-urophthalmus"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [2, 10],
+    "speed": 0.6,
+    "shy": 1.2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is brown with dark stripes. A black spot on its tail looks like an eye.",
+    "full": "Yellow-brown to grey-brown with dark bars, reddish fins and a black spot ringed with blue-green near its tail."
+  },
+  "hint": {
+    "easy": "Look for a fish that seems to have an eye on its tail.",
+    "full": "Look near the sunny opening for a striped fish with a spot that looks like an eye."
+  },
+  "facts": [
+    {
+      "id": "spot",
+      "text": {
+        "easy": "It has a spot by its tail. It looks like an eye.",
+        "full": "It has a black spot by its tail, ringed with blue-green. Its scientific name means tail eye."
+      },
+      "source": "wikipedia-mayan-cichlid"
+    },
+    {
+      "id": "parents",
+      "text": {
+        "easy": "The mum and dad both look after the babies.",
+        "full": "Both parents guard their young, for up to six weeks."
+      },
+      "source": "wikipedia-mayan-cichlid"
+    },
+    {
+      "id": "red",
+      "text": {
+        "easy": "It turns bright red when it is time to have babies.",
+        "full": "Its colours turn a strong red when it is ready to breed."
+      },
+      "source": "wikipedia-mayan-cichlid"
+    },
+    {
+      "id": "big",
+      "text": {
+        "easy": "It is one of the biggest fish in the cenotes.",
+        "full": "It is one of the largest fish found in cenotes."
+      },
+      "source": "ecosur-cenote-fishes"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, snails, insects and plants.",
+      "full": "It eats small fish, snails, crustaceans, insects, algae and other plants."
+    },
+    "source": "wikipedia-mayan-cichlid"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in Mexico and Central America.",
+      "full": "It lives on the Atlantic side of Mexico and Central America, as far south as Nicaragua."
+    },
+    "source": "wikipedia-mayan-cichlid"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-mayaheros-urophthalmus"
+  },
+  "quiz": [
+    {
+      "id": "spot",
+      "ask": {
+        "easy": "What does the spot on its tail look like?",
+        "full": "What does the marking near its tail look like?"
+      },
+      "options": [
+        {
+          "easy": "An eye",
+          "full": "An eye"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        },
+        {
+          "easy": "A flower",
+          "full": "A flower"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You see with it.",
+        "full": "You see with it."
+      },
+      "why": {
+        "easy": "It is black with a ring round it.",
+        "full": "Its scientific name means tail eye."
+      },
+      "source": "wikipedia-mayan-cichlid"
+    },
+    {
+      "id": "care",
+      "ask": {
+        "easy": "Who looks after the babies?",
+        "full": "Which parents guard the young?"
+      },
+      "options": [
+        {
+          "easy": "No one",
+          "full": "Neither parent"
+        },
+        {
+          "easy": "Mum and dad",
+          "full": "Both parents"
+        },
+        {
+          "easy": "A turtle",
+          "full": "Only the mother"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is a team.",
+        "full": "It is a team."
+      },
+      "why": {
+        "easy": "They both help.",
+        "full": "Both guard the young for up to six weeks."
+      },
+      "source": "wikipedia-mayan-cichlid"
+    },
+    {
+      "id": "colour",
+      "ask": {
+        "easy": "What colour does it turn to have babies?",
+        "full": "Which colour gets stronger when it breeds?"
+      },
+      "options": [
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        },
+        {
+          "easy": "White",
+          "full": "White"
+        },
+        {
+          "easy": "Red",
+          "full": "Red"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Think of a strawberry.",
+        "full": "Think of a strawberry."
+      },
+      "why": {
+        "easy": "It turns bright red.",
+        "full": "Its body becomes a strong red."
+      },
+      "source": "wikipedia-mayan-cichlid"
+    }
+  ],
+  "eats": ["small fish", "snails", "insects", "plants"],
+  "traits": [
+    "has fins",
+    "has scales",
+    "has stripes",
+    "has a spot",
+    "lives in fresh water",
+    "lives in warm water"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "highfin-lizardfish",
+  "name": "Highfin lizardfish",
+  "species": "Bathysaurus mollis",
+  "site": "vents",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is often about as long as your arm. Big ones are longer than a cat.",
+      "full": "It is often about 40 centimetres long without its tail fin, and can reach 78."
+    },
+    "source": "m-fishbase-lizardfish"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [3500, 3700],
+    "vent": [7, 22],
+    "speed": 0.3,
+    "shy": 1.3,
+    "hugsBottom": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It is long and white. It has a flat head, a big mouth and lots of thin teeth.",
+    "full": "Long and almost white, with a flat head, a very wide mouth full of thin teeth, and a dark patch over its gills."
+  },
+  "hint": {
+    "easy": "Look on the seabed, a little way from the chimneys. Find a long white fish that lies still.",
+    "full": "Move away from the hot chimneys and search the seabed. A long, white fish may be lying there on its fins."
+  },
+  "facts": [
+    {
+      "id": "rest",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It lies still on the seabed, and waits for its food.",
+        "full": "It lives alone, and lurks on the bottom while it waits for food to come near."
+      },
+      "source": "m-fishbase-lizardfish"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "It has yellow eyes and lots of sharp teeth.",
+        "full": "Scientists on a deep-sea expedition admired its \"beautiful, yellow eyes\" and its mouth full of teeth."
+      },
+      "source": "m-noaa-lizardfish"
+    },
+    {
+      "id": "both",
+      "text": {
+        "easy": "Each one is a mum and a dad at the same time!",
+        "full": "Every adult is male and female at the same time. One body makes both the eggs and what is needed to fertilise them."
+      },
+      "source": "m-fota-lizardfish"
+    },
+    {
+      "id": "babies",
+      "text": {
+        "easy": "Its babies do not live on the seabed. They drift in the water high above.",
+        "full": "Its eggs and young drift in the water far above the seabed. Adults live on the bottom."
+      },
+      "source": "m-fota-lizardfish"
+    },
+    {
+      "id": "cold",
+      "text": {
+        "easy": "It lives where the sea is very deep and very cold.",
+        "full": "It usually lives more than 2,000 metres down, in water colder than 4 degrees Celsius."
+      },
+      "source": "m-fishbase-lizardfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats other fish.",
+      "full": "It probably eats fish. It is known to strike at large ones."
+    },
+    "source": "m-noaa-lizardfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the deep sea in many parts of the world.",
+      "full": "It lives in deep water round most of the world, but not in the eastern tropical Pacific."
+    },
+    "source": "m-fishbase-lizardfish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger.",
+      "full": "Least Concern. It lives very deep, and nobody fishes for it."
+    },
+    "source": "m-fishbase-lizardfish"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it get its food?",
+        "full": "How does this fish find food?"
+      },
+      "options": [
+        {
+          "easy": "It waits on the seabed",
+          "full": "It lurks on the bottom and waits"
+        },
+        {
+          "easy": "It jumps out of the sea",
+          "full": "It leaps at the surface"
+        },
+        {
+          "easy": "It digs deep holes",
+          "full": "It digs deep burrows"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It keeps very still.",
+        "full": "It does not go looking for it."
+      },
+      "why": {
+        "easy": "It lies still and waits for food.",
+        "full": "It lurks on the bottom while it waits for food to come near."
+      },
+      "source": "m-fishbase-lizardfish"
+    },
+    {
+      "id": "both",
+      "ask": {
+        "easy": "What is special about each grown-up?",
+        "full": "What is unusual about every adult?"
+      },
+      "options": [
+        {
+          "easy": "It has no tail",
+          "full": "It has no fins"
+        },
+        {
+          "easy": "It is a mum and a dad",
+          "full": "It is male and female"
+        },
+        {
+          "easy": "It can fly",
+          "full": "It lives on dry land"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is two things at the same time.",
+        "full": "Think of two things that it is at the same time."
+      },
+      "why": {
+        "easy": "Each one is a mum and a dad at the same time.",
+        "full": "Every adult is male and female at the same time."
+      },
+      "source": "m-fota-lizardfish"
+    },
+    {
+      "id": "babies",
+      "ask": {
+        "easy": "Where do its babies live?",
+        "full": "Where do its young spend their first days?"
+      },
+      "options": [
+        {
+          "easy": "On a beach",
+          "full": "In a river"
+        },
+        {
+          "easy": "In a shell",
+          "full": "Inside a hot chimney"
+        },
+        {
+          "easy": "High up in the water",
+          "full": "Drifting far above the seabed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "They drift.",
+        "full": "It is not on the seabed."
+      },
+      "why": {
+        "easy": "They drift in the water high above.",
+        "full": "Its eggs and young drift in the water far above the seabed."
+      },
+      "source": "m-fota-lizardfish"
+    }
+  ],
+  "eats": ["fish"],
+  "traits": ["has fins", "is white", "has sharp teeth", "lives in the deep sea", "lives on the seabed"]
+}

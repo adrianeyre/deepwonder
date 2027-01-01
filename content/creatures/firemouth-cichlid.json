@@ -1,0 +1,202 @@
+{
+  "id": "firemouth-cichlid",
+  "name": "Firemouth cichlid",
+  "species": "Thorichthys meeki",
+  "site": "cenote",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.12,
+    "measure": "long",
+    "text": {
+      "easy": "It is about as long as a grown-up’s finger.",
+      "full": "Most are smaller than your hand. The largest are 17 centimetres long."
+    },
+    "source": "m-fishbase-firemouth"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 6,
+    "depth": [1, 7],
+    "speed": 0.45,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["gape", "feed"]
+  },
+  "look": {
+    "easy": "It is silver-grey with a bright red throat and tummy. It has a black spot behind its cheek.",
+    "full": "A grey, shining fish with dark bars, a fire-red throat and belly, and a black spot on each gill cover."
+  },
+  "hint": {
+    "easy": "Look near the sunny pool for a fish with a red throat.",
+    "full": "Stay in the shallow, sunlit part, near the rocks, and look for a flash of red."
+  },
+  "facts": [
+    {
+      "id": "flare",
+      "behaviour": "gape",
+      "text": {
+        "easy": "It opens its cheeks wide and shows its red throat.",
+        "full": "It spreads its gill covers wide, so that all of its bright red throat shows. It looks bigger and bolder to a rival."
+      },
+      "source": "m-tfh-firemouth"
+    },
+    {
+      "id": "eyespots",
+      "text": {
+        "easy": "It has two spots that look like big eyes.",
+        "full": "The dark spot on each gill cover looks like an eye. When the covers open, the two spots can frighten another fish."
+      },
+      "source": "m-tfh-firemouth"
+    },
+    {
+      "id": "sift",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It looks for food in the mud and sand.",
+        "full": "It sifts through the bottom of the pool to find small bits of food."
+      },
+      "source": "m-tfh-firemouth"
+    },
+    {
+      "id": "parents",
+      "text": {
+        "easy": "The mum and dad both guard the eggs and babies.",
+        "full": "A pair lays 100 to 500 eggs on a stone or sunken wood. Both parents guard the eggs, and then the young fish."
+      },
+      "source": "m-fishbase-firemouth"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name comes from its bright red throat.",
+        "full": "Its name comes from the bright orange-red colour under its jaw."
+      },
+      "source": "m-w-firemouth"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny plants and small animals.",
+      "full": "It eats both plants and animals, but mostly algae."
+    },
+    "source": "m-fishbase-firemouth"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in rivers, ponds and cenotes in Mexico, Guatemala and Belize.",
+      "full": "It lives in slow rivers, canals and rocky ponds in Mexico, Guatemala and Belize."
+    },
+    "source": "m-fishbase-firemouth"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "Scientists think that there are plenty of them.",
+      "full": "Least Concern, which means that it is not thought to be at risk at present."
+    },
+    "source": "m-fishbase-firemouth"
+  },
+  "quiz": [
+    {
+      "id": "red",
+      "ask": {
+        "easy": "What does it show when it opens its cheeks?",
+        "full": "What shows when it spreads its gill covers?"
+      },
+      "options": [
+        {
+          "easy": "A red throat",
+          "full": "Its bright red throat"
+        },
+        {
+          "easy": "A blue tongue",
+          "full": "A long blue tongue"
+        },
+        {
+          "easy": "Big teeth",
+          "full": "Two rows of large teeth"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is the colour of fire.",
+        "full": "Its name is a clue."
+      },
+      "why": {
+        "easy": "It shows its red throat.",
+        "full": "When the gill covers spread, all of its red throat shows."
+      },
+      "source": "m-tfh-firemouth"
+    },
+    {
+      "id": "spots",
+      "ask": {
+        "easy": "What do its black spots look like?",
+        "full": "What do the spots on its gill covers look like?"
+      },
+      "options": [
+        {
+          "easy": "Stars",
+          "full": "Stars"
+        },
+        {
+          "easy": "Flowers",
+          "full": "Flowers"
+        },
+        {
+          "easy": "Eyes",
+          "full": "Eyes"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "You have two of them.",
+        "full": "You are using yours to read this."
+      },
+      "why": {
+        "easy": "They look like big eyes.",
+        "full": "They look like eyes, and can frighten another fish."
+      },
+      "source": "m-tfh-firemouth"
+    },
+    {
+      "id": "care",
+      "ask": {
+        "easy": "Who guards the babies?",
+        "full": "Who guards the eggs and the young?"
+      },
+      "options": [
+        {
+          "easy": "Nobody",
+          "full": "Nobody, because they hide"
+        },
+        {
+          "easy": "The mum and dad",
+          "full": "Both parents"
+        },
+        {
+          "easy": "A crab",
+          "full": "Only the father"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They do it together.",
+        "full": "It is a job for a pair."
+      },
+      "why": {
+        "easy": "The mum and dad both guard them.",
+        "full": "Both parents guard the eggs, and then the young fish."
+      },
+      "source": "m-fishbase-firemouth"
+    }
+  ],
+  "eats": ["algae", "small animals"],
+  "traits": [
+    "has fins",
+    "lives in fresh water",
+    "has eye-like spots",
+    "looks after its young",
+    "lives in warm water"
+  ]
+}

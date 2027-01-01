@@ -1,0 +1,1137 @@
+[
+  {
+    "kind": "thing",
+    "id": "mushroom-coral",
+    "name": "Mushroom coral",
+    "species": "Fungia fungites",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 572 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-mushroom-coral"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "wide",
+      "source": "l-sealife-guide-mushroom-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/164003509",
+        "checked": "Whole coral from above: round, with thin blades that run from a slit in the middle"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/141355227",
+        "checked": "Edge: teeth on the blades"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/25021266",
+        "checked": "How it lies loose on the seabed"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/109505894",
+        "checked": "Brown and pink-brown colours"
+      }
+    ],
+    "count": 36,
+    "depth": [1, 25],
+    "grows": [0.14, 0.28],
+    "tilt": 0.15
+  },
+  {
+    "kind": "thing",
+    "id": "bubble-coral",
+    "name": "Bubble coral",
+    "species": "Plerogyra sinuosa",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 126 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-bubble-coral"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "wide",
+      "source": "l-sealife-guide-bubble-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/305466995",
+        "checked": "Crowd of smooth bubbles, each with a fine pale line"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/257614599",
+        "checked": "Whole colony on a wall"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/419771067",
+        "checked": "Gaps between the bubbles where the sharp skeleton shows"
+      }
+    ],
+    "count": 14,
+    "depth": [5, 35],
+    "grows": [0.3, 0.6],
+    "on": "rock",
+    "sway": 0.02
+  },
+  {
+    "kind": "thing",
+    "id": "fire-coral",
+    "name": "Fire coral",
+    "species": "Millepora",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 161 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-fire-coral"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "wide",
+      "source": "l-sealife-guide-fire-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/90790427",
+        "checked": "Upright plates that join to make boxes"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/89312864",
+        "checked": "Mustard yellow with pale edges"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/396055295",
+        "checked": "Surface: smooth, with pores too small to see well"
+      }
+    ],
+    "count": 22,
+    "depth": [1, 15],
+    "grows": [0.45, 1.0],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "blue-coral",
+    "name": "Blue coral",
+    "species": "Heliopora coerulea",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 111 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-blue-coral"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "wide",
+      "source": "l-sealifebase-blue-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/109447314",
+        "checked": "Whole colony: crowded upright lobes"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/157011678",
+        "checked": "Blue-grey tips and brown sides"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/9016196",
+        "checked": "Flat lobes that join in folds"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/19883628",
+        "checked": "Fine pores over the surface"
+      }
+    ],
+    "count": 20,
+    "depth": [1, 6],
+    "grows": [0.5, 1.1],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "cauliflower-coral",
+    "name": "Cauliflower coral",
+    "species": "Pocillopora",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 2,153 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-cauliflower-coral"
+    },
+    "size": {
+      "metres": 0.35,
+      "measure": "wide",
+      "source": "l-sealife-guide-cauliflower-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/65006618",
+        "checked": "Whole round colony with branches of one height"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/328887851",
+        "checked": "Branches covered in small bumps"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/415944754",
+        "checked": "Pink colony"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/106809962",
+        "checked": "Cream-brown colony"
+      }
+    ],
+    "count": 40,
+    "depth": [1, 20],
+    "grows": [0.2, 0.45],
+    "on": "rock",
+    "tint": ["#ffffff", "#f3dfc6", "#e6c3c6"]
+  },
+  {
+    "kind": "thing",
+    "id": "finger-coral",
+    "name": "Finger coral",
+    "species": "Porites cylindrica",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 513 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-finger-coral"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "wide",
+      "source": "l-sealife-guide-finger-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/155122356",
+        "checked": "Whole stand of blunt fingers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/164464326",
+        "checked": "Yellow-brown with pale ends"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/343606696",
+        "checked": "Where the fingers fork"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/321570918",
+        "checked": "Smooth surface with tiny cups"
+      }
+    ],
+    "count": 28,
+    "depth": [1, 15],
+    "grows": [0.5, 1.0],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "flowerpot-coral",
+    "name": "Flowerpot coral",
+    "species": "Goniopora",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 1,250 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-flowerpot-coral"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "wide",
+      "source": "l-sealife-guide-flowerpot-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/129499995",
+        "checked": "Polyps like daisies with pale middles"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/288098934",
+        "checked": "Dome of long polyps"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/411538033",
+        "checked": "How far the stalks reach out"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/65005047",
+        "checked": "Colony on rock"
+      }
+    ],
+    "count": 22,
+    "depth": [2, 30],
+    "grows": [0.3, 0.6],
+    "on": "rock",
+    "sway": 0.05
+  },
+  {
+    "kind": "thing",
+    "id": "sun-coral",
+    "name": "Sun coral",
+    "species": "Tubastraea",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 202 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-sun-coral"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "wide",
+      "source": "l-sealife-guide-sun-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/218449199",
+        "checked": "Orange cups with open yellow tentacles"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/54531836",
+        "checked": "Cups that stand up from one base"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/38039798",
+        "checked": "Closed cups"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/326463100",
+        "checked": "Clumps below an overhang"
+      }
+    ],
+    "count": 24,
+    "depth": [5, 40],
+    "grows": [0.18, 0.34],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "torch-coral",
+    "name": "Torch coral",
+    "species": "Euphyllia glabrescens",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 85 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-torch-coral"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "wide",
+      "source": "l-wikipedia-torch-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/144273359",
+        "checked": "Long tentacles with round pale tips"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/163020416",
+        "checked": "Brown-green tentacles in bunches"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/149986570",
+        "checked": "Whole colony leaning with the water"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/374110451",
+        "checked": "Base of separate branches"
+      }
+    ],
+    "count": 16,
+    "depth": [3, 30],
+    "grows": [0.3, 0.6],
+    "on": "rock",
+    "sway": 0.06
+  },
+  {
+    "kind": "thing",
+    "id": "hammer-coral",
+    "name": "Hammer coral",
+    "species": "Fimbriaphyllia ancora",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 57 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-hammer-coral"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "wide",
+      "source": "l-sealife-guide-hammer-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/219058411",
+        "checked": "Tips shaped like an anchor"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/42138514",
+        "checked": "Crescent tips with pale edges"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/141359557",
+        "checked": "Stalks below the tips"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/327494823",
+        "checked": "Whole colony with winding rows"
+      }
+    ],
+    "count": 16,
+    "depth": [6, 40],
+    "grows": [0.4, 0.8],
+    "on": "rock",
+    "sway": 0.05
+  },
+  {
+    "kind": "thing",
+    "id": "star-coral",
+    "name": "Star coral",
+    "species": "Dipsastraea",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 2,885 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-star-coral"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "wide",
+      "source": "l-sealifebase-star-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/338428312",
+        "checked": "Round raised rings with green middles"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/189476249",
+        "checked": "Whole boulder with cups spread evenly"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/108556356",
+        "checked": "Ridges that run down the sides of each cup"
+      }
+    ],
+    "count": 30,
+    "depth": [1, 30],
+    "grows": [0.4, 0.9],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "maze-coral",
+    "name": "Maze coral",
+    "species": "Platygyra",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 2,015 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-maze-coral"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "wide",
+      "source": "l-sealife-guide-maze-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/94534754",
+        "checked": "Long winding valleys with thin walls"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/65555852",
+        "checked": "Brown walls and green floors"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/58116171",
+        "checked": "Whole boulder"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/352526427",
+        "checked": "Walls near the edge of the colony"
+      }
+    ],
+    "count": 30,
+    "depth": [3, 30],
+    "grows": [0.4, 0.95],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "black-coral",
+    "name": "Black coral",
+    "species": "Antipathes",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 46 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-black-coral"
+    },
+    "size": {
+      "metres": 1.5,
+      "measure": "tall",
+      "source": "l-sealife-guide-black-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/149737655",
+        "checked": "Feathery branches with pale living skin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/257909691",
+        "checked": "Thin dark twigs below the polyps"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/227481943",
+        "checked": "Whole tree-shaped colony"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/333459387",
+        "checked": "Colony on a deep wall"
+      }
+    ],
+    "count": 14,
+    "depth": [15, 60],
+    "grows": [0.9, 2.2],
+    "on": "rock",
+    "sway": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "whip-coral",
+    "name": "Whip coral",
+    "species": "Junceella",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 123 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-whip-coral"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "tall",
+      "source": "l-sealife-guide-whip-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/192934999",
+        "checked": "Bunch of whips that never branch"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/137585020",
+        "checked": "One whip with a curved end"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/191605121",
+        "checked": "Polyps all round the stem"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/19708503",
+        "checked": "Orange-red stem"
+      }
+    ],
+    "count": 22,
+    "depth": [10, 35],
+    "grows": [0.8, 1.7],
+    "on": "rock",
+    "sway": 0.07
+  },
+  {
+    "kind": "thing",
+    "id": "toadstool-leather-coral",
+    "name": "Toadstool leather coral",
+    "species": "Sarcophyton",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 1,346 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-toadstool-leather-coral"
+    },
+    "size": {
+      "metres": 0.5,
+      "measure": "wide",
+      "source": "l-sealife-guide-toadstool-leather-coral"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/17636808",
+        "checked": "Side: thick stalk and wide cap"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/4223466",
+        "checked": "Folded edge of the cap with polyps out"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/105666467",
+        "checked": "Cap from above"
+      }
+    ],
+    "count": 26,
+    "depth": [1, 25],
+    "grows": [0.3, 0.7],
+    "on": "rock",
+    "sway": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "finger-leather-coral",
+    "name": "Finger leather coral",
+    "species": "Sinularia",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 1,563 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-finger-leather-coral"
+    },
+    "size": {
+      "metres": 0.8,
+      "measure": "wide",
+      "source": "l-living-oceans-soft-corals"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/320808720",
+        "checked": "Low mat with many short fingers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/89737799",
+        "checked": "Lobes that fork into fingers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/97893952",
+        "checked": "Grey-yellow colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/142602650",
+        "checked": "Fine polyps on the fingers"
+      }
+    ],
+    "count": 26,
+    "depth": [1, 20],
+    "grows": [0.5, 1.1],
+    "on": "rock",
+    "sway": 0.03
+  },
+  {
+    "kind": "thing",
+    "id": "pulsing-xenia",
+    "name": "Pulsing xenia",
+    "species": "Xenia",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 844 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-pulsing-xenia"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "wide",
+      "source": "l-xenia-depth"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/18522205",
+        "checked": "Bunch of pale stalks, each with a crown of feathered arms"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/41381206",
+        "checked": "Eight arms with side branches on every polyp"
+      }
+    ],
+    "count": 40,
+    "depth": [3, 20],
+    "grows": [0.12, 0.28],
+    "on": "rock",
+    "sway": 0.08
+  },
+  {
+    "kind": "thing",
+    "id": "tube-anemone",
+    "name": "Tube anemone",
+    "species": "Ceriantharia",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 3 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E. Tube anemones are seldom recorded, as they live in sand between the reefs.",
+      "source": "l-gbif-reef-tube-anemone"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "tall",
+      "source": "l-sealife-guide-tube-anemone"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/221029912",
+        "checked": "Crown of long thin outer arms"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/55850236",
+        "checked": "Short dark inner arms round the mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/2557940",
+        "checked": "Soft tube that stands out of sand"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/6561582",
+        "checked": "How the long arms bend down"
+      }
+    ],
+    "count": 14,
+    "depth": [5, 40],
+    "grows": [0.2, 0.36],
+    "on": "sand",
+    "sway": 0.12
+  },
+  {
+    "kind": "thing",
+    "id": "carpet-anemone",
+    "name": "Carpet anemone",
+    "species": "Stichodactyla",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 85 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-carpet-anemone"
+    },
+    "size": {
+      "metres": 0.6,
+      "measure": "wide",
+      "source": "l-sealife-guide-carpet-anemone"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/192239822",
+        "checked": "Folded disc covered in short tentacles"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/69538270",
+        "checked": "Edge that lies on the sand"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/241730855",
+        "checked": "Tentacles close together like a rug"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/14668695",
+        "checked": "Whole animal from above"
+      }
+    ],
+    "count": 12,
+    "depth": [1, 20],
+    "grows": [0.45, 0.85],
+    "sway": 0.04
+  },
+  {
+    "kind": "thing",
+    "id": "vase-sponge",
+    "name": "Vase sponge",
+    "species": "Callyspongia",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 422 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-vase-sponge"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "tall",
+      "source": "l-reeflex-vase-sponge"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/144029468",
+        "checked": "Pink tubes that share a base"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/103679989",
+        "checked": "Thin walls and wide open tops"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/204952731",
+        "checked": "Ridges and bumps on the outside"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/364696",
+        "checked": "Tubes of different heights"
+      }
+    ],
+    "count": 24,
+    "depth": [5, 45],
+    "grows": [0.2, 0.42],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "elephant-ear-sponge",
+    "name": "Elephant ear sponge",
+    "species": "Ianthella basta",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 71 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-elephant-ear-sponge"
+    },
+    "size": {
+      "metres": 1.2,
+      "measure": "tall",
+      "source": "l-wikipedia-elephant-ear-sponge"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/143714660",
+        "checked": "Whole fan: wide, thin and upright"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/417041621",
+        "checked": "Net of ribs on its face"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/181616153",
+        "checked": "Folded edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/217872004",
+        "checked": "Yellow and purple colours"
+      }
+    ],
+    "count": 14,
+    "depth": [8, 50],
+    "grows": [0.7, 1.6],
+    "on": "rock",
+    "sway": 0.015,
+    "tint": ["#ffffff", "#e8d6ff"]
+  },
+  {
+    "kind": "thing",
+    "id": "sea-grapes",
+    "name": "Sea grapes",
+    "species": "Caulerpa racemosa",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 113 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-sea-grapes"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "wide",
+      "source": "l-monaco-sea-grapes"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/7845880",
+        "checked": "Upright stems packed with round green balls"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/6178522",
+        "checked": "Runner that joins the stems"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/163634006",
+        "checked": "Patch on rock"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/6035138",
+        "checked": "Shape of each ball on its short stalk"
+      }
+    ],
+    "count": 48,
+    "depth": [1, 20],
+    "grows": [0.15, 0.32],
+    "sway": 0.05
+  },
+  {
+    "kind": "thing",
+    "id": "halimeda",
+    "name": "Halimeda",
+    "species": "Halimeda",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 916 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-halimeda"
+    },
+    "size": {
+      "metres": 0.22,
+      "measure": "wide",
+      "source": "l-wikipedia-halimeda"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/104285841",
+        "checked": "Chains of flat green plates"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/73894051",
+        "checked": "Thick clump on a reef"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/191851740",
+        "checked": "Three-lobed plates"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/25089050",
+        "checked": "White dead plates below the clump"
+      }
+    ],
+    "count": 70,
+    "depth": [1, 40],
+    "grows": [0.12, 0.25],
+    "sway": 0.04
+  },
+  {
+    "kind": "thing",
+    "id": "bubble-algae",
+    "name": "Bubble algae",
+    "species": "Ventricaria ventricosa",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 66 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-bubble-algae"
+    },
+    "size": {
+      "metres": 0.12,
+      "measure": "wide",
+      "source": "l-wikipedia-bubble-algae"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/120303952",
+        "checked": "One shiny green ball"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/83749475",
+        "checked": "Silver shine on its skin"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/194078704",
+        "checked": "Balls in a gap between corals"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/395192432",
+        "checked": "Pink crust growing on an old ball"
+      }
+    ],
+    "count": 32,
+    "depth": [1, 40],
+    "grows": [0.08, 0.15],
+    "on": "rock"
+  },
+  {
+    "kind": "thing",
+    "id": "peacocks-tail",
+    "name": "Peacock's tail",
+    "species": "Padina",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 227 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-peacocks-tail"
+    },
+    "size": {
+      "metres": 0.14,
+      "measure": "wide",
+      "source": "l-jungledragon-peacocks-tail"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/8435856",
+        "checked": "Fans with rolled edges"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/37158231",
+        "checked": "Pale rings of chalk on brown"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/14408802",
+        "checked": "Crowded fans on a rock"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/2713851",
+        "checked": "Fans from above, curled like cups"
+      }
+    ],
+    "count": 60,
+    "depth": [1, 12],
+    "grows": [0.1, 0.18],
+    "on": "rock",
+    "sway": 0.08
+  },
+  {
+    "kind": "thing",
+    "id": "paddle-weed",
+    "name": "Paddle weed",
+    "species": "Halophila ovalis",
+    "site": "reef",
+    "lives": {
+      "note": "GBIF holds 24,195 records from the northern and central Great Barrier Reef, 14 to 19 S and 144 to 148.5 E.",
+      "source": "l-gbif-reef-paddle-weed"
+    },
+    "size": {
+      "metres": 0.3,
+      "measure": "wide",
+      "source": "l-seagrass-watch-paddle-weed"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/149565760",
+        "checked": "Pairs of small oval leaves"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/96435509",
+        "checked": "Pale middle line and side veins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/152908117",
+        "checked": "Patch on sand"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/60561790",
+        "checked": "How thin it grows, with sand between the leaves"
+      }
+    ],
+    "count": 160,
+    "depth": [1, 8],
+    "grows": [0.22, 0.38],
+    "on": "sand",
+    "sway": 0.06
+  },
+  {
+    "kind": "thing",
+    "id": "coral-bommie",
+    "name": "Coral bommie",
+    "species": "Coral rock",
+    "site": "reef",
+    "lives": {
+      "note": "Bommie is an Australian word for a tower of coral that stands apart from the rest of a reef. Giant Porites colonies on the Great Barrier Reef can be 10 metres wide.",
+      "source": "l-porites-giant"
+    },
+    "size": {
+      "metres": 7,
+      "measure": "wide",
+      "source": "l-porites-giant"
+    },
+    "references": [
+      {
+        "url": "https://www.flickr.com/photos/35716495@N08/54213689590",
+        "checked": "Rounded tower of old coral with a wide table coral and bushes on its side"
+      },
+      {
+        "url": "https://www.flickr.com/photos/71925535@N03/39546086424",
+        "checked": "Dome so crowded with coral that little rock shows"
+      },
+      {
+        "url": "https://www.flickr.com/photos/71925535@N03/39359499925",
+        "checked": "How bommies stand up from the reef round them"
+      }
+    ],
+    "count": 3,
+    "depth": [9, 22],
+    "grows": [5.5, 7],
+    "at": [
+      [-73, 11, 0.4],
+      [89, 12, 2.1],
+      [45.5, -1, 4]
+    ],
+    "tilt": 0,
+    "large": true,
+    "solid": {
+      "radius": 0.36,
+      "height": 0.8
+    },
+    "sink": 0.16
+  },
+  {
+    "kind": "thing",
+    "id": "reef-cave",
+    "name": "Reef cave",
+    "species": "Coral rock",
+    "site": "reef",
+    "lives": {
+      "note": "Divers swim through caves and tunnels in the outer reefs, such as the Ribbon Reefs.",
+      "source": "l-ribbon-reefs-caves"
+    },
+    "size": {
+      "metres": 9,
+      "measure": "wide",
+      "source": "l-ribbon-reefs-caves"
+    },
+    "references": [
+      {
+        "url": "https://www.flickr.com/photos/82825649@N00/438037919",
+        "checked": "From inside a cave: dark rock round a bright mouth"
+      },
+      {
+        "url": "https://www.flickr.com/photos/10785765@N07/3668440915",
+        "checked": "Diver at the mouth of a cave: uneven roof, floor of sand and stones"
+      }
+    ],
+    "count": 1,
+    "depth": [8, 16],
+    "grows": [9, 9],
+    "at": [[56, 10, 3.1]],
+    "tilt": 0,
+    "large": true,
+    "solid": {
+      "radius": 0.27,
+      "height": 0.5
+    },
+    "sink": 0.19
+  },
+  {
+    "kind": "thing",
+    "id": "turtle-nest",
+    "name": "Turtle nest",
+    "species": "Nest of a green turtle",
+    "site": "reef",
+    "lives": {
+      "note": "Raine Island, in the north of the Great Barrier Reef, has the largest nesting colony of green turtles in the world.",
+      "source": "l-raine-island"
+    },
+    "size": {
+      "metres": 14,
+      "measure": "wide",
+      "source": "l-dbca-turtle-tracks"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Turtle_tracks_on_the_beach_of_Aride_Island,_Seychelles.jpg",
+        "checked": "Track up a beach: two rows of marks with a smooth strip between them"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Tracks_on_the_beach_made_by_a_female_sea_turtle_leaving_the_ocean_to_lay_her_eggs._(5d2d8061-1dd8-b71c-0718-58d2337d6dec).jpg",
+        "checked": "Close marks of the flippers, in pairs"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Green_Turtle_Tracks_(32834466800).jpg",
+        "checked": "Track of a green turtle and the sand it threw about"
+      }
+    ],
+    "count": 1,
+    "depth": [2, 5],
+    "grows": [14, 14],
+    "up": "surface",
+    "rides": -0.91,
+    "at": [[-34, 66, 0.6]],
+    "tilt": 0,
+    "large": true,
+    "solid": {
+      "radius": 0.42,
+      "height": 0.84
+    }
+  },
+  {
+    "kind": "thing",
+    "id": "octopus-den",
+    "name": "Octopus den",
+    "species": "Home of a day octopus",
+    "site": "reef",
+    "lives": {
+      "note": "It keeps a den in coral rock or rubble, and leaves the shells of its food outside.",
+      "source": "marinebio-day-octopus"
+    },
+    "size": {
+      "metres": 0.9,
+      "measure": "wide",
+      "source": "sealifebase-octopus-cyanea"
+    },
+    "references": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_393020933.jpg",
+        "checked": "Day octopus in its hole under a ledge, with sand and bits of shell at the door"
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Octopus_cyanea_401456139.jpg",
+        "checked": "Day octopus among coral heads: how large it is beside the rocks"
+      }
+    ],
+    "count": 6,
+    "depth": [3, 25],
+    "grows": [0.75, 1.05],
+    "on": "rock",
+    "tilt": 0.05,
+    "sink": 0.04
+  }
+]

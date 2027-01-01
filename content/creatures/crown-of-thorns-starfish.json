@@ -1,0 +1,188 @@
+{
+  "id": "crown-of-thorns-starfish",
+  "name": "Crown-of-thorns starfish",
+  "species": "Acanthaster planci",
+  "site": "reef",
+  "group": "echinoderm",
+  "size": {
+    "metres": 0.3,
+    "measure": "wide",
+    "text": {
+      "easy": "It is 25 to 35 cm wide. That is as wide as a dinner plate or wider.",
+      "full": "Adults are normally 25 to 35 centimetres across."
+    },
+    "source": "wikipedia-crown-of-thorns-starfish"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 3,
+    "depth": [2, 25],
+    "speed": 0.006,
+    "shy": 0.2,
+    "hugsBottom": true,
+    "special": ["feed"],
+    "eats": "coral"
+  },
+  "look": {
+    "easy": "It has lots of arms and sharp spines all over. It can be red, orange or purple.",
+    "full": "A large starfish with 8 to 21 arms, covered in long, sharp spines, in red, orange or purple."
+  },
+  "hint": {
+    "easy": "Look for white coral. The spiny animal that ate it may be close by.",
+    "full": "Look for patches of bare white coral, and then for a spiny star close by."
+  },
+  "facts": [
+    {
+      "id": "coral",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats coral. It leaves only the white skeleton.",
+        "full": "It eats the living part of hard corals, and leaves the white skeleton."
+      },
+      "source": "wikipedia-crown-of-thorns-starfish"
+    },
+    {
+      "id": "spines",
+      "text": {
+        "easy": "Its spines are 4 to 5 cm long and have venom. Never touch one.",
+        "full": "Its stiff, sharp, venomous spines are 4 to 5 centimetres long."
+      },
+      "source": "wikipedia-crown-of-thorns-starfish"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A big mother can lay 50 million eggs!",
+        "full": "A large female can release about 50 million eggs."
+      },
+      "source": "wikipedia-crown-of-thorns-starfish"
+    },
+    {
+      "id": "toomany",
+      "text": {
+        "easy": "A few are good for a reef. Too many can eat most of its coral.",
+        "full": "In large numbers it eats so much coral that other reef animals lose their home."
+      },
+      "source": "wikipedia-crown-of-thorns-starfish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats coral.",
+      "full": "It eats hard corals."
+    },
+    "source": "wikipedia-crown-of-thorns-starfish"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on warm reefs in the Indian and Pacific oceans.",
+      "full": "It lives on coral reefs of the Indo-Pacific region."
+    },
+    "source": "wikipedia-crown-of-thorns-starfish"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "There are plenty of them. On some reefs there are far too many.",
+      "full": "Not Evaluated."
+    },
+    "source": "adw-acanthaster-planci"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Coral",
+          "full": "Coral"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        },
+        {
+          "easy": "Sand",
+          "full": "Sand"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It leaves white marks on the reef.",
+        "full": "It leaves white marks on the reef."
+      },
+      "why": {
+        "easy": "It eats coral.",
+        "full": "It eats coral."
+      },
+      "source": "wikipedia-crown-of-thorns-starfish"
+    },
+    {
+      "id": "arms",
+      "ask": {
+        "easy": "How many arms can it have?",
+        "full": "How many arms can it have?"
+      },
+      "options": [
+        {
+          "easy": "Up to 21",
+          "full": "Up to 21"
+        },
+        {
+          "easy": "Only five",
+          "full": "Only five"
+        },
+        {
+          "easy": "None",
+          "full": "None"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has more than most starfish.",
+        "full": "It has more than most starfish."
+      },
+      "why": {
+        "easy": "It has between 8 and 21 arms.",
+        "full": "It has between 8 and 21 arms."
+      },
+      "source": "adw-acanthaster-planci"
+    },
+    {
+      "id": "touch",
+      "ask": {
+        "easy": "Why must you never touch it?",
+        "full": "Why must you never touch it?"
+      },
+      "options": [
+        {
+          "easy": "Its spines have venom",
+          "full": "Its spines have venom"
+        },
+        {
+          "easy": "It is shy",
+          "full": "It is shy"
+        },
+        {
+          "easy": "It is hot",
+          "full": "It is hot"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at all those points.",
+        "full": "Look at all those points."
+      },
+      "why": {
+        "easy": "Its sharp spines have venom in them.",
+        "full": "Its sharp spines have venom in them."
+      },
+      "source": "wikipedia-crown-of-thorns-starfish"
+    }
+  ],
+  "eats": ["coral"],
+  "traits": ["has tube feet", "can sting", "lives on the bottom", "lives in warm water"]
+}

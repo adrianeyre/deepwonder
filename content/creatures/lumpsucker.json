@@ -1,0 +1,195 @@
+{
+  "id": "lumpsucker",
+  "name": "Lumpsucker",
+  "species": "Cyclopterus lumpus",
+  "site": "scotland",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.45,
+    "measure": "long",
+    "text": {
+      "easy": "It can be 50 cm long. The mother is bigger than the father.",
+      "full": "Males reach 30 to 40 centimetres long, and females 50 centimetres."
+    },
+    "source": "scotland-w-cyclopterus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [4, 22],
+    "speed": 0.25,
+    "shy": 1.2,
+    "hugsBottom": true,
+    "special": ["rest"],
+    "seasons": ["spring", "summer"]
+  },
+  "look": {
+    "easy": "It is round and lumpy like a ball with fins.",
+    "full": "A round, heavy fish without scales, with rows of bony lumps along its body."
+  },
+  "hint": {
+    "easy": "Look for a round, lumpy fish that is stuck to a rock.",
+    "full": "Look on rocks in shallow water for a round, lumpy fish that holds on tight."
+  },
+  "facts": [
+    {
+      "id": "sucker",
+      "behaviour": "rest",
+      "text": {
+        "easy": "It has a sucker on its tummy. It can stick to a rock in big waves.",
+        "full": "Its belly fins form a strong sucker, which holds it to rocks."
+      },
+      "source": "scotland-w-cyclopterus"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The father looks after the eggs. He blows fresh water on them.",
+        "full": "The male guards the eggs and fans them with fresh water until they hatch."
+      },
+      "source": "scotland-w-cyclopterus"
+    },
+    {
+      "id": "red",
+      "text": {
+        "easy": "The father turns orange and red in spring.",
+        "full": "Males turn orange-red in the breeding season."
+      },
+      "source": "scotland-w-cyclopterus"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "A mother can lay 200,000 eggs.",
+        "full": "A female lays 50,000 to 220,000 eggs."
+      },
+      "source": "scotland-w-cyclopterus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats soft, jelly-like animals and tiny crustaceans.",
+      "full": "It eats soft, jelly-like plankton, fish eggs and small crustaceans."
+    },
+    "source": "scotland-w-cyclopterus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the cold North Atlantic.",
+      "full": "It lives in the North Atlantic and nearby parts of the Arctic Ocean."
+    },
+    "source": "scotland-w-cyclopterus"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are fewer than before.",
+      "full": "Near Threatened."
+    },
+    "source": "scotland-w-cyclopterus"
+  },
+  "quiz": [
+    {
+      "id": "sucker",
+      "ask": {
+        "easy": "Where is its sucker?",
+        "full": "Where is its sucker?"
+      },
+      "options": [
+        {
+          "easy": "On its tummy",
+          "full": "On its tummy"
+        },
+        {
+          "easy": "On its head",
+          "full": "On its head"
+        },
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It sits on it.",
+        "full": "It sits on it."
+      },
+      "why": {
+        "easy": "It is on its tummy.",
+        "full": "It is on its tummy."
+      },
+      "source": "scotland-w-cyclopterus"
+    },
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who looks after the eggs?",
+        "full": "Who looks after the eggs?"
+      },
+      "options": [
+        {
+          "easy": "The father",
+          "full": "The father"
+        },
+        {
+          "easy": "The mother",
+          "full": "The mother"
+        },
+        {
+          "easy": "Nobody",
+          "full": "Nobody"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "He does not leave them.",
+        "full": "He does not leave them."
+      },
+      "why": {
+        "easy": "The father guards them until they hatch.",
+        "full": "The father guards them until they hatch."
+      },
+      "source": "scotland-w-cyclopterus"
+    },
+    {
+      "id": "look",
+      "ask": {
+        "easy": "What shape is it?",
+        "full": "What shape is it?"
+      },
+      "options": [
+        {
+          "easy": "Round",
+          "full": "Round"
+        },
+        {
+          "easy": "Long and thin",
+          "full": "Long and thin"
+        },
+        {
+          "easy": "Flat",
+          "full": "Flat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Think of a ball.",
+        "full": "Think of a ball."
+      },
+      "why": {
+        "easy": "It is round and lumpy.",
+        "full": "It is round and lumpy."
+      },
+      "source": "scotland-w-cyclopterus"
+    }
+  ],
+  "eats": ["plankton", "small crustaceans"],
+  "traits": ["has fins", "has no scales", "lives in cool water"],
+  "season": {
+    "text": {
+      "easy": "It comes near the shore in spring, to lay its eggs.",
+      "full": "It lives far out at sea, and comes into shallow water in spring to lay its eggs."
+    },
+    "source": "scotland-w-cyclopterus"
+  }
+}

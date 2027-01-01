@@ -1,0 +1,59 @@
+{
+  "scene": {
+    "easy": "A mantis shrimp punches an empty shell",
+    "full": "A mantis shrimp punches an empty shell"
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "A mantis shrimp has two arms like little clubs. It folds them up and gets ready.",
+        "full": "The peacock mantis shrimp folds two hard clubs under its body, and stores energy like a drawn bow."
+      },
+      "source": "d-mantis",
+      "fact": true
+    },
+    {
+      "from": 0.4,
+      "text": {
+        "easy": "Pow! The punch goes at 83 kilometres an hour.",
+        "full": "The club shoots out at up to 23 metres a second. That is about 83 kilometres an hour."
+      },
+      "source": "d-mantis",
+      "fact": true
+    },
+    {
+      "from": 0.62,
+      "text": {
+        "easy": "Small bubbles pop and push the shell again.",
+        "full": "The strike is so fast that bubbles form in the water. When they collapse, they hit the shell a second time."
+      },
+      "source": "d-mantis",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "That is much faster than cars go in most towns. Their limit is 48.",
+        "full": "For comparison, the usual speed limit for cars in towns in England is 30 miles an hour, or 48 kilometres an hour."
+      },
+      "source": "d-speed",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "It hits hard shells to open them. This shell is empty.",
+        "full": "It uses its clubs to crack hard shells. The shell in this scene is empty, so nothing is hurt."
+      },
+      "source": "d-mantis",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "The rings show the push of the water. We made them soft and slow.",
+        "full": "The soft rings stand for the push of the water. Nothing in this scene flashes."
+      }
+    }
+  ]
+}

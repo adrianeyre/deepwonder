@@ -1,0 +1,187 @@
+{
+  "id": "blind-swamp-eel",
+  "name": "Blind swamp eel",
+  "species": "Ophisternon infernale",
+  "site": "cenote",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.3,
+    "measure": "long",
+    "text": {
+      "easy": "It can be about as long as a ruler.",
+      "full": "It can reach about 32 centimetres long."
+    },
+    "source": "wikipedia-ophisternon-infernale"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [6, 24],
+    "speed": 0.25,
+    "shy": 1,
+    "hugsBottom": true,
+    "special": ["hide", "feed"]
+  },
+  "look": {
+    "easy": "It is long and pink, like a worm. It has no eyes.",
+    "full": "A long, worm-like fish with no visible eyes, no scales and no colour in its skin."
+  },
+  "hint": {
+    "easy": "Look on the cave floor for something like a long, pale worm.",
+    "full": "Search the mud and rocks on the cave floor for something thin and pale."
+  },
+  "facts": [
+    {
+      "id": "fish",
+      "text": {
+        "easy": "It looks like a worm, but it is a fish.",
+        "full": "It looks like a worm, but it is a fish, with no colour, no scales and no visible eyes."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    },
+    {
+      "id": "rare",
+      "text": {
+        "easy": "It is very hard to find.",
+        "full": "It is rare. Scientists found it in only 7 out of every 100 caves that they searched."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    },
+    {
+      "id": "sense",
+      "behaviour": "crawl",
+      "text": {
+        "easy": "Its head has tiny holes that help it to feel.",
+        "full": "Its rounded head has many tiny pores that help it to sense things in the dark."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    },
+    {
+      "id": "dad",
+      "text": {
+        "easy": "The dad guards the eggs in a hole.",
+        "full": "The male digs a burrow lined with mucus, then guards the eggs inside it."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats shrimps, and droppings from bats.",
+      "full": "It eats shrimps, and also the droppings of bats and swallows that live in the caves."
+    },
+    "source": "wikipedia-ophisternon-infernale"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in caves in one part of Mexico.",
+      "full": "It lives only in caves and sinkholes in the Yucatán Peninsula, in Mexico."
+    },
+    "source": "wikipedia-ophisternon-infernale"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are very few. It needs clean, quiet caves.",
+      "full": "Endangered. Dirty water and disturbance by people both threaten it."
+    },
+    "source": "wikipedia-ophisternon-infernale"
+  },
+  "quiz": [
+    {
+      "id": "what",
+      "ask": {
+        "easy": "What kind of animal is it?",
+        "full": "What kind of animal is it?"
+      },
+      "options": [
+        {
+          "easy": "A fish",
+          "full": "A fish"
+        },
+        {
+          "easy": "A worm",
+          "full": "A worm"
+        },
+        {
+          "easy": "A snake",
+          "full": "A snake"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It can fool you. Its name says eel.",
+        "full": "Its shape can fool you."
+      },
+      "why": {
+        "easy": "It is a fish that looks like a worm.",
+        "full": "It is a fish, though it looks like a worm."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    },
+    {
+      "id": "rare",
+      "ask": {
+        "easy": "Is it easy to find?",
+        "full": "How often did scientists find it in the caves that they searched?"
+      },
+      "options": [
+        {
+          "easy": "Yes, it is everywhere",
+          "full": "In all of them"
+        },
+        {
+          "easy": "No, it is rare",
+          "full": "In 7 out of every 100"
+        },
+        {
+          "easy": "It lives in every pond",
+          "full": "In half of them"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "You were lucky to see one.",
+        "full": "You were lucky to see one."
+      },
+      "why": {
+        "easy": "It lives in only a few caves.",
+        "full": "It was in only 7 per cent of the caves."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    },
+    {
+      "id": "dad",
+      "ask": {
+        "easy": "Who guards the eggs?",
+        "full": "Who guards the eggs?"
+      },
+      "options": [
+        {
+          "easy": "A bat",
+          "full": "A bat"
+        },
+        {
+          "easy": "No one",
+          "full": "No one"
+        },
+        {
+          "easy": "The dad",
+          "full": "The male"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "He digs a hole for them.",
+        "full": "He digs a hole for them."
+      },
+      "why": {
+        "easy": "The dad keeps them safe.",
+        "full": "The male guards them in his burrow."
+      },
+      "source": "wikipedia-ophisternon-infernale"
+    }
+  ],
+  "eats": ["cave shrimps", "bat droppings"],
+  "traits": ["has no eyes", "is long and thin", "is pale", "lives in caves", "has no scales"]
+}

@@ -1,0 +1,118 @@
+{
+  "scene": {
+    "easy": "A view under water that you can look around in",
+    "full": "A view under water that you can look around in"
+  },
+  "pick": {
+    "easy": "Choose a place",
+    "full": "Choose a place"
+  },
+  "enter": {
+    "easy": "Put on the headset",
+    "full": "Start in the headset"
+  },
+  "none": {
+    "easy": "No VR headset was found. You can still look around here.",
+    "full": "No VR headset was found on this device. You can still drag the picture to look around."
+  },
+  "hopon": {
+    "easy": "Hop forwards",
+    "full": "Hop forwards"
+  },
+  "hopnote": {
+    "easy": "Off: you stay in one place, which is the most comfortable. On: press the trigger to hop.",
+    "full": "Off: you stay in one place, which is the most comfortable. On: press the trigger to hop."
+  },
+  "turnl": {
+    "easy": "Turn left",
+    "full": "Turn left"
+  },
+  "turnr": {
+    "easy": "Turn right",
+    "full": "Turn right"
+  },
+  "forward": {
+    "easy": "Move forwards",
+    "full": "Move forwards"
+  },
+  "back": {
+    "easy": "Move back",
+    "full": "Move back"
+  },
+  "age": {
+    "easy": "Ask a grown-up first. Headsets are not for young children. Each maker says how old you must be:",
+    "full": "Ask a grown-up first. Every headset maker sets a minimum age. This is what three of them say:"
+  },
+  "same": {
+    "easy": "You are back in the same place.",
+    "full": "You have left the headset, and you are still in the same place."
+  },
+  "comfort": {
+    "easy": "Comfort in the headset",
+    "full": "Comfort in the headset"
+  },
+  "turnon": {
+    "easy": "Turn with the stick",
+    "full": "Turn with the stick"
+  },
+  "turnnote": {
+    "easy": "Off: turn your own head and body. On: the stick turns you one step at a time.",
+    "full": "Off: turn your own head and body. On: the stick turns you one step at a time."
+  },
+  "hopsize": {
+    "easy": "Size of each hop",
+    "full": "Size of each hop"
+  },
+  "short": {
+    "easy": "1 metre",
+    "full": "1 metre"
+  },
+  "long": {
+    "easy": "2 metres",
+    "full": "2 metres"
+  },
+  "fail": {
+    "easy": "The headset did not start. You can try again.",
+    "full": "The headset did not start. Check that it is connected, and try again."
+  },
+  "ages": [
+    {
+      "text": {
+        "easy": "Meta Quest: 10 or older. If you are 10, 11 or 12, a parent has to set it up.",
+        "full": "Meta says that its Quest headsets are for people aged 10 and over. From 10 to 12, a parent has to set up and manage the account."
+      },
+      "source": "d-quest",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "PlayStation VR2 is not for children under 12.",
+        "full": "PlayStation says that its VR2 headset is not for children under 12."
+      },
+      "source": "d-psvr2",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Apple Vision Pro: 13 or older.",
+        "full": "Apple says that children under 13 should not use the Vision Pro."
+      },
+      "source": "d-visionpro",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Sit down. Stop if you feel sick or dizzy.",
+        "full": "Sit down, take breaks, and stop at once if you feel sick or dizzy."
+      }
+    },
+    {
+      "text": {
+        "easy": "The sea never tips or spins. It goes dark for a moment when you hop or turn.",
+        "full": "To keep you comfortable, the view never tips, spins or glides. Hops and turns are single steps, and the picture goes dark for a moment while they happen."
+      }
+    }
+  ]
+}

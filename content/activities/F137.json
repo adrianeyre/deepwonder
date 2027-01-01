@@ -1,0 +1,213 @@
+{
+  "ui": {
+    "which": {
+      "easy": "What will you follow?",
+      "full": "Choose a speck"
+    },
+    "flake": {
+      "easy": "A light, fluffy flake",
+      "full": "A light, fluffy flake"
+    },
+    "pellet": {
+      "easy": "A heavy dropping",
+      "full": "A heavy dropping from a salp"
+    },
+    "rate": {
+      "easy": "It sinks {n} metres a day.",
+      "full": "It sinks {n} metres a day."
+    },
+    "sink": {
+      "easy": "Let it sink",
+      "full": "Let it sink"
+    },
+    "stop": {
+      "easy": "Hold it here",
+      "full": "Hold it here"
+    },
+    "again": {
+      "easy": "Back to the top",
+      "full": "Back to the surface"
+    },
+    "depth": {
+      "easy": "How deep?",
+      "full": "Depth"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "day": {
+      "easy": "Time so far",
+      "full": "Time so far"
+    },
+    "days": {
+      "easy": "{n} days",
+      "full": "{n} days"
+    },
+    "pic": {
+      "easy": "One speck sinks through the sea. It is {n} metres down, after {d} days.",
+      "full": "One speck of marine snow, {n} metres down, {d} days after it left the surface."
+    },
+    "jump": {
+      "easy": "Go to a depth",
+      "full": "Move to a depth"
+    },
+    "seen": {
+      "easy": "You have met",
+      "full": "You have met"
+    },
+    "you": {
+      "easy": "Your speck",
+      "full": "Your speck"
+    },
+    "bottom": {
+      "easy": "Seabed",
+      "full": "Seabed"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "A fluffy speck sinks 3,500 metres to the bottom. How long will it take?",
+      "full": "A fluffy flake sinks 3,500 metres to the seabed. How long will it take?"
+    },
+    "options": [
+      {
+        "easy": "One hour",
+        "full": "One hour"
+      },
+      {
+        "easy": "One day",
+        "full": "One day"
+      },
+      {
+        "easy": "Ten weeks",
+        "full": "Ten weeks"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said one hour. Follow the flake to find out.",
+        "full": "You predicted one hour. Follow the flake, and watch the time."
+      },
+      {
+        "easy": "You said one day. Follow the flake to find out.",
+        "full": "You predicted one day. Follow the flake, and watch the time."
+      },
+      {
+        "easy": "You said ten weeks. Follow the flake to find out.",
+        "full": "You predicted ten weeks. Follow the flake, and watch the time."
+      }
+    ]
+  },
+  "specks": [
+    {
+      "id": "flake",
+      "rate": 50
+    },
+    {
+      "id": "pellet",
+      "rate": 1000
+    }
+  ],
+  "floor": 3500,
+  "stops": [
+    {
+      "from": 0,
+      "to": 150,
+      "creature": "krill",
+      "x": 0.24,
+      "note": {
+        "text": {
+          "easy": "Your speck starts here. It is made of bits of dead plankton, droppings and dust.",
+          "full": "Your speck starts here, in the sunlit water. Marine snow is made of dead plants and animals, droppings, sand, soot and dust."
+        },
+        "source": "a-noaa-snow",
+        "fact": true
+      }
+    },
+    {
+      "from": 150,
+      "to": 600,
+      "creature": "lanternfish",
+      "x": 0.76,
+      "note": {
+        "text": {
+          "easy": "Tiny animals and germs eat most of the snow on its way down.",
+          "full": "Most marine snow is eaten by microbes, zooplankton and other animals in the first 1,000 metres."
+        },
+        "source": "a-w-snow",
+        "fact": true
+      }
+    },
+    {
+      "from": 600,
+      "to": 900,
+      "creature": "vampire-squid",
+      "x": 0.27,
+      "note": {
+        "text": {
+          "easy": "The vampire squid eats marine snow.",
+          "full": "The vampire squid does not hunt. It eats marine snow that drifts down to it."
+        },
+        "source": "mbari-vampire-squid",
+        "fact": true
+      }
+    },
+    {
+      "from": 900,
+      "to": 3300,
+      "creature": null,
+      "x": 0,
+      "note": {
+        "text": {
+          "easy": "It is dark here. The flakes can stick together and grow.",
+          "full": "It is dark here, and very quiet. Flakes can stick together as they fall, and some grow to several centimetres across."
+        },
+        "source": "a-noaa-snow",
+        "fact": true
+      }
+    },
+    {
+      "from": 3300,
+      "to": 3501,
+      "creature": "hadal-sea-cucumber",
+      "x": 0.7,
+      "note": {
+        "text": {
+          "easy": "On the seabed, sea cucumbers eat the scraps.",
+          "full": "On the seabed, sea cucumbers feed on the scraps that settle there. The one in the picture is a kind that lives even deeper."
+        },
+        "source": "wikipedia-sea-cucumber",
+        "fact": true
+      }
+    }
+  ],
+  "win": {
+    "easy": "It is there. A fluffy flake takes about 10 weeks. A heavy dropping takes less than four days.",
+    "full": "Your speck has arrived. A fluffy flake takes about 10 weeks to sink 3,500 metres, the average depth of the ocean. A heavy dropping takes less than four days."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Tiny plants take in carbon from the air. Snow carries some of it down. If it sinks deep, it stays there for 100 years or more.",
+        "full": "Plankton at the surface take in carbon dioxide as they grow. Marine snow carries some of that carbon down. Below about 500 metres, it can stay in the deep sea for 100 years or more. This helps to keep the Earth’s climate steady."
+      },
+      "source": "a-whoi-pump",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "On most of the deep seabed there is a soft layer of old snow, called ooze.",
+        "full": "About three-quarters of the deep ocean floor is covered in a soft layer, called ooze, made from what has fallen."
+      },
+      "source": "a-noaa-snow",
+      "fact": true
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "The speck is drawn very big, so that you can see it.",
+      "full": "The speck is drawn much larger than life, and time is speeded up. Real flakes change speed as they grow, break up or are eaten."
+    }
+  }
+}

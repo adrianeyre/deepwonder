@@ -1,0 +1,190 @@
+{
+  "id": "matamata-turtle",
+  "name": "Matamata",
+  "species": "Chelus fimbriata",
+  "site": "amazon",
+  "group": "reptile",
+  "size": {
+    "metres": 0.7,
+    "measure": "long",
+    "text": {
+      "easy": "Its shell is about 45 cm long. Its long neck sticks out a long way.",
+      "full": "Its shell can be 45 centimetres long, with a long neck in front."
+    },
+    "source": "amazon-adw-matamata"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 2,
+    "depth": [1.5, 3.5],
+    "speed": 0.15,
+    "shy": 1,
+    "breath": 90,
+    "hugsBottom": true,
+    "special": ["rest"]
+  },
+  "look": {
+    "easy": "It looks like old leaves and bark. It has a flat head and a nose like a straw.",
+    "full": "A brown turtle with a knobbly shell like bark, a flat, leaf-shaped head and a thin, tube-like nose."
+  },
+  "hint": {
+    "easy": "Look at the dead leaves on the bottom. Is one of them a head?",
+    "full": "Look among dead leaves on the bottom for a flat head with a thin, pointed nose."
+  },
+  "facts": [
+    {
+      "id": "leaf",
+      "behaviour": "rest",
+      "text": {
+        "easy": "Its head looks like a dead leaf and its shell looks like bark.",
+        "full": "Its shell looks like bark and its head like fallen leaves, so it is hard to see."
+      },
+      "source": "wikipedia-mata-mata"
+    },
+    {
+      "id": "suck",
+      "text": {
+        "easy": "It opens its mouth very fast and sucks in a fish, like a vacuum cleaner.",
+        "full": "It opens its big mouth very fast, which sucks in the fish with the water."
+      },
+      "source": "wikipedia-mata-mata"
+    },
+    {
+      "id": "snorkel",
+      "behaviour": "surface",
+      "text": {
+        "easy": "Its long nose is a snorkel.",
+        "full": "Its long snout works as a snorkel, so only the tip has to leave the water."
+      },
+      "source": "amazon-adw-matamata"
+    },
+    {
+      "id": "walk",
+      "text": {
+        "easy": "It does not swim well. It walks on the bottom.",
+        "full": "It is a poor swimmer, and walks along the muddy bottom."
+      },
+      "source": "amazon-adw-matamata"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mostly fish, and also small water animals."
+    },
+    "source": "wikipedia-mata-mata"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in slow rivers and swamps in South America.",
+      "full": "It lives in slow streams, pools and swamps of the Amazon basin."
+    },
+    "source": "wikipedia-amazon-mata-mata"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-amazon-mata-mata"
+  },
+  "quiz": [
+    {
+      "id": "leaf",
+      "ask": {
+        "easy": "What does its head look like?",
+        "full": "What does its head look like?"
+      },
+      "options": [
+        {
+          "easy": "A dead leaf",
+          "full": "A dead leaf"
+        },
+        {
+          "easy": "A football",
+          "full": "A football"
+        },
+        {
+          "easy": "A star",
+          "full": "A star"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It falls from a tree.",
+        "full": "It falls from a tree."
+      },
+      "why": {
+        "easy": "It looks like a fallen leaf.",
+        "full": "It looks like a fallen leaf."
+      },
+      "source": "wikipedia-mata-mata"
+    },
+    {
+      "id": "nose",
+      "ask": {
+        "easy": "What is its nose used for?",
+        "full": "What is its nose used for?"
+      },
+      "options": [
+        {
+          "easy": "As a snorkel",
+          "full": "As a snorkel"
+        },
+        {
+          "easy": "As a spoon",
+          "full": "As a spoon"
+        },
+        {
+          "easy": "To draw",
+          "full": "To draw"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It can breathe under water with it.",
+        "full": "It can breathe under water with it."
+      },
+      "why": {
+        "easy": "It pokes the tip out to breathe.",
+        "full": "It pokes the tip out to breathe."
+      },
+      "source": "amazon-adw-matamata"
+    },
+    {
+      "id": "eat",
+      "ask": {
+        "easy": "How does it catch a fish?",
+        "full": "How does it catch a fish?"
+      },
+      "options": [
+        {
+          "easy": "It sucks it in",
+          "full": "It sucks it in"
+        },
+        {
+          "easy": "It uses a rod",
+          "full": "It uses a rod"
+        },
+        {
+          "easy": "It jumps on it",
+          "full": "It jumps on it"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Whoosh!",
+        "full": "Whoosh!"
+      },
+      "why": {
+        "easy": "It opens its mouth so fast that the fish is sucked in.",
+        "full": "It opens its mouth so fast that the fish is sucked in."
+      },
+      "source": "wikipedia-mata-mata"
+    }
+  ],
+  "eats": ["small fish", "worm"],
+  "traits": ["has a hard shell", "breathes air", "lays eggs", "lives on the bottom", "lives in rivers"],
+  "say": "ma-ta-MA-ta"
+}

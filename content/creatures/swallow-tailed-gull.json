@@ -1,0 +1,211 @@
+{
+  "id": "swallow-tailed-gull",
+  "name": "Swallow-tailed gull",
+  "species": "Creagrus furcatus",
+  "site": "galapagos",
+  "group": "bird",
+  "size": {
+    "metres": 0.53,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 53 cm long.",
+      "full": "It is about 53 centimetres long. The biggest ones reach 57 centimetres."
+    },
+    "source": "m-gct-swallow-tailed-gull"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 4,
+    "depth": [0, 1],
+    "air": [3, 7],
+    "speed": 4.5,
+    "shy": 2,
+    "special": ["feed"],
+    "when": "night"
+  },
+  "night": {
+    "text": {
+      "easy": "In the day it stays on land near its nest. At night it flies out over the sea.",
+      "full": "By day it stays on land near its nest. When it is dark, it flies out over the sea to look for food."
+    },
+    "source": "m-mpg-swallow-tailed-gull"
+  },
+  "look": {
+    "easy": "It has a dark head, big eyes with a red ring, and a tail like a fork.",
+    "full": "A grey and white gull with a dark head, a red ring round each large eye, black wing tips and a forked white tail."
+  },
+  "hint": {
+    "easy": "Come at night and look up. Look for big eyes with red rings.",
+    "full": "Visit at night and look just above the waves. Most birds are asleep, but this one is not."
+  },
+  "facts": [
+    {
+      "id": "night",
+      "text": {
+        "easy": "It is the only gull that looks for food at night.",
+        "full": "It is the only gull in the world that is nocturnal. It looks for its food mostly at night."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    {
+      "id": "surface",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It flies down and takes food from the top of the sea.",
+        "full": "Squid and small fish come up near the surface at night. The gull drops down to the water and takes them there."
+      },
+      "source": "m-plos-swallow-tailed-gull"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "Its eyes are extra big, so it can see in the dark.",
+        "full": "Its eyes are much larger than those of other gulls. A layer at the back of each eye works like a mirror and helps it to use every bit of light."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    {
+      "id": "moon",
+      "text": {
+        "easy": "It hunts most when there is no moon.",
+        "full": "It is busiest when the moon is new and the night is darkest. Then more small animals come up to the surface."
+      },
+      "source": "m-mpg-swallow-tailed-gull"
+    },
+    {
+      "id": "egg",
+      "text": {
+        "easy": "It lays one egg. Mum and dad both keep it warm.",
+        "full": "The mother lays one egg, and both parents take turns to sit on it. It hatches after about 35 days."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "Its nest is made of little stones.",
+        "full": "It builds its nest from stones and small pieces of lava, often on a cliff."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats squid and small fish.",
+      "full": "It eats mostly squid, and small fish too."
+    },
+    "source": "m-gct-swallow-tailed-gull"
+  },
+  "range": {
+    "text": {
+      "easy": "Nearly all of them nest in the Galápagos Islands.",
+      "full": "It nests mainly in the Galápagos Islands, and a few nest on Malpelo Island. At other times it flies along the coast from Ecuador to Chile."
+    },
+    "source": "m-gct-swallow-tailed-gull"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are about 35 thousand of them.",
+      "full": "Least Concern. There are about 35,000 of them, but warm El Niño years bring them less food."
+    },
+    "source": "m-gct-swallow-tailed-gull"
+  },
+  "quiz": [
+    {
+      "id": "when",
+      "ask": {
+        "easy": "When does it look for food?",
+        "full": "What makes it different from all other gulls?"
+      },
+      "options": [
+        {
+          "easy": "At lunch time",
+          "full": "It cannot fly"
+        },
+        {
+          "easy": "At night",
+          "full": "It looks for food at night"
+        },
+        {
+          "easy": "Never",
+          "full": "It never goes near the sea"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is dark then.",
+        "full": "Think of when you met it."
+      },
+      "why": {
+        "easy": "It looks for food at night.",
+        "full": "It is the only nocturnal gull in the world."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "Why are its eyes so big?",
+        "full": "How do its large eyes help it?"
+      },
+      "options": [
+        {
+          "easy": "To cry",
+          "full": "They keep salt out of its beak"
+        },
+        {
+          "easy": "To look pretty",
+          "full": "They keep its head warm"
+        },
+        {
+          "easy": "To see in the dark",
+          "full": "They gather more light in the dark"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "There is no lamp at sea.",
+        "full": "It hunts on the darkest nights."
+      },
+      "why": {
+        "easy": "Big eyes help it to see in the dark.",
+        "full": "Its eyes are large, with a layer like a mirror, so that they use every bit of light."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What is its nest made of?",
+        "full": "What does it use to build its nest?"
+      },
+      "options": [
+        {
+          "easy": "Stones",
+          "full": "Stones and pieces of lava"
+        },
+        {
+          "easy": "Feathers",
+          "full": "Feathers from other birds"
+        },
+        {
+          "easy": "Snow",
+          "full": "Snow and ice"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are hard.",
+        "full": "These islands were made by volcanoes."
+      },
+      "why": {
+        "easy": "It uses little stones.",
+        "full": "Its nest is made of stones and small pieces of lava."
+      },
+      "source": "m-gct-swallow-tailed-gull"
+    }
+  ],
+  "eats": ["squid", "fish"],
+  "traits": ["has feathers", "has wings", "is busy at night", "breathes air", "lays eggs"]
+}

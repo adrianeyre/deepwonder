@@ -1,0 +1,189 @@
+{
+  "id": "bigeye-trevally",
+  "name": "Bigeye trevally",
+  "species": "Caranx sexfasciatus",
+  "site": "seamount",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.6,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 60 cm long. That is as long as your arm.",
+      "full": "It is commonly about 60 centimetres long, and can reach 1.2 metres."
+    },
+    "source": "fishbase-caranx-sexfasciatus"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 70,
+    "depth": [24, 90],
+    "speed": 1.1,
+    "shy": 2,
+    "special": ["feed"],
+    "night": {
+      "style": "roam",
+      "special": ["feed"]
+    }
+  },
+  "night": {
+    "text": {
+      "easy": "In the day they swim in a big group. At night each fish goes to find food.",
+      "full": "By day they swim in a large school. At night the school breaks up, and each fish goes off to feed."
+    },
+    "source": "fishbase-caranx-sexfasciatus"
+  },
+  "look": {
+    "easy": "It is silver with big eyes. Its back is blue-green.",
+    "full": "Silvery, with a blue-green back, large eyes and a white tip on its second back fin."
+  },
+  "hint": {
+    "easy": "Look for a big cloud of silver fish. Look at their eyes!",
+    "full": "Look for a slow, turning cloud of silver fish close to the rocks."
+  },
+  "facts": [
+    {
+      "id": "school",
+      "behaviour": "school",
+      "text": {
+        "easy": "In the day they swim together in a big, slow group.",
+        "full": "By day it gathers in large, slow-moving schools."
+      },
+      "source": "wikipedia-bigeye-trevally"
+    },
+    {
+      "id": "night",
+      "text": {
+        "easy": "At night they go off to find food.",
+        "full": "At night the school breaks up, and each fish goes off to feed."
+      },
+      "source": "fishbase-caranx-sexfasciatus"
+    },
+    {
+      "id": "bands",
+      "text": {
+        "easy": "Young ones have dark stripes. The stripes fade.",
+        "full": "Young fish have five or six dark bands, which fade as they grow. Its scientific name means six-banded."
+      },
+      "source": "wikipedia-bigeye-trevally"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and shrimps.",
+      "full": "It mostly eats fish, along with squid and crustaceans."
+    },
+    "source": "fishbase-caranx-sexfasciatus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm parts of two oceans.",
+      "full": "It lives in warm parts of the Indian and Pacific oceans, from South Africa to Ecuador."
+    },
+    "source": "wikipedia-bigeye-trevally"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-caranx-sexfasciatus"
+  },
+  "quiz": [
+    {
+      "id": "day",
+      "ask": {
+        "easy": "What do they do in the day?",
+        "full": "How does it spend the day?"
+      },
+      "options": [
+        {
+          "easy": "Swim in a big group",
+          "full": "In a large, slow school"
+        },
+        {
+          "easy": "Sleep in a nest",
+          "full": "Buried in sand"
+        },
+        {
+          "easy": "Sit on the rocks",
+          "full": "Hidden in a shell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You saw lots at once.",
+        "full": "You saw lots at once."
+      },
+      "why": {
+        "easy": "They stay together in the day.",
+        "full": "It gathers in large schools by day."
+      },
+      "source": "wikipedia-bigeye-trevally"
+    },
+    {
+      "id": "night",
+      "ask": {
+        "easy": "When do they look for food?",
+        "full": "When does it mostly feed?"
+      },
+      "options": [
+        {
+          "easy": "At breakfast",
+          "full": "At midday"
+        },
+        {
+          "easy": "At night",
+          "full": "At night"
+        },
+        {
+          "easy": "In the snow",
+          "full": "Only in winter"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Their big eyes may be a clue.",
+        "full": "Their big eyes may be a clue."
+      },
+      "why": {
+        "easy": "They feed in the dark.",
+        "full": "It feeds at night, on its own."
+      },
+      "source": "fishbase-caranx-sexfasciatus"
+    },
+    {
+      "id": "young",
+      "ask": {
+        "easy": "What do young ones have?",
+        "full": "How do young bigeye trevally look different?"
+      },
+      "options": [
+        {
+          "easy": "Red spots",
+          "full": "They have red spots"
+        },
+        {
+          "easy": "Fur",
+          "full": "They are bright green"
+        },
+        {
+          "easy": "Dark stripes",
+          "full": "They have dark bands"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "A tiger has these too.",
+        "full": "A tiger has these too."
+      },
+      "why": {
+        "easy": "The stripes fade as they grow.",
+        "full": "The bands fade as they grow up."
+      },
+      "source": "wikipedia-bigeye-trevally"
+    }
+  ],
+  "eats": ["fish", "squid", "crustaceans"],
+  "traits": ["has fins", "has scales", "has big eyes", "is silver", "lives in groups", "lives in warm water"]
+}

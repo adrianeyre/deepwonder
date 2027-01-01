@@ -1,0 +1,462 @@
+{
+  "line": {
+    "easy": "Move through time",
+    "full": "Choose a time"
+  },
+  "turn": {
+    "easy": "Turn it with your finger, or with the arrow keys.",
+    "full": "Drag to turn it, or press the arrow keys."
+  },
+  "left": {
+    "easy": "Turn left",
+    "full": "Turn left"
+  },
+  "right": {
+    "easy": "Turn right",
+    "full": "Turn right"
+  },
+  "up": {
+    "easy": "Look from above",
+    "full": "Look from above"
+  },
+  "down": {
+    "easy": "Look from below",
+    "full": "Look from below"
+  },
+  "drawn": {
+    "easy": "These models were made for the game.",
+    "full": "These models were made for the game from descriptions. They show the main parts, not every detail."
+  },
+  "next": {
+    "easy": "Forward in time",
+    "full": "Forward in time"
+  },
+  "back": {
+    "easy": "Back in time",
+    "full": "Back in time"
+  },
+  "parts": {
+    "easy": "Look for these",
+    "full": "Parts to find"
+  },
+  "model": {
+    "easy": "A model that you can turn",
+    "full": "A model that you can turn"
+  },
+  "play": {
+    "ask": {
+      "easy": "What did every invention need?",
+      "full": "What problem did every one of these inventions have to solve?"
+    },
+    "options": [
+      {
+        "easy": "How to breathe under water",
+        "full": "How to bring air to breathe"
+      },
+      {
+        "easy": "How to look smart",
+        "full": "How to look smart"
+      },
+      {
+        "easy": "How to swim fast",
+        "full": "How to swim fast"
+      }
+    ],
+    "answer": 0,
+    "hint": {
+      "easy": "What do people need all the time?",
+      "full": "What do people need all the time?"
+    },
+    "why": {
+      "easy": "Yes. The best ones let a diver carry the air.",
+      "full": "Yes. First the air was trapped in a bell, then sent down a hose, and at last carried by the diver."
+    },
+    "source": "c-aqualung",
+    "fact": true
+  },
+  "items": [
+    {
+      "id": "bell",
+      "year": {
+        "easy": "Over 2,300 years ago",
+        "full": "4th century BC"
+      },
+      "name": {
+        "easy": "Air in a pot",
+        "full": "Air in a cauldron"
+      },
+      "land": {
+        "easy": "Greece",
+        "full": "Greece"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Aristotle wrote about it. A big pot was pushed down into the sea. The air stayed inside, and divers breathed it.",
+            "full": "The Greek writer Aristotle described divers who breathed from a cauldron. Pushed straight down, it does not fill with water, but keeps its air."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "bottom",
+          "text": {
+            "easy": "The bottom is open.",
+            "full": "The open bottom"
+          }
+        },
+        {
+          "at": "top",
+          "text": {
+            "easy": "The air stays at the top.",
+            "full": "The air, trapped at the top"
+          }
+        }
+      ]
+    },
+    {
+      "id": "lorena",
+      "year": {
+        "easy": "1535",
+        "full": "1535"
+      },
+      "name": {
+        "easy": "A bell for one",
+        "full": "A one-person bell"
+      },
+      "land": {
+        "easy": "Italy",
+        "full": "Italy"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Guglielmo de Lorena used it to look at a very old ship in a lake.",
+            "full": "Guglielmo de Lorena used his bell to explore a Roman ship that had sunk in Lake Nemi."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "window",
+          "text": {
+            "easy": "A small window",
+            "full": "A window to look through"
+          }
+        },
+        {
+          "at": "ropes",
+          "text": {
+            "easy": "Ropes to hold it up",
+            "full": "Ropes that hold its weight"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dress",
+      "year": {
+        "easy": "1797",
+        "full": "1797"
+      },
+      "name": {
+        "easy": "A leather suit",
+        "full": "Klingert’s diving dress"
+      },
+      "land": {
+        "easy": "Germany",
+        "full": "Germany"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Karl Klingert made a suit with a big metal helmet.",
+            "full": "Karl Heinrich Klingert designed a full diving dress: a large metal helmet and belt, joined by a leather jacket and trousers."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "helmet",
+          "text": {
+            "easy": "A big metal helmet",
+            "full": "The metal helmet"
+          }
+        },
+        {
+          "at": "belt",
+          "text": {
+            "easy": "A wide metal belt",
+            "full": "The metal belt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "helmet",
+      "year": {
+        "easy": "1837",
+        "full": "1837"
+      },
+      "name": {
+        "easy": "The copper helmet",
+        "full": "The closed helmet and suit"
+      },
+      "land": {
+        "easy": "England",
+        "full": "England"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "The Deane brothers made a helmet. Augustus Siebe joined it to a suit that kept water out.",
+            "full": "Charles and John Deane had designed a helmet with air pumped from above. Augustus Siebe sealed it to a waterproof suit, and divers used this kind of gear for over a century."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "windows",
+          "text": {
+            "easy": "Round windows with bars",
+            "full": "Round windows, guarded by bars"
+          }
+        },
+        {
+          "at": "hose",
+          "text": {
+            "easy": "A hose brings the air",
+            "full": "The pipe for the air hose"
+          }
+        },
+        {
+          "at": "bolts",
+          "text": {
+            "easy": "Bolts hold it to the suit",
+            "full": "Bolts that seal it to the suit"
+          }
+        }
+      ]
+    },
+    {
+      "id": "regulator",
+      "year": {
+        "easy": "1864",
+        "full": "1864"
+      },
+      "name": {
+        "easy": "Air when you breathe",
+        "full": "The Rouquayrol-Denayrouze apparatus"
+      },
+      "land": {
+        "easy": "France",
+        "full": "France"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "It gave the diver air only with each breath in. No air was wasted.",
+            "full": "Benoît Rouquayrol, a mining engineer, invented a regulator that gives air only when it is needed. In 1864 he and Auguste Denayrouze adapted it for diving."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "tank",
+          "text": {
+            "easy": "A small tank on the back",
+            "full": "The air tank, worn on the back"
+          }
+        },
+        {
+          "at": "valve",
+          "text": {
+            "easy": "A part that gives air when you breathe in",
+            "full": "The regulator, on top"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fins",
+      "year": {
+        "easy": "1914",
+        "full": "1914"
+      },
+      "name": {
+        "easy": "Fins for feet",
+        "full": "Swimming fins"
+      },
+      "land": {
+        "easy": "France",
+        "full": "France"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Louis de Corlieu showed his fins to the navy.",
+            "full": "Louis de Corlieu, a navy officer, showed his first swimming fins to a group of officers. He made them in his own flat in Paris."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "blade",
+          "text": {
+            "easy": "A wide blade pushes the water",
+            "full": "A wide blade to push the water"
+          }
+        },
+        {
+          "at": "strap",
+          "text": {
+            "easy": "A strap for the heel",
+            "full": "The heel strap"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "year": {
+        "easy": "1918",
+        "full": "1918"
+      },
+      "name": {
+        "easy": "A mask with air",
+        "full": "Ohgushi’s Peerless Respirator"
+      },
+      "land": {
+        "easy": "Japan",
+        "full": "Japan"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Riichi Watanabi and Kinzo Ohgushi made it. The diver used their teeth to let the air in.",
+            "full": "Riichi Watanabi and the blacksmith Kinzo Ohgushi invented it in 1916, and it was patented in 1918. The diver worked the valve with their teeth."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "glass",
+          "text": {
+            "easy": "A window for the eyes",
+            "full": "A window over the eyes and nose"
+          }
+        },
+        {
+          "at": "bottle",
+          "text": {
+            "easy": "A bottle of air",
+            "full": "The air cylinder"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aqualung",
+      "year": {
+        "easy": "1943",
+        "full": "1943"
+      },
+      "name": {
+        "easy": "The Aqua-Lung",
+        "full": "The Aqua-Lung"
+      },
+      "land": {
+        "easy": "France",
+        "full": "France"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Émile Gagnan and Jacques Cousteau made it. Now divers could swim like fish.",
+            "full": "Émile Gagnan and Jacques Cousteau invented it in the winter of 1942 to 1943. Divers could now swim freely, and film what they saw."
+          },
+          "fact": true,
+          "source": "c-aqualung"
+        }
+      ],
+      "parts": [
+        {
+          "at": "tanks",
+          "text": {
+            "easy": "Tanks of air",
+            "full": "Cylinders of compressed air"
+          }
+        },
+        {
+          "at": "tubes",
+          "text": {
+            "easy": "Two bendy tubes",
+            "full": "Two hoses: one for breathing in, one for breathing out"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scuba",
+      "year": {
+        "easy": "Today",
+        "full": "Today"
+      },
+      "name": {
+        "easy": "Scuba",
+        "full": "Modern Scuba"
+      },
+      "land": {
+        "easy": "All over the world",
+        "full": "All over the world"
+      },
+      "notes": [
+        {
+          "text": {
+            "easy": "Many people in many countries helped to make it. You use one in this game!",
+            "full": "The same idea is still used today: a cylinder of air, and a regulator that gives a breath when the diver needs it."
+          },
+          "fact": true,
+          "source": "c-divetime"
+        }
+      ],
+      "parts": [
+        {
+          "at": "tank",
+          "text": {
+            "easy": "One tank of air",
+            "full": "One cylinder"
+          }
+        },
+        {
+          "at": "jacket",
+          "text": {
+            "easy": "A jacket that fills with air",
+            "full": "A jacket that can hold air, for floating or sinking slowly"
+          }
+        },
+        {
+          "at": "gauge",
+          "text": {
+            "easy": "A dial that shows the air",
+            "full": "A gauge that shows how much air is left"
+          }
+        }
+      ]
+    }
+  ]
+}

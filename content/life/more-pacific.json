@@ -1,0 +1,316 @@
+[
+  {
+    "kind": "animal",
+    "id": "galapagos-garden-eel",
+    "name": "Galápagos garden eel",
+    "species": "Heteroconger klausewitzi",
+    "site": "galapagos",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 121 records round the islands. FishBase gives 10 to 30 metres, in large colonies on clean sand.",
+      "source": "m-gbif-galapagos-garden-eel"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "tall",
+      "source": "m-fb-galapagos-garden-eel"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/281372284",
+        "checked": "Head, large eye, short jaw, pale patches, row of white pores and the black patch at the gill"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/735864219",
+        "checked": "A colony: how tall the eels stand, their slight curve, and that they all face one way"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/642744706",
+        "checked": "How an eel looks when only its head shows above the sand"
+      }
+    ],
+    "behaviour": {
+      "style": "fixed",
+      "count": 24,
+      "depth": [10, 30],
+      "speed": 0,
+      "shy": 1,
+      "special": ["hide"],
+      "group": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.35,
+      "pose": "float f = clamp(p.y * 2.0, 0.0, 1.0); p.x += sin(ph + f * 1.6) * 0.014 * f * f * (1.0 - po) * am; p.z += 0.085 * po * smoothstep(0.36, 0.5, p.y); p.y -= 0.455 + 0.5 * po;"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "pacific-seahorse",
+    "name": "Pacific seahorse",
+    "species": "Hippocampus ingens",
+    "site": "galapagos",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 299 records round the islands. It is most often seen 3 to 18 metres deep, holding gorgonians or black coral.",
+      "source": "m-gbif-galapagos-pacific-seahorse"
+    },
+    "size": {
+      "metres": 0.24,
+      "measure": "tall",
+      "source": "m-adw-pacific-seahorse"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/332434448",
+        "checked": "Head, crown, snout, body rings and the fine white lines"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/741639158",
+        "checked": "Whole outline from the side, red colour and pale bands"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/12112505",
+        "checked": "How it sits with its tail round a branch of a sea fan"
+      }
+    ],
+    "behaviour": {
+      "style": "fixed",
+      "count": 4,
+      "depth": [3, 18],
+      "speed": 0.1,
+      "shy": 1
+    },
+    "look": {
+      "motion": "hold",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "nazca-booby",
+    "name": "Nazca booby",
+    "species": "Sula granti",
+    "site": "galapagos",
+    "group": "bird",
+    "lives": {
+      "note": "It nests on Española, San Cristóbal and Genovesa, and is seen at sea between the islands all year.",
+      "source": "m-gct-nazca-booby"
+    },
+    "size": {
+      "metres": 0.85,
+      "measure": "long",
+      "source": "m-gct-nazca-booby"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/137690001",
+        "checked": "From above in flight: white wings with dark brown feathers behind and black ends, dark tail, mask"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/762303042",
+        "checked": "From below in flight: outline of the wings, and how dark the feathers are"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/207520865",
+        "checked": "Head: orange bill, black skin round its base, yellow eye"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [1, 5],
+      "air": [3, 8],
+      "speed": 5,
+      "shy": 2,
+      "special": ["plunge", "glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.5
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "swallow-tailed-gull",
+    "name": "Swallow-tailed gull",
+    "species": "Creagrus furcatus",
+    "site": "galapagos",
+    "group": "bird",
+    "lives": {
+      "note": "It breeds mainly in the Galápagos Islands, in about 50 colonies, and is seen there all year.",
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    "size": {
+      "metres": 0.53,
+      "measure": "long",
+      "source": "m-gct-swallow-tailed-gull"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/548998214",
+        "checked": "Head: large eye, red ring, white mark at the base of the bill and its pale tip"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/248841242",
+        "checked": "From above in flight: grey back, white triangle, black wing tips and forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/302049582",
+        "checked": "From below in flight: white underside and the shape of the wings"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [0, 1],
+      "air": [3, 7],
+      "speed": 4.5,
+      "shy": 2,
+      "special": ["feed"],
+      "when": "night"
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.6
+    },
+    "when": {
+      "note": "By day it stays at its nest, and at night it flies out to sea to hunt.",
+      "source": "m-mpg-swallow-tailed-gull"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "olive-ridley-turtle",
+    "name": "Olive ridley turtle",
+    "species": "Lepidochelys olivacea",
+    "site": "seamount",
+    "group": "reptile",
+    "lives": {
+      "note": "GBIF has 14 records round Cocos Island. It lives in the open ocean, and dives to about 150 metres to feed.",
+      "source": "m-gbif-cocos-olive-ridley"
+    },
+    "size": {
+      "metres": 0.7,
+      "measure": "long",
+      "source": "m-noaa-olive-ridley"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/612519569",
+        "checked": "Head from the side: hooked beak, deep cheek, large eye, grey-green skin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/456851815",
+        "checked": "From above: nearly round shell, ridge along the middle, grey-green colour, size of the head and flippers"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/66717372",
+        "checked": "At the surface at sea: how high the shell is, and the colour of its edge"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [12, 60],
+      "speed": 0.9,
+      "shy": 2,
+      "breath": 75,
+      "special": ["feed"],
+      "grazes": true
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "guineafowl-puffer",
+    "name": "Guineafowl puffer",
+    "species": "Arothron meleagris",
+    "site": "seamount",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 91 records round Cocos Island. FishBase gives 1 to 73 metres, on reefs.",
+      "source": "m-gbif-cocos-guineafowl-puffer"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "m-sdnhm-guineafowl-puffer"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/347256161",
+        "checked": "Whole outline from the side: blunt head, fins far back, tail, even white spots"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/311080441",
+        "checked": "Face: thick grey lips, eye, size and spacing of the spots, yellow on the front fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/1551541",
+        "checked": "The golden form, for comparison only"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 4,
+      "depth": [24, 34],
+      "speed": 0.5,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["feed"],
+      "grazes": true
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "cocos-booby",
+    "name": "Cocos booby",
+    "species": "Sula brewsteri",
+    "site": "seamount",
+    "group": "bird",
+    "lives": {
+      "note": "It is named after Cocos Island. GBIF has 22 records round the island, from when it was counted as a brown booby.",
+      "source": "m-gbif-cocos-booby"
+    },
+    "size": {
+      "metres": 0.71,
+      "measure": "long",
+      "source": "m-audubon-cocos-booby"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/39802459",
+        "checked": "A male in flight from the side: pale head, grey-blue bill, brown neck, sharp edge of the white belly, green feet"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/123739386",
+        "checked": "A male in flight from the front: white under the wings, and the blue skin round the eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/256262411",
+        "checked": "In flight: outline of the long wings and pointed tail"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [1, 2],
+      "air": [3, 8],
+      "speed": 5,
+      "shy": 2,
+      "special": ["plunge", "glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.55
+    }
+  }
+]

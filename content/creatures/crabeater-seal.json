@@ -1,0 +1,190 @@
+{
+  "id": "crabeater-seal",
+  "name": "Crabeater seal",
+  "species": "Lobodon carcinophaga",
+  "site": "antarctic",
+  "group": "mammal",
+  "size": {
+    "metres": 2.3,
+    "measure": "long",
+    "text": {
+      "easy": "It is a little over 2 metres long. That is as long as a bed.",
+      "full": "Males measure from about 2 to 2.4 metres."
+    },
+    "source": "adw-lobodon-carcinophaga"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [1, 60],
+    "speed": 1.8,
+    "shy": 3,
+    "breath": 100,
+    "haulsOut": true,
+    "ashore": 1,
+    "group": true,
+    "special": ["rest", "feed"]
+  },
+  "look": {
+    "easy": "It is slim and pale, with a long nose. Many have big scars.",
+    "full": "A slender, pale grey-brown seal with a long snout. Many have long scars on their sides."
+  },
+  "hint": {
+    "easy": "Look on the floating ice for a slim, pale seal.",
+    "full": "Look on floating ice for slender, pale seals that lie together."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "It does not eat crabs! It eats krill.",
+        "full": "In spite of its name it does not eat crabs. Its food is almost all krill."
+      },
+      "source": "wikipedia-crabeater-seal"
+    },
+    {
+      "id": "teeth",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Its teeth fit together like a sieve. Water goes out and krill stay in.",
+        "full": "Its teeth have many points that lock together, and strain krill from the water."
+      },
+      "source": "wikipedia-crabeater-seal"
+    },
+    {
+      "id": "many",
+      "text": {
+        "easy": "There are millions of them.",
+        "full": "There are at least 7 million, which makes it one of the most common large wild mammals."
+      },
+      "source": "wikipedia-crabeater-seal"
+    },
+    {
+      "id": "scars",
+      "text": {
+        "easy": "Most of the scars come from leopard seals. They hunt the young ones.",
+        "full": "Many have scars from leopard seals, which hunt the young."
+      },
+      "source": "wikipedia-crabeater-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats krill.",
+      "full": "It eats almost only Antarctic krill."
+    },
+    "source": "wikipedia-crabeater-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on the sea ice all round Antarctica.",
+      "full": "It lives on the pack ice all round Antarctica."
+    },
+    "source": "wikipedia-crabeater-seal"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-crabeater-seal"
+  },
+  "quiz": [
+    {
+      "id": "crab",
+      "ask": {
+        "easy": "What does a crabeater seal eat?",
+        "full": "What does a crabeater seal eat?"
+      },
+      "options": [
+        {
+          "easy": "Krill",
+          "full": "Krill"
+        },
+        {
+          "easy": "Crabs",
+          "full": "Crabs"
+        },
+        {
+          "easy": "Penguins",
+          "full": "Penguins"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name plays a trick on you.",
+        "full": "Its name plays a trick on you."
+      },
+      "why": {
+        "easy": "It eats krill. There are hardly any crabs where it lives.",
+        "full": "It eats krill. There are hardly any crabs where it lives."
+      },
+      "source": "wikipedia-crabeater-seal"
+    },
+    {
+      "id": "teeth",
+      "ask": {
+        "easy": "What do its teeth work like?",
+        "full": "What do its teeth work like?"
+      },
+      "options": [
+        {
+          "easy": "A sieve",
+          "full": "A sieve"
+        },
+        {
+          "easy": "A hammer",
+          "full": "A hammer"
+        },
+        {
+          "easy": "A comb for hair",
+          "full": "A comb for hair"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Water goes out and food stays in.",
+        "full": "Water goes out and food stays in."
+      },
+      "why": {
+        "easy": "They strain the krill out of the water.",
+        "full": "They strain the krill out of the water."
+      },
+      "source": "wikipedia-crabeater-seal"
+    },
+    {
+      "id": "scar",
+      "ask": {
+        "easy": "Who gives it its scars?",
+        "full": "Who gives it its scars?"
+      },
+      "options": [
+        {
+          "easy": "The leopard seal",
+          "full": "The leopard seal"
+        },
+        {
+          "easy": "The emperor penguin",
+          "full": "The emperor penguin"
+        },
+        {
+          "easy": "The krill",
+          "full": "The krill"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a big, spotty hunter.",
+        "full": "It is a big, spotty hunter."
+      },
+      "why": {
+        "easy": "Leopard seals hunt the young ones.",
+        "full": "Leopard seals hunt the young ones."
+      },
+      "source": "wikipedia-crabeater-seal"
+    }
+  ],
+  "eats": ["krill"],
+  "traits": ["has flippers", "has fur", "breathes air", "is a mammal", "lives in cold water"]
+}

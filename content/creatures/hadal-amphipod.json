@@ -1,0 +1,184 @@
+{
+  "id": "hadal-amphipod",
+  "name": "Hadal amphipod",
+  "species": "Hirondellea gigas",
+  "site": "mariana",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.035,
+    "measure": "long",
+    "text": {
+      "easy": "It is 2 to 5 cm long. It would fit in your hand.",
+      "full": "Those caught in the Challenger Deep were 2 to 5 centimetres long."
+    },
+    "source": "plos-hirondellea-wood"
+  },
+  "behaviour": {
+    "style": "swarm",
+    "count": 60,
+    "depth": [6500, 10900],
+    "speed": 0.4,
+    "shy": 0.6,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is small and pale. It has a curved body and lots of legs.",
+    "full": "A small, pale crustacean with a curved body and many legs."
+  },
+  "hint": {
+    "easy": "Look right at the bottom. Lots of tiny things may be swimming about.",
+    "full": "Go to the deepest part and look for a cloud of small, curved swimmers."
+  },
+  "facts": [
+    {
+      "id": "bottom",
+      "text": {
+        "easy": "It lives in the deepest place in the sea.",
+        "full": "Scientists have caught it 10,897 metres down in the Challenger Deep."
+      },
+      "source": "plos-hirondellea-wood"
+    },
+    {
+      "id": "wood",
+      "text": {
+        "easy": "It may be able to eat bits of sunken wood.",
+        "full": "Its body makes a substance that can turn wood into sugar. This may help it to live where food is scarce."
+      },
+      "source": "plos-hirondellea-wood"
+    },
+    {
+      "id": "crowd",
+      "behaviour": "feed",
+      "text": {
+        "easy": "Food is hard to find. Many rush to a meal at once.",
+        "full": "When scientists sent down a trap with fish inside, about 50 of these amphipods crowded in."
+      },
+      "source": "plos-hirondellea-wood"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats what falls from above. It may even eat bits of plants.",
+      "full": "It gathers at fallen food, and it can also digest material from plants and wood."
+    },
+    "source": "plos-hirondellea-wood"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in very deep parts of the western Pacific.",
+      "full": "It lives in the western Pacific, south of Japan and east of the Philippines, including the Challenger Deep."
+    },
+    "source": "wikipedia-hirondellea-gigas"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked how many there are.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-hirondellea-gigas"
+  },
+  "quiz": [
+    {
+      "id": "place",
+      "ask": {
+        "easy": "Where can this animal live?",
+        "full": "In which place have scientists caught it?"
+      },
+      "options": [
+        {
+          "easy": "The deepest part of the sea",
+          "full": "The Challenger Deep"
+        },
+        {
+          "easy": "A garden pond",
+          "full": "A garden pond"
+        },
+        {
+          "easy": "A sunny beach",
+          "full": "A sunny beach"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very far down.",
+        "full": "It is the deepest known place in the ocean."
+      },
+      "why": {
+        "easy": "It lives almost 11 km down.",
+        "full": "It was caught 10,897 metres down."
+      },
+      "source": "plos-hirondellea-wood"
+    },
+    {
+      "id": "wood",
+      "ask": {
+        "easy": "What unusual thing might it eat?",
+        "full": "Which unusual material can its body break down?"
+      },
+      "options": [
+        {
+          "easy": "Glass",
+          "full": "Glass"
+        },
+        {
+          "easy": "Wood",
+          "full": "Wood"
+        },
+        {
+          "easy": "Metal",
+          "full": "Metal"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It comes from trees.",
+        "full": "It comes from trees."
+      },
+      "why": {
+        "easy": "It can turn wood into sugar.",
+        "full": "Its body makes a substance that turns wood into sugar."
+      },
+      "source": "plos-hirondellea-wood"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "How big is it?",
+        "full": "How long were the ones that scientists caught?"
+      },
+      "options": [
+        {
+          "easy": "As big as a dog",
+          "full": "50 centimetres"
+        },
+        {
+          "easy": "As big as a bus",
+          "full": "10 metres"
+        },
+        {
+          "easy": "It fits in your hand",
+          "full": "2 to 5 centimetres"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is small.",
+        "full": "Think of your finger."
+      },
+      "why": {
+        "easy": "It is only 2 to 5 cm long.",
+        "full": "They were between 2 and 5 centimetres long."
+      },
+      "source": "plos-hirondellea-wood"
+    }
+  ],
+  "eats": ["fallen food", "plant remains"],
+  "traits": [
+    "has a hard shell",
+    "has lots of legs",
+    "lives in the deep sea",
+    "lives in the dark",
+    "smaller than your hand"
+  ]
+}

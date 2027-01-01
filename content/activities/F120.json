@@ -1,0 +1,58 @@
+{
+  "scene": {
+    "easy": "A remora rides on a lemon shark",
+    "full": "A remora rides on a lemon shark"
+  },
+  "inside": {
+    "easy": "See as the remora",
+    "full": "See as the remora"
+  },
+  "outside": {
+    "easy": "See from the side",
+    "full": "See from the side"
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "You are the remora now. This shark is your bus!",
+        "full": "You have taken the remora’s place, fixed to the side of a lemon shark. Only a remora travels this way."
+      }
+    },
+    {
+      "from": 0.3,
+      "text": {
+        "easy": "You have a sticky pad on your head. It was once a fin.",
+        "full": "The sucker on a remora’s head is a changed back fin."
+      },
+      "source": "d-remora",
+      "fact": true
+    },
+    {
+      "from": 0.55,
+      "text": {
+        "easy": "Slide back and it holds tight. Swim forward and it lets go.",
+        "full": "Slats inside the sucker open and close to make suction. Sliding back makes it grip harder. Swimming forward lets go."
+      },
+      "source": "d-remora",
+      "fact": true
+    },
+    {
+      "from": 0.8,
+      "text": {
+        "easy": "You get a free ride, and scraps of food.",
+        "full": "The remora saves energy, gets water flowing over its gills, and feeds on scraps and parasites."
+      },
+      "source": "d-remora",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "Divers never ride or hold on to an animal. This is only for remoras!",
+        "full": "A diver must never hold or ride an animal. We show this view because it is how a remora really lives."
+      }
+    }
+  ]
+}

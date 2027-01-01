@@ -1,0 +1,195 @@
+{
+  "id": "indian-yellow-nosed-albatross",
+  "name": "Indian yellow-nosed albatross",
+  "species": "Thalassarche carteri",
+  "site": "sardinerun",
+  "group": "bird",
+  "size": {
+    "metres": 2,
+    "measure": "wide",
+    "text": {
+      "easy": "Its open wings are longer than a tall grown-up.",
+      "full": "Its wings stretch to 2 metres, and its body is 76 centimetres long. It is the smallest bird of its group."
+    },
+    "source": "m-w-yellow-nosed"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [0, 1],
+    "speed": 6,
+    "shy": 2.5,
+    "air": [2.5, 8],
+    "special": ["glide", "feed"]
+  },
+  "look": {
+    "easy": "It is white, with long dark wings. Its black beak has a yellow line along the top.",
+    "full": "A white bird with long, dark grey wings and a black bill. A yellow stripe runs along the bill to a pink tip."
+  },
+  "hint": {
+    "easy": "Go up to the top and look at the sky. Who has very long wings?",
+    "full": "Come up to the surface in winter and look for long, straight wings just above the waves."
+  },
+  "facts": [
+    {
+      "id": "feed",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It picks food from the top of the sea.",
+        "full": "It takes most of its food from the surface of the sea. Only sometimes does it dive."
+      },
+      "source": "m-iziko-yellow-nosed"
+    },
+    {
+      "id": "winter",
+      "text": {
+        "easy": "In winter, lots of them come to South Africa.",
+        "full": "It is most common off South Africa from June to September. Sardines are part of its food."
+      },
+      "source": "m-iziko-yellow-nosed"
+    },
+    {
+      "id": "egg",
+      "text": {
+        "easy": "It makes a nest of mud and lays one egg.",
+        "full": "Pairs build nests of mud and lay a single egg. They sit on it for about 70 days."
+      },
+      "source": "m-w-yellow-nosed"
+    },
+    {
+      "id": "far",
+      "text": {
+        "easy": "It can fly a very long way to find food.",
+        "full": "While its egg is in the nest, it may fly as far as 1,500 kilometres from home to find food."
+      },
+      "source": "m-w-yellow-nosed"
+    },
+    {
+      "id": "salt",
+      "text": {
+        "easy": "It swallows salty water. Its body can get rid of the salt.",
+        "full": "It swallows a lot of sea water. A gland above its nose takes the extra salt out of its body."
+      },
+      "source": "m-w-yellow-nosed"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, squid and shrimps.",
+      "full": "It eats mainly fish, such as sardines and anchovies, and also squid and crustaceans."
+    },
+    "source": "m-iziko-yellow-nosed"
+  },
+  "range": {
+    "text": {
+      "easy": "It nests on small islands in the cold south of the Indian Ocean.",
+      "full": "It nests on islands in the south of the Indian Ocean. At sea it ranges from South Africa to New Zealand."
+    },
+    "source": "m-w-yellow-nosed"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are not many left. Some get caught on fishing hooks by mistake.",
+      "full": "Endangered. Many drown on the hooks of long fishing lines, and diseases reach their nests. South African boats must use ways to keep birds safe."
+    },
+    "source": "m-w-yellow-nosed"
+  },
+  "quiz": [
+    {
+      "id": "beak",
+      "ask": {
+        "easy": "Where does it get most of its food?",
+        "full": "Where does it take most of its food?"
+      },
+      "options": [
+        {
+          "easy": "From the top of the sea",
+          "full": "From the surface of the sea"
+        },
+        {
+          "easy": "From trees",
+          "full": "From the deep seabed"
+        },
+        {
+          "easy": "From a cave",
+          "full": "From rock pools"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It only has to dip its beak.",
+        "full": "It hardly needs to dive."
+      },
+      "why": {
+        "easy": "It picks food from the top of the sea.",
+        "full": "It takes most of its food from the surface."
+      },
+      "source": "m-iziko-yellow-nosed"
+    },
+    {
+      "id": "nest",
+      "ask": {
+        "easy": "What is its nest made of?",
+        "full": "What does it build its nest from?"
+      },
+      "options": [
+        {
+          "easy": "Shells",
+          "full": "Shells"
+        },
+        {
+          "easy": "Mud",
+          "full": "Mud"
+        },
+        {
+          "easy": "Snow",
+          "full": "Snow"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is soft, wet and brown.",
+        "full": "It is soft when wet and hard when dry."
+      },
+      "why": {
+        "easy": "Its nest is made of mud.",
+        "full": "Pairs build a nest of mud for a single egg."
+      },
+      "source": "m-w-yellow-nosed"
+    },
+    {
+      "id": "when",
+      "ask": {
+        "easy": "When do lots of them come to South Africa?",
+        "full": "In which months is it most common off South Africa?"
+      },
+      "options": [
+        {
+          "easy": "In summer",
+          "full": "December to February"
+        },
+        {
+          "easy": "Never",
+          "full": "It is never there"
+        },
+        {
+          "easy": "In winter",
+          "full": "June to September"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "The sardines come then too.",
+        "full": "It is the time of the sardine run."
+      },
+      "why": {
+        "easy": "They come in winter.",
+        "full": "Most are there from June to September, in the southern winter."
+      },
+      "source": "m-iziko-yellow-nosed"
+    }
+  ],
+  "eats": ["sardine", "fish", "squid", "crustaceans"],
+  "traits": ["has wings", "has feathers", "breathes air", "lays eggs", "flies far from land"]
+}

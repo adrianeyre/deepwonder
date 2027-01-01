@@ -1,0 +1,302 @@
+{
+  "b-noaa-mammal-sounds": {
+    "title": "Sounds in the Ocean: Mammals",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-mammals"
+  },
+  "b-noaa-fish-sounds": {
+    "title": "Fish and Invertebrates: Sounds in the Ocean",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/national/science-data/sounds-ocean-fish-and-invertebrates"
+  },
+  "b-nps-sounds": {
+    "title": "Glacier Bay sound clips",
+    "publisher": "US National Park Service",
+    "url": "https://www.nps.gov/glba/learn/nature/soundclips.htm"
+  },
+  "b-pmel-icequakes": {
+    "title": "Icequakes (Bloop)",
+    "publisher": "NOAA Pacific Marine Environmental Laboratory",
+    "url": "https://www.pmel.noaa.gov/acoustics/sounds/bloop.html"
+  },
+  "b-octopus-smarts": {
+    "title": "Toys for Octopuses",
+    "publisher": "The Cephalopod Page",
+    "url": "http://thecephalopodpage.org/OctopusSmarts.php"
+  },
+  "b-juneau-flukes": {
+    "title": "About Photo ID",
+    "publisher": "Juneau Flukes",
+    "url": "https://www.juneauflukes.org/about-photo-id.html"
+  },
+  "b-nps-turtle-tracks": {
+    "title": "Sea Turtles, Everglades National Park",
+    "publisher": "US National Park Service",
+    "url": "https://www.nps.gov/ever/learn/nature/seaturtles.htm"
+  },
+  "b-bhic-tracks": {
+    "title": "How to Become a Beach Detective",
+    "publisher": "Bald Head Island Conservancy",
+    "url": "https://bhic.org/how-to-become-a-beach-detective-a-guide-to-identifying-beach-tracks/"
+  },
+  "b-vinp-tracks": {
+    "title": "Hatchling vs Crab",
+    "publisher": "Friends of Virgin Islands National Park",
+    "url": "https://friendsvinp.org/wp-content/uploads/2020/07/hatchling-vs.-crabs.pdf"
+  },
+  "b-forvie-tracks": {
+    "title": "Track and trace",
+    "publisher": "Forvie National Nature Reserve",
+    "url": "https://forvienationalnaturereserve.home.blog/2022/04/10/track-and-trace/"
+  },
+  "b-tybee-trails": {
+    "title": "Holes, Bumps and Trails in the Sand",
+    "publisher": "Visit Tybee Island",
+    "url": "https://www.tybeeisland.com/holes-bumps-and-trails-in-the-sand/"
+  },
+  "b-penguin-tracks": {
+    "title": "Tracking blue penguins on West Coast beaches",
+    "publisher": "West Coast Penguin Trust",
+    "url": "https://www.westcoastpenguintrust.org.nz/wp-content/uploads/Tracking-blue-penguin-tracks.pdf"
+  },
+  "b-eggcase-key": {
+    "title": "Eggcase Identification Key",
+    "publisher": "The Shark Trust",
+    "url": "https://www.sharktrust.org/storage/1077/eggcaseidkey2025.pdf"
+  },
+  "b-eggcase-hunt": {
+    "title": "Great Eggcase Hunt",
+    "publisher": "The Shark Trust",
+    "url": "https://www.sharktrust.org/citizen-science/great-eggcase-hunt"
+  },
+  "b-eggcase-id": {
+    "title": "Identify your eggcase",
+    "publisher": "The Shark Trust",
+    "url": "https://www.sharktrust.org/geh-id"
+  },
+  "b-ks2-maths": {
+    "title": "National curriculum in England: mathematics programmes of study",
+    "publisher": "Department for Education",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study"
+  },
+  "b-ks2-computing": {
+    "title": "National curriculum in England: computing programmes of study",
+    "publisher": "Department for Education",
+    "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-computing-programmes-of-study/national-curriculum-in-england-computing-programmes-of-study"
+  },
+  "b-whelk": {
+    "title": "Buccinum undatum",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Buccinum_undatum"
+  },
+  "b-moon-snails": {
+    "title": "Naticidae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Naticidae"
+  },
+  "b-kraken": {
+    "title": "Kraken",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kraken"
+  },
+  "b-mermaid": {
+    "title": "Mermaid",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mermaid"
+  },
+  "b-oarfish": {
+    "title": "Giant oarfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Giant_oarfish"
+  },
+  "b-unicorn": {
+    "title": "Unicorn",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Unicorn"
+  },
+  "b-hafgufa": {
+    "title": "Hafgufa",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hafgufa"
+  },
+  "b-barnacle-goose": {
+    "title": "Barnacle goose",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Barnacle_goose"
+  },
+  "b-milky-seas": {
+    "title": "Milky seas effect",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Milky_seas_effect"
+  },
+  "b-bolt": {
+    "title": "Usain Bolt",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Usain_Bolt"
+  },
+  "b-cielo": {
+    "title": "César Cielo",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Cielo"
+  },
+  "b-nitsch": {
+    "title": "Herbert Nitsch",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Herbert_Nitsch"
+  },
+  "b-high-jump": {
+    "title": "High jump",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/High_jump"
+  },
+  "b-sailfish": {
+    "title": "Sailfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sailfish"
+  },
+  "b-mako": {
+    "title": "Shortfin mako shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shortfin_mako_shark"
+  },
+  "b-gentoo": {
+    "title": "Gentoo penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gentoo_penguin"
+  },
+  "b-cuvier": {
+    "title": "Cuvier's beaked whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cuvier%27s_beaked_whale"
+  },
+  "b-elephant-seal": {
+    "title": "Elephant seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Elephant_seal"
+  },
+  "b-leatherback": {
+    "title": "Leatherback sea turtle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leatherback_sea_turtle"
+  },
+  "b-flying-fish": {
+    "title": "Flying fish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flying_fish"
+  },
+  "b-mobula": {
+    "title": "Mobula",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mobula"
+  },
+  "b-amblyeleotris": {
+    "title": "Amblyeleotris",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amblyeleotris"
+  },
+  "b-calliactis": {
+    "title": "Calliactis parasitica",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Calliactis_parasitica"
+  },
+  "b-cleaner-wrasse": {
+    "title": "Bluestreak cleaner wrasse",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bluestreak_cleaner_wrasse"
+  },
+  "b-remora": {
+    "title": "Remora",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Remora"
+  },
+  "b-anemonefish": {
+    "title": "Amphiprioninae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Amphiprioninae"
+  },
+  "b-turtle": {
+    "title": "Turtle",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Turtle"
+  },
+  "b-penguin": {
+    "title": "Penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Penguin"
+  },
+  "b-shark-anatomy": {
+    "title": "Shark anatomy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shark_anatomy"
+  },
+  "b-fish-anatomy": {
+    "title": "Fish anatomy",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fish_anatomy"
+  },
+  "b-swim-bladder": {
+    "title": "Swim bladder",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Swim_bladder"
+  },
+  "b-fish-scale": {
+    "title": "Fish scale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fish_scale"
+  },
+  "b-signal-flags": {
+    "title": "International maritime signal flags",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/International_maritime_signal_flags"
+  },
+  "b-morse": {
+    "title": "Morse code",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Morse_code"
+  },
+  "b-quadrat": {
+    "title": "Quadrat",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quadrat"
+  },
+  "b-whale": {
+    "title": "Whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whale"
+  },
+  "b-inat-adelie-penguin": {
+    "title": "Recording of adelie penguin, observation 107788518",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/107788518"
+  },
+  "b-inat-emperor-penguin": {
+    "title": "Recording of emperor penguin, observation 417326190",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/417326190"
+  },
+  "b-inat-african-penguin": {
+    "title": "Recording of african penguin, observation 378392423",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/378392423"
+  },
+  "b-inat-atlantic-puffin": {
+    "title": "Recording of atlantic puffin, observation 167903634",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/167903634"
+  },
+  "b-inat-grey-seal": {
+    "title": "Recording of grey seal, observation 130967361",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/130967361"
+  },
+  "b-inat-california-sea-lion": {
+    "title": "Recording of california sea lion, observation 155427415",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/155427415"
+  },
+  "b-inat-giant-otter": {
+    "title": "Recording of giant otter, observation 129156886",
+    "publisher": "iNaturalist",
+    "url": "https://www.inaturalist.org/observations/129156886"
+  }
+}

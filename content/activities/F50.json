@@ -1,0 +1,230 @@
+{
+  "choose": {
+    "easy": "Choose a story",
+    "full": "Choose a story"
+  },
+  "slide": {
+    "easy": "Slide to compare",
+    "full": "Move the slider to compare"
+  },
+  "before": {
+    "easy": "Before",
+    "full": "Before"
+  },
+  "after": {
+    "easy": "After",
+    "full": "After"
+  },
+  "what": {
+    "easy": "What happened",
+    "full": "What happened"
+  },
+  "better": {
+    "easy": "Getting better",
+    "full": "A real recovery"
+  },
+  "you": {
+    "easy": "What you can do",
+    "full": "What you can do"
+  },
+  "see": {
+    "easy": "Show the recovery",
+    "full": "Show the recovery"
+  },
+  "look": {
+    "easy": "Move the slider first.",
+    "full": "Move the slider all the way across first."
+  },
+  "shows": {
+    "easy": "These pictures were drawn for the game.",
+    "full": "These pictures are drawings, made to show the change clearly."
+  },
+  "topics": [
+    {
+      "id": "bleaching",
+      "name": {
+        "easy": "Hot water and coral",
+        "full": "Coral bleaching"
+      },
+      "pic": "parrotfish",
+      "before": {
+        "easy": "A bright reef full of fish.",
+        "full": "A healthy reef, with colourful coral and many fish."
+      },
+      "after": {
+        "easy": "The coral has turned white.",
+        "full": "The coral has turned white, and there are fewer fish."
+      },
+      "what": [
+        {
+          "text": {
+            "easy": "Tiny algae live inside coral and give it colour. When the sea gets too warm, the coral pushes them out and turns white.",
+            "full": "Corals share their bodies with tiny algae. When the water is too warm, they push the algae out and turn completely white."
+          },
+          "fact": true,
+          "source": "c-bleaching"
+        },
+        {
+          "text": {
+            "easy": "White coral is not dead. It is weak, and it can get better if the sea cools down.",
+            "full": "Bleached coral is still alive, but it is under stress. If the water cools in time, it can recover."
+          },
+          "fact": true,
+          "source": "c-bleaching"
+        }
+      ],
+      "better": [
+        {
+          "text": {
+            "easy": "At Scott Reef in Australia, most of the coral was lost in 1998. In 12 years it grew back.",
+            "full": "Scott Reef, off north-western Australia, lost most of its coral after bleaching in 1998. Within 12 years its coral was much as it had been before."
+          },
+          "fact": true,
+          "source": "c-scott-reef"
+        }
+      ],
+      "you": [
+        {
+          "text": {
+            "easy": "Clean water helps coral. Never pour paint or oil down a drain.",
+            "full": "Reefs recover better where the water is clean and fish are not overfished. So keep paint, oil and litter out of drains."
+          },
+          "fact": true,
+          "source": "c-scott-reef"
+        },
+        {
+          "text": {
+            "easy": "Turn off lights and screens that nobody is using. Walk, cycle or share a lift when you can.",
+            "full": "Save energy at home, and walk, cycle or share a lift when you can. Burning less fuel puts less of the gas that warms the sea into the air."
+          },
+          "source": "c-reef-climate",
+          "fact": true
+        }
+      ]
+    },
+    {
+      "id": "plastic",
+      "name": {
+        "easy": "Plastic in the sea",
+        "full": "Plastic"
+      },
+      "pic": "green-turtle",
+      "before": {
+        "easy": "Clean blue water.",
+        "full": "Clear water, with a turtle swimming past."
+      },
+      "after": {
+        "easy": "Bags and bottles float in the water.",
+        "full": "Bags, bottles and small pieces of plastic drift in the water."
+      },
+      "what": [
+        {
+          "text": {
+            "easy": "Plastic is the most common kind of litter in the sea.",
+            "full": "Plastic is the most common type of litter in the ocean."
+          },
+          "fact": true,
+          "source": "noaa-plastic"
+        },
+        {
+          "text": {
+            "easy": "It breaks into smaller and smaller bits, and may never go away.",
+            "full": "It does not rot as wood or paper does. Sun and waves break it into smaller and smaller pieces, which may never fully go away."
+          },
+          "fact": true,
+          "source": "noaa-plastic"
+        }
+      ],
+      "better": [
+        {
+          "text": {
+            "easy": "Shops in England began to charge for plastic bags in 2015. Big shops now sell 98 fewer out of every 100.",
+            "full": "In 2015 large shops in England began to charge for plastic bags. The main supermarkets now use over 98 per cent fewer. That is billions of bags."
+          },
+          "fact": true,
+          "source": "c-bags"
+        }
+      ],
+      "you": [
+        {
+          "text": {
+            "easy": "Pick up litter with a grown-up. Litter in a street can reach the sea.",
+            "full": "Join a clean-up with a Grown-up. Litter picked up in a street or by a river can never reach the sea."
+          },
+          "fact": true,
+          "source": "c-noaa-help"
+        },
+        {
+          "text": {
+            "easy": "Take a bag, a bottle and a lunch box that you can use again.",
+            "full": "Carry a bag, bottle and lunch box that you can use again and again. Food packaging is one of the most common things found on clean-ups."
+          },
+          "source": "c-noaa-help",
+          "fact": true
+        }
+      ]
+    },
+    {
+      "id": "fishing",
+      "name": {
+        "easy": "Too much fishing",
+        "full": "Overfishing"
+      },
+      "pic": "grey-snapper",
+      "before": {
+        "easy": "Lots of fish, big and small.",
+        "full": "A rocky reef with many fish of every size."
+      },
+      "after": {
+        "easy": "Only a few small fish are left.",
+        "full": "Only a few small fish are left on the same reef."
+      },
+      "what": [
+        {
+          "text": {
+            "easy": "If people catch fish faster than new ones grow, there are fewer and fewer.",
+            "full": "Overfishing means catching fish faster than they can replace themselves."
+          },
+          "fact": true,
+          "source": "c-overfishing"
+        },
+        {
+          "text": {
+            "easy": "About one in three groups of fish is caught too much.",
+            "full": "In 2017, about 34 per cent of the world’s fish stocks were classed as overfished. The others were being fished at a level that can last."
+          },
+          "fact": true,
+          "source": "c-overfishing"
+        }
+      ],
+      "better": [
+        {
+          "text": {
+            "easy": "In Cabo Pulmo in Mexico, families asked for their sea to be protected. Ten years later there were more than five times as many fish.",
+            "full": "At Cabo Pulmo in Mexico, local families helped to protect their reef. Between 1999 and 2009 the total weight of fish there rose by 463 per cent, to more than five times as much."
+          },
+          "fact": true,
+          "source": "c-cabo-pulmo"
+        }
+      ],
+      "you": [
+        {
+          "text": {
+            "easy": "If your family eats fish, help to choose fish that was caught with care.",
+            "full": "If your family eats fish, look together for fish that is caught or farmed in a way that can last."
+          },
+          "fact": true,
+          "source": "c-sustainable-seafood"
+        },
+        {
+          "text": {
+            "easy": "Try not to waste food. About one third of the world's fish is lost or wasted.",
+            "full": "Eat what is on your plate. Up to 35 per cent of the fish and seafood that the world catches or farms is lost or wasted each year."
+          },
+          "source": "c-food-waste",
+          "fact": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "dog-whelk",
+  "name": "Dog whelk",
+  "species": "Nucella lapillus",
+  "site": "rockpools",
+  "group": "mollusc",
+  "size": {
+    "metres": 0.034,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 cm long. That is as long as your thumb.",
+      "full": "It grows to about 4 centimetres long."
+    },
+    "source": "sealifebase-nucella-lapillus"
+  },
+  "behaviour": {
+    "style": "bottom",
+    "count": 5,
+    "depth": [0.2, 3],
+    "speed": 0.02,
+    "shy": 0.3,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It has a small, thick, pointed shell. It can be white, yellow or stripy.",
+    "full": "A small, thick, pointed shell, which may be white, yellow, brown or banded."
+  },
+  "hint": {
+    "easy": "Look among the barnacles for a small, pointed shell.",
+    "full": "Look among barnacles and mussels for a small, thick, pointed shell."
+  },
+  "facts": [
+    {
+      "id": "drill",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It drills a hole in a shell. Then it sucks out the soup inside!",
+        "full": "It bores a hole through the shell of its prey, turns the animal inside into liquid and sucks it out."
+      },
+      "source": "sealifebase-nucella-lapillus"
+    },
+    {
+      "id": "waves",
+      "text": {
+        "easy": "Where the waves are big, its shell is a different shape.",
+        "full": "The shape of its shell depends on how strong the waves are where it lives."
+      },
+      "source": "wikipedia-dog-whelk"
+    },
+    {
+      "id": "moon",
+      "text": {
+        "easy": "On bright moonlit nights it eats less. That way, hungry animals do not see it.",
+        "full": "It feeds less on bright, moonlit nights, which lowers the risk of being eaten."
+      },
+      "source": "wikipedia-dog-whelk"
+    },
+    {
+      "id": "eggs",
+      "text": {
+        "easy": "The mother sticks her eggs to a rock in little cases.",
+        "full": "Females fix their eggs to rocks in capsules about 1 centimetre long."
+      },
+      "source": "sealifebase-nucella-lapillus"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats barnacles and mussels.",
+      "full": "It eats mussels and barnacles."
+    },
+    "source": "wikipedia-dog-whelk"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on rocky shores in Europe and North America.",
+      "full": "It lives on rocky shores round Europe and on the north-east coast of North America."
+    },
+    "source": "wikipedia-dog-whelk"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "Nobody has counted them all yet.",
+      "full": "Not Evaluated."
+    },
+    "source": "sealifebase-nucella-lapillus"
+  },
+  "quiz": [
+    {
+      "id": "drill",
+      "ask": {
+        "easy": "How does it get into a shell?",
+        "full": "How does it get into a shell?"
+      },
+      "options": [
+        {
+          "easy": "It drills a hole",
+          "full": "It drills a hole"
+        },
+        {
+          "easy": "It knocks",
+          "full": "It knocks"
+        },
+        {
+          "easy": "It uses a key",
+          "full": "It uses a key"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is like a tool for making holes.",
+        "full": "It is like a tool for making holes."
+      },
+      "why": {
+        "easy": "It makes a hole in the shell and sucks out the food.",
+        "full": "It makes a hole in the shell and sucks out the food."
+      },
+      "source": "sealifebase-nucella-lapillus"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Barnacles and mussels",
+          "full": "Barnacles and mussels"
+        },
+        {
+          "easy": "Grass",
+          "full": "Grass"
+        },
+        {
+          "easy": "Bread",
+          "full": "Bread"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They sit on the rocks.",
+        "full": "They sit on the rocks."
+      },
+      "why": {
+        "easy": "It eats barnacles and mussels.",
+        "full": "It eats barnacles and mussels."
+      },
+      "source": "wikipedia-dog-whelk"
+    },
+    {
+      "id": "night",
+      "ask": {
+        "easy": "When does it eat less?",
+        "full": "When does it eat less?"
+      },
+      "options": [
+        {
+          "easy": "When the moon is bright",
+          "full": "When the moon is bright"
+        },
+        {
+          "easy": "When it is windy",
+          "full": "When it is windy"
+        },
+        {
+          "easy": "On Mondays",
+          "full": "On Mondays"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Other animals could see it then.",
+        "full": "Other animals could see it then."
+      },
+      "why": {
+        "easy": "In bright moonlight, other animals could find it.",
+        "full": "In bright moonlight, other animals could find it."
+      },
+      "source": "wikipedia-dog-whelk"
+    }
+  ],
+  "eats": ["barnacle", "mussel"],
+  "traits": ["has a shell", "smaller than your hand", "lives on the shore", "lives in cool water"]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "cave-shrimp",
+  "name": "Yucatán cave shrimp",
+  "species": "Typhlatya mitchelli",
+  "site": "cenote",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.015,
+    "measure": "long",
+    "text": {
+      "easy": "It is tiny. Look closely and you can see it.",
+      "full": "It is tiny. We could not find an exact measurement of this kind."
+    },
+    "source": "nature-typhlatya"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 24,
+    "depth": [2, 20],
+    "speed": 0.15,
+    "shy": 0.4,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is tiny and pale. You can almost see through it.",
+    "full": "A tiny, pale shrimp with thin legs and long feelers."
+  },
+  "hint": {
+    "easy": "Look very closely at the water in the cave. Something tiny is moving.",
+    "full": "Shine your light into still, dark water, and look for something very small and pale."
+  },
+  "facts": [
+    {
+      "id": "brush",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It scrapes its food off the rocks.",
+        "full": "Special scraping parts help it to gather bacteria and tiny scraps of rotting plants."
+      },
+      "source": "pensoft-typhlatya"
+    },
+    {
+      "id": "web",
+      "text": {
+        "easy": "Bigger cave animals eat it. Many of them need this shrimp.",
+        "full": "It turns bacteria into food for larger animals, so many cave animals depend on it. Scientists call it a keystone species."
+      },
+      "source": "pensoft-typhlatya"
+    },
+    {
+      "id": "dark",
+      "text": {
+        "easy": "Cave animals often have tiny eyes, or no eyes.",
+        "full": "Animals that live only in caves often have small eyes or none, very little colour, and long legs or feelers."
+      },
+      "source": "frontiers-typhlatya"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny living things and bits of plants.",
+      "full": "It eats bacteria, algae and scraps of plants."
+    },
+    "source": "nature-typhlatya"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in flooded caves in one part of Mexico.",
+      "full": "It lives in the flooded caves of the Yucatán Peninsula, in Mexico."
+    },
+    "source": "wikipedia-typhlatya"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "It is not in danger of dying out now.",
+      "full": "Least Concern on the IUCN Red List."
+    },
+    "source": "gbif-status-typhlatya-mitchelli"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it get its food?",
+        "full": "How does a cave shrimp feed?"
+      },
+      "options": [
+        {
+          "easy": "It scrapes it off rocks",
+          "full": "It scrapes up bacteria and plant scraps"
+        },
+        {
+          "easy": "It hunts big fish",
+          "full": "It hunts big fish"
+        },
+        {
+          "easy": "It picks apples",
+          "full": "It picks fruit"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its food is very small.",
+        "full": "Its food is very small."
+      },
+      "why": {
+        "easy": "It has parts made for scraping.",
+        "full": "Special parts help it to scrape up its food."
+      },
+      "source": "pensoft-typhlatya"
+    },
+    {
+      "id": "web",
+      "ask": {
+        "easy": "Why is this tiny shrimp important?",
+        "full": "Why do scientists call it a keystone species?"
+      },
+      "options": [
+        {
+          "easy": "It holds up the roof",
+          "full": "It holds up the cave roof"
+        },
+        {
+          "easy": "Other animals eat it",
+          "full": "Other cave animals depend on it"
+        },
+        {
+          "easy": "It lights the cave",
+          "full": "It gives the cave light"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think about food.",
+        "full": "Think about food."
+      },
+      "why": {
+        "easy": "Bigger animals need it for food.",
+        "full": "It links bacteria to the larger animals in the food web."
+      },
+      "source": "pensoft-typhlatya"
+    },
+    {
+      "id": "forest",
+      "ask": {
+        "easy": "What helps to keep its cave healthy?",
+        "full": "What should we protect to look after its cave?"
+      },
+      "options": [
+        {
+          "easy": "A bright lamp",
+          "full": "Electric lights"
+        },
+        {
+          "easy": "A big car park",
+          "full": "Roads above the cave"
+        },
+        {
+          "easy": "The forest above",
+          "full": "The forest above"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Trees grow there.",
+        "full": "Trees grow there."
+      },
+      "why": {
+        "easy": "The forest helps the cave.",
+        "full": "What happens in the forest above affects the caves below."
+      },
+      "source": "pensoft-typhlatya"
+    }
+  ],
+  "eats": ["bacteria", "plant scraps"],
+  "traits": [
+    "has lots of legs",
+    "has long feelers",
+    "is pale",
+    "lives in caves",
+    "lives in the dark",
+    "smaller than your hand"
+  ]
+}

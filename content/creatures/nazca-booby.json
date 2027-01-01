@@ -1,0 +1,203 @@
+{
+  "id": "nazca-booby",
+  "name": "Nazca booby",
+  "species": "Sula granti",
+  "site": "galapagos",
+  "group": "bird",
+  "size": {
+    "metres": 0.85,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 85 cm long. Its open wings are much wider than that.",
+      "full": "It is 76 to 89 centimetres long, and its wings stretch to about one and a half metres."
+    },
+    "source": "m-gct-nazca-booby"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [1, 5],
+    "air": [3, 8],
+    "speed": 5,
+    "shy": 2,
+    "special": ["plunge", "glide"]
+  },
+  "look": {
+    "easy": "It is a big white bird with black on its wings and an orange beak.",
+    "full": "A large white seabird with black on its wings and tail, a black mask and an orange beak. Its feet are grey."
+  },
+  "hint": {
+    "easy": "Look up! Who is white and black, with an orange beak?",
+    "full": "Look up from the surface. Then watch for a white bird that folds its wings and drops."
+  },
+  "facts": [
+    {
+      "id": "dive",
+      "behaviour": "plunge",
+      "text": {
+        "easy": "It dives into the sea from high up to catch fish.",
+        "full": "It can plunge into the sea from as high as 30 metres to catch fish."
+      },
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "deep",
+      "text": {
+        "easy": "It catches fish near the top of the sea.",
+        "full": "Near Española Island, scientists found that it catches its food in the top 5 metres of the sea."
+      },
+      "source": "m-pmc-nazca-booby"
+    },
+    {
+      "id": "big",
+      "text": {
+        "easy": "Three kinds of booby live here. This is the biggest.",
+        "full": "It is the largest of the three kinds of booby in the Galápagos Islands."
+      },
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its name comes from a Spanish word for a clown.",
+        "full": "The word booby comes from the Spanish word “bobo”, which means foolish or clown. On land these birds walk in a clumsy way."
+      },
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "feet",
+      "text": {
+        "easy": "Its feet are grey. Its cousins have blue feet or red feet.",
+        "full": "Its relatives here have bright blue or bright red feet, but its own feet are grey."
+      },
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "split",
+      "text": {
+        "easy": "People once thought that it was another bird, the masked booby.",
+        "full": "It was once counted as a kind of masked booby. Now scientists know that it is a species of its own."
+      },
+      "source": "m-gct-nazca-booby"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, such as sardines.",
+      "full": "It eats small fish such as sardines. When there are few sardines, it takes flying fish, squid and anchovies."
+    },
+    "source": "m-gct-nazca-booby"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the warm Pacific Ocean. Most nest in the Galápagos Islands and on one other island.",
+      "full": "It lives along the Pacific coast of Central and South America. It nests mainly in the Galápagos Islands and on Malpelo Island."
+    },
+    "source": "m-gct-nazca-booby"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them for now.",
+      "full": "Least Concern. Long fishing lines can still harm it, and scientists are studying the danger from plastic in the sea."
+    },
+    "source": "m-gct-nazca-booby"
+  },
+  "quiz": [
+    {
+      "id": "catch",
+      "ask": {
+        "easy": "How does it catch fish?",
+        "full": "How does it catch its food?"
+      },
+      "options": [
+        {
+          "easy": "It uses a net",
+          "full": "It waits on a rock for fish to jump"
+        },
+        {
+          "easy": "It digs",
+          "full": "It digs in the sand with its beak"
+        },
+        {
+          "easy": "It dives into the sea",
+          "full": "It plunges into the sea from the air"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Splash!",
+        "full": "Watch what it does above the water."
+      },
+      "why": {
+        "easy": "It dives into the sea from high up.",
+        "full": "It plunges into the sea from as high as 30 metres."
+      },
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "feet",
+      "ask": {
+        "easy": "What colour are its feet?",
+        "full": "How can you tell it from the other boobies here?"
+      },
+      "options": [
+        {
+          "easy": "Grey",
+          "full": "Its feet are grey"
+        },
+        {
+          "easy": "Blue",
+          "full": "Its feet are blue"
+        },
+        {
+          "easy": "Green",
+          "full": "Its feet are green"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They are not bright.",
+        "full": "One of its relatives has blue feet and one has red feet."
+      },
+      "why": {
+        "easy": "Its feet are grey.",
+        "full": "Its relatives have blue or red feet. The Nazca booby has grey feet."
+      },
+      "source": "m-gct-nazca-booby"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "What does its name come from?",
+        "full": "What does “bobo”, the word behind its name, mean?"
+      },
+      "options": [
+        {
+          "easy": "A word for a boat",
+          "full": "Fast boat"
+        },
+        {
+          "easy": "A word for a clown",
+          "full": "Foolish, or clown"
+        },
+        {
+          "easy": "A word for a fish",
+          "full": "Silver fish"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It makes people laugh.",
+        "full": "Think of how it walks on land."
+      },
+      "why": {
+        "easy": "It comes from a Spanish word for a clown.",
+        "full": "“Bobo” means foolish or clown in Spanish. These birds are clumsy on land."
+      },
+      "source": "m-gct-nazca-booby"
+    }
+  ],
+  "eats": ["sardine", "squid", "fish"],
+  "traits": ["has feathers", "has wings", "dives from the air", "breathes air", "lays eggs"]
+}

@@ -1,0 +1,110 @@
+{
+  "scene": {
+    "easy": "Three hermit crabs queue beside an empty shell",
+    "full": "Three hermit crabs queue beside an empty shell"
+  },
+  "ask": {
+    "easy": "A big empty shell rolls in. Which crab will take which shell?",
+    "full": "A large empty shell washes in. Which crab will end up in which shell? Choose one for each crab."
+  },
+  "crabs": [
+    {
+      "easy": "Big crab",
+      "full": "Big crab"
+    },
+    {
+      "easy": "Middle crab",
+      "full": "Middle crab"
+    },
+    {
+      "easy": "Small crab",
+      "full": "Small crab"
+    }
+  ],
+  "shells": [
+    {
+      "easy": "The new shell",
+      "full": "The new shell"
+    },
+    {
+      "easy": "The big crab’s old shell",
+      "full": "The big crab’s old shell"
+    },
+    {
+      "easy": "The middle crab’s old shell",
+      "full": "The middle crab’s old shell"
+    }
+  ],
+  "watch": {
+    "easy": "Watch the crabs",
+    "full": "Watch the crabs"
+  },
+  "same": {
+    "easy": "That is just what you predicted!",
+    "full": "That is exactly what you predicted."
+  },
+  "other": {
+    "easy": "That is not what you predicted. Now you know how the queue works!",
+    "full": "That was different from your prediction. Each crab moved up just one size."
+  },
+  "parts": [
+    {
+      "from": 0,
+      "text": {
+        "easy": "A hermit crab has a soft body. It borrows an empty shell to stay safe.",
+        "full": "A hermit crab has a soft, curled body. It lives in an empty shell that another animal has left behind."
+      },
+      "source": "d-hermit",
+      "fact": true
+    },
+    {
+      "from": 0.2,
+      "text": {
+        "easy": "The big crab moves into the new shell.",
+        "full": "The biggest crab checks the new shell, then slips into it and leaves its old one."
+      },
+      "source": "d-hermit",
+      "fact": true
+    },
+    {
+      "from": 0.45,
+      "text": {
+        "easy": "The middle crab takes the big crab’s old shell.",
+        "full": "Now the next crab can move up into the shell that was left."
+      },
+      "source": "d-hermit",
+      "fact": true
+    },
+    {
+      "from": 0.7,
+      "text": {
+        "easy": "The small crab moves up too. One tiny shell is left.",
+        "full": "The smallest crab moves last. Scientists call this a vacancy chain. Only the smallest shell is left empty."
+      },
+      "source": "d-hermit",
+      "fact": true
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "As a crab grows, it needs a bigger shell.",
+        "full": "Hermit crabs need larger shells as they grow. Good shells can be hard to find, and crabs may fight over them."
+      },
+      "source": "d-hermit",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "So please leave empty shells on the beach. One could be a crab’s next home.",
+        "full": "That is why it is kind to leave empty shells on the beach. The shell you put back could be a crab’s next home."
+      }
+    },
+    {
+      "text": {
+        "easy": "Just watch. Do not pick up a crab or pull it from its shell.",
+        "full": "Watch hermit crabs without picking them up, and never pull one from its shell."
+      }
+    }
+  ]
+}

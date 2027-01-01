@@ -1,0 +1,194 @@
+{
+  "id": "basking-shark",
+  "name": "Basking shark",
+  "species": "Cetorhinus maximus",
+  "site": "scotland",
+  "group": "shark or ray",
+  "size": {
+    "metres": 7.9,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 8 m long. That is nearly as long as a bus.",
+      "full": "Adults average about 7.9 metres long, and a few grow to more than 10 metres."
+    },
+    "source": "wikipedia-basking-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 2,
+    "depth": [2, 30],
+    "speed": 0.9,
+    "shy": 5,
+    "special": ["gape", "feed"],
+    "seasons": ["spring", "summer", "autumn"]
+  },
+  "season": {
+    "text": {
+      "easy": "In winter it often swims very deep. You can meet it here in the warmer months.",
+      "full": "In winter, basking sharks often move to deeper water, sometimes as far down as 900 metres."
+    },
+    "source": "wikipedia-basking-shark"
+  },
+  "look": {
+    "easy": "It is huge and grey-brown. Its mouth is very big and white inside.",
+    "full": "A huge, greyish-brown shark with an enormous mouth, white inside, and gill slits that almost circle its head."
+  },
+  "hint": {
+    "easy": "Look near the top for a very big shape with its mouth wide open.",
+    "full": "Watch near the surface, where the plankton is thick, for something enormous and slow."
+  },
+  "facts": [
+    {
+      "id": "second",
+      "text": {
+        "easy": "It is the second biggest fish in the world.",
+        "full": "Only the whale shark is bigger. The basking shark is the second-largest living fish."
+      },
+      "source": "wikipedia-basking-shark"
+    },
+    {
+      "id": "sieve",
+      "behaviour": "gape",
+      "text": {
+        "easy": "It swims with its mouth open to catch tiny animals.",
+        "full": "As it swims with its mouth open, water flows over its gills. Bristly gill rakers sieve out the plankton."
+      },
+      "source": "wikipedia-basking-shark"
+    },
+    {
+      "id": "calm",
+      "text": {
+        "easy": "It does not hurt people.",
+        "full": "Despite its size, it is not aggressive and is harmless to people."
+      },
+      "source": "wikipedia-basking-shark"
+    },
+    {
+      "id": "water",
+      "text": {
+        "easy": "It can clean a huge amount of water in an hour.",
+        "full": "A basking shark 5 metres long can filter around 450 tonnes of water in an hour."
+      },
+      "source": "wikipedia-basking-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats tiny animals called plankton.",
+      "full": "It eats plankton, which it filters from the water."
+    },
+    "source": "wikipedia-basking-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in cool seas. Some swim near Scotland.",
+      "full": "It lives in cool and mild seas around the world. Small groups have been seen swimming in the Hebrides, in Scotland."
+    },
+    "source": "wikipedia-basking-shark"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "People used to hunt it. Now it needs our care.",
+      "full": "Endangered. People hunted it for many years for its oil, meat and fins."
+    },
+    "source": "wikipedia-basking-shark"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does this big shark eat?",
+        "full": "What does a basking shark eat?"
+      },
+      "options": [
+        {
+          "easy": "Tiny plankton",
+          "full": "Plankton"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        },
+        {
+          "easy": "People",
+          "full": "Birds"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is very, very small.",
+        "full": "It is very, very small."
+      },
+      "why": {
+        "easy": "It sieves tiny animals from the water.",
+        "full": "It filters plankton with its gill rakers."
+      },
+      "source": "wikipedia-basking-shark"
+    },
+    {
+      "id": "mouth",
+      "ask": {
+        "easy": "Why does it swim with its mouth open?",
+        "full": "Why does it open its mouth so wide?"
+      },
+      "options": [
+        {
+          "easy": "To yawn",
+          "full": "Because it is tired"
+        },
+        {
+          "easy": "To catch its food",
+          "full": "To filter plankton"
+        },
+        {
+          "easy": "To talk",
+          "full": "To scare others"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It is hungry.",
+        "full": "It is hungry."
+      },
+      "why": {
+        "easy": "Tiny animals flow in with the water.",
+        "full": "Water flows in and plankton is caught in its gills."
+      },
+      "source": "wikipedia-basking-shark"
+    },
+    {
+      "id": "size",
+      "ask": {
+        "easy": "Which fish is even bigger?",
+        "full": "Which is the only fish larger than a basking shark?"
+      },
+      "options": [
+        {
+          "easy": "The clownfish",
+          "full": "The clownfish"
+        },
+        {
+          "easy": "The omul",
+          "full": "The omul"
+        },
+        {
+          "easy": "The whale shark",
+          "full": "The whale shark"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It has spots.",
+        "full": "It eats plankton too."
+      },
+      "why": {
+        "easy": "The whale shark is the biggest fish.",
+        "full": "The whale shark is the largest fish alive."
+      },
+      "source": "wikipedia-basking-shark"
+    }
+  ],
+  "eats": ["plankton"],
+  "traits": ["has fins", "is very big", "eats plankton", "lives in cool water", "has a huge mouth"]
+}

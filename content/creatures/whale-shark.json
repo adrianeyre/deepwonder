@@ -1,0 +1,186 @@
+{
+  "id": "whale-shark",
+  "name": "Whale shark",
+  "species": "Rhincodon typus",
+  "site": "seamount",
+  "group": "shark or ray",
+  "size": {
+    "metres": 9.5,
+    "measure": "long",
+    "text": {
+      "easy": "It is as long as a bus. It is the biggest fish in the world.",
+      "full": "Males average 8 to 9 metres long, and females can grow much longer. The longest one reliably measured was 18.8 metres."
+    },
+    "source": "wikipedia-whale-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [24, 80],
+    "speed": 1,
+    "shy": 6,
+    "special": ["feed", "gape"]
+  },
+  "look": {
+    "easy": "It is grey with pale spots and stripes. Its mouth is very wide.",
+    "full": "Dark grey above, with pale spots and stripes, a white belly and a very wide mouth."
+  },
+  "hint": {
+    "easy": "Look for spots. This giant is bigger than your Submarine.",
+    "full": "Watch the open water beside the seamount for a giant covered in pale spots."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is the biggest fish in the world. It is gentle.",
+        "full": "It is the largest living fish. It is gentle and slow, and no danger to people."
+      },
+      "source": "wikipedia-whale-shark"
+    },
+    {
+      "id": "spots",
+      "text": {
+        "easy": "Each one has its own pattern of spots.",
+        "full": "The pattern of pale spots and stripes is different on every whale shark."
+      },
+      "source": "wikipedia-whale-shark"
+    },
+    {
+      "id": "sieve",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats tiny animals. It sieves them from the water.",
+        "full": "It is a filter feeder. Special pads inside its mouth sieve plankton, krill and fish eggs from the water."
+      },
+      "source": "wikipedia-whale-shark"
+    },
+    {
+      "id": "stop",
+      "text": {
+        "easy": "It stops here on long trips.",
+        "full": "Whale sharks use Cocos Island and the seamounts nearby as a stopping place on their journeys."
+      },
+      "source": "isra-cocos-seamounts"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats plankton and small fish.",
+      "full": "It eats plankton, krill, fish eggs and small fish such as sardines."
+    },
+    "source": "wikipedia-whale-shark"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all round the world.",
+      "full": "It lives in warm oceans around the world."
+    },
+    "source": "wikipedia-whale-shark"
+  },
+  "status": {
+    "code": "EN",
+    "text": {
+      "easy": "There are fewer now. Ships and fishing can harm it.",
+      "full": "Endangered. Its numbers have more than halved in 75 years, because of fishing and collisions with large ships."
+    },
+    "source": "wikipedia-whale-shark"
+  },
+  "quiz": [
+    {
+      "id": "size",
+      "ask": {
+        "easy": "What is the biggest fish in the world?",
+        "full": "Which is the largest living fish?"
+      },
+      "options": [
+        {
+          "easy": "The whale shark",
+          "full": "The whale shark"
+        },
+        {
+          "easy": "The clownfish",
+          "full": "The clownfish"
+        },
+        {
+          "easy": "The piranha",
+          "full": "The piranha"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "You have just seen one.",
+        "full": "You have just seen one."
+      },
+      "why": {
+        "easy": "It can be longer than a bus.",
+        "full": "The longest reliable record is 18.8 metres."
+      },
+      "source": "wikipedia-whale-shark"
+    },
+    {
+      "id": "spots",
+      "ask": {
+        "easy": "What is special about its spots?",
+        "full": "What is special about its pattern of spots?"
+      },
+      "options": [
+        {
+          "easy": "They fall off",
+          "full": "They fall off"
+        },
+        {
+          "easy": "Each one is different",
+          "full": "No two sharks have the same pattern"
+        },
+        {
+          "easy": "They glow",
+          "full": "They glow"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Think of your fingerprints.",
+        "full": "Think of your fingerprints."
+      },
+      "why": {
+        "easy": "No two sharks match.",
+        "full": "Every shark has a pattern of its own."
+      },
+      "source": "wikipedia-whale-shark"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "How does it eat?",
+        "full": "How does a whale shark feed?"
+      },
+      "options": [
+        {
+          "easy": "It bites big seals",
+          "full": "It hunts seals"
+        },
+        {
+          "easy": "It digs in sand",
+          "full": "It digs for worms"
+        },
+        {
+          "easy": "It sieves tiny food",
+          "full": "It filters plankton from the water"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Its food is very small.",
+        "full": "Its food is very small."
+      },
+      "why": {
+        "easy": "It sieves the water.",
+        "full": "Pads in its mouth filter the food from the water."
+      },
+      "source": "wikipedia-whale-shark"
+    }
+  ],
+  "eats": ["plankton", "krill", "small fish"],
+  "traits": ["has fins", "has spots", "is very big", "eats plankton", "lives in warm water"]
+}

@@ -1,0 +1,329 @@
+[
+  {
+    "kind": "animal",
+    "id": "pacific-electric-ray",
+    "name": "Pacific electric ray",
+    "species": "Tetronarce californica",
+    "site": "kelp",
+    "group": "shark or ray",
+    "lives": {
+      "note": "Counted by divers in the kelp forests of Monterey and Carmel, many at 4 to 12 metres. It lives on sand and round kelp and rock.",
+      "source": "m-gbif-monterey-electric-ray"
+    },
+    "size": {
+      "metres": 0.91,
+      "measure": "long",
+      "source": "m-fishbase-electric-ray"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/579423670",
+        "checked": "Whole outline from above at night: disc wider than long, two unequal fins on the back, tall tail fin, black spots of many sizes"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/417868229",
+        "checked": "Side view on the seabed: how thick the disc is, and its grey colour"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/154422193",
+        "checked": "White underside, mouth, pelvic fins and tail"
+      }
+    ],
+    "behaviour": {
+      "style": "patrol",
+      "count": 2,
+      "depth": [5, 45],
+      "speed": 0.5,
+      "shy": 1.6,
+      "hugsBottom": true,
+      "buries": true,
+      "special": ["hide"],
+      "night": {
+        "special": ["hunt"]
+      }
+    },
+    "look": {
+      "motion": "tail",
+      "beat": 0.7
+    },
+    "when": {
+      "note": "It rests in the sand by day, and looks for food above the sand at night.",
+      "source": "m-mba-electric-ray"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "sarcastic-fringehead",
+    "name": "Sarcastic fringehead",
+    "species": "Neoclinus blanchardi",
+    "site": "kelp",
+    "group": "bony fish",
+    "lives": {
+      "note": "GBIF has 31 records round Monterey, most of them by divers off Monterey town. It lives 3 to 73 metres deep, on sand and mud beside the rock.",
+      "source": "m-gbif-monterey-fringehead"
+    },
+    "size": {
+      "metres": 0.2,
+      "measure": "long",
+      "source": "m-aop-fringehead"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/585531000",
+        "checked": "Head, open jaws, pale skin inside the mouth, big eye and the fringes above it"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/515482101",
+        "checked": "Whole front half: fin on the back, blotches, yellow on the cheek, pectoral fin"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/141837334",
+        "checked": "Side of the open mouth: the long upper jaw with a yellow edge"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/349537605",
+        "checked": "Outline of the whole fish, and the blue eye-spots on its fin"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 4,
+      "depth": [5, 30],
+      "speed": 0.25,
+      "shy": 0.7,
+      "hugsBottom": true,
+      "buries": true,
+      "special": ["gape", "hide"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.8,
+      "pose": "float f = -p.z - 0.29; float u = p.y + 0.057; if (f > 0.0) { float d = u - 0.355 * f + 0.77 * f * f; float low = smoothstep(0.0045, -0.0045, d); float start = smoothstep(0.0, 0.045, f) * po; float r = length(vec2(f, u)); float a = atan(u, f) + start * mix(0.42, -0.95, low); p.z = -0.29 - cos(a) * r; p.y = -0.057 + sin(a) * r; p.x *= 1.0 + start * (0.25 * low + 0.75 * exp(-d * d / 0.0008)); }"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "ochre-star",
+    "name": "Ochre star",
+    "species": "Pisaster ochraceus",
+    "site": "kelp",
+    "group": "echinoderm",
+    "lives": {
+      "note": "Very common on the rocks round Monterey. Most live between the tides, and some on rock below them, down to 90 metres. Here it keeps to the shallowest rock.",
+      "source": "m-gbif-monterey-ochre-star"
+    },
+    "size": {
+      "metres": 0.25,
+      "measure": "wide",
+      "source": "m-aop-ochre-star"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/77877096",
+        "checked": "Whole star from above: five stout arms, purple skin and the white net"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/143729062",
+        "checked": "Shape of the arms, and the star of white spines in the middle"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/451655493",
+        "checked": "A large dark star: how the white lines join"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 6,
+      "depth": [4, 12],
+      "speed": 0.03,
+      "shy": 0.5,
+      "hugsBottom": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.3
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "chokka-squid",
+    "name": "Chokka squid",
+    "species": "Loligo reynaudii",
+    "site": "sardinerun",
+    "group": "mollusc",
+    "lives": {
+      "note": "A report of the South African National Biodiversity Institute gives its home as Namibia to the Wild Coast. This is the edge of its range: most live further south-west.",
+      "source": "m-sanbi-offshore-users"
+    },
+    "size": {
+      "metres": 0.4,
+      "measure": "long",
+      "source": "m-sanbi-chokka"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/34905213",
+        "checked": "Whole animal from above: shape of the fins, head and the cone of arms"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/621089771",
+        "checked": "Side view at night: clear body, dark patches of spots and silver eye"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/313123826",
+        "checked": "Length of the fins and the shine of the skin"
+      }
+    ],
+    "behaviour": {
+      "style": "school",
+      "count": 9,
+      "depth": [16, 60],
+      "speed": 0.9,
+      "shy": 2,
+      "special": ["jet"]
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.8,
+      "clear": 0.1
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "indian-yellow-nosed-albatross",
+    "name": "Indian yellow-nosed albatross",
+    "species": "Thalassarche carteri",
+    "site": "sardinerun",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has 42 records in a box round the Wild Coast, 27 of them in June and July.",
+      "source": "m-gbif-wild-coast-yellow-nosed"
+    },
+    "size": {
+      "metres": 2,
+      "measure": "wide",
+      "source": "m-w-yellow-nosed"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/384334448",
+        "checked": "Head, long black bill with its yellow line and pink tip, dark back"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/163228088",
+        "checked": "White underwing with a thin black front edge, and the shape of the wings"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/583478218",
+        "checked": "Dark wings and back from above, and the white rump"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 3,
+      "depth": [0, 1],
+      "speed": 6,
+      "shy": 2.5,
+      "air": [2.5, 8],
+      "special": ["glide", "feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.35
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "turquoise-browed-motmot",
+    "name": "Turquoise-browed motmot",
+    "species": "Eumomota superciliosa",
+    "site": "cenote",
+    "group": "bird",
+    "lives": {
+      "note": "GBIF has 4,411 records in a box round Tulum, one of them at Cenote Tortugas, 6 km from this site. It nests in the walls of cenotes.",
+      "source": "m-gbif-tulum-motmot"
+    },
+    "size": {
+      "metres": 0.34,
+      "measure": "long",
+      "source": "m-adw-motmot"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/32798694",
+        "checked": "Bill, black mask, turquoise brow, bib, green wing and rust-coloured belly"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/340932765",
+        "checked": "Whole bird from the side, and how the bare shafts end in rackets"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/34680314",
+        "checked": "Front view: colour of the breast, and the brow"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/258919981",
+        "checked": "Back and tail: blue feathers with black tips"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 2,
+      "depth": [0, 1],
+      "speed": 3.2,
+      "shy": 1.5,
+      "air": [1.2, 3],
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2.2
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "firemouth-cichlid",
+    "name": "Firemouth cichlid",
+    "species": "Thorichthys meeki",
+    "site": "cenote",
+    "group": "bony fish",
+    "lives": {
+      "note": "Collected in Cenote Salvaje, about 10 km from Tulum, and in two more cenotes near it, by the college ECOSUR.",
+      "source": "m-gbif-tulum-firemouth"
+    },
+    "size": {
+      "metres": 0.12,
+      "measure": "long",
+      "source": "m-fishbase-firemouth"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/photos/18856752",
+        "checked": "Whole outline, threads on the fins, red throat and belly, black spot and dark side patch"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/1905348",
+        "checked": "A wild one from the side: dark bar, red throat and rows of shining scales"
+      },
+      {
+        "url": "https://www.inaturalist.org/photos/160070226",
+        "checked": "From the front, with its gill covers and red throat spread out"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 6,
+      "depth": [1, 7],
+      "speed": 0.45,
+      "shy": 1,
+      "hugsBottom": true,
+      "special": ["gape", "feed"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 1.1,
+      "pose": "float fl = exp(-pow((p.z + 0.27) / 0.075, 2.0)) * smoothstep(0.05, -0.07, p.y) * po; p.x *= 1.0 + fl * 0.85; p.y -= fl * 0.05;"
+    }
+  }
+]

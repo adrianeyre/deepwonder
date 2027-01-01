@@ -1,0 +1,194 @@
+{
+  "id": "sargassum-fish",
+  "name": "Sargassum fish",
+  "species": "Histrio histrio",
+  "site": "sargasso",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.14,
+    "measure": "long",
+    "text": {
+      "easy": "It can grow as long as a pencil. Many are smaller.",
+      "full": "It can reach 20 centimetres long, though many are smaller."
+    },
+    "source": "wikipedia-sargassum-fish"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [0.3, 3],
+    "speed": 0.2,
+    "shy": 0.6,
+    "special": ["camouflage", "feed"]
+  },
+  "look": {
+    "easy": "It is yellow and brown. Bits of its skin look like seaweed.",
+    "full": "Blotchy yellow, green and brown, with flaps of skin that look just like the weed around it."
+  },
+  "hint": {
+    "easy": "Look very closely at the seaweed. Part of it may be a fish.",
+    "full": "Search the floating weed slowly. One clump may have eyes."
+  },
+  "facts": [
+    {
+      "id": "hide",
+      "behaviour": "camouflage",
+      "text": {
+        "easy": "It looks just like seaweed.",
+        "full": "Its blotchy colours and flaps of skin make it very hard to see among the floating weed."
+      },
+      "source": "wikipedia-sargassum-fish"
+    },
+    {
+      "id": "colour",
+      "text": {
+        "easy": "It can change its colour quickly.",
+        "full": "It can change quickly from light to dark, and back again."
+      },
+      "source": "wikipedia-sargassum-fish"
+    },
+    {
+      "id": "gulp",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can open its mouth very wide, very fast.",
+        "full": "Its mouth can grow to many times its usual size in a fraction of a second, sucking food in."
+      },
+      "source": "wikipedia-sargassum-fish"
+    },
+    {
+      "id": "leap",
+      "text": {
+        "easy": "It can jump up on to the seaweed to get away.",
+        "full": "To escape danger below, it can leap out of the water on to a mat of weed."
+      },
+      "source": "wikipedia-sargassum-fish"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish and shrimps.",
+      "full": "It eats fish and shrimps that shelter in the floating weed."
+    },
+    "source": "fishbase-histrio-histrio"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in floating seaweed in warm seas.",
+      "full": "It lives among floating seaweed in warm parts of the Atlantic, Indian and Pacific oceans."
+    },
+    "source": "wikipedia-sargassum-fish"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-histrio-histrio"
+  },
+  "quiz": [
+    {
+      "id": "hide",
+      "ask": {
+        "easy": "What does this fish look like?",
+        "full": "What does its body look like?"
+      },
+      "options": [
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "A shell",
+          "full": "A shell"
+        },
+        {
+          "easy": "A snowball",
+          "full": "A snowball"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It lives in it.",
+        "full": "It lives in it."
+      },
+      "why": {
+        "easy": "It is hard to see in the weed.",
+        "full": "Its colours and skin flaps match the weed."
+      },
+      "source": "wikipedia-sargassum-fish"
+    },
+    {
+      "id": "mouth",
+      "ask": {
+        "easy": "What can its mouth do?",
+        "full": "How does it catch food so quickly?"
+      },
+      "options": [
+        {
+          "easy": "Sing",
+          "full": "It uses a net"
+        },
+        {
+          "easy": "Open very wide",
+          "full": "Its mouth expands and sucks food in"
+        },
+        {
+          "easy": "Glow",
+          "full": "It throws stones"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It happens very fast.",
+        "full": "It happens very fast."
+      },
+      "why": {
+        "easy": "It sucks food in quickly.",
+        "full": "Its mouth grows many times bigger in a fraction of a second."
+      },
+      "source": "wikipedia-sargassum-fish"
+    },
+    {
+      "id": "escape",
+      "ask": {
+        "easy": "How can it get away from danger?",
+        "full": "How can it escape from danger below?"
+      },
+      "options": [
+        {
+          "easy": "Hide in the sand",
+          "full": "Dig into the seabed"
+        },
+        {
+          "easy": "Climb a tree",
+          "full": "Fly to an island"
+        },
+        {
+          "easy": "Jump on to the seaweed",
+          "full": "Leap on to a mat of weed"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It goes up, not down.",
+        "full": "It goes up, not down."
+      },
+      "why": {
+        "easy": "It leaps up on to the weed.",
+        "full": "It jumps out of the water on to the floating weed."
+      },
+      "source": "wikipedia-sargassum-fish"
+    }
+  ],
+  "eats": ["small fish", "shrimps"],
+  "traits": [
+    "has fins",
+    "hides very well",
+    "lives in seaweed",
+    "lives in warm water",
+    "shorter than a ruler"
+  ],
+  "hides": true
+}

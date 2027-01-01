@@ -1,0 +1,195 @@
+{
+  "id": "vent-shrimp",
+  "name": "Blind vent shrimp",
+  "species": "Rimicaris exoculata",
+  "say": "rim-ih-KAR-iss",
+  "site": "vents",
+  "group": "crustacean",
+  "size": {
+    "metres": 0.05,
+    "measure": "long",
+    "text": {
+      "easy": "It is 4 to 6 cm long, like your finger.",
+      "full": "It is usually 4 to 6 centimetres long."
+    },
+    "source": "wikipedia-rimicaris-exoculata"
+  },
+  "behaviour": {
+    "style": "swarm",
+    "count": 200,
+    "depth": [3500, 3700],
+    "vent": [0, 0.3],
+    "speed": 0.5,
+    "shy": 0.8,
+    "hugsBottom": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is small and pale, with no eyes on its head. There is a light patch on its back.",
+    "full": "A small, pale shrimp without ordinary eyes. A light-sensing patch shows on its back."
+  },
+  "hint": {
+    "easy": "Look close to the hot chimneys. There may be a whole crowd.",
+    "full": "Look at the sides of the chimneys, near the hot water. What seems to be moving rock may be a crowd."
+  },
+  "facts": [
+    {
+      "id": "crowd",
+      "behaviour": "school",
+      "text": {
+        "easy": "Thousands of them crowd around the hot water.",
+        "full": "These shrimps gather around the vents, often in their thousands."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    },
+    {
+      "id": "eyes",
+      "text": {
+        "easy": "It has no normal eyes. A patch on its back can sense light.",
+        "full": "It has no ordinary eyes, but a patch on its back is very sensitive to dim light."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    },
+    {
+      "id": "farm",
+      "text": {
+        "easy": "Tiny living things grow inside its head. They give the shrimp its food.",
+        "full": "Bacteria live in the large gill chamber near its head. They use chemicals from the vent to make food, and supply most of what the shrimp needs."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    },
+    {
+      "id": "moult",
+      "text": {
+        "easy": "It gets a new shell about every 10 days. Then the bacteria grow back.",
+        "full": "Its bacteria are renewed about every ten days, each time that it moults its shell."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "Helpful bacteria make most of its food.",
+      "full": "Most of its food comes from the bacteria that live inside its gill chamber."
+    },
+    "source": "wikipedia-rimicaris-exoculata"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by hot vents in the middle of the Atlantic Ocean.",
+      "full": "It lives at hot vents along the Mid-Atlantic Ridge."
+    },
+    "source": "wikipedia-rimicaris-exoculata"
+  },
+  "status": {
+    "code": "NE",
+    "text": {
+      "easy": "No one has checked for the Red List how many there are.",
+      "full": "Not Evaluated. This species has not yet been assessed for the IUCN Red List."
+    },
+    "source": "gbif-status-rimicaris-exoculata"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What makes food for the vent shrimp?",
+        "full": "Where does a vent shrimp get most of its food?"
+      },
+      "options": [
+        {
+          "easy": "Sunlight",
+          "full": "From sunlight"
+        },
+        {
+          "easy": "Bacteria",
+          "full": "From bacteria that live on it"
+        },
+        {
+          "easy": "Leaves",
+          "full": "From falling leaves"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "They are too small to see.",
+        "full": "They are tiny, and live in its gill chamber."
+      },
+      "why": {
+        "easy": "Tiny bacteria make its food.",
+        "full": "Bacteria use chemicals from the vent to make food for the shrimp."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    },
+    {
+      "id": "light",
+      "ask": {
+        "easy": "How does it sense light?",
+        "full": "What does it use to sense dim light?"
+      },
+      "options": [
+        {
+          "easy": "Its feet",
+          "full": "The tips of its legs"
+        },
+        {
+          "easy": "Its tail",
+          "full": "Its tail fan"
+        },
+        {
+          "easy": "A patch on its back",
+          "full": "A patch on its back"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It is not on its face.",
+        "full": "Look behind its head."
+      },
+      "why": {
+        "easy": "A patch on its back can sense light.",
+        "full": "The patch on its back is very sensitive to light."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    },
+    {
+      "id": "place",
+      "ask": {
+        "easy": "Where do the shrimps crowd together?",
+        "full": "Where do these shrimps gather?"
+      },
+      "options": [
+        {
+          "easy": "Near the hot water",
+          "full": "Close to the hot vents"
+        },
+        {
+          "easy": "On a beach",
+          "full": "On sandy beaches"
+        },
+        {
+          "easy": "On the ice",
+          "full": "Under sea ice"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is warm there.",
+        "full": "Look for the chimneys."
+      },
+      "why": {
+        "easy": "They crowd near the hot vents.",
+        "full": "They gather close to where the vent water flows out."
+      },
+      "source": "wikipedia-rimicaris-exoculata"
+    }
+  ],
+  "eats": ["bacteria"],
+  "traits": [
+    "lives in deep water",
+    "has a shell",
+    "lives in a crowd",
+    "has helpful bacteria",
+    "smaller than your hand"
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "courses": [
+    {
+      "site": "antarctic",
+      "way": "scuba",
+      "animal": "emperor-penguin",
+      "exit": "hole",
+      "id": "penguin",
+      "calm": "never",
+      "name": {
+        "easy": "Be an emperor penguin",
+        "full": "Be an emperor penguin"
+      },
+      "about": {
+        "easy": "Fly under the ice and catch krill.",
+        "full": "Fly under the sea ice, and catch enough krill to take home to your chick."
+      },
+      "visitors": [
+        {
+          "creature": "krill",
+          "at": [-20, 8, 10],
+          "radius": 8
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-21, 10, 16],
+          "text": {
+            "easy": "Dive down! Swim to the light.",
+            "full": "Dive! Flap down through the hole and swim to the light."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "catch",
+          "creature": "krill",
+          "at": [-20, 8, 10],
+          "count": 12,
+          "text": {
+            "easy": "Swim through the krill to catch some.",
+            "full": "Swim through the swarm of krill and catch 12."
+          },
+          "hint": {
+            "easy": "Follow the arrow to the pink cloud.",
+            "full": "Follow the arrow to the pink, shimmering cloud."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [-21.8, 28, 27.9],
+          "text": {
+            "easy": "Go back to the hole for a breath.",
+            "full": "Swim back up to the hole in the ice and take a breath."
+          },
+          "radius": 3.5
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Penguins do not breathe under water. They hold their breath for a long time.",
+          "full": "A parent keeps some of its catch in its stomach, and brings it up again to feed its chick."
+        },
+        "source": "w-emperor-penguin",
+        "fact": true
+      }
+    },
+    {
+      "site": "antarctic",
+      "way": "scuba",
+      "animal": "emperor-penguin",
+      "exit": "hole",
+      "id": "penguin-calm",
+      "calm": "only",
+      "name": {
+        "easy": "Be an emperor penguin",
+        "full": "Be an emperor penguin"
+      },
+      "about": {
+        "easy": "Fly under the ice and explore.",
+        "full": "Fly under the sea ice and explore. There is no hunting on this swim."
+      },
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-21, 10, 16],
+          "text": {
+            "easy": "Dive down! Swim to the light.",
+            "full": "Dive! Flap down through the hole and swim to the light."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [-8, 8, 8],
+          "text": {
+            "easy": "Glide to the next light.",
+            "full": "Glide on to the next light."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [-30, 9, 4],
+          "text": {
+            "easy": "Turn, and find one more.",
+            "full": "Turn in a wide curve, and find one more."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [-21.8, 28, 27.9],
+          "text": {
+            "easy": "Go back to the hole for a breath.",
+            "full": "Swim back up to the hole in the ice and take a breath."
+          },
+          "radius": 3.5
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "An emperor penguin swims at about 6 to 9 kilometres an hour.",
+          "full": "You swam at the real speed of an emperor penguin, about 6 to 9 kilometres an hour."
+        },
+        "source": "w-emperor-penguin",
+        "fact": true
+      }
+    },
+    {
+      "site": "antarctic",
+      "way": "scuba",
+      "animal": "weddell-seal",
+      "exit": "hole",
+      "id": "seal",
+      "calm": "never",
+      "name": {
+        "easy": "Be a Weddell seal",
+        "full": "Be a Weddell seal"
+      },
+      "about": {
+        "easy": "Swim in the dark under the ice and find fish.",
+        "full": "Swim deep under the sea ice, find fish on the seabed, and find your breathing hole again."
+      },
+      "visitors": [
+        {
+          "creature": "icefish",
+          "at": [-18, 0.4, 0],
+          "count": 5,
+          "radius": 10
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-20, 4, 12],
+          "text": {
+            "easy": "Sink down slowly. Swim to the light.",
+            "full": "Let yourself sink, and glide down to the light."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "catch",
+          "creature": "icefish",
+          "at": [-18, 0.4, 0],
+          "count": 3,
+          "text": {
+            "easy": "Find 3 fish near the seabed.",
+            "full": "Search near the seabed, and catch 3 fish."
+          },
+          "hint": {
+            "easy": "Follow the arrow. Stay low.",
+            "full": "Follow the arrow and stay close to the seabed."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [-21.8, 28, 27.9],
+          "text": {
+            "easy": "Find your breathing hole.",
+            "full": "Follow the line back to your breathing hole."
+          },
+          "radius": 3.5
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "A Weddell seal keeps its holes open all winter.",
+          "full": "Weddell seals look after their breathing holes through the winter, so that they can always come up for air."
+        },
+        "source": "w-weddell-seal",
+        "fact": true
+      }
+    },
+    {
+      "site": "antarctic",
+      "way": "scuba",
+      "animal": "weddell-seal",
+      "exit": "hole",
+      "id": "seal-calm",
+      "calm": "only",
+      "name": {
+        "easy": "Be a Weddell seal",
+        "full": "Be a Weddell seal"
+      },
+      "about": {
+        "easy": "Swim under the ice and explore.",
+        "full": "Swim under the sea ice and explore. There is no hunting on this swim."
+      },
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-20, 4, 12],
+          "text": {
+            "easy": "Sink down slowly. Swim to the light.",
+            "full": "Let yourself sink, and glide down to the light."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [-34, 6, 16],
+          "text": {
+            "easy": "Swim along the seabed.",
+            "full": "Glide along the seabed to the next light."
+          },
+          "radius": 4
+        },
+        {
+          "kind": "go",
+          "at": [-21.8, 28, 27.9],
+          "text": {
+            "easy": "Find your breathing hole.",
+            "full": "Follow the line back to your breathing hole."
+          },
+          "radius": 3.5
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "A Weddell seal keeps its holes open all winter.",
+          "full": "Weddell seals look after their breathing holes through the winter, so that they can always come up for air."
+        },
+        "source": "w-weddell-seal",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "An emperor penguin can dive 535 metres down.",
+        "full": "The emperor penguin has been known to dive to 535 metres and to stay under for about 20 minutes. The water here is 200 metres deep."
+      },
+      "source": "w-emperor-penguin",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "An emperor penguin swims at about 6 to 9 kilometres an hour. So does yours.",
+        "full": "Emperor penguins usually swim at 6 to 9 kilometres an hour. Yours swims at about 7."
+      },
+      "source": "w-emperor-penguin",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "They eat fish, krill and squid.",
+        "full": "Emperor penguins eat mostly fish, along with krill and squid."
+      },
+      "source": "w-emperor-penguin",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A Weddell seal swims at about 5 kilometres an hour. So does yours.",
+        "full": "A Weddell seal that carried a speed recorder swam at a steady 5 kilometres an hour or so. Yours does the same."
+      },
+      "source": "s-weddell-speed",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A Weddell seal can dive more than 600 metres down.",
+        "full": "Weddell seals can dive deeper than 600 metres, and have been known to stay under for up to an hour."
+      },
+      "source": "w-weddell-seal",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Its whiskers feel fish moving in the dark.",
+        "full": "In the dark of winter, a Weddell seal’s whiskers feel the wake that a swimming fish leaves behind."
+      },
+      "source": "w-weddell-seal",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "When your air is low, your animal goes up by itself. It is always fine.",
+        "full": "When air runs low, your animal turns for the surface by itself. It always arrives safely. One breath here lasts a few minutes at most, which is much shorter than in real life."
+      }
+    }
+  ]
+}

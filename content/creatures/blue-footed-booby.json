@@ -1,0 +1,187 @@
+{
+  "id": "blue-footed-booby",
+  "name": "Blue-footed booby",
+  "species": "Sula nebouxii",
+  "site": "galapagos",
+  "group": "bird",
+  "size": {
+    "metres": 0.81,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 81 cm long. Its wings are as wide as a tall person is long.",
+      "full": "It measures about 80 to 90 centimetres long, with wings up to 1.5 metres across."
+    },
+    "source": "wikipedia-blue-footed-booby"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 4,
+    "depth": [0, 60],
+    "speed": 7,
+    "shy": 2,
+    "air": [2, 10],
+    "special": ["plunge", "glide"]
+  },
+  "look": {
+    "easy": "It is brown and white, with bright blue feet.",
+    "full": "A brown and white seabird with a long, pointed bill and bright blue feet."
+  },
+  "hint": {
+    "easy": "Look up for a bird that folds its wings and drops like an arrow.",
+    "full": "Look up for brown and white birds that fold their wings and plunge."
+  },
+  "facts": [
+    {
+      "id": "dance",
+      "text": {
+        "easy": "The male dances. He lifts up one blue foot and then the other.",
+        "full": "The male shows off his feet in a dance. He lifts them up and down in front of the female."
+      },
+      "source": "wikipedia-blue-footed-booby"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It dives into the sea from as high as a house.",
+        "full": "It dives from 10 to 30 metres up, and hits the water at about 97 kilometres an hour."
+      },
+      "source": "wikipedia-blue-footed-booby",
+      "behaviour": "plunge"
+    },
+    {
+      "id": "blue",
+      "text": {
+        "easy": "The blue of its feet comes from its food.",
+        "full": "The bright blue of its feet comes partly from what it eats."
+      },
+      "source": "wikipedia-blue-footed-booby"
+    },
+    {
+      "id": "home",
+      "text": {
+        "easy": "Half of all of them nest on the Galápagos.",
+        "full": "About half of all breeding pairs nest on the Galápagos Islands."
+      },
+      "source": "wikipedia-blue-footed-booby"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish.",
+      "full": "It eats mostly fish, such as sardines."
+    },
+    "source": "wikipedia-blue-footed-booby"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives by the warm west coast of America.",
+      "full": "It lives from the Gulf of California south to Peru, and on the Galápagos Islands."
+    },
+    "source": "wikipedia-blue-footed-booby"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-blue-footed-booby"
+  },
+  "quiz": [
+    {
+      "id": "feet",
+      "ask": {
+        "easy": "What colour are its feet?",
+        "full": "What colour are its feet?"
+      },
+      "options": [
+        {
+          "easy": "Blue",
+          "full": "Blue"
+        },
+        {
+          "easy": "Yellow",
+          "full": "Yellow"
+        },
+        {
+          "easy": "Black",
+          "full": "Black"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its name tells you.",
+        "full": "Its name tells you."
+      },
+      "why": {
+        "easy": "Its feet are bright blue.",
+        "full": "Its feet are bright blue."
+      },
+      "source": "wikipedia-blue-footed-booby"
+    },
+    {
+      "id": "dance",
+      "ask": {
+        "easy": "What does the male do to show off?",
+        "full": "What does the male do to show off?"
+      },
+      "options": [
+        {
+          "easy": "He dances",
+          "full": "He dances"
+        },
+        {
+          "easy": "He builds a boat",
+          "full": "He builds a boat"
+        },
+        {
+          "easy": "He goes to sleep",
+          "full": "He goes to sleep"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Left foot, right foot!",
+        "full": "Left foot, right foot!"
+      },
+      "why": {
+        "easy": "He dances and lifts his blue feet.",
+        "full": "He dances and lifts his blue feet."
+      },
+      "source": "wikipedia-blue-footed-booby"
+    },
+    {
+      "id": "dive",
+      "ask": {
+        "easy": "How does it catch fish?",
+        "full": "How does it catch fish?"
+      },
+      "options": [
+        {
+          "easy": "It dives from the air",
+          "full": "It dives from the air"
+        },
+        {
+          "easy": "With a net",
+          "full": "With a net"
+        },
+        {
+          "easy": "It waits on a rock",
+          "full": "It waits on a rock"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Splash!",
+        "full": "Splash!"
+      },
+      "why": {
+        "easy": "It dives into the sea from high up.",
+        "full": "It dives into the sea from high up."
+      },
+      "source": "wikipedia-blue-footed-booby"
+    }
+  ],
+  "eats": ["sardine", "small fish"],
+  "traits": ["has feathers", "can fly", "breathes air", "lays eggs", "has webbed feet", "lives in warm water"]
+}

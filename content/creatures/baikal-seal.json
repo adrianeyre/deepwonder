@@ -1,0 +1,191 @@
+{
+  "id": "baikal-seal",
+  "name": "Baikal seal",
+  "species": "Pusa sibirica",
+  "site": "baikal",
+  "group": "mammal",
+  "size": {
+    "metres": 1.3,
+    "measure": "long",
+    "text": {
+      "easy": "It is a small seal. It is about as long as a child is tall.",
+      "full": "Adults usually grow to between 1.1 and 1.4 metres long, which is small for a seal."
+    },
+    "source": "wikipedia-baikal-seal"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 5,
+    "depth": [1, 200],
+    "speed": 1.6,
+    "shy": 2.5,
+    "breath": 100,
+    "haulsOut": true,
+    "ashore": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is grey, round and shiny, with big dark eyes.",
+    "full": "A small, rounded, grey seal with a short snout and large, dark eyes."
+  },
+  "hint": {
+    "easy": "Look near the holes in the ice. Someone comes there to breathe.",
+    "full": "Watch the breathing holes in the ice for a small, round swimmer."
+  },
+  "facts": [
+    {
+      "id": "lake",
+      "text": {
+        "easy": "It lives only in this lake, far from the sea.",
+        "full": "It lives only in Lake Baikal. It is one of the few seals that live entirely in fresh water."
+      },
+      "source": "wikipedia-baikal-seal"
+    },
+    {
+      "id": "holes",
+      "behaviour": "surface",
+      "text": {
+        "easy": "In winter it keeps holes open in the ice. It breathes there.",
+        "full": "When the lake freezes, seals keep a few breathing holes open in the ice."
+      },
+      "source": "wikipedia-baikal-seal"
+    },
+    {
+      "id": "dive",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It can hold its breath for a very long time.",
+        "full": "Most dives last less than 10 minutes, but it can stay under water for more than 40 minutes."
+      },
+      "source": "wikipedia-baikal-seal"
+    },
+    {
+      "id": "rocks",
+      "behaviour": "haulout",
+      "text": {
+        "easy": "Groups of seals rest on rocks by the water.",
+        "full": "Groups of seals climb out to rest on rocks around the Ushkan Islands."
+      },
+      "source": "wikipedia-baikal-seal"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish. Its favourite is the golomyanka.",
+      "full": "Its main food is the golomyanka, an oily fish found only in Lake Baikal."
+    },
+    "source": "wikipedia-baikal-seal"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in Lake Baikal, in Russia.",
+      "full": "It lives only in Lake Baikal, in Siberia, Russia."
+    },
+    "source": "wikipedia-baikal-seal"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-baikal-seal"
+  },
+  "quiz": [
+    {
+      "id": "home",
+      "ask": {
+        "easy": "What is special about its home?",
+        "full": "What is unusual about where this seal lives?"
+      },
+      "options": [
+        {
+          "easy": "It is a lake",
+          "full": "It lives in a freshwater lake"
+        },
+        {
+          "easy": "It is a desert",
+          "full": "It is a desert"
+        },
+        {
+          "easy": "It is a forest",
+          "full": "It is a forest"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The water is not salty.",
+        "full": "Most seals live in the sea."
+      },
+      "why": {
+        "easy": "Most seals live in the sea.",
+        "full": "It is one of the few seals that live only in fresh water."
+      },
+      "source": "wikipedia-baikal-seal"
+    },
+    {
+      "id": "ice",
+      "ask": {
+        "easy": "How does it breathe when the lake is frozen?",
+        "full": "How does it breathe when the lake is frozen?"
+      },
+      "options": [
+        {
+          "easy": "Through its flippers",
+          "full": "Through its flippers"
+        },
+        {
+          "easy": "Through holes in the ice",
+          "full": "Through holes in the ice"
+        },
+        {
+          "easy": "It does not breathe",
+          "full": "It does not breathe"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It needs a gap.",
+        "full": "It needs a gap."
+      },
+      "why": {
+        "easy": "It keeps holes open.",
+        "full": "It keeps a few breathing holes open."
+      },
+      "source": "wikipedia-baikal-seal"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it like to eat most?",
+        "full": "What is its main food?"
+      },
+      "options": [
+        {
+          "easy": "Grass",
+          "full": "Grass"
+        },
+        {
+          "easy": "Ducks",
+          "full": "Ducks"
+        },
+        {
+          "easy": "An oily fish",
+          "full": "The golomyanka"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "It lives only in this lake too.",
+        "full": "It is an oily, see-through fish."
+      },
+      "why": {
+        "easy": "It is called a golomyanka.",
+        "full": "Golomyankas are its main food."
+      },
+      "source": "wikipedia-baikal-seal"
+    }
+  ],
+  "eats": ["golomyanka", "sculpins", "amphipods"],
+  "traits": ["has fur", "breathes air", "has flippers", "lives in fresh water", "lives in cold water"]
+}

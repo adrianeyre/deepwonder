@@ -1,0 +1,158 @@
+{
+  "ui": {
+    "optional": {
+      "easy": "Planning is optional. You can dive without a plan, and change a plan at any time.",
+      "full": "Planning is optional. You can dive without a plan, and change a plan at any time."
+    },
+    "site": {
+      "easy": "Dive Site",
+      "full": "Dive Site"
+    },
+    "way": {
+      "easy": "Way of Exploring",
+      "full": "Way of Exploring"
+    },
+    "depth": {
+      "easy": "Deepest point",
+      "full": "Deepest point"
+    },
+    "m": {
+      "easy": "{n} m",
+      "full": "{n} m"
+    },
+    "minutes": {
+      "easy": "Time for watching animals",
+      "full": "Time for watching animals"
+    },
+    "min": {
+      "easy": "{n} minutes",
+      "full": "{n} minutes"
+    },
+    "map": {
+      "easy": "Chart of {site}. The marker is over water {d} m deep. Use the arrow keys to move it.",
+      "full": "Chart of {site}. The marker is over water {d} m deep. Use the arrow keys to move it."
+    },
+    "add": {
+      "easy": "Add this place to the route",
+      "full": "Add this place to the route"
+    },
+    "undo": {
+      "easy": "Remove the last place",
+      "full": "Remove the last place"
+    },
+    "clear": {
+      "easy": "Clear the route",
+      "full": "Clear the route"
+    },
+    "route": {
+      "easy": "Your route",
+      "full": "Your route"
+    },
+    "stop": {
+      "easy": "Place {n}: the seabed is at {d} m",
+      "full": "Place {n}: the seabed is at {d} m"
+    },
+    "begin": {
+      "easy": "Start",
+      "full": "Start"
+    },
+    "deepStop": {
+      "easy": "The seabed here is at {d} m, which is deeper than your plan. You will swim above it.",
+      "full": "The seabed here is at {d} m, which is deeper than your plan. You will swim above it."
+    },
+    "enough": {
+      "easy": "There is enough air",
+      "full": "There is enough air"
+    },
+    "tight": {
+      "easy": "Only just enough air",
+      "full": "Only just enough air"
+    },
+    "short": {
+      "easy": "Not enough air yet",
+      "full": "Not enough air yet"
+    },
+    "air": {
+      "easy": "Air",
+      "full": "Air"
+    },
+    "airShow": {
+      "easy": "needs {need} of {have} minutes",
+      "full": "needs {need} of {have} minutes"
+    },
+    "noAir": {
+      "easy": "Snorkelling and the Submarine have no air limit.",
+      "full": "Snorkelling and the Submarine have no air limit."
+    },
+    "offAir": {
+      "easy": "The air limit is turned off in Settings, so there is plenty of air.",
+      "full": "The air limit is turned off in Settings, so there is plenty of air."
+    },
+    "fix": {
+      "easy": "Try less watching time, or a shorter route.",
+      "full": "To make it fit, spend less time watching or choose places that are closer together."
+    },
+    "spare": {
+      "easy": "About {n} minutes to spare.",
+      "full": "About {n} minutes to spare."
+    },
+    "limit": {
+      "easy": "Scuba stops at 30 m.",
+      "full": "Scuba stops at 30 m."
+    },
+    "rated": {
+      "easy": "Your Submarine is rated to {n} m.",
+      "full": "Your Submarine is rated to {n} m."
+    },
+    "keep": {
+      "easy": "Keep this plan",
+      "full": "Keep this plan"
+    },
+    "kept": {
+      "easy": "The plan is kept. You can change it at any time, even during the Dive.",
+      "full": "The plan is kept. You can change it at any time, even during the Dive."
+    },
+    "go": {
+      "easy": "Choose this Dive",
+      "full": "Choose this Dive"
+    },
+    "up": {
+      "easy": "North",
+      "full": "North"
+    },
+    "down": {
+      "easy": "South",
+      "full": "South"
+    },
+    "left": {
+      "easy": "West",
+      "full": "West"
+    },
+    "right": {
+      "easy": "East",
+      "full": "East"
+    },
+    "graph": {
+      "easy": "Your Dive from the side: down to {d} m, {n} minutes in all.",
+      "full": "Your Dive from the side: down to {d} m, {n} minutes in all."
+    },
+    "swim": {
+      "easy": "Swimming: {a} min. Watching: {b} min. Going down and coming up: {c} min.",
+      "full": "Swimming: {a} min. Watching: {b} min. Going down and coming up: {c} min."
+    },
+    "real": {
+      "easy": "Real divers plan with a trained instructor. This plan is only for the game.",
+      "full": "Real divers plan with a trained instructor. This plan is only for the game."
+    }
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "Deeper water presses harder. Real divers use up their air faster when they go deeper.",
+        "full": "In real diving, air is used faster the deeper you go, because the pressure grows by one atmosphere for about every 10 metres. This game keeps the air simple, and counts only time."
+      },
+      "fact": true,
+      "source": "d-noaa-pressure"
+    }
+  ]
+}

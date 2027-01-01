@@ -1,0 +1,187 @@
+{
+  "id": "hawksbill-turtle",
+  "name": "Hawksbill turtle",
+  "species": "Eretmochelys imbricata",
+  "site": "reef",
+  "group": "reptile",
+  "size": {
+    "metres": 1,
+    "measure": "long",
+    "text": {
+      "easy": "It grows to about 1 metre. That is as long as a guitar.",
+      "full": "Adults are typically about 1 metre long and weigh around 80 kilograms."
+    },
+    "source": "wikipedia-hawksbill-sea-turtle"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [2, 18],
+    "speed": 0.9,
+    "shy": 2,
+    "breath": 90,
+    "special": ["rest", "feed"]
+  },
+  "look": {
+    "easy": "It has a pointed beak like a hawk. Its shell is brown and gold, with a jagged edge.",
+    "full": "A turtle with a narrow, hooked beak and a patterned shell of overlapping plates with a saw-toothed back edge."
+  },
+  "hint": {
+    "easy": "Look by the coral for a turtle that pokes its beak into cracks.",
+    "full": "Search the coral for a turtle with a narrow beak, pulling food out of cracks."
+  },
+  "facts": [
+    {
+      "id": "sponges",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It eats sponges. Some of them are poisonous, but they do not hurt the turtle.",
+        "full": "Sponges make up most of its food, and some of them are toxic to other animals."
+      },
+      "source": "adw-eretmochelys-imbricata"
+    },
+    {
+      "id": "weed",
+      "text": {
+        "easy": "Baby turtles cannot dive deep. They hide in floating seaweed.",
+        "full": "Young hawksbills cannot dive into deep water, so they live among floating masses of seaweed."
+      },
+      "source": "adw-eretmochelys-imbricata"
+    },
+    {
+      "id": "nest",
+      "text": {
+        "easy": "The mother digs a hole in the sand with her back flippers. She covers her eggs and goes back to the sea.",
+        "full": "A female digs a nest with her back flippers, lays her eggs, covers them with sand and returns to the sea."
+      },
+      "source": "wikipedia-hawksbill-sea-turtle"
+    },
+    {
+      "id": "slow",
+      "text": {
+        "easy": "It takes more than 20 years to grow up.",
+        "full": "Hawksbills are not ready to breed until they are more than 20 years old."
+      },
+      "source": "wikipedia-hawksbill-sea-turtle"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mostly sponges. It eats jellyfish too.",
+      "full": "Sponges are its main food. It also eats jellyfish and their relatives."
+    },
+    "source": "adw-eretmochelys-imbricata"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives on warm reefs all around the world.",
+      "full": "It lives mostly on tropical reefs of the Indian, Pacific and Atlantic oceans."
+    },
+    "source": "wikipedia-hawksbill-sea-turtle"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "It is in very great danger. People hunted millions of them for their shells.",
+      "full": "Critically Endangered. Millions were killed for their shells, which were used to make tortoiseshell."
+    },
+    "source": "wikipedia-hawksbill-sea-turtle"
+  },
+  "quiz": [
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What is its main food?"
+      },
+      "options": [
+        {
+          "easy": "Sponges",
+          "full": "Sponges"
+        },
+        {
+          "easy": "Seagrass",
+          "full": "Seagrass"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They grow on the reef and are full of holes.",
+        "full": "They grow on the reef and are full of holes."
+      },
+      "why": {
+        "easy": "Most of its food is sponges.",
+        "full": "Sponges make up most of its diet."
+      },
+      "source": "wikipedia-hawksbill-sea-turtle"
+    },
+    {
+      "id": "name",
+      "ask": {
+        "easy": "How did it get its name?",
+        "full": "Why is it called a hawksbill?"
+      },
+      "options": [
+        {
+          "easy": "Its mouth is like a hawk’s beak",
+          "full": "Its mouth is like a hawk’s beak"
+        },
+        {
+          "easy": "It can fly",
+          "full": "It can fly"
+        },
+        {
+          "easy": "It eats hawks",
+          "full": "It eats hawks"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look at its mouth.",
+        "full": "Look at its mouth."
+      },
+      "why": {
+        "easy": "Its beak is pointed, like the beak of a hawk.",
+        "full": "Its narrow, hooked beak looks like that of a bird of prey."
+      },
+      "source": "wikipedia-hawksbill-sea-turtle"
+    },
+    {
+      "id": "baby",
+      "ask": {
+        "easy": "Where do baby hawksbills hide?",
+        "full": "Where do young hawksbills live?"
+      },
+      "options": [
+        {
+          "easy": "In floating seaweed",
+          "full": "In floating seaweed"
+        },
+        {
+          "easy": "In the deep",
+          "full": "In the deep"
+        },
+        {
+          "easy": "In rivers",
+          "full": "In rivers"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It drifts at the top of the sea.",
+        "full": "It drifts at the top of the sea."
+      },
+      "why": {
+        "easy": "They live in seaweed that floats, because they cannot dive deep yet.",
+        "full": "They shelter in floating seaweed until they can dive deeper."
+      },
+      "source": "adw-eretmochelys-imbricata"
+    }
+  ],
+  "eats": ["sponge", "jellyfish"],
+  "traits": ["has flippers", "has a shell", "breathes air", "lays eggs", "lives in warm water"]
+}

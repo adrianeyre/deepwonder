@@ -1,0 +1,569 @@
+{
+  "choose": {
+    "easy": "Who will you follow?",
+    "full": "Who will you follow?"
+  },
+  "hour": {
+    "easy": "Time of day",
+    "full": "Time of day"
+  },
+  "play": {
+    "easy": "Play the day",
+    "full": "Play the day"
+  },
+  "stop": {
+    "easy": "Pause",
+    "full": "Pause"
+  },
+  "real": {
+    "easy": "A real day has 24 hours. Here it takes about half a minute.",
+    "full": "A real day lasts 24 hours. Here it is shortened to about half a minute, and the clock shows the real time."
+  },
+  "typical": {
+    "easy": "Animals have no clocks. These times are about right.",
+    "full": "Animals do not keep exact times. These are typical, for a day when the sun rises at about 6 and sets at about 18."
+  },
+  "strip": {
+    "easy": "The hours of the day. Choose one.",
+    "full": "The day in parts. Choose one to jump to it."
+  },
+  "scene": {
+    "easy": "The animal in its home, with the light changing through the day",
+    "full": "The animal in its home, with the light changing through the day"
+  },
+  "done": {
+    "easy": "You followed a whole day.",
+    "full": "You have followed one whole day."
+  },
+  "acts": {
+    "rest": {
+      "easy": "Rest",
+      "full": "Resting"
+    },
+    "food": {
+      "easy": "Food",
+      "full": "Finding food"
+    },
+    "move": {
+      "easy": "On the move",
+      "full": "On the move"
+    },
+    "home": {
+      "easy": "At home",
+      "full": "At home"
+    }
+  },
+  "animals": [
+    {
+      "id": "sea-otter",
+      "where": "top",
+      "hours": [
+        {
+          "from": 0,
+          "to": 1,
+          "act": "food",
+          "source": "wikipedia-sea-otter",
+          "fact": true,
+          "text": {
+            "easy": "Some otters have a midnight snack.",
+            "full": "Some otters feed again around midnight."
+          },
+          "calm": {
+            "easy": "Some otters are up at midnight.",
+            "full": "Some otters are active again around midnight."
+          }
+        },
+        {
+          "from": 1,
+          "to": 5,
+          "act": "rest",
+          "source": "wikipedia-sea-otter",
+          "fact": true,
+          "text": {
+            "easy": "It sleeps on its back, on top of the water.",
+            "full": "It rests, floating on its back."
+          }
+        },
+        {
+          "from": 5,
+          "to": 10,
+          "act": "food",
+          "source": "wikipedia-sea-otter",
+          "fact": true,
+          "text": {
+            "easy": "It is up before the sun! It dives for food.",
+            "full": "It begins about an hour before sunrise, and dives for shellfish and urchins."
+          },
+          "calm": {
+            "easy": "It is up before the sun, and busy at the bottom.",
+            "full": "It begins about an hour before sunrise, diving and exploring."
+          }
+        },
+        {
+          "from": 10,
+          "to": 15,
+          "act": "rest",
+          "source": "wikipedia-sea-otter",
+          "fact": true,
+          "text": {
+            "easy": "It has a long rest in the middle of the day.",
+            "full": "It rests or sleeps through the middle of the day."
+          }
+        },
+        {
+          "from": 15,
+          "to": 18,
+          "act": "food",
+          "source": "wikipedia-sea-otter",
+          "fact": true,
+          "text": {
+            "easy": "It looks for food again.",
+            "full": "It feeds again for a few hours in the afternoon."
+          },
+          "calm": {
+            "easy": "It is busy again.",
+            "full": "It is active again for a few hours in the afternoon."
+          }
+        },
+        {
+          "from": 18,
+          "to": 24,
+          "act": "rest",
+          "source": "wikipedia-sea-otter",
+          "fact": true,
+          "text": {
+            "easy": "It stops before the sun goes down.",
+            "full": "It stops before sunset, and settles down."
+          }
+        }
+      ]
+    },
+    {
+      "id": "octopus",
+      "where": "reef",
+      "hours": [
+        {
+          "from": 0,
+          "to": 5,
+          "act": "home",
+          "source": "w-octopus-cyanea",
+          "fact": true,
+          "text": {
+            "easy": "It is at home in its den.",
+            "full": "This is a day octopus, so at night it stays in its den, a hole among the corals."
+          }
+        },
+        {
+          "from": 5,
+          "to": 8,
+          "act": "food",
+          "source": "w-octopus-cyanea",
+          "fact": true,
+          "text": {
+            "easy": "The sun comes up. This is a busy time. It hunts for crabs.",
+            "full": "Dawn is one of its busiest times. It hunts for crabs, shrimps and fish."
+          },
+          "calm": {
+            "easy": "The sun comes up. It sets off to explore.",
+            "full": "Dawn is one of its busiest times. It sets off over the reef."
+          }
+        },
+        {
+          "from": 8,
+          "to": 16,
+          "act": "move",
+          "source": "w-octopus-cyanea",
+          "fact": true,
+          "text": {
+            "easy": "It changes colour again and again as it goes.",
+            "full": "It moves across the reef by day, changing its colour and pattern to match each new place."
+          }
+        },
+        {
+          "from": 16,
+          "to": 19,
+          "act": "food",
+          "source": "w-octopus-cyanea",
+          "fact": true,
+          "text": {
+            "easy": "The sun goes down. It is busy again.",
+            "full": "Dusk is its other busy time. It hunts again before dark."
+          },
+          "calm": {
+            "easy": "The sun goes down. It is busy again.",
+            "full": "Dusk is its other busy time."
+          }
+        },
+        {
+          "from": 19,
+          "to": 24,
+          "act": "home",
+          "source": "w-octopus-cyanea",
+          "fact": true,
+          "text": {
+            "easy": "It goes back to its den. Empty shells lie by the door.",
+            "full": "It goes back to its den. A heap of empty shells, called a midden, lies outside."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lanternfish",
+      "where": "deep",
+      "hours": [
+        {
+          "from": 0,
+          "to": 5,
+          "act": "food",
+          "source": "w-lanternfish",
+          "fact": true,
+          "text": {
+            "easy": "It eats near the top, in the dark.",
+            "full": "It feeds near the surface under cover of darkness, on copepods and other tiny animals."
+          },
+          "calm": {
+            "easy": "It is near the top, in the dark.",
+            "full": "It stays near the surface under cover of darkness."
+          }
+        },
+        {
+          "from": 5,
+          "to": 7,
+          "act": "move",
+          "source": "w-lanternfish",
+          "fact": true,
+          "text": {
+            "easy": "Morning is coming. Down it goes!",
+            "full": "Before daybreak it swims back down."
+          }
+        },
+        {
+          "from": 7,
+          "to": 17,
+          "act": "rest",
+          "source": "w-lanternfish",
+          "fact": true,
+          "text": {
+            "easy": "All day it stays in the deep, dark sea.",
+            "full": "It spends the day in the deep, where it is hard to see."
+          }
+        },
+        {
+          "from": 17,
+          "to": 20,
+          "act": "move",
+          "source": "w-lanternfish",
+          "fact": true,
+          "text": {
+            "easy": "The sun sets. Up it swims.",
+            "full": "At dusk it swims up towards the surface."
+          }
+        },
+        {
+          "from": 20,
+          "to": 24,
+          "act": "food",
+          "source": "w-lanternfish",
+          "fact": true,
+          "text": {
+            "easy": "It looks for food by night. Its belly glows a little.",
+            "full": "It feeds by night. The lights on its belly help to hide its outline from below."
+          },
+          "calm": {
+            "easy": "It is near the top. Its belly glows a little.",
+            "full": "It stays near the surface by night. The lights on its belly help to hide its outline from below."
+          }
+        }
+      ]
+    },
+    {
+      "id": "parrotfish",
+      "where": "reef",
+      "hours": [
+        {
+          "from": 0,
+          "to": 6,
+          "act": "rest",
+          "source": "w-parrotfish",
+          "fact": true,
+          "text": {
+            "easy": "Shh. Some parrotfish sleep in a bubble of slime.",
+            "full": "Some kinds of parrotfish sleep inside a cocoon of mucus. It may hide their smell."
+          }
+        },
+        {
+          "from": 6,
+          "to": 12,
+          "act": "food",
+          "source": "w-parrotfish",
+          "fact": true,
+          "text": {
+            "easy": "Good morning! It bites algae off the reef. Crunch.",
+            "full": "By day it scrapes algae from the reef with its strong beak."
+          }
+        },
+        {
+          "from": 12,
+          "to": 18,
+          "act": "food",
+          "source": "w-parrotfish",
+          "fact": true,
+          "text": {
+            "easy": "More crunching. It poos out clean white sand.",
+            "full": "It is still scraping. The rock that it swallows comes out as sand."
+          }
+        },
+        {
+          "from": 18,
+          "to": 19,
+          "act": "move",
+          "source": "w-parrotfish",
+          "fact": true,
+          "text": {
+            "easy": "It looks for a safe place to sleep.",
+            "full": "As the light fades, it looks for somewhere safe to sleep."
+          }
+        },
+        {
+          "from": 19,
+          "to": 24,
+          "act": "rest",
+          "source": "w-parrotfish",
+          "fact": true,
+          "text": {
+            "easy": "It makes its bubble, and goes to sleep.",
+            "full": "Some kinds now wrap themselves in mucus and sleep until morning."
+          }
+        }
+      ]
+    },
+    {
+      "id": "giant-otter",
+      "where": "river",
+      "hours": [
+        {
+          "from": 0,
+          "to": 6,
+          "act": "rest",
+          "source": "wikipedia-giant-otter",
+          "fact": true,
+          "text": {
+            "easy": "The family sleeps in its den.",
+            "full": "The whole family sleeps in its den. Giant otters are active only in daylight."
+          }
+        },
+        {
+          "from": 6,
+          "to": 8,
+          "act": "move",
+          "source": "wikipedia-giant-otter",
+          "fact": true,
+          "text": {
+            "easy": "In the morning, two otters go round to check the river.",
+            "full": "In the morning, a pair often sets out to patrol the family’s part of the river."
+          }
+        },
+        {
+          "from": 8,
+          "to": 17,
+          "act": "food",
+          "source": "wikipedia-giant-otter",
+          "fact": true,
+          "text": {
+            "easy": "It looks for fish. It has very good eyes.",
+            "full": "It finds fish with its sharp eyesight, and older brothers and sisters help to feed the pups."
+          },
+          "calm": {
+            "easy": "It swims and plays with the family.",
+            "full": "It spends the bright hours in the river with its family."
+          }
+        },
+        {
+          "from": 17,
+          "to": 19,
+          "act": "home",
+          "source": "wikipedia-giant-otter",
+          "fact": true,
+          "text": {
+            "easy": "Time to go home. The family is noisy!",
+            "full": "The family comes home. It is the noisiest kind of otter, with many different calls."
+          }
+        },
+        {
+          "from": 19,
+          "to": 24,
+          "act": "rest",
+          "source": "wikipedia-giant-otter",
+          "fact": true,
+          "text": {
+            "easy": "It is dark. Everyone is asleep.",
+            "full": "After dark, the family rests in its den."
+          }
+        }
+      ]
+    },
+    {
+      "id": "marbled-ray",
+      "where": "floor",
+      "hours": [
+        {
+          "from": 0,
+          "to": 6,
+          "act": "food",
+          "source": "wikipedia-round-ribbontail-ray",
+          "fact": true,
+          "text": {
+            "easy": "It is awake at night. It looks for food in the sand.",
+            "full": "It is active at night, and stirs up the seabed as it searches for food."
+          },
+          "calm": {
+            "easy": "It is awake at night, and glides over the sand.",
+            "full": "It is active at night, gliding over the seabed."
+          }
+        },
+        {
+          "from": 6,
+          "to": 18,
+          "act": "rest",
+          "source": "wikipedia-round-ribbontail-ray",
+          "fact": true,
+          "text": {
+            "easy": "It rests all day beside a rock.",
+            "full": "It rests still for much of the day, beside a rock wall, in a cave or under a ledge."
+          }
+        },
+        {
+          "from": 18,
+          "to": 24,
+          "act": "food",
+          "source": "wikipedia-round-ribbontail-ray",
+          "fact": true,
+          "text": {
+            "easy": "Night is here. Off it goes! Small fish follow it.",
+            "full": "After dark it sets off to feed. Smaller fish often follow, perhaps to catch what it stirs up."
+          },
+          "calm": {
+            "easy": "Night is here. Off it goes! Small fish follow it.",
+            "full": "After dark it sets off, often with smaller fish close behind."
+          }
+        }
+      ]
+    },
+    {
+      "id": "golomyanka",
+      "where": "deep",
+      "hours": [
+        {
+          "from": 0,
+          "to": 5,
+          "act": "food",
+          "source": "wikipedia-comephorus",
+          "fact": true,
+          "text": {
+            "easy": "It eats near the top of the lake.",
+            "full": "By night it feeds higher up, sometimes within 10 metres of the surface of Lake Baikal."
+          },
+          "calm": {
+            "easy": "It is near the top of the lake.",
+            "full": "By night it comes higher, sometimes within 10 metres of the surface of Lake Baikal."
+          }
+        },
+        {
+          "from": 5,
+          "to": 7,
+          "act": "move",
+          "source": "wikipedia-comephorus",
+          "fact": true,
+          "text": {
+            "easy": "Morning is near. It sinks down.",
+            "full": "As morning comes, it goes back down."
+          }
+        },
+        {
+          "from": 7,
+          "to": 18,
+          "act": "rest",
+          "source": "wikipedia-comephorus",
+          "fact": true,
+          "text": {
+            "easy": "It stays deep down all day.",
+            "full": "By day it mostly stays below 100 metres. The oil in its body helps it to hover."
+          }
+        },
+        {
+          "from": 18,
+          "to": 20,
+          "act": "move",
+          "source": "wikipedia-comephorus",
+          "fact": true,
+          "text": {
+            "easy": "It gets dark. Up it comes.",
+            "full": "As it grows dark, it rises."
+          }
+        },
+        {
+          "from": 20,
+          "to": 24,
+          "act": "food",
+          "source": "wikipedia-comephorus",
+          "fact": true,
+          "text": {
+            "easy": "It looks for food in the dark.",
+            "full": "It spends the night feeding in the upper water."
+          },
+          "calm": {
+            "easy": "It drifts in the dark.",
+            "full": "It spends the night in the upper water."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bigeye-trevally",
+      "where": "open",
+      "hours": [
+        {
+          "from": 0,
+          "to": 6,
+          "act": "food",
+          "source": "fishbase-caranx-sexfasciatus",
+          "fact": true,
+          "text": {
+            "easy": "Each fish goes off by itself to find food.",
+            "full": "By night, each fish goes off to feed."
+          },
+          "calm": {
+            "easy": "Each fish goes its own way.",
+            "full": "By night, each fish goes its own way."
+          }
+        },
+        {
+          "from": 6,
+          "to": 18,
+          "act": "rest",
+          "source": "wikipedia-bigeye-trevally",
+          "fact": true,
+          "text": {
+            "easy": "All day it swims slowly in a big school.",
+            "full": "By day it gathers with others in a large, slow-moving school."
+          }
+        },
+        {
+          "from": 18,
+          "to": 24,
+          "act": "food",
+          "source": "fishbase-caranx-sexfasciatus",
+          "fact": true,
+          "text": {
+            "easy": "Night comes. The school breaks up.",
+            "full": "After dark the school breaks up, and each fish sets off to feed."
+          },
+          "calm": {
+            "easy": "Night comes. The school breaks up.",
+            "full": "After dark the school breaks up."
+          }
+        }
+      ]
+    }
+  ]
+}

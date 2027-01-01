@@ -1,0 +1,326 @@
+{
+  "ui": {
+    "again": {
+      "easy": "Do the kit check",
+      "full": "Do the kit check"
+    },
+    "skip": {
+      "easy": "I know this. Skip the kit check.",
+      "full": "I know this. Skip the kit check."
+    },
+    "skipped": {
+      "easy": "You can do the kit check again at any time.",
+      "full": "You can do the kit check again at any time."
+    },
+    "check": {
+      "easy": "Check: {name}",
+      "full": "Check: {name}"
+    },
+    "done": {
+      "easy": "Checked",
+      "full": "Checked"
+    },
+    "picture": {
+      "easy": "A diver ready to dive. Now checking: {name}.",
+      "full": "A diver ready to dive. Now checking: {name}."
+    },
+    "begin": {
+      "easy": "Your Buddy is ready. Press each piece of kit in turn.",
+      "full": "Your Buddy is ready. Press each piece of kit in turn."
+    },
+    "all": {
+      "easy": "Every piece is checked. You and your Buddy give each other the OK signal.",
+      "full": "Every piece is checked. You and your Buddy give each other the OK signal."
+    },
+    "order": {
+      "easy": "Divers learn five letters for this: B, W, R, A, F.",
+      "full": "Divers learn five letters for this: B, W, R, A, F."
+    },
+    "does": {
+      "easy": "What it does",
+      "full": "What it does"
+    },
+    "why": {
+      "easy": "Why it matters",
+      "full": "Why it matters"
+    },
+    "letter": {
+      "easy": "{l} is for {name}",
+      "full": "{l} is for {name}"
+    },
+    "real": {
+      "easy": "In real life, a trained instructor teaches this check. This game cannot teach anyone to dive.",
+      "full": "In real life, a trained instructor teaches this check. This game cannot teach anyone to dive."
+    }
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Divers check each other’s kit just before they get in. This is called a buddy check.",
+        "full": "Two divers who dive together check each other’s equipment just before the start of a dive. It is called a buddy check."
+      },
+      "fact": true,
+      "source": "d-w-buddy"
+    },
+    {
+      "text": {
+        "easy": "Many divers remember BWRAF. It stands for BCD, Weights, Releases, Air and Final check.",
+        "full": "One well-known way to remember the check is BWRAF: BCD, Weights, Releases, Air, Final check."
+      },
+      "fact": true,
+      "source": "d-w-buddy"
+    }
+  ],
+  "steps": [
+    {
+      "id": "bcd",
+      "l": "B",
+      "name": {
+        "easy": "BCD, the jacket",
+        "full": "BCD, the jacket"
+      },
+      "does": {
+        "easy": "The BCD is a jacket that holds air. More air helps you float. Less air lets you sink.",
+        "full": "The BCD is a jacket that can be filled with air or emptied, so that a diver floats, sinks or hovers."
+      },
+      "ask": {
+        "easy": "How do you check the jacket?",
+        "full": "How do you check that the BCD works?"
+      },
+      "options": [
+        {
+          "text": {
+            "easy": "Fill it with a little air, then let the air out.",
+            "full": "Press the inflate button, then the deflate button, and watch it fill and empty."
+          },
+          "right": true,
+          "say": {
+            "easy": "Yes. Now you know that it can fill and empty.",
+            "full": "Yes. Testing both buttons shows that it can be filled and can release air."
+          }
+        },
+        {
+          "text": {
+            "easy": "Look to see that it is a nice colour.",
+            "full": "Check that the colour matches your fins."
+          },
+          "say": {
+            "easy": "Colour is fun, but it does not show that the jacket holds air. Try the buttons.",
+            "full": "The colour makes no difference to floating. The buttons are what need testing."
+          }
+        },
+        {
+          "text": {
+            "easy": "Fill it until it is very tight and leave it.",
+            "full": "Fill it completely and leave it full."
+          },
+          "say": {
+            "easy": "A full jacket keeps you at the top. You need to test letting air out too.",
+            "full": "A full BCD would hold you at the surface. Letting the air out has to be tested as well."
+          }
+        }
+      ],
+      "source": "d-w-buddy"
+    },
+    {
+      "id": "weights",
+      "l": "W",
+      "name": {
+        "easy": "Weights",
+        "full": "Weights"
+      },
+      "does": {
+        "easy": "Weights help a diver sink gently, because bodies and suits float.",
+        "full": "Weights balance the way that a body and a diving suit float, so that a diver can sink gently."
+      },
+      "ask": {
+        "easy": "One weight belt buckle is loose. What do you do?",
+        "full": "The buckle of the weight belt is hanging loose. What should happen now?"
+      },
+      "options": [
+        {
+          "text": {
+            "easy": "Leave it. It will be fine.",
+            "full": "Leave it, because the water will hold it on."
+          },
+          "say": {
+            "easy": "A loose belt can slide off. Then the diver would float up too soon.",
+            "full": "A loose belt could slip off, and the diver would begin to float up. Fasten it first."
+          }
+        },
+        {
+          "text": {
+            "easy": "Fasten it, and check that one hand can open it.",
+            "full": "Fasten it, and check that it is secure and can be opened quickly with one hand."
+          },
+          "right": true,
+          "say": {
+            "easy": "Yes. It stays on, and it can come off fast if it has to.",
+            "full": "Yes. Weights must be secure, and easy to release if they are ever needed off."
+          }
+        },
+        {
+          "text": {
+            "easy": "Tie it with a big knot.",
+            "full": "Tie it on with a tight knot."
+          },
+          "say": {
+            "easy": "A knot is slow to undo. In a hurry, the belt must open with one hand.",
+            "full": "A knot could not be undone quickly. The buckle is made to open with one hand."
+          }
+        }
+      ],
+      "source": "d-w-buddy"
+    },
+    {
+      "id": "releases",
+      "l": "R",
+      "name": {
+        "easy": "Releases, the clips",
+        "full": "Releases, the clips"
+      },
+      "does": {
+        "easy": "Clips hold the jacket and the tank on.",
+        "full": "Releases are the clips and buckles that hold the BCD and the cylinder in place."
+      },
+      "ask": {
+        "easy": "What do you check about the clips?",
+        "full": "What do you and your Buddy check about the releases?"
+      },
+      "options": [
+        {
+          "text": {
+            "easy": "That they make a loud click.",
+            "full": "Only that they make a loud click."
+          },
+          "say": {
+            "easy": "A click is a good start. You also need to know how to open them.",
+            "full": "A click is a start, but you both need to know where they are and how they open."
+          }
+        },
+        {
+          "text": {
+            "easy": "That they are all closed, and we both know how to open them.",
+            "full": "That every clip is fastened, and that we both know how to open them."
+          },
+          "right": true,
+          "say": {
+            "easy": "Yes. Your Buddy might need to open them to help you.",
+            "full": "Yes. A Buddy who knows how your clips work can help you quickly."
+          }
+        },
+        {
+          "text": {
+            "easy": "That they are open, so I can get out.",
+            "full": "That they are open, ready for getting out."
+          },
+          "say": {
+            "easy": "Open clips let the tank fall off. Close them, and learn how they open.",
+            "full": "With the clips open, the cylinder would come loose. They should be fastened."
+          }
+        }
+      ],
+      "source": "d-w-buddy"
+    },
+    {
+      "id": "air",
+      "l": "A",
+      "name": {
+        "easy": "Air",
+        "full": "Air"
+      },
+      "does": {
+        "easy": "The tank holds air. The mouthpiece gives you a breath when you need it. The gauge shows how much is left.",
+        "full": "The cylinder stores air. The regulator delivers each breath, and the gauge shows how much air is left."
+      },
+      "ask": {
+        "easy": "How do you check the air?",
+        "full": "What is the best way to check the air?"
+      },
+      "options": [
+        {
+          "text": {
+            "easy": "Read the gauge once.",
+            "full": "Read the gauge once, without breathing."
+          },
+          "say": {
+            "easy": "The gauge can look full when the tank is only open a tiny bit. Breathe and watch it.",
+            "full": "A gauge can look right even when the valve is only partly open. Breathing while watching it shows more."
+          }
+        },
+        {
+          "text": {
+            "easy": "Tap the tank and listen.",
+            "full": "Tap the cylinder and listen to the ring."
+          },
+          "say": {
+            "easy": "A tap cannot tell you that air will reach your mouth. Try breathing from it.",
+            "full": "The sound cannot show that air will reach you. Take some breaths instead."
+          }
+        },
+        {
+          "text": {
+            "easy": "Open the valve, then breathe and watch the gauge.",
+            "full": "Check that the valve is fully open, then take full breaths while watching the gauge."
+          },
+          "right": true,
+          "say": {
+            "easy": "Yes. If the needle stays still, the air is flowing well.",
+            "full": "Yes. If the needle swings as you breathe in, the valve may be only partly open."
+          }
+        }
+      ],
+      "source": "d-w-buddy"
+    },
+    {
+      "id": "final",
+      "l": "F",
+      "name": {
+        "easy": "Final check",
+        "full": "Final check"
+      },
+      "does": {
+        "easy": "The last look finds anything that has been left behind, like a mask or a fin.",
+        "full": "The final check is a last look for anything loose, twisted or left behind, such as a mask or fins."
+      },
+      "ask": {
+        "easy": "Your Buddy has one fin. What do you do?",
+        "full": "Your Buddy is wearing only one fin, and a hose is hanging loose. What now?"
+      },
+      "options": [
+        {
+          "text": {
+            "easy": "Point it out and fix it together.",
+            "full": "Point it out, and put it right together before anyone gets in."
+          },
+          "right": true,
+          "say": {
+            "easy": "Yes. Then you both give the OK signal.",
+            "full": "Yes. The final check is for finding small things while they are still easy to fix."
+          }
+        },
+        {
+          "text": {
+            "easy": "Say nothing, and swim slowly.",
+            "full": "Say nothing, and plan to swim more slowly."
+          },
+          "say": {
+            "easy": "It is always fine to speak up. Fixing it now is much easier than under the water.",
+            "full": "Speaking up is part of being a Buddy. It is far easier to fix on the Boat than under water."
+          }
+        },
+        {
+          "text": {
+            "easy": "Give your Buddy one of your fins.",
+            "full": "Give your Buddy one of your own fins."
+          },
+          "say": {
+            "easy": "That is kind, but then you have one fin too! Find the missing one.",
+            "full": "A kind thought, but then you would both be short of a fin. Find the missing one."
+          }
+        }
+      ],
+      "source": "d-w-buddy"
+    }
+  ]
+}

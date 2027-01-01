@@ -1,0 +1,191 @@
+{
+  "id": "rissos-dolphin",
+  "name": "Risso's dolphin",
+  "species": "Grampus griseus",
+  "site": "scotland",
+  "group": "mammal",
+  "size": {
+    "metres": 3.2,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 3 metres long. That is as long as a small car.",
+      "full": "It is typically about 3 metres long, and can reach 4 metres."
+    },
+    "source": "wikipedia-rissos-dolphin"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 2,
+    "depth": [3, 36],
+    "speed": 1.6,
+    "shy": 3.5,
+    "breath": 70,
+    "group": true,
+    "rare": true,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is grey, with white scratches all over and a round head with no beak.",
+    "full": "A stout, grey dolphin with a blunt, round head, a tall back fin and many pale scars."
+  },
+  "hint": {
+    "easy": "Look for a tall fin and a grey back covered in white scratches.",
+    "full": "Watch for a tall, curved back fin and a pale, scratched back."
+  },
+  "facts": [
+    {
+      "id": "scars",
+      "text": {
+        "easy": "Its skin is covered with white scratches. Most come from play and fights with other dolphins.",
+        "full": "Its many white scars come mostly from other Risso’s dolphins, as they play and fight."
+      },
+      "source": "wikipedia-rissos-dolphin"
+    },
+    {
+      "id": "pale",
+      "text": {
+        "easy": "It gets more scars as it grows, so old ones can look nearly white.",
+        "full": "Scars build up as it ages, so older animals look paler."
+      },
+      "source": "wikipedia-rissos-dolphin"
+    },
+    {
+      "id": "dive",
+      "behaviour": "feed",
+      "text": {
+        "easy": "It dives 600 metres down to catch squid.",
+        "full": "It can dive to about 600 metres to find squid."
+      },
+      "source": "wikipedia-rissos-dolphin"
+    },
+    {
+      "id": "breath",
+      "behaviour": "surface",
+      "text": {
+        "easy": "It comes up to breathe through the hole on top of its head.",
+        "full": "It is a mammal, and comes to the surface to breathe through its blowhole."
+      },
+      "source": "wikipedia-dolphin"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats mostly squid.",
+      "full": "It eats mostly cephalopods such as squid."
+    },
+    "source": "adw-grampus-griseus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm and cool seas in most of the world.",
+      "full": "It lives in tropical and temperate seas all around the world, mostly over steep slopes."
+    },
+    "source": "wikipedia-rissos-dolphin"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "wikipedia-rissos-dolphin"
+  },
+  "quiz": [
+    {
+      "id": "scratch",
+      "ask": {
+        "easy": "Where do most of its scratches come from?",
+        "full": "Where do most of its scratches come from?"
+      },
+      "options": [
+        {
+          "easy": "Other dolphins",
+          "full": "Other dolphins"
+        },
+        {
+          "easy": "Rocks",
+          "full": "Rocks"
+        },
+        {
+          "easy": "A cat",
+          "full": "A cat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They bite each other in fights and games.",
+        "full": "They bite each other in fights and games."
+      },
+      "why": {
+        "easy": "Most come from other Risso’s dolphins.",
+        "full": "Most come from other Risso’s dolphins."
+      },
+      "source": "wikipedia-rissos-dolphin"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat most?",
+        "full": "What does it eat most?"
+      },
+      "options": [
+        {
+          "easy": "Squid",
+          "full": "Squid"
+        },
+        {
+          "easy": "Seaweed",
+          "full": "Seaweed"
+        },
+        {
+          "easy": "Seals",
+          "full": "Seals"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has lots of arms.",
+        "full": "It has lots of arms."
+      },
+      "why": {
+        "easy": "It hunts squid.",
+        "full": "It hunts squid."
+      },
+      "source": "adw-grampus-griseus"
+    },
+    {
+      "id": "old",
+      "ask": {
+        "easy": "How can you tell an old one?",
+        "full": "How can you tell an old one?"
+      },
+      "options": [
+        {
+          "easy": "It is paler",
+          "full": "It is paler"
+        },
+        {
+          "easy": "It has a beard",
+          "full": "It has a beard"
+        },
+        {
+          "easy": "It has a stick",
+          "full": "It has a stick"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It has had many years to get scratched.",
+        "full": "It has had many years to get scratched."
+      },
+      "why": {
+        "easy": "Old ones have so many scars that they look pale.",
+        "full": "Old ones have so many scars that they look pale."
+      },
+      "source": "wikipedia-rissos-dolphin"
+    }
+  ],
+  "eats": ["squid", "octopus"],
+  "traits": ["breathes air", "is a mammal", "has live young", "longer than a grown-up", "lives in groups"],
+  "say": "RISS-oze dolphin"
+}

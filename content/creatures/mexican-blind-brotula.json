@@ -1,0 +1,178 @@
+{
+  "id": "mexican-blind-brotula",
+  "name": "Mexican blind brotula",
+  "species": "Typhlias pearsei",
+  "site": "cenote",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.08,
+    "measure": "long",
+    "text": {
+      "easy": "It is smaller than your hand.",
+      "full": "It can reach 9.7 centimetres long, not counting its tail fin."
+    },
+    "source": "wikipedia-mexican-blind-brotula"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 4,
+    "depth": [6, 24],
+    "speed": 0.3,
+    "shy": 1.2,
+    "special": ["feed"]
+  },
+  "look": {
+    "easy": "It is pinkish white. It has no eyes.",
+    "full": "A pinkish-white fish with a large head, no eyes and one long fin along its back."
+  },
+  "hint": {
+    "easy": "Look in the darkest part for a small, pale fish.",
+    "full": "Look away from the daylight for a small, pinkish-white fish."
+  },
+  "facts": [
+    {
+      "id": "dark",
+      "text": {
+        "easy": "It has no eyes. It lives in the dark.",
+        "full": "It has no eyes. Sense organs on its head help it to find its way in the dark."
+      },
+      "source": "wikipedia-mexican-blind-brotula"
+    },
+    {
+      "id": "feel",
+      "behaviour": "flee",
+      "text": {
+        "easy": "It can feel tiny movements in the water. Then it swims away.",
+        "full": "It takes no notice of a torch, but darts away if it feels the slightest movement in the water."
+      },
+      "source": "fishbase-typhliasina-pearsei"
+    },
+    {
+      "id": "babies",
+      "text": {
+        "easy": "It does not lay eggs. Its babies are born ready to swim.",
+        "full": "It gives birth to live young, up to a dozen at a time."
+      },
+      "source": "wikipedia-mexican-blind-brotula"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats cave shrimps.",
+      "full": "It eats shrimps and other small crustaceans that live in the caves."
+    },
+    "source": "wikipedia-mexican-blind-brotula"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives only in caves and cenotes in Mexico.",
+      "full": "It lives only in caves and sinkholes in the Yucatán, in Mexico."
+    },
+    "source": "wikipedia-mexican-blind-brotula"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "It needs clean water. Dirty water can get into its caves.",
+      "full": "Near Threatened. Polluted water from above can seep into its caves."
+    },
+    "source": "wikipedia-mexican-blind-brotula"
+  },
+  "quiz": [
+    {
+      "id": "eyes",
+      "ask": {
+        "easy": "What does this fish not have?",
+        "full": "Which part of its body is missing?"
+      },
+      "options": [
+        {
+          "easy": "Eyes",
+          "full": "Eyes"
+        },
+        {
+          "easy": "A mouth",
+          "full": "A mouth"
+        },
+        {
+          "easy": "A head",
+          "full": "A head"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is dark where it lives.",
+        "full": "It is dark where it lives."
+      },
+      "why": {
+        "easy": "It does not need to see in the dark.",
+        "full": "It has no eyes, because it lives in darkness."
+      },
+      "source": "wikipedia-mexican-blind-brotula"
+    },
+    {
+      "id": "sense",
+      "ask": {
+        "easy": "How does it know that you are near?",
+        "full": "How does it notice danger?"
+      },
+      "options": [
+        {
+          "easy": "It sees your torch",
+          "full": "It sees your torch"
+        },
+        {
+          "easy": "It feels the water move",
+          "full": "It feels the water move"
+        },
+        {
+          "easy": "It hears you sing",
+          "full": "It hears you sing"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "It cannot see you.",
+        "full": "It cannot see you."
+      },
+      "why": {
+        "easy": "It can feel tiny movements.",
+        "full": "It senses the slightest vibration in the water."
+      },
+      "source": "fishbase-typhliasina-pearsei"
+    },
+    {
+      "id": "clean",
+      "ask": {
+        "easy": "What does it need to stay safe?",
+        "full": "What is the main threat to this fish?"
+      },
+      "options": [
+        {
+          "easy": "Bright lights",
+          "full": "Too much ice"
+        },
+        {
+          "easy": "Loud music",
+          "full": "Large sharks"
+        },
+        {
+          "easy": "Clean water",
+          "full": "Polluted water"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "We should keep rubbish out of the water.",
+        "full": "It seeps down from above."
+      },
+      "why": {
+        "easy": "Dirty water can harm it.",
+        "full": "Pollution can seep into its caves."
+      },
+      "source": "wikipedia-mexican-blind-brotula"
+    }
+  ],
+  "eats": ["cave shrimps", "small crustaceans"],
+  "traits": ["has no eyes", "is pale", "lives in caves", "lives in the dark", "smaller than your hand"]
+}

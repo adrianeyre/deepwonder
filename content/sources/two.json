@@ -1,0 +1,467 @@
+{
+  "adw-morus-capensis": {
+    "title": "Morus capensis, Cape gannet",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Morus_capensis/"
+  },
+  "adw-pagurus-bernhardus": {
+    "title": "Pagurus bernhardus",
+    "publisher": "Animal Diversity Web, University of Michigan",
+    "url": "https://animaldiversity.org/accounts/Pagurus_bernhardus/"
+  },
+  "conservation-biology-vent-gastropods": {
+    "title": "Conservation implications of low contemporary connectivity along the Mid-Atlantic Ridge in hydrothermal vent gastropods",
+    "publisher": "Conservation Biology, via Europe PMC",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13392762/fullTextXML"
+  },
+  "cornwall-wildlife-trust-common-prawn": {
+    "title": "Common prawn",
+    "publisher": "Cornwall Wildlife Trust",
+    "url": "https://www.cornwallwildlifetrust.org.uk/wildlife-explorer/marine/crustaceans/common-prawn"
+  },
+  "cornwall-wildlife-trust-shore-crab": {
+    "title": "Shore crab",
+    "publisher": "Cornwall Wildlife Trust",
+    "url": "https://www.cornwallwildlifetrust.org.uk/wildlife-explorer/marine/crustaceans/shore-crab"
+  },
+  "fautin-barber-maractis-rimicarivora": {
+    "title": "Maractis rimicarivora, a new genus and species of sea anemone from an Atlantic hydrothermal vent",
+    "publisher": "Proceedings of the Biological Society of Washington, 1999",
+    "url": "https://archive.org/details/proceedingsofb1121999biol"
+  },
+  "fishbase-boreogadus-saida": {
+    "title": "Boreogadus saida, Polar cod",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Boreogadus-saida.html"
+  },
+  "fishbase-hypanus-americanus": {
+    "title": "Hypanus americanus, Southern stingray",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hypanus-americanus.html"
+  },
+  "fishbase-hypsypops-rubicundus": {
+    "title": "Hypsypops rubicundus, Garibaldi damselfish",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hypsypops-rubicundus.html"
+  },
+  "fishbase-lipophrys-pholis": {
+    "title": "Lipophrys pholis, Shanny",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lipophrys-pholis.html"
+  },
+  "fishbase-lutjanus-griseus": {
+    "title": "Lutjanus griseus, Grey snapper",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lutjanus-griseus.html"
+  },
+  "fishbase-negaprion-brevirostris": {
+    "title": "Negaprion brevirostris, Lemon shark",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Negaprion-brevirostris.html"
+  },
+  "fishbase-pachycara-thermophilum": {
+    "title": "Pachycara thermophilum, Vent eelpout",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pachycara-thermophilum.html"
+  },
+  "fishbase-sardinops-sagax": {
+    "title": "Sardinops sagax, South American pilchard",
+    "publisher": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sardinops-sagax.html"
+  },
+  "florida-museum-gray-snapper": {
+    "title": "Gray Snapper",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/gray-snapper/"
+  },
+  "florida-museum-southern-stingray": {
+    "title": "Southern Stingray",
+    "publisher": "Florida Museum of Natural History",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/southern-stingray/"
+  },
+  "frontiers-segonzacia-mesatlantica": {
+    "title": "Reproductive Traits of the Vent Crab Segonzacia mesatlantica From the Mid-Atlantic Ridge",
+    "publisher": "Frontiers in Marine Science",
+    "url": "https://www.frontiersin.org/articles/10.3389/fmars.2022.900990/pdf"
+  },
+  "gbif-status-asterias-rubens": {
+    "title": "IUCN Red List category for Asterias rubens",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/7765831/iucnRedListCategory"
+  },
+  "gbif-status-bathymodiolus-puteoserpentis": {
+    "title": "IUCN Red List category for Bathymodiolus puteoserpentis",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/5855330/iucnRedListCategory"
+  },
+  "gbif-status-carcinus-maenas": {
+    "title": "IUCN Red List category for Carcinus maenas",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/5178595/iucnRedListCategory"
+  },
+  "gbif-status-cassiopea-xamachana": {
+    "title": "IUCN Red List category for Cassiopea xamachana",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2264599/iucnRedListCategory"
+  },
+  "gbif-status-maractis-rimicarivora": {
+    "title": "IUCN Red List category for Maractis rimicarivora",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2256311/iucnRedListCategory"
+  },
+  "gbif-status-pagurus-bernhardus": {
+    "title": "IUCN Red List category for Pagurus bernhardus",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2224231/iucnRedListCategory"
+  },
+  "gbif-status-palaemon-serratus": {
+    "title": "IUCN Red List category for Palaemon serratus",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2224987/iucnRedListCategory"
+  },
+  "gbif-status-peltospira-smaragdina": {
+    "title": "IUCN Red List category for Peltospira smaragdina",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/4358598/iucnRedListCategory"
+  },
+  "gbif-status-rimicaris-exoculata": {
+    "title": "IUCN Red List category for Rimicaris exoculata",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/4309635/iucnRedListCategory"
+  },
+  "gbif-status-segonzacia-mesatlantica": {
+    "title": "IUCN Red List category for Segonzacia mesatlantica",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/4377419/iucnRedListCategory"
+  },
+  "gbif-status-strongylocentrotus-purpuratus": {
+    "title": "IUCN Red List category for Strongylocentrotus purpuratus",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2278852/iucnRedListCategory"
+  },
+  "ifremer-ashadze-vent-community": {
+    "title": "The hydrothermal vent community of a new deep-sea field, Ashadze-1, on the Mid-Atlantic Ridge",
+    "publisher": "Ifremer, Archimer",
+    "url": "https://archimer.ifremer.fr/doc/00004/11565/11356.pdf"
+  },
+  "ifremer-peltospira-pioneers": {
+    "title": "Peltospira smaragdina gastropod assemblages as pioneers in Atlantic hydrothermal vent community succession",
+    "publisher": "Ifremer, Archimer",
+    "url": "https://archimer.ifremer.fr/doc/00966/107801/122473.pdf"
+  },
+  "ifremer-snake-pit-mussels": {
+    "title": "Ecology of Bathymodiolus puteoserpentis mussels from the Snake Pit vent field (Mid-Atlantic Ridge)",
+    "publisher": "Ifremer, Archimer",
+    "url": "https://archimer.ifremer.fr/doc/00901/101337/112007.pdf"
+  },
+  "marlin-beadlet-anemone": {
+    "title": "Beadlet anemone (Actinia equina)",
+    "publisher": "Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1561"
+  },
+  "marlin-common-starfish": {
+    "title": "Common starfish (Asterias rubens)",
+    "publisher": "Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1194"
+  },
+  "marlin-hermit-crab": {
+    "title": "Bernhard's hermit crab (Pagurus bernhardus)",
+    "publisher": "Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1169"
+  },
+  "marlin-shore-crab": {
+    "title": "Common shore crab (Carcinus maenas)",
+    "publisher": "Marine Life Information Network (MarLIN)",
+    "url": "https://www.marlin.ac.uk/species/detail/1497"
+  },
+  "mba-california-sea-lion": {
+    "title": "California sea lion",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/california-sea-lion"
+  },
+  "mba-california-sheephead": {
+    "title": "California sheephead",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/california-sheephead"
+  },
+  "mba-garibaldi": {
+    "title": "Garibaldi",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/garibaldi"
+  },
+  "mba-leopard-shark": {
+    "title": "Leopard shark",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/leopard-shark"
+  },
+  "mba-purple-sea-urchin": {
+    "title": "Purple sea urchin",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/purple-sea-urchin"
+  },
+  "mba-sea-otter": {
+    "title": "Sea otter",
+    "publisher": "Monterey Bay Aquarium",
+    "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-otter"
+  },
+  "nhm-ammonite": {
+    "title": "What is an ammonite?",
+    "publisher": "Natural History Museum, London",
+    "url": "https://www.nhm.ac.uk/discover/what-is-an-ammonite.html"
+  },
+  "noaa-beluga-whale": {
+    "title": "Beluga Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/beluga-whale"
+  },
+  "noaa-bowhead-whale": {
+    "title": "Bowhead Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/bowhead-whale"
+  },
+  "noaa-brydes-whale": {
+    "title": "Bryde's Whale",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/brydes-whale"
+  },
+  "noaa-california-sea-lion": {
+    "title": "California Sea Lion",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/california-sea-lion"
+  },
+  "noaa-queen-conch": {
+    "title": "Queen Conch",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/queen-conch"
+  },
+  "noaa-ringed-seal": {
+    "title": "Ringed Seal",
+    "publisher": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/species/ringed-seal"
+  },
+  "wikipedia-african-penguin": {
+    "title": "African penguin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/African_penguin"
+  },
+  "wikipedia-aliger-gigas": {
+    "title": "Aliger gigas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Aliger_gigas"
+  },
+  "wikipedia-ammonoidea": {
+    "title": "Ammonoidea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ammonoidea"
+  },
+  "wikipedia-archelon": {
+    "title": "Archelon",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Archelon"
+  },
+  "wikipedia-beadlet-anemone": {
+    "title": "Beadlet anemone",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beadlet_anemone"
+  },
+  "wikipedia-beluga-whale": {
+    "title": "Beluga whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Beluga_whale"
+  },
+  "wikipedia-boreogadus-saida": {
+    "title": "Boreogadus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Boreogadus"
+  },
+  "wikipedia-bowhead-whale": {
+    "title": "Bowhead whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bowhead_whale"
+  },
+  "wikipedia-brydes-whale": {
+    "title": "Bryde's whale",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bryde%27s_whale"
+  },
+  "wikipedia-bythograeidae": {
+    "title": "Bythograeidae",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bythograeidae"
+  },
+  "wikipedia-california-sea-lion": {
+    "title": "California sea lion",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/California_sea_lion"
+  },
+  "wikipedia-california-sheephead": {
+    "title": "California sheephead",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/California_sheephead"
+  },
+  "wikipedia-cape-gannet": {
+    "title": "Cape gannet",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cape_gannet"
+  },
+  "wikipedia-carcinus-maenas": {
+    "title": "Carcinus maenas",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Carcinus_maenas"
+  },
+  "wikipedia-cassiopea": {
+    "title": "Cassiopea",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cassiopea"
+  },
+  "wikipedia-cassiopea-xamachana": {
+    "title": "Cassiopea xamachana",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cassiopea_xamachana"
+  },
+  "wikipedia-common-dolphin": {
+    "title": "Common dolphin",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_dolphin"
+  },
+  "wikipedia-common-starfish": {
+    "title": "Common starfish",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Common_starfish"
+  },
+  "wikipedia-copper-shark": {
+    "title": "Copper shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Copper_shark"
+  },
+  "wikipedia-eelpout": {
+    "title": "Eelpout",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Eelpout"
+  },
+  "wikipedia-elasmosaurus": {
+    "title": "Elasmosaurus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Elasmosaurus"
+  },
+  "wikipedia-gannet": {
+    "title": "Gannet",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gannet"
+  },
+  "wikipedia-garibaldi-fish": {
+    "title": "Garibaldi (fish)",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Garibaldi_(fish)"
+  },
+  "wikipedia-lemon-shark": {
+    "title": "Lemon shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lemon_shark"
+  },
+  "wikipedia-leopard-shark": {
+    "title": "Leopard shark",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Leopard_shark"
+  },
+  "wikipedia-lipophrys-pholis": {
+    "title": "Lipophrys pholis",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lipophrys_pholis"
+  },
+  "wikipedia-mangrove-snapper": {
+    "title": "Mangrove snapper",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mangrove_snapper"
+  },
+  "wikipedia-mosasaur": {
+    "title": "Mosasaur",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mosasaur"
+  },
+  "wikipedia-narwhal": {
+    "title": "Narwhal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Narwhal"
+  },
+  "wikipedia-pagurus-bernhardus": {
+    "title": "Pagurus bernhardus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pagurus_bernhardus"
+  },
+  "wikipedia-palaemon-serratus": {
+    "title": "Palaemon serratus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palaemon_serratus"
+  },
+  "wikipedia-peltospira-smaragdina": {
+    "title": "Peltospira smaragdina",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Peltospira_smaragdina"
+  },
+  "wikipedia-plesiosaur": {
+    "title": "Plesiosaur",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plesiosaur"
+  },
+  "wikipedia-rimicaris-exoculata": {
+    "title": "Rimicaris exoculata",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rimicaris_exoculata"
+  },
+  "wikipedia-ringed-seal": {
+    "title": "Ringed seal",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ringed_seal"
+  },
+  "wikipedia-sea-anemone": {
+    "title": "Sea anemone",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_anemone"
+  },
+  "wikipedia-sea-otter": {
+    "title": "Sea otter",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sea_otter"
+  },
+  "wikipedia-southern-stingray": {
+    "title": "Southern stingray",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Southern_stingray"
+  },
+  "wikipedia-strongylocentrotus-purpuratus": {
+    "title": "Strongylocentrotus purpuratus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Strongylocentrotus_purpuratus"
+  },
+  "wikipedia-tylosaurus": {
+    "title": "Tylosaurus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tylosaurus"
+  },
+  "wikipedia-walrus": {
+    "title": "Walrus",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Walrus"
+  },
+  "wikipedia-west-indian-manatee": {
+    "title": "West Indian manatee",
+    "publisher": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/West_Indian_manatee"
+  },
+  "gbif-status-triakis-semifasciata": {
+    "title": "IUCN Red List category for Triakis semifasciata",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2418369/iucnRedListCategory"
+  },
+  "gbif-status-typhlatya-mitchelli": {
+    "title": "IUCN Red List category for Typhlatya mitchelli",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/4309724/iucnRedListCategory"
+  },
+  "gbif-status-actinia-equina": {
+    "title": "IUCN Red List category for Actinia equina",
+    "publisher": "GBIF",
+    "url": "https://api.gbif.org/v1/species/2256559/iucnRedListCategory"
+  }
+}

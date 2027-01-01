@@ -1,0 +1,195 @@
+{
+  "id": "waved-albatross",
+  "name": "Waved albatross",
+  "species": "Phoebastria irrorata",
+  "site": "galapagos",
+  "group": "bird",
+  "size": {
+    "metres": 0.87,
+    "measure": "long",
+    "text": {
+      "easy": "Its wings are more than 2 metres wide. That is wider than a bed is long.",
+      "full": "It is 80 to 90 centimetres long, and its wings measure 2.2 to 2.5 metres across."
+    },
+    "source": "wikipedia-waved-albatross"
+  },
+  "behaviour": {
+    "style": "fly",
+    "count": 3,
+    "depth": [0, 1],
+    "speed": 3,
+    "shy": 2,
+    "air": [3, 10],
+    "seasons": ["spring", "summer", "autumn"],
+    "special": ["glide"]
+  },
+  "look": {
+    "easy": "It is brown with a cream head and a long yellow beak.",
+    "full": "A brown seabird with a cream-white head, a long neck and a very long, bright yellow bill."
+  },
+  "hint": {
+    "easy": "Look up for very long wings that hardly flap.",
+    "full": "Look up for a big bird that glides on long, stiff wings."
+  },
+  "facts": [
+    {
+      "id": "name",
+      "text": {
+        "easy": "Its feathers have a pattern like little waves.",
+        "full": "It is named after the wave-like pattern on the feathers of adults."
+      },
+      "source": "wikipedia-waved-albatross"
+    },
+    {
+      "id": "dance",
+      "text": {
+        "easy": "Two birds dance. They bow and clack their beaks.",
+        "full": "Pairs have a special dance. They circle their bills, bow, clack and call “whoo hoo”."
+      },
+      "source": "wikipedia-waved-albatross"
+    },
+    {
+      "id": "life",
+      "text": {
+        "easy": "It stays with the same partner for life.",
+        "full": "Pairs stay together for life."
+      },
+      "source": "adw-phoebastria-irrorata"
+    },
+    {
+      "id": "food",
+      "text": {
+        "easy": "It flies 1,000 km to get food.",
+        "full": "When it looks for food it flies straight to the sea off Peru, about 1,000 kilometres away."
+      },
+      "source": "wikipedia-waved-albatross",
+      "behaviour": "glide"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish and squid.",
+      "full": "It eats fish, squid and crustaceans."
+    },
+    "source": "wikipedia-waved-albatross"
+  },
+  "range": {
+    "text": {
+      "easy": "It nests on one island in the Galápagos. It finds food by Peru.",
+      "full": "Almost all nest on Española Island in the Galápagos. They feed off Ecuador and Peru."
+    },
+    "source": "wikipedia-waved-albatross"
+  },
+  "status": {
+    "code": "CR",
+    "text": {
+      "easy": "It is in very great danger. Nearly all of them nest on one island.",
+      "full": "Critically Endangered. Nearly all of them nest on a single island."
+    },
+    "source": "wikipedia-waved-albatross"
+  },
+  "quiz": [
+    {
+      "id": "wave",
+      "ask": {
+        "easy": "Where are its waves?",
+        "full": "Where are its waves?"
+      },
+      "options": [
+        {
+          "easy": "On its feathers",
+          "full": "On its feathers"
+        },
+        {
+          "easy": "In its tummy",
+          "full": "In its tummy"
+        },
+        {
+          "easy": "On its feet",
+          "full": "On its feet"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Look closely at the pattern.",
+        "full": "Look closely at the pattern."
+      },
+      "why": {
+        "easy": "The pattern on its feathers looks like waves.",
+        "full": "The pattern on its feathers looks like waves."
+      },
+      "source": "wikipedia-waved-albatross"
+    },
+    {
+      "id": "dance",
+      "ask": {
+        "easy": "What do two birds do in their dance?",
+        "full": "What do two birds do in their dance?"
+      },
+      "options": [
+        {
+          "easy": "Clack their beaks",
+          "full": "Clack their beaks"
+        },
+        {
+          "easy": "Play a drum",
+          "full": "Play a drum"
+        },
+        {
+          "easy": "Jump on a bed",
+          "full": "Jump on a bed"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Clack, clack!",
+        "full": "Clack, clack!"
+      },
+      "why": {
+        "easy": "They bow and clack their beaks.",
+        "full": "They bow and clack their beaks."
+      },
+      "source": "wikipedia-waved-albatross"
+    },
+    {
+      "id": "pair",
+      "ask": {
+        "easy": "How long does a pair stay together?",
+        "full": "How long does a pair stay together?"
+      },
+      "options": [
+        {
+          "easy": "For life",
+          "full": "For life"
+        },
+        {
+          "easy": "One day",
+          "full": "One day"
+        },
+        {
+          "easy": "One week",
+          "full": "One week"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "A very long time.",
+        "full": "A very long time."
+      },
+      "why": {
+        "easy": "They stay together all their lives.",
+        "full": "They stay together all their lives."
+      },
+      "source": "adw-phoebastria-irrorata"
+    }
+  ],
+  "eats": ["fish", "squid"],
+  "traits": ["has feathers", "can fly", "breathes air", "lays eggs", "lives in warm water"],
+  "season": {
+    "text": {
+      "easy": "It is here from spring to autumn, to raise its chick.",
+      "full": "It comes to its nests in about April and leaves by the end of December."
+    },
+    "source": "galapagos-gct-albatross"
+  }
+}

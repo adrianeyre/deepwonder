@@ -1,0 +1,186 @@
+{
+  "id": "leatherback-turtle",
+  "name": "Leatherback turtle",
+  "species": "Dermochelys coriacea",
+  "site": "bluewater",
+  "group": "reptile",
+  "size": {
+    "metres": 2.0,
+    "measure": "long",
+    "text": {
+      "easy": "It is about 2 metres long. It is the biggest turtle in the world.",
+      "full": "Adults are usually 1.8 to 2.2 metres long, and are the largest turtles alive."
+    },
+    "source": "c-leatherback"
+  },
+  "behaviour": {
+    "style": "roam",
+    "count": 1,
+    "depth": [1, 120],
+    "speed": 0.9,
+    "shy": 2,
+    "breath": 75
+  },
+  "look": {
+    "easy": "It is black with pale spots. Its back is like leather, with long lines along it.",
+    "full": "A huge, dark turtle with pale spots, very long front flippers and seven ridges along its leathery back."
+  },
+  "hint": {
+    "easy": "Look for a huge dark turtle with lines down its back.",
+    "full": "Look for a very large, dark turtle with ridges down its back and long flippers."
+  },
+  "facts": [
+    {
+      "id": "soft",
+      "text": {
+        "easy": "It has no hard shell. Its back is covered with tough skin.",
+        "full": "Other sea turtles have a hard shell. This one has a back of thick, leathery skin."
+      },
+      "source": "c-leatherback"
+    },
+    {
+      "id": "dive",
+      "text": {
+        "easy": "It can dive more than 1 km down.",
+        "full": "The deepest dive recorded was 1,280 metres."
+      },
+      "source": "c-leatherback"
+    },
+    {
+      "id": "throat",
+      "text": {
+        "easy": "It has spikes in its throat. They stop a slippery jellyfish from getting out.",
+        "full": "Spines that point backwards line its throat, and help it to swallow slippery prey."
+      },
+      "source": "c-leatherback"
+    },
+    {
+      "id": "warm",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It can stay warm in cold water. Most reptiles cannot.",
+        "full": "It can keep its body warmer than the sea, which is very rare for a reptile."
+      },
+      "source": "c-leatherback"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats jellyfish.",
+      "full": "It eats almost nothing but jellyfish."
+    },
+    "source": "c-leatherback"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in all the big oceans. It lays its eggs on warm beaches.",
+      "full": "It lives in all the oceans except the coldest seas, and nests on tropical beaches."
+    },
+    "source": "c-leatherback"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are not enough of them.",
+      "full": "Vulnerable, and in some parts of the world Critically Endangered."
+    },
+    "source": "c-leatherback"
+  },
+  "quiz": [
+    {
+      "id": "back",
+      "ask": {
+        "easy": "What is its back like?",
+        "full": "What is its back like?"
+      },
+      "options": [
+        {
+          "easy": "Leather",
+          "full": "Leather"
+        },
+        {
+          "easy": "Glass",
+          "full": "Glass"
+        },
+        {
+          "easy": "Wool",
+          "full": "Wool"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Shoes can be made from it.",
+        "full": "Shoes can be made from it."
+      },
+      "why": {
+        "easy": "It is covered with tough, leathery skin.",
+        "full": "It is covered with tough, leathery skin."
+      },
+      "source": "c-leatherback"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "What does it eat?",
+        "full": "What does it eat?"
+      },
+      "options": [
+        {
+          "easy": "Jellyfish",
+          "full": "Jellyfish"
+        },
+        {
+          "easy": "Sharks",
+          "full": "Sharks"
+        },
+        {
+          "easy": "Seagrass",
+          "full": "Seagrass"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "They wobble.",
+        "full": "They wobble."
+      },
+      "why": {
+        "easy": "It eats jellyfish.",
+        "full": "It eats jellyfish."
+      },
+      "source": "c-leatherback"
+    },
+    {
+      "id": "throat",
+      "ask": {
+        "easy": "What is in its throat?",
+        "full": "What is in its throat?"
+      },
+      "options": [
+        {
+          "easy": "Spikes",
+          "full": "Spikes"
+        },
+        {
+          "easy": "A light",
+          "full": "A light"
+        },
+        {
+          "easy": "A bell",
+          "full": "A bell"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Jellyfish are slippery.",
+        "full": "Jellyfish are slippery."
+      },
+      "why": {
+        "easy": "It has spikes that stop food from sliding out.",
+        "full": "It has spikes that stop food from sliding out."
+      },
+      "source": "c-leatherback"
+    }
+  ],
+  "eats": ["jellyfish"],
+  "traits": ["has flippers", "breathes air", "lays eggs", "is very big", "longer than a grown-up"]
+}

@@ -1,0 +1,186 @@
+{
+  "ui": {
+    "dist": {
+      "easy": "How far away is the sound?",
+      "full": "Distance to the listener"
+    },
+    "km": {
+      "easy": "{n} km",
+      "full": "{n} km"
+    },
+    "make": {
+      "easy": "Make the sound",
+      "full": "Make the sound"
+    },
+    "hear": {
+      "easy": "Play the sound as it arrives",
+      "full": "Play each sound as it arrives"
+    },
+    "hearNote": {
+      "easy": "This sound is made by the game.",
+      "full": "A soft tone made by the game. It is not a recording."
+    },
+    "air": {
+      "easy": "In air",
+      "full": "In air"
+    },
+    "sea": {
+      "easy": "In sea water",
+      "full": "In sea water"
+    },
+    "pic": {
+      "easy": "A bell in the air and the same bell in the sea. Sound travels to a listener. In the sea: {s}. In air: {a}.",
+      "full": "Two lanes, one of air and one of sea. The same sound leaves both at once and travels {n} kilometres. In the sea: {s}. In air: {a}."
+    },
+    "wait": {
+      "easy": "not here yet",
+      "full": "has not arrived yet"
+    },
+    "got": {
+      "easy": "arrived after {n} seconds",
+      "full": "arrived after {n} seconds"
+    },
+    "secs": {
+      "easy": "{n} s",
+      "full": "{n} s"
+    },
+    "timeS": {
+      "easy": "Time in the sea",
+      "full": "Time in the sea"
+    },
+    "timeA": {
+      "easy": "Time in air",
+      "full": "Time in air"
+    },
+    "ms": {
+      "easy": "{n} metres a second",
+      "full": "{n} metres a second"
+    },
+    "speed": {
+      "easy": "Speed",
+      "full": "Speed"
+    },
+    "lane1": {
+      "easy": "Air: 343 metres a second",
+      "full": "Air: 343 metres a second"
+    },
+    "lane2": {
+      "easy": "Sea: 1,500 metres a second",
+      "full": "Sea: 1,500 metres a second"
+    },
+    "noiseH": {
+      "easy": "Ships are noisy",
+      "full": "Noise from ships"
+    },
+    "noise": {
+      "easy": "Noise from ships",
+      "full": "Noise from ships"
+    },
+    "db": {
+      "easy": "{n} dB louder",
+      "full": "{n} dB above a quiet sea"
+    },
+    "range": {
+      "easy": "A whale’s call can be heard",
+      "full": "A blue whale’s call can be heard for"
+    },
+    "noisePic": {
+      "easy": "A whale calls. The circle shows how far away it can be heard: {n} kilometres.",
+      "full": "A whale calls, and other whales are spread around it. The circle shows how far away the call can be heard: {n} kilometres. {k} of {all} whales are inside."
+    },
+    "hearN": {
+      "easy": "Whales that can hear it",
+      "full": "Whales that can hear it"
+    },
+    "of": {
+      "easy": "{n} of {all}",
+      "full": "{n} of {all}"
+    }
+  },
+  "predict": {
+    "ask": {
+      "easy": "A bell rings. Where will the sound go faster?",
+      "full": "The same sound is made in air and in the sea. Where will it travel faster?"
+    },
+    "options": [
+      {
+        "easy": "In air",
+        "full": "In air"
+      },
+      {
+        "easy": "In the sea",
+        "full": "In the sea"
+      },
+      {
+        "easy": "The same",
+        "full": "The same"
+      }
+    ],
+    "reply": [
+      {
+        "easy": "You said air. Make the sound and watch.",
+        "full": "You predicted air. Make the sound, and watch both lanes."
+      },
+      {
+        "easy": "You said the sea. Make the sound and watch.",
+        "full": "You predicted the sea. Make the sound, and watch both lanes."
+      },
+      {
+        "easy": "You said the same. Make the sound and watch.",
+        "full": "You predicted no difference. Make the sound, and watch both lanes."
+      }
+    ]
+  },
+  "win": {
+    "easy": "Sound goes more than four times faster in the sea.",
+    "full": "In the sea, sound travels at about 1,500 metres a second. In air it is about 343 metres a second, so the sea is more than four times faster."
+  },
+  "facts": [
+    {
+      "text": {
+        "easy": "In water, the tiny parts are close together. They pass the sound on quickly.",
+        "full": "Sound is passed on from one tiny particle to the next. In water the particles are close together, so the sound travels faster."
+      },
+      "source": "a-webb-sound",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "You can hear thunder from about 16 kilometres away.",
+        "full": "In air, even thunder can only be heard from about 16 kilometres away."
+      },
+      "source": "a-nws-thunder",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "A blue whale can hear another from up to 1,600 kilometres away.",
+        "full": "In a quiet sea, scientists think that blue whales can hear each other from up to 1,600 kilometres away."
+      },
+      "source": "noaa-blue-whale",
+      "fact": true
+    }
+  ],
+  "ships": [
+    {
+      "text": {
+        "easy": "Ships fill the sea with noise. Whales need sound to talk, to find food and to find each other.",
+        "full": "Ships add a lot of noise to the sea. Whales use sound to talk, find food and find each other, so the noise can hide what they need to hear."
+      },
+      "source": "a-noaa-noise",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "Slower ships are quieter. When a ship slows down, whales can hear more.",
+        "full": "Quieter ships, slower speeds and routes away from whales can all help."
+      }
+    }
+  ],
+  "model": {
+    "text": {
+      "easy": "The circle is our own simple sum. The real sea is more tricky.",
+      "full": "The size of the circle is a simple estimate: each extra 6 decibels of noise halves the distance. In the real sea, depth, temperature and the pitch of the sound all matter."
+    }
+  }
+}

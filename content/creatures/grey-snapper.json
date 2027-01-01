@@ -1,0 +1,207 @@
+{
+  "id": "grey-snapper",
+  "name": "Grey snapper",
+  "species": "Lutjanus griseus",
+  "site": "mangrove",
+  "group": "bony fish",
+  "size": {
+    "metres": 0.3,
+    "measure": "long",
+    "text": {
+      "easy": "Most are less than 40 cm long.",
+      "full": "Most are no longer than 40 centimetres. The ones here are shown at 30 centimetres."
+    },
+    "source": "wikipedia-mangrove-snapper"
+  },
+  "behaviour": {
+    "style": "school",
+    "count": 24,
+    "depth": [0.8, 7],
+    "speed": 0.9,
+    "shy": 1.5,
+    "special": ["hide", "feed"],
+    "night": {
+      "style": "roam",
+      "special": ["feed"],
+      "shelters": false
+    },
+    "shelters": true
+  },
+  "night": {
+    "text": {
+      "easy": "In the day they stay in a group. At night they go off to find food.",
+      "full": "By day they gather in groups. They mostly look for food at night."
+    },
+    "source": "florida-museum-gray-snapper"
+  },
+  "look": {
+    "easy": "It is grey with a touch of red. Young ones have a dark stripe through the eye.",
+    "full": "Grey or greenish with a tinge of red. Young ones have a dark stripe through the eye."
+  },
+  "hint": {
+    "easy": "Look near the roots for a group of fish with a dark eye stripe.",
+    "full": "Look among the roots by day for a quiet group of greyish fish with dark eye stripes."
+  },
+  "facts": [
+    {
+      "id": "day",
+      "behaviour": "school",
+      "text": {
+        "easy": "In the day they swim together.",
+        "full": "By day, grey snappers gather in groups."
+      },
+      "source": "florida-museum-gray-snapper"
+    },
+    {
+      "id": "night",
+      "text": {
+        "easy": "At night they go looking for food.",
+        "full": "They feed mainly at night."
+      },
+      "source": "fishbase-lutjanus-griseus"
+    },
+    {
+      "id": "stripe",
+      "text": {
+        "easy": "Young ones have a dark stripe through the eye.",
+        "full": "Young snappers have a dark stripe from the snout through the eye, and a blue stripe below it."
+      },
+      "source": "florida-museum-gray-snapper"
+    },
+    {
+      "id": "roots",
+      "text": {
+        "easy": "They like places to hide, such as roots.",
+        "full": "Grey snappers like places with shelter, such as mangrove roots, docks and shipwrecks."
+      },
+      "source": "wikipedia-mangrove-snapper"
+    },
+    {
+      "id": "water",
+      "text": {
+        "easy": "It can live in salty water and in fresh water.",
+        "full": "It can live in the sea and also in rivers and lakes."
+      },
+      "source": "florida-museum-gray-snapper"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats small fish, shrimps and crabs.",
+      "full": "It eats small fish, shrimps, crabs, sea snails and squid."
+    },
+    "source": "fishbase-lutjanus-griseus"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in the warm west Atlantic Ocean.",
+      "full": "It lives in the western Atlantic, including Florida, the Bahamas, the Gulf of Mexico and the Caribbean."
+    },
+    "source": "fishbase-lutjanus-griseus"
+  },
+  "status": {
+    "code": "LC",
+    "text": {
+      "easy": "There are still plenty of them.",
+      "full": "Least Concern."
+    },
+    "source": "fishbase-lutjanus-griseus"
+  },
+  "quiz": [
+    {
+      "id": "night",
+      "ask": {
+        "easy": "When does it look for food?",
+        "full": "When does a grey snapper do most of its feeding?"
+      },
+      "options": [
+        {
+          "easy": "At night",
+          "full": "At night"
+        },
+        {
+          "easy": "At lunchtime",
+          "full": "At midday"
+        },
+        {
+          "easy": "Only on Mondays",
+          "full": "Only in winter"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is dark then.",
+        "full": "The sun has gone down by then."
+      },
+      "why": {
+        "easy": "It feeds mostly at night.",
+        "full": "It gathers in groups by day and feeds mainly at night."
+      },
+      "source": "florida-museum-gray-snapper"
+    },
+    {
+      "id": "stripe",
+      "ask": {
+        "easy": "Where is the stripe on a young one?",
+        "full": "Where is the dark stripe on a young grey snapper?"
+      },
+      "options": [
+        {
+          "easy": "On its tail",
+          "full": "On its tail"
+        },
+        {
+          "easy": "Through its eye",
+          "full": "Through its eye"
+        },
+        {
+          "easy": "On its tummy",
+          "full": "Under its belly"
+        }
+      ],
+      "answer": 1,
+      "hint": {
+        "easy": "Look at its face.",
+        "full": "Look closely at its head."
+      },
+      "why": {
+        "easy": "The dark stripe goes through its eye.",
+        "full": "The stripe runs from its snout through its eye."
+      },
+      "source": "florida-museum-gray-snapper"
+    },
+    {
+      "id": "shelter",
+      "ask": {
+        "easy": "Where does it like to be?",
+        "full": "What kind of place does a grey snapper like?"
+      },
+      "options": [
+        {
+          "easy": "On hot sand",
+          "full": "On open, empty sand"
+        },
+        {
+          "easy": "On top of ice",
+          "full": "Beneath the sea ice"
+        },
+        {
+          "easy": "Near roots",
+          "full": "Near roots and other shelter"
+        }
+      ],
+      "answer": 2,
+      "hint": {
+        "easy": "Mangrove trees have lots of these.",
+        "full": "Mangroves give it plenty of cover."
+      },
+      "why": {
+        "easy": "Roots are good places to hide.",
+        "full": "Roots, docks and wrecks all give it shelter."
+      },
+      "source": "wikipedia-mangrove-snapper"
+    }
+  ],
+  "eats": ["fish", "shrimp", "crab", "snail"],
+  "traits": ["has fins", "has scales", "lives in warm water", "swims in groups", "lives near mangroves"]
+}

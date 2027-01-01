@@ -1,0 +1,72 @@
+{
+  "id": "scotland",
+  "name": "Scottish coast",
+  "place": "Inner Hebrides, Scotland",
+  "release": "1.0",
+  "position": [-6.6, 56.7],
+  "ways": ["scuba", "snorkel"],
+  "needsRating": 0,
+  "terrain": {
+    "kind": "reef",
+    "seed": 149,
+    "half": 100,
+    "shallow": 3,
+    "deep": 40
+  },
+  "depthScale": [[40, 40]],
+  "water": {
+    "colour": "#2a6b55",
+    "visibility": 16,
+    "sky": "grey"
+  },
+  "flora": [
+    {
+      "kind": "kelpcold",
+      "count": 360,
+      "depth": [3, 18]
+    },
+    {
+      "kind": "wrack",
+      "count": 120,
+      "depth": [1, 5]
+    },
+    {
+      "kind": "rock",
+      "count": 240,
+      "depth": [2, 40]
+    },
+    {
+      "kind": "soft",
+      "count": 120,
+      "depth": [8, 40]
+    },
+    {
+      "kind": "starfishbed",
+      "count": 30,
+      "depth": [4, 30]
+    }
+  ],
+  "props": ["floes"],
+  "sound": "shore",
+  "about": {
+    "easy": "The water is cool and green. A huge shark swims by with its mouth wide open.",
+    "full": "Cool water with plenty of plankton, which feeds one of the largest fish on Earth."
+  },
+  "notes": [
+    {
+      "text": {
+        "easy": "Do not swim up to a basking shark. If you meet one, stay at least 4 metres away and never touch it.",
+        "full": "Never swim towards a basking shark. If you meet one by chance, stay at least four metres away, keep clear of its tail and never try to touch it."
+      },
+      "source": "scot-wildlife-guide"
+    },
+    {
+      "text": {
+        "easy": "Give seals lots of room. If a seal lifts its head to look at you, move back.",
+        "full": "Stay well clear of seals on the shore. If they raise their heads, back away, and never get between a seal and the water."
+      },
+      "source": "scot-seals"
+    }
+  ],
+  "source": "wikipedia-inner-hebrides"
+}

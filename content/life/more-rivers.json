@@ -1,0 +1,375 @@
+[
+  {
+    "kind": "animal",
+    "id": "black-ghost-knifefish",
+    "name": "Black ghost knifefish",
+    "species": "Apteronotus albifrons",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "On the checklist of fish of the Mamirauá Reserve, with specimens kept at its institute. It lives near the bottom of rivers and flooded land.",
+      "source": "m-mamiraua-fish"
+    },
+    "size": {
+      "metres": 0.45,
+      "measure": "long",
+      "source": "m-wikipedia-knifefish"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/70447755",
+        "checked": "Humped back, blunt head, the belly fin and the two pale rings on the tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/346464750",
+        "checked": "Outline from the side, length of the belly fin and the thin tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/79430806",
+        "checked": "Black skin, small front fins and the width of the two rings"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 3,
+      "depth": [2, 8],
+      "speed": 0.5,
+      "shy": 1.5,
+      "hugsBottom": true,
+      "special": ["hide"],
+      "night": {
+        "special": ["feed"]
+      }
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 1.6,
+      "pose": "float bf = smoothstep(-0.035, -0.1, p.y) * smoothstep(-0.37, -0.3, p.z) * (1.0 - smoothstep(0.24, 0.31, p.z)); p.x += sin(ph * 2.0 + p.z * 42.0) * bf * 0.016;"
+    },
+    "when": {
+      "note": "It hunts at night, and hides in the day.",
+      "source": "m-hkbm-knifefish"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "amazon-puffer",
+    "name": "Amazon puffer",
+    "species": "Colomesus asellus",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "On the checklist of fish of the Mamirauá Reserve. It lives in the fresh water of the Amazon from Peru to the sea.",
+      "source": "m-mamiraua-fish"
+    },
+    "size": {
+      "metres": 0.13,
+      "measure": "long",
+      "source": "m-fishbase-puffer"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/20260023",
+        "checked": "Black saddles over a yellow-green back, white belly, large eyes set high and the small mouth"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/43196520",
+        "checked": "The same fish puffed up into a ball"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/117149575",
+        "checked": "Pattern seen from above, and the clear fins"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 5,
+      "depth": [1, 5],
+      "speed": 0.5,
+      "shy": 1.1,
+      "special": ["feed", "fold"]
+    },
+    "look": {
+      "motion": "ripple",
+      "beat": 2.2,
+      "pose": "float w = po * smoothstep(-0.48, -0.3, p.z) * (1.0 - smoothstep(0.02, 0.24, p.z)); p.x *= 1.0 + w * 1.15; p.y = p.y * (1.0 + w * 0.95) - w * 0.03;"
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "piraiba",
+    "name": "Piraíba catfish",
+    "species": "Brachyplatystoma filamentosum",
+    "site": "amazon",
+    "group": "bony fish",
+    "lives": {
+      "note": "On the checklist of fish of the Mamirauá Reserve. It lives in the deep channels of the large rivers of the Amazon, over soft ground.",
+      "source": "m-mamiraua-fish"
+    },
+    "size": {
+      "metres": 1.8,
+      "measure": "long",
+      "source": "m-amazon-waters-piraiba"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/68759008",
+        "checked": "Broad flat head from the front, grey back and the long whiskers"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/321397548",
+        "checked": "The head from above, and the front fins"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/144386470",
+        "checked": "Outline from the side, small back fin and forked tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/321397547",
+        "checked": "A whole fish held by three people: its size, pale belly and tail"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [4, 9],
+      "speed": 0.9,
+      "shy": 1.8,
+      "hugsBottom": true,
+      "special": ["rest", "hunt"],
+      "hunts": "tambaqui"
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "hoatzin",
+    "name": "Hoatzin",
+    "species": "Opisthocomus hoazin",
+    "site": "amazon",
+    "group": "bird",
+    "lives": {
+      "note": "One of the birds seen most often at the Mamirauá Reserve, in trees and bushes at the edge of the water.",
+      "source": "m-uakari-hoatzin"
+    },
+    "size": {
+      "metres": 0.65,
+      "measure": "long",
+      "source": "m-wikipedia-hoatzin"
+    },
+    "references": [
+      {
+        "url": "https://www.inaturalist.org/observations/191380473",
+        "checked": "Crest, blue face, streaked back, chestnut wings and the long tail with a cream tip"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/261670744",
+        "checked": "Colours of the neck, breast and back from the side"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/44279161",
+        "checked": "The outline in flight: broad, rounded wings with gaps, and a long tail"
+      },
+      {
+        "url": "https://www.inaturalist.org/observations/8451648",
+        "checked": "Blue face, red eye and the shape of the crest"
+      }
+    ],
+    "behaviour": {
+      "style": "fly",
+      "count": 4,
+      "depth": [0, 9],
+      "speed": 4,
+      "shy": 3,
+      "air": [3, 7],
+      "special": ["glide"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 2.4
+    }
+  },
+  {
+    "kind": "animal",
+    "id": "globidens",
+    "name": "Globidens",
+    "species": "Globidens dakotensis",
+    "site": "cretaceous",
+    "group": "reptile",
+    "lives": {
+      "note": "Fossils of Globidens from the Pierre Shale of South Dakota, laid down in this sea, with dates that include 80 million years ago. It ate shellfish, so it goes down to the seabed, and it breathed air. The exact depth is a choice.",
+      "source": "m-pbdb-globidens"
+    },
+    "size": {
+      "metres": 5.5,
+      "measure": "long",
+      "source": "m-wikipedia-globidens"
+    },
+    "references": [
+      {
+        "url": "https://oceansofkansas.com/Globidens.html",
+        "checked": "Drawings of the skull and jaw with their ball-shaped teeth, and a drawing of the living animal by Russell Hawley"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Globidens",
+        "checked": "A drawing of the living animal: thick body, short head, small flippers and the tail fin"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 1,
+      "depth": [10, 170],
+      "speed": 1.4,
+      "shy": 2.5,
+      "breath": 80,
+      "grazes": true,
+      "special": ["feed"]
+    },
+    "look": {
+      "motion": "sweep",
+      "beat": 0.5
+    },
+    "lived": {
+      "ago": [83.6, 72.2],
+      "source": "m-pbdb-globidens-range"
+    },
+    "guess": "The colours and the pattern are a guess. Mostly the skull and jaws have been found, so the body, flippers and tail follow other mosasaurs."
+  },
+  {
+    "kind": "animal",
+    "id": "enchoteuthis",
+    "name": "Enchoteuthis",
+    "species": "Enchoteuthis melanae",
+    "site": "cretaceous",
+    "group": "mollusc",
+    "lives": {
+      "note": "Fossils from the Pembina part of the Pierre Shale in Manitoba, laid down in this sea. The records have dates that include 80 million years ago. The fossils do not give a depth: the one here is a choice.",
+      "source": "m-pbdb-enchoteuthis"
+    },
+    "size": {
+      "metres": 3,
+      "measure": "long",
+      "source": "m-wikipedia-enchoteuthis"
+    },
+    "references": [
+      {
+        "url": "https://incertaesedisblog.wordpress.com/2020/07/03/reconstructing-fossil-cephalopods-enchoteuthis-tusoteuthis/",
+        "checked": "Length of the body, head and arms, the webbed arms with one row of suckers, and the triangular fins at the back"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Enchoteuthis",
+        "checked": "The fossil shell inside the body, its size, and a drawing of the living animal"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [10, 150],
+      "speed": 1.3,
+      "shy": 2.5,
+      "special": ["jet"]
+    },
+    "look": {
+      "motion": "squid",
+      "beat": 0.7
+    },
+    "lived": {
+      "ago": [89.8, 72.2],
+      "source": "m-pbdb-enchoteuthis-range"
+    },
+    "guess": "The colours are a guess. Only the hard shell from inside the body is well known, so the arms, the head and the fins follow fossils of its relatives."
+  },
+  {
+    "kind": "animal",
+    "id": "ischyrhiza",
+    "name": "Ischyrhiza",
+    "species": "Ischyrhiza mira",
+    "site": "cretaceous",
+    "group": "shark or ray",
+    "lives": {
+      "note": "Teeth from rocks at the edge of this sea in Alberta, Montana and Wyoming, with dates that include 80 million years ago. It lived on the seabed. The exact depth is a choice.",
+      "source": "m-pbdb-ischyrhiza"
+    },
+    "size": {
+      "metres": 1.9,
+      "measure": "long",
+      "source": "m-sternes-ischyrhiza"
+    },
+    "references": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ischyrhiza",
+        "checked": "Drawing of the living animal from above: long toothed snout, wide front fins, small back fins and a thin tail"
+      },
+      {
+        "url": "https://doi.org/10.1080/08912963.2018.1452205",
+        "checked": "How long the snout was, how many teeth it had on each side, and the thorns on the back"
+      }
+    ],
+    "behaviour": {
+      "style": "bottom",
+      "count": 3,
+      "depth": [30, 170],
+      "speed": 0.7,
+      "shy": 2,
+      "hugsBottom": true,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "fish",
+      "beat": 0.6
+    },
+    "lived": {
+      "ago": [93.9, 66],
+      "source": "m-wikipedia-ischyrhiza"
+    },
+    "guess": "The colours are a guess. Mostly teeth and parts of the snout have been found, so the body follows other fossil sawskates."
+  },
+  {
+    "kind": "animal",
+    "id": "toxochelys",
+    "name": "Toxochelys",
+    "species": "Toxochelys latiremis",
+    "site": "cretaceous",
+    "group": "reptile",
+    "lives": {
+      "note": "Fossils from the Pierre Shale of South Dakota and Manitoba, laid down in this sea, with dates that include 80 million years ago. The fossils do not give a depth: it breathed air, so it is shown from the surface down.",
+      "source": "m-pbdb-toxochelys"
+    },
+    "size": {
+      "metres": 1.4,
+      "measure": "long",
+      "source": "m-wikipedia-toxochelys"
+    },
+    "references": [
+      {
+        "url": "https://oceansofkansas.com/turtles.html",
+        "checked": "Photos and drawings of the skull from above and of the oval shell with gaps near its edge"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Toxochelys",
+        "checked": "Size of the shell, and how its limbs compare with those of other sea turtles"
+      }
+    ],
+    "behaviour": {
+      "style": "roam",
+      "count": 2,
+      "depth": [2, 110],
+      "speed": 1,
+      "shy": 2,
+      "breath": 80,
+      "special": ["rest"]
+    },
+    "look": {
+      "motion": "none",
+      "beat": 0.4
+    },
+    "lived": {
+      "ago": [89, 66],
+      "source": "m-wikipedia-toxochelys"
+    },
+    "guess": "The colours are a guess, based on the turtles of today. Its full length is worked out from the length of its shell."
+  }
+]

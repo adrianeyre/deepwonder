@@ -1,0 +1,9 @@
+dist
+dist-all
+public
+src/stageshow
+docs
+*.md
+pnpm-lock.yaml
+content/audio-manifest.json
+content/map.json

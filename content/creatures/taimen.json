@@ -1,0 +1,187 @@
+{
+  "id": "taimen",
+  "name": "Siberian taimen",
+  "species": "Hucho taimen",
+  "site": "baikal",
+  "group": "bony fish",
+  "size": {
+    "metres": 1.1,
+    "measure": "long",
+    "text": {
+      "easy": "It is often longer than 1 metre.",
+      "full": "It is probably the largest fish of the salmon family. The longest on record was 2.1 metres."
+    },
+    "source": "wikipedia-hucho-taimen"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [3, 18],
+    "speed": 1.1,
+    "shy": 3,
+    "rare": true
+  },
+  "look": {
+    "easy": "It is long, green at the front and red at the back.",
+    "full": "A long, strong fish, olive-green at the head and reddish-brown towards the tail, with dark red fins."
+  },
+  "hint": {
+    "easy": "Look for a very big fish with a red tail. You may not see one. They are rare!",
+    "full": "Look for a large, long fish with a reddish tail. It is rare here, so you may need more than one dive."
+  },
+  "facts": [
+    {
+      "id": "biggest",
+      "text": {
+        "easy": "It is a giant cousin of the salmon.",
+        "full": "It seems to be the largest member of the salmon family in the world."
+      },
+      "source": "wikipedia-hucho-taimen"
+    },
+    {
+      "id": "old",
+      "text": {
+        "easy": "It can live for 55 years.",
+        "full": "It can live for at least 55 years."
+      },
+      "source": "wikipedia-hucho-taimen"
+    },
+    {
+      "id": "mouse",
+      "text": {
+        "easy": "It can even eat mice and birds that fall in the water.",
+        "full": "As well as fish, it often eats land animals such as rodents and birds."
+      },
+      "source": "wikipedia-hucho-taimen"
+    },
+    {
+      "id": "home",
+      "behaviour": "swim",
+      "text": {
+        "easy": "It knows a long part of its river.",
+        "full": "In one Mongolian river, each fish used about 23 kilometres of water."
+      },
+      "source": "wikipedia-hucho-taimen"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, and sometimes mice and birds.",
+      "full": "Adults eat mainly fish, and also rodents and birds."
+    },
+    "source": "wikipedia-hucho-taimen"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in cold rivers and lakes in Russia and Mongolia.",
+      "full": "It lives in rivers across Siberia, Mongolia, and parts of Kazakhstan and China."
+    },
+    "source": "wikipedia-hucho-taimen"
+  },
+  "status": {
+    "code": "VU",
+    "text": {
+      "easy": "There are not many. People catch too many and dirty the rivers.",
+      "full": "Vulnerable. Fishing, mining and dirty water are all harming it."
+    },
+    "source": "wikipedia-hucho-taimen"
+  },
+  "quiz": [
+    {
+      "id": "cousin",
+      "ask": {
+        "easy": "Who is its cousin?",
+        "full": "Who is its cousin?"
+      },
+      "options": [
+        {
+          "easy": "The salmon",
+          "full": "The salmon"
+        },
+        {
+          "easy": "The seal",
+          "full": "The seal"
+        },
+        {
+          "easy": "The shark",
+          "full": "The shark"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is a fish that jumps up rivers.",
+        "full": "It is a fish that jumps up rivers."
+      },
+      "why": {
+        "easy": "It is in the salmon family.",
+        "full": "It is in the salmon family."
+      },
+      "source": "wikipedia-hucho-taimen"
+    },
+    {
+      "id": "mouse",
+      "ask": {
+        "easy": "What surprising thing can it eat?",
+        "full": "What surprising thing can it eat?"
+      },
+      "options": [
+        {
+          "easy": "A mouse",
+          "full": "A mouse"
+        },
+        {
+          "easy": "A tree",
+          "full": "A tree"
+        },
+        {
+          "easy": "A boat",
+          "full": "A boat"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "It is small and squeaks.",
+        "full": "It is small and squeaks."
+      },
+      "why": {
+        "easy": "It sometimes eats mice.",
+        "full": "It sometimes eats mice."
+      },
+      "source": "wikipedia-hucho-taimen"
+    },
+    {
+      "id": "old",
+      "ask": {
+        "easy": "How old can it be?",
+        "full": "How old can it be?"
+      },
+      "options": [
+        {
+          "easy": "55 years",
+          "full": "55 years"
+        },
+        {
+          "easy": "2 years",
+          "full": "2 years"
+        },
+        {
+          "easy": "300 years",
+          "full": "300 years"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "As old as a grandparent.",
+        "full": "As old as a grandparent."
+      },
+      "why": {
+        "easy": "It can live for at least 55 years.",
+        "full": "It can live for at least 55 years."
+      },
+      "source": "wikipedia-hucho-taimen"
+    }
+  ],
+  "eats": ["fish", "mouse"],
+  "traits": ["has fins", "has scales", "lives in fresh water", "lives in cold water"],
+  "say": "TIE-men"
+}

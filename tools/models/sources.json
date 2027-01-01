@@ -1,0 +1,226 @@
+{
+  "clownfish": {
+    "title": "Clownfish",
+    "author": "Bindestrek",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/ba24a46bfa464cd2b59f5f6fcb718ad5",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-098/ba24a46bfa464cd2b59f5f6fcb718ad5.glb",
+    "sha256": "4180d5cae806e190e5c91e69cad034765ee02fb1adc207e6d8b8460b25efa80a"
+  },
+  "seahorse": {
+    "title": "Seahorse",
+    "author": "Rigsters",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/2651aa6a55944f34abdd12f29dcf99a2",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-100/2651aa6a55944f34abdd12f29dcf99a2.glb",
+    "sha256": "67063e7102887481f562890d6ee374a9d2e623962b685916cd4bc93a71ed9253"
+  },
+  "turtle": {
+    "title": "Green Turtle",
+    "author": "Bohdan Lvov",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/6ec6be4b91564ffe9005f27ad911bbdf",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-122/6ec6be4b91564ffe9005f27ad911bbdf.glb",
+    "sha256": "b300cbc2aaaa8acd66566fbe5642316f5ed69bb04e91b2d4b489565a63adfa03"
+  },
+  "emperor": {
+    "title": "Пингвин императорский | Emperor penguin",
+    "author": "darwinmuseum.ru",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/c698d3e3f4564103a7bbf1ce4b9fdf3e",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-115/c698d3e3f4564103a7bbf1ce4b9fdf3e.glb",
+    "sha256": "d9a71e8d4cd2452715415b1be841ea0e4be00b95d07b6fd2731fc21275541c39"
+  },
+  "seal": {
+    "title": "Seal/Baikal/Непра",
+    "author": "fedalina",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/fb79ae1e6021481f819f34ebc2dcaecd",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-088/fb79ae1e6021481f819f34ebc2dcaecd.glb",
+    "sha256": "ef89f663719ff2e17d4b5c40c45bdd051eab4200be6c93dff4191e7395652b11"
+  },
+  "orca": {
+    "title": "Killer Whale",
+    "author": "Abner Wu",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/63b680d7e58f463a9868ed7bf163094a",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-056/63b680d7e58f463a9868ed7bf163094a.glb",
+    "sha256": "9731d9370b4c0151fe80eeed4fef80016a0b2b52ee5a3b81223bedc898f0edba"
+  },
+  "humpback": {
+    "title": "Game-ready Humpback Whale",
+    "author": "Allie2k",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/da07e3ff73914ff28d2b8cf9da794036",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-026/da07e3ff73914ff28d2b8cf9da794036.glb",
+    "sha256": "3d00cc06cca2b6550c17381143ac52e78b255fd8f548c7e1ecdb4260e6aec381"
+  },
+  "krill": {
+    "title": "Game asset - Planktomania - Krill",
+    "author": "yannoch",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/f8a4d1ba05bc46ccaf32ed6cd7e40ce9",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-134/f8a4d1ba05bc46ccaf32ed6cd7e40ce9.glb",
+    "sha256": "a4b7a112911c857b6212465aeba42e75dada43ee0da82fa444542b12c1afe45c"
+  },
+  "spermwhale": {
+    "title": "Sperm Whale",
+    "author": "Christian Gentry",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/68ae06c65d65410f87b0c50347c7898d",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-082/68ae06c65d65410f87b0c50347c7898d.glb",
+    "sha256": "8438896bb98819bb4130c83c71dfc5a73ec98a1228e1aa9ae0c732f7bbae2ae7"
+  },
+  "squid": {
+    "title": "Squid",
+    "author": "Morphin",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/2e211c13614b433ab6191a814364dacd",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/2e211c13614b433ab6191a814364dacd.glb",
+    "sha256": "05030cd1a0b522570b3dde452bdebeabcca39d7b784779da4a1d6bd4f110af08"
+  },
+  "angler": {
+    "title": "Anglerfish 3D",
+    "author": "Vipin Bhonde",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/f39c6c7bf3454a50877ca0f2c7f07cb9",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/f39c6c7bf3454a50877ca0f2c7f07cb9.glb",
+    "sha256": "f82fc8a1a323de4ca3bf69db4c19fef30231d9e9c5b60448843a6b7b655960e1"
+  },
+  "isopod": {
+    "title": "Giant Isopod",
+    "author": "RISD Nature Lab",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/46469c568b3743ec8fb4bb711949d49a",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-006/46469c568b3743ec8fb4bb711949d49a.glb",
+    "sha256": "4ba360cf79c15d63bf3df79f34f8372bcfa3fd3006ef23aa494ebe5dd2291898"
+  },
+  "dolphin": {
+    "title": "Bottlenose Dolphin",
+    "author": "popcornbag",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/4bb04fa58d6846938e07bb38507e3f3a",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-135/4bb04fa58d6846938e07bb38507e3f3a.glb",
+    "sha256": "176ba987564f512ad3af3f938df683c21073f2f1f0b54bd01711e5085becd3ea"
+  },
+  "mosasaur": {
+    "title": "мозазавр mosasaur",
+    "author": "victory_mirosya",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/f161272aebe34682bb0ff09ce7b76cc9",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-008/f161272aebe34682bb0ff09ce7b76cc9.glb",
+    "sha256": "1ea33d9f05b43401e91d4687373d53540e84fed21749bb66697c561603137f44"
+  },
+  "elasmosaur": {
+    "title": "Plesiosaure",
+    "author": "leo kerjean",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/2f59d503e0754c9d9e157a90ed415c38",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-145/2f59d503e0754c9d9e157a90ed415c38.glb",
+    "sha256": "56fe092e5b769fde877805e484fc4f077ac1e51ab31f6d0b34b0560857e5f94d"
+  },
+  "sardine": {
+    "title": "Sardine Swim",
+    "author": "Drake",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/1c006b4427184eaba81d95d55ccf343b",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-148/1c006b4427184eaba81d95d55ccf343b.glb",
+    "sha256": "ca802bf9a7d5f030df21b52a89d2b9c42655d84edf10d722154c1e472efd7900"
+  },
+  "tuna": {
+    "title": "Tuna Fish",
+    "author": "GoldenZtuff",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/c5fad940863f47f784d792ca95e16b42",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-098/c5fad940863f47f784d792ca95e16b42.glb",
+    "sha256": "6d0d719d5196c744b7813a6079c6fe245126f1c6963d91a5285d62cf5ede28c0"
+  },
+  "narwhal": {
+    "title": "Narwhal or narwhale (Monodon monoceros)",
+    "author": "Cosmic_dust",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/38c3d6a171f14186a1c482c7030fb178",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-022/38c3d6a171f14186a1c482c7030fb178.glb",
+    "sha256": "9a01f718fc695839eb2999f8aa43c3bbc634d9c1a4be363050c35d4d079dfc46"
+  },
+  "gull": {
+    "title": "Seagull",
+    "author": "Dayvable",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/dc42ffc81c86480e9e7f7752fa134174",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-000/dc42ffc81c86480e9e7f7752fa134174.glb",
+    "sha256": "5d5e5b6897b54db20280603eff57fc0aa2c816957349eec5231d5419747143af"
+  },
+  "africanpenguin": {
+    "title": "Black-footed Penguin",
+    "author": "Innovation Studio",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/b10454cd501d4d7187842f471de153b7",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-136/b10454cd501d4d7187842f471de153b7.glb",
+    "sha256": "4e1b950e5bbe78cb36c0fc44b5b14e4b767cde1f2165851700cb83637ecd01e8"
+  },
+  "boat": {
+    "title": "Fishing Boat",
+    "author": "masterjack20",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/649c006b72e748bf84e7cda011faaff2",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-036/649c006b72e748bf84e7cda011faaff2.glb",
+    "sha256": "1b86aa8b46c1845bc245e9db7395d987987671052a96baab1164df1fbcf17187"
+  },
+  "staghorn": {
+    "title": "Staghorn coral",
+    "author": "RISD Nature Lab",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/8c14ba2dddcb48cb9650e84fb60260e5",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-042/8c14ba2dddcb48cb9650e84fb60260e5.glb",
+    "sha256": "1e70aefa423a3b6cc45ba24108da99146581cd8be2f2572b024f1318a0c3413e"
+  },
+  "pavona": {
+    "title": "Pavona Coral",
+    "author": "CaptainObvious",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/56651863b1a34eaa9f9255716ca7a2df",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-002/56651863b1a34eaa9f9255716ca7a2df.glb",
+    "sha256": "baec2ef1274b33d82d6593887fa3f07d305359ca84bde4f1cadf52f2d4764af6"
+  },
+  "braincoral": {
+    "title": "Brain Coral",
+    "author": "RISD Nature Lab",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/b1b03d46117e406195a4b9f0856b7b31",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-005/b1b03d46117e406195a4b9f0856b7b31.glb",
+    "sha256": "1f0f0a70c39246228ea4bcdebcca1b32e68379b30001cce8f221d806f01939a7"
+  },
+  "organpipe": {
+    "title": "Red Organ Pipe Coral",
+    "author": "RISD Nature Lab",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/eaaaffad58a14c52b36c3d6550c54167",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-082/eaaaffad58a14c52b36c3d6550c54167.glb",
+    "sha256": "accc4ead974e90ccff1f22e37f5a4ef8d991d22b3193230837834f3bb9cbf83f"
+  },
+  "iceberg": {
+    "title": "Recent iceberg in Magdalenefjorden, Svalbard",
+    "author": "Erik Schytt Mannerfelt",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/2cd12687125b40debad99cb25174b332",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-088/2cd12687125b40debad99cb25174b332.glb",
+    "sha256": "34d01550d6de0ddf31bbbd0dc3a749fe5837598834478986548e00713076a2e0"
+  },
+  "kingcrab": {
+    "title": "King Crab",
+    "author": "Auckland Museum",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/ba482cf822e84d11950924b79ea8ed5b",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/ba482cf822e84d11950924b79ea8ed5b.glb",
+    "sha256": "ddb986eb3e7e02d2affa5ea1a4e60470d5a8e4a05d12eb88419c83ee1ae7d63e"
+  },
+  "deepcoral": {
+    "title": "Deep Sea Coral Outcropping",
+    "author": "MBARI",
+    "licence": "CC BY 4.0",
+    "source": "https://sketchfab.com/3d-models/2422231846b54593ae822f9a13ca12f1",
+    "download": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-002/2422231846b54593ae822f9a13ca12f1.glb",
+    "sha256": "7127b378463577086a1e73bd175e239eaa3766fc8b9b643993c50770dd38424c"
+  }
+}

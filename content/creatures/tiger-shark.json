@@ -1,0 +1,187 @@
+{
+  "id": "tiger-shark",
+  "name": "Tiger shark",
+  "species": "Galeocerdo cuvier",
+  "site": "reef",
+  "group": "shark or ray",
+  "size": {
+    "metres": 3.5,
+    "measure": "long",
+    "text": {
+      "easy": "It can be more than 4 metres long. That is as long as a car.",
+      "full": "Adults are commonly 3.5 to 4.7 metres long."
+    },
+    "source": "wikipedia-tiger-shark"
+  },
+  "behaviour": {
+    "style": "patrol",
+    "count": 1,
+    "depth": [6, 60],
+    "speed": 1.1,
+    "shy": 3,
+    "rare": true,
+    "special": ["hunt"]
+  },
+  "look": {
+    "easy": "It is big and grey, with a wide, flat nose. Young ones have stripes like a tiger.",
+    "full": "A large, grey shark with a broad, blunt snout and dark bars on its sides, which fade with age."
+  },
+  "hint": {
+    "easy": "Look out to the deep side of the reef for a huge, striped shape.",
+    "full": "Watch the deep edge of the reef for a very large shark with a blunt nose and faint bars."
+  },
+  "facts": [
+    {
+      "id": "anything",
+      "text": {
+        "easy": "It eats almost anything it finds.",
+        "full": "It has a reputation for eating almost anything."
+      },
+      "source": "wikipedia-tiger-shark"
+    },
+    {
+      "id": "sneak",
+      "behaviour": "hunt",
+      "text": {
+        "easy": "It swims up slowly and quietly. Then it rushes at its food.",
+        "full": "Its colours hide it while it gets close to its prey, and then a burst of speed takes it the rest of the way."
+      },
+      "source": "wikipedia-tiger-shark"
+    },
+    {
+      "id": "pups",
+      "text": {
+        "easy": "The mother has live babies. She can have 80 at a time!",
+        "full": "Its eggs hatch inside the mother, and she gives birth to 10 to 80 live pups."
+      },
+      "source": "wikipedia-tiger-shark"
+    },
+    {
+      "id": "night",
+      "text": {
+        "easy": "It comes near the shore at night. By day it goes back to deep water.",
+        "full": "It swims close to land to feed at night, and moves to deeper water by day."
+      },
+      "source": "wikipedia-tiger-shark"
+    }
+  ],
+  "diet": {
+    "text": {
+      "easy": "It eats fish, seabirds, turtles and more.",
+      "full": "It eats fish, seabirds, sea mammals, reptiles, molluscs and dead animals."
+    },
+    "source": "adw-galeocerdo-cuvier"
+  },
+  "range": {
+    "text": {
+      "easy": "It lives in warm seas all around the world.",
+      "full": "It lives in many tropical and temperate seas, especially around islands in the central Pacific."
+    },
+    "source": "wikipedia-tiger-shark"
+  },
+  "status": {
+    "code": "NT",
+    "text": {
+      "easy": "There are fewer than before.",
+      "full": "Near Threatened."
+    },
+    "source": "wikipedia-tiger-shark"
+  },
+  "quiz": [
+    {
+      "id": "young",
+      "ask": {
+        "easy": "Which ones have the clearest stripes?",
+        "full": "Which ones have the clearest stripes?"
+      },
+      "options": [
+        {
+          "easy": "The young ones",
+          "full": "The young ones"
+        },
+        {
+          "easy": "The oldest ones",
+          "full": "The oldest ones"
+        },
+        {
+          "easy": "None of them",
+          "full": "None of them"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The stripes fade as they grow.",
+        "full": "The stripes fade as they grow."
+      },
+      "why": {
+        "easy": "Young ones have clear stripes, which fade as they grow.",
+        "full": "The dark bars of young sharks fade as they get older."
+      },
+      "source": "wikipedia-tiger-shark"
+    },
+    {
+      "id": "pups",
+      "ask": {
+        "easy": "How are baby tiger sharks born?",
+        "full": "How are baby tiger sharks born?"
+      },
+      "options": [
+        {
+          "easy": "Their mother has live babies",
+          "full": "Their mother has live babies"
+        },
+        {
+          "easy": "From eggs on a beach",
+          "full": "From eggs on a beach"
+        },
+        {
+          "easy": "From a flower",
+          "full": "From a flower"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "The eggs hatch inside her.",
+        "full": "The eggs hatch inside her."
+      },
+      "why": {
+        "easy": "The eggs hatch inside the mother, so the babies are born live.",
+        "full": "The eggs hatch inside the mother, so the babies are born live."
+      },
+      "source": "wikipedia-tiger-shark"
+    },
+    {
+      "id": "food",
+      "ask": {
+        "easy": "Is it a fussy eater?",
+        "full": "Is it a fussy eater?"
+      },
+      "options": [
+        {
+          "easy": "No, it eats almost anything",
+          "full": "No, it eats almost anything"
+        },
+        {
+          "easy": "Yes, it eats only seaweed",
+          "full": "Yes, it eats only seaweed"
+        },
+        {
+          "easy": "Yes, it eats only crabs",
+          "full": "Yes, it eats only crabs"
+        }
+      ],
+      "answer": 0,
+      "hint": {
+        "easy": "Its menu is very long.",
+        "full": "Its menu is very long."
+      },
+      "why": {
+        "easy": "It eats almost anything.",
+        "full": "It is known for eating almost anything."
+      },
+      "source": "wikipedia-tiger-shark"
+    }
+  ],
+  "eats": ["fish", "seabird", "turtle", "mollusc", "dead animals"],
+  "traits": ["has fins", "has stripes", "has live young", "longer than a grown-up", "lives in warm water"]
+}

@@ -1,0 +1,117 @@
+{
+  "courses": [
+    {
+      "id": "wall",
+      "name": {
+        "easy": "Ride the current",
+        "full": "Ride the current"
+      },
+      "about": {
+        "easy": "Let the sea carry you along the reef wall.",
+        "full": "Let the current carry you along the edge of the reef. You hardly need to swim."
+      },
+      "site": "reef",
+      "way": "scuba",
+      "start": [-88, 14, 4],
+      "face": 90,
+      "drift": [1.15, 0],
+      "visitors": [
+        {
+          "creature": "manta-ray",
+          "at": [-10, 12, -12],
+          "count": 2,
+          "radius": 24
+        },
+        {
+          "creature": "green-turtle",
+          "at": [30, 6, 4],
+          "radius": 22
+        },
+        {
+          "creature": "blacktip-reef-shark",
+          "at": [50, 8, -4],
+          "radius": 24
+        }
+      ],
+      "steps": [
+        {
+          "kind": "go",
+          "at": [-44, 12, 2],
+          "text": {
+            "easy": "Relax. The water does the work.",
+            "full": "Relax, and let the water do the work. Use small kicks to steer."
+          },
+          "radius": 9,
+          "mark": "none",
+          "quiet": true,
+          "hint": {
+            "easy": "Look along the wall to the east.",
+            "full": "Look along the wall to the east."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [0, 12, 2],
+          "text": {
+            "easy": "Look out into the blue. Who is passing by?",
+            "full": "Look away from the wall, into the blue. Large animals often pass by here."
+          },
+          "radius": 10,
+          "mark": "none",
+          "quiet": true,
+          "hint": {
+            "easy": "Keep the wall on your right.",
+            "full": "Keep the wall on your right."
+          }
+        },
+        {
+          "kind": "go",
+          "at": [52, 12, 2],
+          "text": {
+            "easy": "You are nearly there. The Boat has followed your bubbles.",
+            "full": "You are nearly at the end of the wall. The Boat has been following your bubbles all the way."
+          },
+          "radius": 10,
+          "mark": "none",
+          "quiet": true,
+          "hint": {
+            "easy": "Just drift.",
+            "full": "Just drift."
+          }
+        }
+      ],
+      "end": {
+        "text": {
+          "easy": "Drifting feels like flying.",
+          "full": "Drifting feels like flying, and it covers a long distance without much effort."
+        },
+        "source": "d-drift",
+        "fact": true
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": {
+        "easy": "A moving sea can carry a diver along.",
+        "full": "In a drift dive, the tide or a current carries the diver along."
+      },
+      "source": "d-drift",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "You may not come up where you went down. So a boat follows.",
+        "full": "Currents change, so a drift dive may not end exactly where it was planned. That is why a boat follows the divers and picks them up."
+      },
+      "source": "d-drift",
+      "fact": true
+    },
+    {
+      "text": {
+        "easy": "You can go up at any time. The Boat is always above you.",
+        "full": "You can end the Dive at any time. Wherever you come up, the Boat is there."
+      }
+    }
+  ]
+}
