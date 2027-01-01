@@ -60,6 +60,10 @@ function drawSeldom(every: number) {
   Object.defineProperty(window, 'devicePixelRatio', { get: () => 0.25 });
 }
 
+/** Gives the page its full number of pixels, for a test about how sharp a picture is. Call it before the page opens. */
+export const allPixels = (page: Page) =>
+  page.addInitScript(() => Object.defineProperty(window, 'devicePixelRatio', { get: () => 1 }));
+
 export const test = base.extend<{ problems: string[] }>({
   context: async ({ context }, run) => {
     if (process.env.CI) await context.addInitScript(drawSeldom, 4000);

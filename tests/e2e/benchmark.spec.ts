@@ -1,6 +1,7 @@
-import { board, dive, expect, open, test } from './game';
+import { allPixels, board, dive, expect, open, test } from './game';
 
 test('the quality level changes in the middle of a Dive, without starting again', async ({ page }) => {
+  await allPixels(page);
   await board(page);
   await dive(page, { site: 'reef', way: 'scuba', time: 'day' });
   const size = () =>
@@ -41,6 +42,7 @@ test('a scene in an activity follows the quality level, and shows a tester its f
   page,
 }) => {
   test.slow();
+  await allPixels(page);
   await board(page, { quality: 'high' });
   await page.evaluate(() => (location.hash = '#perf'));
   await open(page, 'activity', 'F118');

@@ -76,14 +76,16 @@ test('the surface can be looked around and zoomed with the mouse', async ({ page
   expect(await picture()).toBe(first);
   await page.mouse.move(700, 300);
   await page.mouse.wheel(0, -400);
-  await page.waitForTimeout(400);
+  // CI draws only every few seconds. What is compared is true or false, because a failure prints both values.
+  const changed = (from: string) => expect.poll(async () => (await picture()) !== from).toBe(true);
+  await changed(first);
+  // The zoom glides to a stop.
+  await page.waitForTimeout(5000);
   const near = await picture();
-  expect(near).not.toBe(first);
   await page.mouse.down();
   await page.mouse.move(820, 300, { steps: 4 });
   await page.mouse.up();
-  await page.waitForTimeout(400);
-  expect(await picture()).not.toBe(near);
+  await changed(near);
 });
 
 test('the wheel and the plus and minus keys zoom during a Dive', async ({ page }) => {
@@ -168,7 +170,9 @@ test('the first screen fits without scrolling, with space above the footer', asy
     await page.setViewportSize({ width, height });
     await page.goto('./');
     await expect(page.getByLabel('What shall we call you?')).toBeVisible();
-    const { over, gap } = await page.evaluate(() => {
+    const { over, gap } = await page.evaluate(async () => {
+      // The letters change size when their fonts arrive.
+      await document.fonts.ready;
       const t = document.querySelector('.title')!;
       const card = t.firstElementChild!.getBoundingClientRect();
       const footer = document.querySelector('footer')!.getBoundingClientRect();

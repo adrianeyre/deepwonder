@@ -343,67 +343,121 @@ test('nothing in the practice pool changes any progress', async ({ page }) => {
   expect(await photos()).toBe(0);
 });
 
-test('quiet mode is much softer, and nothing in it starts suddenly', async ({ page }) => {
-  // Listens to everything that would come out of the speakers.
-  await page.addInitScript(() => {
-    const heard: { peak: number; at: number; long: number }[] = [];
-    Object.assign(window, { __heard: heard });
-    // oxlint-disable-next-line typescript/unbound-method -- It is called with its node below.
-    const connect = AudioNode.prototype.connect as (...a: unknown[]) => unknown;
-    AudioNode.prototype.connect = function (this: AudioNode, ...a: unknown[]) {
-      if (a[0] instanceof AudioDestinationNode && !(this instanceof ScriptProcessorNode)) {
-        const ear = this.context.createScriptProcessor(512, 1, 1);
-        ear.onaudioprocess = (e) => {
-          const d = e.inputBuffer.getChannelData(0);
-          heard.push({
-            peak: Math.max(...d.map(Math.abs)),
-            at: e.playbackTime,
-            long: e.inputBuffer.duration,
-          });
-        };
-        connect.call(this, ear);
-        connect.call(ear, a[0]);
-      }
-      return connect.apply(this, a);
-    } as typeof AudioNode.prototype.connect;
-  });
-  await board(page, { music: 0, narration: false });
-  const listen = async () => {
-    await page.waitForTimeout(1500);
-    await page.evaluate(() => ((window as unknown as { __heard: unknown[] }).__heard.length = 0));
-    // The button for one Creature's own recording, and then the sounds of the menus.
-    await page
-      .getByRole('button', { name: /^Hear it/ })
-      .first()
-      .click();
-    await page.waitForTimeout(2500);
-    return page.evaluate(() => {
-      const h = (window as unknown as { __heard: { peak: number; at: number; long: number }[] }).__heard;
-      // A busy computer drops pieces of sound here. Only pieces that follow one another show how fast it rises.
-      const next = h.filter((x, i) => i && x.at - h[i - 1].at < x.long * 1.5);
-      return {
-        peak: Math.max(...h.map((x) => x.peak)),
-        rise: Math.max(...next.map((x) => x.peak - h[h.indexOf(x) - 1].peak)),
-        pieces: next.length,
+test.describe('the sound of quiet mode', () => {
+  // The site allows no scripts but its own, and this test adds one that listens.
+  test.use({ bypassCSP: true });
+  test('quiet mode is much softer, and nothing in it starts suddenly', async ({ page }) => {
+    test.slow();
+    // Listens to everything that would come out of the speakers. This runs beside the sound itself, because anything that
+    // runs in the page misses pieces on a busy computer, and a missing piece looks like a sudden start.
+    await page.addInitScript(() => {
+      const ear = URL.createObjectURL(
+        new Blob(
+          [
+            `registerProcessor('ear', class extends AudioWorkletProcessor {
+            peak = 0;
+            parts = 0;
+            process([input]) {
+              for (const v of input[0] ?? []) this.peak = Math.max(this.peak, Math.abs(v));
+              if (++this.parts === 4) {
+                this.port.postMessage(this.peak);
+                this.peak = this.parts = 0;
+              }
+              return true;
+            }
+          });`,
+          ],
+          { type: 'text/javascript' },
+        ),
+      );
+      const heard: number[] = [];
+      Object.assign(window, { __heard: heard, __playing: 0, __fades: [] });
+      // oxlint-disable-next-line typescript/unbound-method -- It is called with its node below.
+      const start = AudioBufferSourceNode.prototype.start as (...a: unknown[]) => void;
+      AudioBufferSourceNode.prototype.start = function (this: AudioBufferSourceNode, ...a: unknown[]) {
+        const count = window as unknown as { __playing: number };
+        // The sea goes round for ever. Recordings end.
+        if (!this.loop) {
+          count.__playing++;
+          this.addEventListener('ended', () => count.__playing--);
+        }
+        start.apply(this, a);
       };
+      // How long each sound takes to fade in from nothing.
+      const silent = new WeakMap<AudioParam, number>();
+      // oxlint-disable-next-line typescript/unbound-method -- They are called with their value below.
+      const { setValueAtTime, linearRampToValueAtTime } = AudioParam.prototype;
+      AudioParam.prototype.setValueAtTime = function (value, at) {
+        if (value === 0) silent.set(this, at);
+        return setValueAtTime.call(this, value, at);
+      };
+      AudioParam.prototype.linearRampToValueAtTime = function (value, at) {
+        const from = silent.get(this);
+        if (from !== undefined && value > 0)
+          (window as unknown as { __fades: number[] }).__fades.push(at - from);
+        silent.delete(this);
+        return linearRampToValueAtTime.call(this, value, at);
+      };
+      // oxlint-disable-next-line typescript/unbound-method -- It is called with its node below.
+      const connect = AudioNode.prototype.connect as (...a: unknown[]) => unknown;
+      AudioNode.prototype.connect = function (this: AudioNode, ...a: unknown[]) {
+        const { context } = this;
+        if (a[0] instanceof AudioDestinationNode && context instanceof AudioContext)
+          void context.audioWorklet.addModule(ear).then(() => {
+            const node = new AudioWorkletNode(context, 'ear');
+            node.port.onmessage = (e: MessageEvent<number>) => heard.push(e.data);
+            connect.call(this, node);
+            connect.call(node, a[0]);
+          });
+        return connect.apply(this, a);
+      } as typeof AudioNode.prototype.connect;
     });
-  };
-  await page.evaluate(() =>
-    window.__deepwonder.useGame.setState((s) => ({
-      profiles: s.profiles.map((p) => ({ ...p, scanned: ['bottlenose-dolphin', 'humpback-whale'] })),
-    })),
-  );
-  await open(page, 'creature', 'humpback-whale');
-  const loud = await listen();
-  await settings(page, { quiet: true });
-  const quiet = await listen();
-  expect(loud.peak).toBeGreaterThan(0.02);
-  // Still there, so nothing is lost, but far softer.
-  expect(quiet.peak).toBeGreaterThan(0.004);
-  expect(quiet.peak).toBeLessThan(loud.peak * 0.6);
-  expect(quiet.pieces).toBeGreaterThan(50);
-  // The waves of a deep call rise a little by themselves, so this compares with the ordinary sound.
-  expect(quiet.rise).toBeLessThan(loud.rise / 4);
+    await board(page, { music: 0, narration: false });
+    /** Forgets what was heard and waits for more. On a busy computer, sound falls behind the clock on the wall. */
+    const hear = async (seconds: number) => {
+      await page.evaluate(() => ((window as unknown as { __heard: unknown[] }).__heard.length = 0));
+      await page.waitForFunction(
+        (pieces) => (window as unknown as { __heard: unknown[] }).__heard.length >= pieces,
+        seconds * 90,
+        { timeout: 60_000 },
+      );
+    };
+    const listen = async () => {
+      // A recording that is still playing would hide how the next one starts.
+      await page.waitForFunction(() => !(window as unknown as { __playing: number }).__playing, null, {
+        timeout: 90_000,
+      });
+      // Changes of volume are gradual, so the last one has to finish too.
+      await hear(1.5);
+      // The button for one Creature's own recording, and then the sounds of the menus.
+      await page
+        .getByRole('button', { name: /^Hear it/ })
+        .first()
+        .click();
+      await hear(2.5);
+      return page.evaluate(() => {
+        const w = window as unknown as { __heard: number[]; __fades: number[] };
+        return { peak: Math.max(...w.__heard), fastest: Math.min(...w.__fades.splice(0)) };
+      });
+    };
+    await page.evaluate(() =>
+      window.__deepwonder.useGame.setState((s) => ({
+        profiles: s.profiles.map((p) => ({ ...p, scanned: ['bottlenose-dolphin', 'humpback-whale'] })),
+      })),
+    );
+    await open(page, 'creature', 'humpback-whale');
+    // The first time, the recording has to be fetched, which may take longer than this listens.
+    await listen();
+    const loud = await listen();
+    await settings(page, { quiet: true });
+    const quiet = await listen();
+    expect(loud.peak).toBeGreaterThan(0.02);
+    // Still there, so nothing is lost, but far softer.
+    expect(quiet.peak).toBeGreaterThan(0.004);
+    expect(quiet.peak).toBeLessThan(loud.peak * 0.6);
+    expect(loud.fastest).toBeLessThan(0.1);
+    expect(quiet.fastest).toBeGreaterThan(0.149);
+  });
 });
 
 test('quiet mode starts on the first screen and works with Calm Mode and narration', async ({ page }) => {
