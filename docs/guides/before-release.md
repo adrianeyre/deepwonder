@@ -2,9 +2,9 @@
 
 The game is built. What is left needs people, permission or a physical device, so none of it is marked as done. The [product document](../product-requirements-document/deepwonder-prd.md#16-assumptions-and-open-items) has the owner's decisions.
 
-Version 1.0 now waits for [500 new models](../research/new-models.md) and has all 198 features and 19 Dive Sites, with about 267 Creatures. There are no separate releases at this stage. Epic #332 has that work.
+Version 1.0 no longer waits for all of the [500 new models](../research/new-models.md). It has all 198 features and 19 Dive Sites, with about 267 Creatures. There are no separate releases at this stage. Epic #332 has that work.
 
-**Nothing is released while `hold` is `true` in `content/release.json`**, even once the repository is public. Set it to `false` only when #332 is closed: the next merge to main then releases version 1.0.0. Until the checks below are done, the site says that it is a preview and asks search engines to stay away.
+**Every merge to main can make a release and publishes the site.** The first one releases version 1.0.0. Until the checks below are done, the site says that it is a preview and asks search engines to stay away.
 
 ## For version 1.0
 
@@ -12,7 +12,7 @@ Anything that fails is fixed and checked again. The steps after the first can be
 
 | Step | What | Tasks |
 |---|---|---|
-| 1 | **Make the repository public**, so that CI can run for free. Nothing is released yet. See [the account steps](#the-account-steps). When the new models are finished, set `hold` to `false` to release version 1.0.0 | #29, #79 |
+| 1 | **Make the repository public**, so that CI can run for free. See [the account steps](#the-account-steps). | #29, #79 |
 | 2 | **Approve the look and the sound.** Run `pnpm review`. It shows the first 24 Creatures and all the Supporting Life beside photographs, every Dive Site and the Avatar, and plays the names of all 117, a line for every difficult word, all the safety advice and a sample from everywhere else. Dive at the first three Dive Sites in the game too. The owner has approved [the Avatar trial](../research/avatars.md) (#286). Correct a wrong name in `content/pronunciation.json` | #37 to #41, #43, #55, #66 to #68, #81 to #104, #286 to #292, #344 to #353 |
 | 3 | **Borrow the laptop and iPad** named in [section 13](../product-requirements-document/deepwonder-prd.md#13-non-functional-requirements), and write in the laptop's exact model. Then do [the device tests](#the-device-tests) | #80 |
 | 4 | **Do the accessibility review** with [its script](accessibility-review.md) | #51, #72 |
@@ -61,7 +61,7 @@ The owner agreed [how they are checked, and in which order](../research/more-cre
 1. Settings, Pages: set the source to GitHub Actions and the custom domain to `deepwonder.adrianeyre.co.uk`.
 2. In Cloudflare, add a `CNAME` record: name `deepwonder`, target `adrianeyre.github.io`, proxy status **DNS only**, so that GitHub can make the certificate.
 3. When the certificate is ready, turn on Enforce HTTPS in Settings, Pages.
-4. Settings, Secrets and variables, Actions, Variables: add `DEPLOY_PAGES` with the value `true`. Then run CI on main again.
+4. The next merge to main publishes the site.
 
 ## The device tests
 

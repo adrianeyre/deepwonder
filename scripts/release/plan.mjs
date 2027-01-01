@@ -8,11 +8,6 @@ import semanticRelease from 'semantic-release';
 
 const cwd = process.cwd();
 const git = (...args) => execFileSync('git', args, { cwd, encoding: 'utf8' }).trim();
-// The owner lifts this once the new models are finished (#332). Until then, a public repository runs CI and releases nothing.
-if (JSON.parse(readFileSync('content/release.json', 'utf8')).hold) {
-  console.log('Releases are on hold. See "hold" in content/release.json.');
-  process.exit(0);
-}
 const options = JSON.parse(readFileSync('.releaserc.json', 'utf8'));
 
 // semantic-release checks that it could push. Pointing it at this folder means that it needs no token.

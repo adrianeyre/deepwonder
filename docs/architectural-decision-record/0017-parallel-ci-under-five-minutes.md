@@ -26,6 +26,6 @@ CI should take under five minutes on a pull request and about five after a merge
 - Firefox needs a screen to draw 3D, so its tests run with a virtual one (`Xvfb`).
 - Only free GitHub Actions minutes are used. Private repositories have a monthly limit, and public ones do not.
 - CI machines have no graphics card. Frame rates are measured on the reference devices with `pnpm perf`, not in CI.
-- Deploying is off until the repository variable `DEPLOY_PAGES` is `true`, because Pages needs the public repository and web address first. While `preview` is `true` in `content/release.json`, every page asks search engines to stay away.
+- Every run on main that passes is deployed. While `preview` is `true` in `content/release.json`, every page asks search engines to stay away.
 - Five minutes is a target. It has to be confirmed from real runs.
 - The machines have no graphics card, so drawing the sea there takes a second or more for each picture. In CI, the page draws only every four seconds while the game runs at full speed (`drawSeldom` in `tests/e2e/game.ts`). The tests check what happens, not how it looks. Run them on a real computer to draw every picture.
