@@ -56,7 +56,7 @@ jobs:
 
   # On main, the next version is worked out first, so that the site that is tested already shows it.
   # This job runs packages from npm, so it can only read.
-  # Nothing is released while the repository is private, or while "hold" is true in content/release.json. The tests still run.
+  # Nothing is released while the repository is private. The tests still run.
   plan:
     name: plan the release
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private
@@ -74,8 +74,7 @@ jobs:
           sparse-checkout: |
             /*
             !/public/
-            !/content/*
-            /content/release.json
+            !/content/
           sparse-checkout-cone-mode: false
           persist-credentials: false
       - uses: ./.github/actions/setup
@@ -207,14 +206,14 @@ jobs:
           RELEASE_NOTES: ${{ needs.plan.outputs.notes }}
           GITHUB_TOKEN: ${{ github.token }}
 
-  # Publishes the build that was tested. Set the repository variable DEPLOY_PAGES to "true" to turn it on.
+  # Publishes the build that was tested.
   # While `preview` is true in content/release.json, the live site says that it is a preview and keeps search engines out.
   deploy:
     name: deploy
     needs: [passed, release]
     if: >-
       ${{ !cancelled() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-      && vars.DEPLOY_PAGES == 'true' && needs.passed.result == 'success'
+      && needs.passed.result == 'success'
       && needs.release.result != 'failure' && needs.release.outputs.newer != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 5

@@ -2,7 +2,7 @@
 
 [The documents](../README.md) › Releases
 
-Nothing is released while the repository is private. Once it is public, and `hold` is `false` in `content/release.json`, every merge to main can make a release by itself.
+Nothing is released while the repository is private. Once it is public, every merge to main can make a release by itself.
 
 ## The commit message decides the version
 
@@ -17,6 +17,6 @@ When a pull request is squashed, its title is the message that counts. Never edi
 
 ## What happens on main
 
-`.github/workflows/ci.yml` does all of it: it works out the version, builds the site, tests that build, makes the release, and then publishes the site if the repository variable `DEPLOY_PAGES` is `"true"`. [ADR 0021](../architectural-decision-record/0021-releases-made-by-semantic-release.md) explains the order, and [ADR 0017](../architectural-decision-record/0017-parallel-ci-under-five-minutes.md) how the checks are shared out.
+`.github/workflows/ci.yml` does all of it: it works out the version, builds the site, tests that build, makes the release, and then publishes the site. [ADR 0021](../architectural-decision-record/0021-releases-made-by-semantic-release.md) explains the order, and [ADR 0017](../architectural-decision-record/0017-parallel-ci-under-five-minutes.md) how the checks are shared out.
 
 [Before release](before-release.md) lists what only a person can do before the first one.
