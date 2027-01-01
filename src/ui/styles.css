@@ -540,8 +540,11 @@ input[aria-invalid='true'] {
     padding: 8px 8px 16px;
   }
   .title-card {
-    padding: 0.7rem 0.9rem;
+    padding: 0.5rem 0.9rem;
     border-radius: 18px;
+  }
+  .title .lead {
+    margin-bottom: 0.4rem;
   }
   .title .btn.big-one {
     min-height: 48px;
@@ -554,7 +557,7 @@ input[aria-invalid='true'] {
     padding-inline: 0.7rem;
   }
   .title-toggles {
-    margin-top: 0.4rem;
+    margin-top: 0.2rem;
     padding: 2px 0.6rem;
   }
   .title .toggle {
@@ -1716,6 +1719,10 @@ img.dull,
 @media (max-width: 44rem) {
   .badges {
     grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+  }
+  /* In a narrow column, some of these take three lines. */
+  .badges small {
+    min-height: 3lh;
   }
   .one-award {
     grid-template-columns: minmax(0, 1fr);
